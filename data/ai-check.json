@@ -1,5 +1,34 @@
 [
  {
+  "at": "2026-11-29",
+  "title": "이스타항공 특가 항공 권 11월 프로모션 일본 대만 동남아 노선",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 11월 특가 프로모션 소식",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": "11월 프로모션",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-11-29",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
   "at": "2026-11-28",
   "title": "가루다항공, 인천발 전 노선 특가...'온라인 트래블 페스티벌' 진행",
   "community": false,
@@ -10648,46 +10677,5 @@
   "diff": [
    "예약 마감 규칙 2027-01-31 / AI -"
   ]
- },
- {
-  "at": "2026-11-20",
-  "title": "국제선 최대 25% 할인…트리니티항공, 겨울 여행 프로모션 펼",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 국제선 운임 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "겨울 여행 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-01-31"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 25,
-   "seoul": null,
-   "at": "2026-11-20",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-01-31"
-   },
-   "pct": 25,
-   "price": null
-  },
-  "diff": []
  }
 ]
