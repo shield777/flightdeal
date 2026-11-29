@@ -1,6 +1,39 @@
 [
  {
   "at": "2026-11-29",
+  "title": "제주항공 우주박물관, 12월 별의별 특별 이벤트 진행",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "박물관 관람료 이벤트",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-11-29",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-24",
+    "to": "2026-12-25"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "예약 마감 규칙 2026-12-25 / AI -"
+  ]
+ },
+ {
+  "at": "2026-11-29",
   "title": "이스타항공 특가 항공 권 11월 프로모션 일본 대만 동남아 노선",
   "community": true,
   "ai": {
@@ -10637,45 +10670,6 @@
   },
   "diff": [
    "가격 규칙 30000 / AI -"
-  ]
- },
- {
-  "at": "2026-11-20",
-  "title": "“수험표 한 장으로 항공권 25% 할인”…제주·이스타·트리니티항공 비교",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "수험생 항공권 운임 할인",
-   "airlines": [
-    "트리니티항공",
-    "이스타항공",
-    "제주항공"
-   ],
-   "name": "수험생 할인",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 20,
-   "seoul": null,
-   "at": "2026-11-20",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2027-01-31"
-   },
-   "board": {
-    "from": "2026-11-20",
-    "to": "2027-02-21"
-   },
-   "pct": 20,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 2027-01-31 / AI -"
   ]
  }
 ]
