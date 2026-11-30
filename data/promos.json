@@ -1,6 +1,300 @@
 {
  "items": [
   {
+   "id": "c:https://cafe.naver.com/marverlove/377965|트리니티항공 , 日 나고야공항과 공동 프로모션 있어요",
+   "kind": "airline",
+   "community": true,
+   "title": "트리니티항공 , 日 나고야공항과 공동 프로모션 있어요",
+   "desc": "트리니티항공 은 나고야 주부 국제공항과 인천~나고야 노선 공동 프로모션 을 진행하네요 이번 프로모션 은 12월6일까지 진행되며 탑승 기간은 12월18일부터 내년 3월27일까지요.",
+   "summary": [
+    "트리니티항공 은 나고야 주부 국제공항과 인천~나고야 노선 공동 프로모션 을 진행하네요 이번 프로모션 은 12월6일까지 진행되며 탑승 기간은 12월18일부터 내년 3월27일까지요."
+   ],
+   "link": "https://cafe.naver.com/marverlove/377965",
+   "source": "네이버 카페 · 마마웨딩♡달콤한결혼(일상.결혼준비.부부살림.여행.뷰티)",
+   "date": "2026-11-25T05:00:49.160Z",
+   "found": "2026-11-25",
+   "cards": [],
+   "airlines": [
+    "TW"
+   ],
+   "countries": [
+    "일본"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 20000,
+    "trip": "oneway?"
+   },
+   "query": "트리니티항공 프로모션",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "항공사 공동 프로모션 소식",
+    "airlines": [
+     "트리니티항공"
+    ],
+    "name": "나고야공항 공동 프로모션",
+    "book": {
+     "from": null,
+     "to": "2026-12-06"
+    },
+    "board": {
+     "from": "2026-12-18",
+     "to": "2027-03-27"
+    },
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": true,
+    "at": "2026-11-25",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-11-30T09:00:43.845Z",
+   "lastFound": "2026-11-30",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/travelacademy/1487|트리니티항공 11월~1월 출발 한정 국제선 25% 할인 프로모션",
+     "kind": "airline",
+     "community": true,
+     "title": "트리니티항공 11월~1월 출발 한정 국제선 25% 할인 프로모션",
+     "desc": "",
+     "link": "https://cafe.naver.com/travelacademy/1487",
+     "source": "네이버 카페 · 캐나다 여행",
+     "date": "2026-11-21T13:00:45.687Z",
+     "found": "2026-11-21",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 국제선 운임 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "11월~1월 출발 한정 국제선 25% 할인 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 25,
+      "seoul": null,
+      "at": "2026-11-21",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/20daelee/954015|트리니티항공 , 나고야 신규 취항 특가 (~12/06)",
+     "kind": "airline",
+     "community": true,
+     "title": "트리니티항공 , 나고야 신규 취항 특가 (~12/06)",
+     "desc": "",
+     "link": "https://cafe.naver.com/20daelee/954015",
+     "source": "네이버 카페 · 체크인데이#일본여행,도쿄여행,후쿠오카여행,오사카,교토,삿포로",
+     "date": "2026-11-23T03:00:44.401Z",
+     "found": "2026-11-23",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "신규 취항 특가 운임",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "나고야 신규 취항 특가",
+      "book": {
+       "from": null,
+       "to": "2026-12-06"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-23",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/helponline/41427|11/30 나고야 항공 권 지금 알아볼까? 트리니티항공 신규 취항 8% ",
+     "kind": "airline",
+     "community": true,
+     "title": "11/30 나고야 항공 권 지금 알아볼까? 트리니티항공 신규 취항 8% 할인 에 2만원....",
+     "desc": "1. 원문 링크 : https://m.blog.naver.com/anight_log/224498540792 2. 핵심 키워드 (주제) : 나고야 항공 권 3. 소감 한마디 :.",
+     "summary": [
+      "원문 링크 : https://m.blog.naver.com/anight_log/224498540792 2.",
+      "핵심 키워드 (주제) : 나고야 항공 권 3."
+     ],
+     "link": "https://cafe.naver.com/helponline/41427",
+     "source": "네이버 카페 · 네이버 로직 카페 (블라이 & 블크릿 공식 커뮤니티)",
+     "date": "2026-11-30T09:00:43.845Z",
+     "found": "2026-11-30",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 20000,
+      "trip": "oneway?"
+     },
+     "query": "트리니티항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "트리니티항공 신규취항 할인 소식",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "신규 취항 8% 할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 8,
+      "seoul": null,
+      "at": "2026-11-30",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://www.inthenews.co.kr/news/article.html|진에어 , 12월 1일부터 외투 보관 서비스…탑승객 20% 할인",
+   "kind": "airline",
+   "title": "진에어 , 12월 1일부터 외투 보관 서비스…탑승객 20% 할인",
+   "desc": "진에어 탑승객에게는 일반 요금보다 20% 할인 된 요금이 적용됩니다. 외투 1벌당 4일(3박 4일) 이내 보관... 괌 여행객을 대상으로 한 프로모션 도 진행합니다. 진에어 홈페이지에서 12월 6일까지 호텔 숙박권 추첨 이벤트를...",
+   "summary": [
+    "진에어 탑승객에게는 일반 요금보다 20% 할인 된 요금이 적용됩니다.",
+    "외투 1벌당 4일(3박 4일) 이내 보관...",
+    "진에어 홈페이지에서 12월 6일까지 호텔 숙박권 추첨 이벤트를…"
+   ],
+   "link": "https://www.inthenews.co.kr/news/article.html?no=95217",
+   "source": "네이버 뉴스",
+   "date": "2026-11-30T08:16:00.000Z",
+   "found": "2026-11-30",
+   "cards": [],
+   "airlines": [
+    "LJ"
+   ],
+   "countries": [
+    "베트남",
+    "태국"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "진에어 {특가말}",
+   "bodyAt": "2026-11-30",
+   "body": [
+    "진에어 탑승객에게는 일반 요금보다 20% 할인된 요금이 적용됩니다.",
+    "외투 1벌당 4일(3박 4일) 이내 보관 요금은 8000원이며, 기간을 초과하면 1박당 2000원이 추가됩니다.",
+    "이용 시간은 결제 시점부터 계산합니다.",
+    "내년 2월 28일까지 접수한 고객은 서비스 운영 기간이 끝난 뒤 외투를 찾아 추가 요금이 발생하더라도 같은 할인 혜택을 받을 수 있습니다.",
+    "진에어 관계자는 “부피가 큰 외투로 인한 캐리어 수납 부담과 현지에서의 짐 번거로움을 덜어드리고자 올해도 코트룸 서비스를 운영하게 됐다”며 “합리적인 비용으로 외투를 맡기고 한결 가벼운 발걸음으로 겨울 여행을 즐기시길 바란다”고 밝혔습니다.",
+    "진에어는 동계 휴양지 노선도 확대합니다.",
+    "인천발 다낭·나트랑·푸꾸옥·치앙마이·클락 노선 등을 운영하고 있으며 12월 24일부터 인천~호찌민 노선에 주 7회 신규 취항합니다.",
+    "인천~괌 노선은 12월 말까지 하루 3회 운항합니다.",
+    "진에어 홈페이지에서 12월 6일까지 호텔 숙박권 추첨 이벤트를 열고, 쇼핑 지원금 바우처도 선착순으로 제공합니다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": false,
+    "why": "외투 보관 서비스 소개, 항공권 할인 아님",
+    "airlines": [],
+    "name": null,
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-11-30",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-11-30T08:16:00.000Z",
+   "lastFound": "2026-11-30"
+  },
+  {
+   "id": "http://www.hansbiz.co.kr/news/articleView.html|에어 아시아, 전 노선 25% 할인",
+   "kind": "airline",
+   "title": "에어 아시아, 전 노선 25% 할인",
+   "desc": "에어 아시아 제공 | 서울 =한스경제 박정현 기자 | 저비용항공사(LCC) 에어 아시아가 운항 25주년을 기념해 전 좌석·전 노선 항공권 25% 할인 프로모션 을 진행한다고 30일 밝혔다. 기본 운임 할인 에 반짝 세일과 부가...",
+   "summary": [
+    "에어 아시아 제공 | 서울 =한스경제 박정현 기자 | 저비용항공사(LCC) 에어 아시아가 운항 25주년을 기념해 전 좌석·전 노선 항공권 25% 할인 프로모션 을 진행한다고 30일 밝혔다.",
+    "기본 운임 할인 에 반짝 세일과 부가…"
+   ],
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888464",
+   "source": "네이버 뉴스",
+   "date": "2026-11-30T07:16:00.000Z",
+   "found": "2026-11-30",
+   "cards": [],
+   "airlines": [],
+   "countries": [
+    "말레이시아"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": null,
+   "query": "에어서울 {특가말}",
+   "bodyAt": "2026-11-30",
+   "body": [
+    "| 서울=한스경제 박정현 기자 | 저비용항공사(LCC) 에어아시아가 운항 25주년을 기념해 전 좌석·전 노선 항공권 25% 할인 프로모션을 진행한다고 30일 밝혔다.",
+    "프로모션 기간 중 항공권을 예매하면 기본 운임에서 25% 할인이 적용된다.",
+    "프로모션 기간 중 지정된 날짜의 오후 1시부터 3시까지 2시간 동안 기존 25% 할인에 10%를 추가해 총 35% 할인율을 적용한다.",
+    "한국 노선별 진행 일정은 12월 1일과 7일 인천-코타키나발루, 12월 2일과 8일 인천-쿠알라룸푸르 노선이다.",
+    "사전 좌석 지정 서비스를 추가 구매하면 프로모션 기간 중 25% 할인이 적용되며, 서프라이즈 타임 세일 시간대에는 추가 할인을 더해 50% 할인가로 이용할 수 있다.",
+    "할인 항공권 예약 기간은 12월 8일까지다.",
+    "여행 기간은 2027년 1월 11일부터 10월 23일까지로, 내년 설과 추석 등 주요 연휴 일정을 미리 계획할 수 있다고 회사 측은 설명했다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "전 노선 항공권 25% 할인 프로모션",
+    "airlines": [
+     "에어아시아"
+    ],
+    "name": "운항 25주년 기념 프로모션",
+    "book": {
+     "from": null,
+     "to": "2026-12-08"
+    },
+    "board": {
+     "from": "2027-01-11",
+     "to": "2027-10-23"
+    },
+    "price": null,
+    "trip": null,
+    "pct": 35,
+    "seoul": true,
+    "at": "2026-11-30",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-11-30T07:16:00.000Z",
+   "lastFound": "2026-11-30"
+  },
+  {
    "id": "c:https://cafe.naver.com/thaiinfo/680670|제주항공 , 3일간의 특가",
    "kind": "airline",
    "community": true,
@@ -2979,16 +3273,16 @@
    ]
   },
   {
-   "id": "FWXBHQ0hsQWhhQUF0ekpCOXBTeHFqVzVSeHY3a0ZJT2V6QlJURkh0MjhzSHBIdFpaNERibmxlczc3RFh3bmJuQUwtbW16ZDBPeDlSNE1QOERYZmg0emZyMWM|진에어, 2006~2008년생 신규 회원에 항공권 할인 쿠폰 제공",
+   "id": "PSWZhZzBlQmd4SDdZRHRYdmNPdEdMQ0xyOFd2dW5sdlVrNXc2YjBma0V0SUV2cnFacEFyanQyNndWOFhVU1pOaHBXYmQ5OXVzb0Z5c0RYQVpBTmhkNFZlbGg|진에어, 2006~2008년생 대상 항공권 할인 ‘스페셜 쿠폰팩’ 제공",
    "kind": "airline",
-   "title": "진에어, 2006~2008년생 신규 회원에 항공권 할인 쿠폰 제공",
-   "desc": "진에어, 2006~2008년생 신규 회원에 항공권 할인 쿠폰 제공 인더뉴스",
+   "title": "진에어, 2006~2008년생 대상 항공권 할인 ‘스페셜 쿠폰팩’ 제공",
+   "desc": "진에어, 2006~2008년생 대상 항공권 할인 ‘스페셜 쿠폰팩’ 제공 https://www.ppss.kr/",
    "summary": [
-    "진에어, 2006~2008년생 신규 회원에 항공권 할인 쿠폰 제공 인더뉴스…"
+    "진에어, 2006~2008년생 대상 항공권 할인 ‘스페셜 쿠폰팩’ 제공 https://www.ppss.kr/…"
    ],
-   "link": "https://www.inthenews.co.kr/news/article.html?no=94915",
-   "source": "인더뉴스",
-   "date": "2026-11-24T01:34:27.000Z",
+   "link": "https://www.ppss.kr/news/articleView.html?idxno=322630",
+   "source": "https://www.ppss.kr/",
+   "date": "2026-11-24T02:36:53.000Z",
    "found": "2026-11-24",
    "cards": [],
    "airlines": [
@@ -3007,27 +3301,31 @@
     "amount": 10000,
     "trip": "oneway?"
    },
-   "query": "진에어 {특가말}",
+   "query": "에어부산 {특가말}",
    "bodyAt": "2026-11-24",
    "body": [
-    "진에어, 2006~2008년생 신규 회원에 항공권 할인 쿠폰 제공",
-    "인더뉴스 김용운 기자ㅣ진에어는 오는 12월 31일까지 홈페이지에 새로 가입하는 2006~2008년생 신규 회원에게 쿠폰팩을 발급한다고 24일 밝혔습니다.",
-    "항공 운임 할인은 국내선 2만원 이상 결제 시 1만원, 국제선 30만원 이상 결제 시 3만원이 적용됩니다.",
-    "사전 좌석 지정과 위탁 수하물 5㎏ 추가 혜택을 묶은 '수하물팩'을 전 노선에서 1000원에 이용할 수 있는 쿠폰도 제공합니다.",
-    "발급된 쿠폰은 내년 2월 28일까지 운항하는 항공편을 예매할 때 사용할 수 있습니다.",
-    "진에어는 오는 11월 26일부터 12월 2일까지 부산발 국제선 항공편을 대상으로 최대 15% 운임 할인 행사도 진행할 예정입니다.",
-    "탑승 기간은 내년 3월 27일까지입니다.",
-    "진에어 온라인 채널에서 프로모션 코드를 입력하면 할인받을 수 있습니다.",
-    "진에어 관계자는 \"수학능력시험 준비로 고생한 수험생들은 물론, 각자의 자리에서 노력해 온 청춘들을 응원한다\"며 \"홀가분한 마음으로 여행의 설렘을 만끽하시길 바란다\"고 말했습니다."
+    "진에어, 2006~2008년생 대상 항공권 할인 ‘스페셜 쿠폰팩’ 제공",
+    "12월 31일까지 신규 가입 회원 대상…수능 응시 여부 관계없이 제공",
+    "국내선 1만원·국제선 3만원 할인…수하물팩 1000원 이용",
+    "(PPSS 진유미 기자)진에어가 2027학년도 대학수학능력시험을 마친 수험생을 비롯해 겨울방학과 새로운 출발을 앞둔 청년층의 여행 경비 부담을 덜어주기 위한 특별 할인 행사를 마련했다.",
+    "진에어는 오는 12월 31일까지 2006~2008년생 신규 가입 회원을 대상으로 항공권 운임과 부가서비스 할인 혜택을 담은 ‘스페셜 쿠폰팩’을 제공한다고 밝혔다.",
+    "항공권 할인 혜택은 국내선의 경우 2만원 이상 결제 시 1만원, 국제선은 30만원 이상 결제 시 3만원이 적용된다.",
+    "사전 좌석 지정과 위탁 수하물 5kg 추가 혜택을 결합한 ‘수하물팩’을 전 노선에서 1000원에 이용할 수 있는 쿠폰을 제공한다.",
+    "발급된 쿠폰은 내년 2월 28일까지 운항하는 항공편 예매 시 사용할 수 있다.",
+    "진에어 관계자는 “수학능력시험 준비로 고생한 수험생들은 물론, 각자의 자리에서 노력해 온 청춘들을 응원한다”며 “홀가분한 마음으로 여행의 설렘을 만끽하시길 바란다”고 말했다.",
+    "한편 진에어는 부산 출발 여행객을 대상으로 국제선 항공권 할인 행사도 진행한다.",
+    "오는 26일부터 12월 2일까지 부산발 국제선 항공편을 대상으로 최대 15%의 운임 할인 혜택을 제공하며 탑승 기간은 내년 3월 27일까지다.",
+    "이용객은 프로모션 코드를 활용해 진에어 온라인 채널에서 할인된 항공권을 구매할 수 있다.",
+    "이래서 골프는 몰라도 '유현주는 안다'고 하는구나...볼륨감까지 급이 다른 몸매"
    ],
    "ai": {
     "v": 2,
     "promo": true,
-    "why": "진에어 항공권 운임 할인 쿠폰·프로모션",
+    "why": "진에어 항공권 할인 쿠폰팩",
     "airlines": [
      "진에어"
     ],
-    "name": null,
+    "name": "스페셜 쿠폰팩",
     "book": {
      "from": null,
      "to": "2026-12-31"
@@ -3046,67 +3344,6 @@
    "lastDate": "2026-11-30T06:56:00.000Z",
    "lastFound": "2026-11-30",
    "more": [
-    {
-     "id": "PSWZhZzBlQmd4SDdZRHRYdmNPdEdMQ0xyOFd2dW5sdlVrNXc2YjBma0V0SUV2cnFacEFyanQyNndWOFhVU1pOaHBXYmQ5OXVzb0Z5c0RYQVpBTmhkNFZlbGg|진에어, 2006~2008년생 대상 항공권 할인 ‘스페셜 쿠폰팩’ 제공",
-     "kind": "airline",
-     "title": "진에어, 2006~2008년생 대상 항공권 할인 ‘스페셜 쿠폰팩’ 제공",
-     "desc": "진에어, 2006~2008년생 대상 항공권 할인 ‘스페셜 쿠폰팩’ 제공 https://www.ppss.kr/",
-     "summary": [
-      "진에어, 2006~2008년생 대상 항공권 할인 ‘스페셜 쿠폰팩’ 제공 https://www.ppss.kr/…"
-     ],
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=322630",
-     "source": "https://www.ppss.kr/",
-     "date": "2026-11-24T02:36:53.000Z",
-     "found": "2026-11-24",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "에어부산 {특가말}",
-     "bodyAt": "2026-11-24",
-     "body": [
-      "진에어, 2006~2008년생 대상 항공권 할인 ‘스페셜 쿠폰팩’ 제공",
-      "12월 31일까지 신규 가입 회원 대상…수능 응시 여부 관계없이 제공",
-      "국내선 1만원·국제선 3만원 할인…수하물팩 1000원 이용",
-      "(PPSS 진유미 기자)진에어가 2027학년도 대학수학능력시험을 마친 수험생을 비롯해 겨울방학과 새로운 출발을 앞둔 청년층의 여행 경비 부담을 덜어주기 위한 특별 할인 행사를 마련했다.",
-      "진에어는 오는 12월 31일까지 2006~2008년생 신규 가입 회원을 대상으로 항공권 운임과 부가서비스 할인 혜택을 담은 ‘스페셜 쿠폰팩’을 제공한다고 밝혔다.",
-      "항공권 할인 혜택은 국내선의 경우 2만원 이상 결제 시 1만원, 국제선은 30만원 이상 결제 시 3만원이 적용된다.",
-      "사전 좌석 지정과 위탁 수하물 5kg 추가 혜택을 결합한 ‘수하물팩’을 전 노선에서 1000원에 이용할 수 있는 쿠폰을 제공한다.",
-      "발급된 쿠폰은 내년 2월 28일까지 운항하는 항공편 예매 시 사용할 수 있다.",
-      "진에어 관계자는 “수학능력시험 준비로 고생한 수험생들은 물론, 각자의 자리에서 노력해 온 청춘들을 응원한다”며 “홀가분한 마음으로 여행의 설렘을 만끽하시길 바란다”고 말했다.",
-      "한편 진에어는 부산 출발 여행객을 대상으로 국제선 항공권 할인 행사도 진행한다.",
-      "오는 26일부터 12월 2일까지 부산발 국제선 항공편을 대상으로 최대 15%의 운임 할인 혜택을 제공하며 탑승 기간은 내년 3월 27일까지다.",
-      "이용객은 프로모션 코드를 활용해 진에어 온라인 채널에서 할인된 항공권을 구매할 수 있다.",
-      "이래서 골프는 몰라도 '유현주는 안다'고 하는구나...볼륨감까지 급이 다른 몸매"
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 항공권 할인 쿠폰팩",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "스페셜 쿠폰팩",
-      "book": {
-       "from": null,
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 15,
-      "seoul": null,
-      "at": "2026-11-24",
-      "model": "deepseek-v4-flash"
-     }
-    },
     {
      "id": "lWFBXZkt6WU1NRmhMclNYcFg4bklUeUlRTmc5UUtsY00wd2VHc0htQ2pjV21JNktNNlpqdWVPTkg1dTIxejhNSzhCdlo4X1d1Um1fMmtHRUFBWUI5MkFpQ2E|“수능 안 봐도 할인”…진에어, 2006~2008년생 여행 혜택",
      "kind": "airline",
@@ -23905,137 +24142,6 @@
    "lastFound": "2026-11-25"
   },
   {
-   "id": "c:https://cafe.naver.com/marverlove/377965|트리니티항공 , 日 나고야공항과 공동 프로모션 있어요",
-   "kind": "airline",
-   "community": true,
-   "title": "트리니티항공 , 日 나고야공항과 공동 프로모션 있어요",
-   "desc": "트리니티항공 은 나고야 주부 국제공항과 인천~나고야 노선 공동 프로모션 을 진행하네요 이번 프로모션 은 12월6일까지 진행되며 탑승 기간은 12월18일부터 내년 3월27일까지요.",
-   "summary": [
-    "트리니티항공 은 나고야 주부 국제공항과 인천~나고야 노선 공동 프로모션 을 진행하네요 이번 프로모션 은 12월6일까지 진행되며 탑승 기간은 12월18일부터 내년 3월27일까지요."
-   ],
-   "link": "https://cafe.naver.com/marverlove/377965",
-   "source": "네이버 카페 · 마마웨딩♡달콤한결혼(일상.결혼준비.부부살림.여행.뷰티)",
-   "date": "2026-11-25T05:00:49.160Z",
-   "found": "2026-11-25",
-   "cards": [],
-   "airlines": [
-    "TW"
-   ],
-   "countries": [
-    "일본"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": null,
-   "query": "트리니티항공 프로모션",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "항공사 공동 프로모션 소식",
-    "airlines": [
-     "트리니티항공"
-    ],
-    "name": "나고야공항 공동 프로모션",
-    "book": {
-     "from": null,
-     "to": "2026-12-06"
-    },
-    "board": {
-     "from": "2026-12-18",
-     "to": "2027-03-27"
-    },
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": true,
-    "at": "2026-11-25",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-25T05:00:49.160Z",
-   "lastFound": "2026-11-25",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/travelacademy/1487|트리니티항공 11월~1월 출발 한정 국제선 25% 할인 프로모션",
-     "kind": "airline",
-     "community": true,
-     "title": "트리니티항공 11월~1월 출발 한정 국제선 25% 할인 프로모션",
-     "desc": "",
-     "link": "https://cafe.naver.com/travelacademy/1487",
-     "source": "네이버 카페 · 캐나다 여행",
-     "date": "2026-11-21T13:00:45.687Z",
-     "found": "2026-11-21",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 국제선 운임 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "11월~1월 출발 한정 국제선 25% 할인 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 25,
-      "seoul": null,
-      "at": "2026-11-21",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/20daelee/954015|트리니티항공 , 나고야 신규 취항 특가 (~12/06)",
-     "kind": "airline",
-     "community": true,
-     "title": "트리니티항공 , 나고야 신규 취항 특가 (~12/06)",
-     "desc": "",
-     "link": "https://cafe.naver.com/20daelee/954015",
-     "source": "네이버 카페 · 체크인데이#일본여행,도쿄여행,후쿠오카여행,오사카,교토,삿포로",
-     "date": "2026-11-23T03:00:44.401Z",
-     "found": "2026-11-23",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "신규 취항 특가 운임",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "나고야 신규 취항 특가",
-      "book": {
-       "from": null,
-       "to": "2026-12-06"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-23",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
    "id": "kcVFLWHA2c1diZ2tQTE9CTUlHUUxUOHIyNnRSTWxkNW9ncWIyWmphVjg2eHJTUEkwSEVUa012YzlNTVVLcmlvOEQtbnFocF9zam9mX29PUjU4U09VM2ZGcXc|에어서울, 일본 쇼핑 혜택 확대…해외발 인천행 항공권 최대 97% 할인",
    "kind": "airline",
    "title": "에어서울, 일본 쇼핑 혜택 확대…해외발 인천행 항공권 최대 97% 할인",
@@ -25643,12 +25749,21 @@
    "found": "2026-11-24",
    "cards": [],
    "airlines": [
-    "LJ"
+    "LJ",
+    "ZE"
    ],
-   "countries": [],
+   "countries": [
+    "필리핀",
+    "일본",
+    "중국",
+    "홍콩"
+   ],
    "allRoutes": true,
    "routes": [],
-   "price": null,
+   "price": {
+    "amount": 10000,
+    "trip": "oneway?"
+   },
    "query": "진에어 {특가말}",
    "bodyAt": "2026-11-24",
    "body": [
@@ -25685,6 +25800,72 @@
    "lastDate": "2026-11-24T08:12:00.000Z",
    "lastFound": "2026-11-24",
    "more": [
+    {
+     "id": "FWXBHQ0hsQWhhQUF0ekpCOXBTeHFqVzVSeHY3a0ZJT2V6QlJURkh0MjhzSHBIdFpaNERibmxlczc3RFh3bmJuQUwtbW16ZDBPeDlSNE1QOERYZmg0emZyMWM|진에어, 2006~2008년생 신규 회원에 항공권 할인 쿠폰 제공",
+     "kind": "airline",
+     "title": "진에어, 2006~2008년생 신규 회원에 항공권 할인 쿠폰 제공",
+     "desc": "진에어, 2006~2008년생 신규 회원에 항공권 할인 쿠폰 제공 인더뉴스",
+     "summary": [
+      "진에어, 2006~2008년생 신규 회원에 항공권 할인 쿠폰 제공 인더뉴스…"
+     ],
+     "link": "https://www.inthenews.co.kr/news/article.html?no=94915",
+     "source": "인더뉴스",
+     "date": "2026-11-24T01:34:27.000Z",
+     "found": "2026-11-24",
+     "cards": [],
+     "airlines": [
+      "LJ",
+      "ZE"
+     ],
+     "countries": [
+      "필리핀",
+      "일본",
+      "중국",
+      "홍콩"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 10000,
+      "trip": "oneway?"
+     },
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-11-24",
+     "body": [
+      "진에어, 2006~2008년생 신규 회원에 항공권 할인 쿠폰 제공",
+      "인더뉴스 김용운 기자ㅣ진에어는 오는 12월 31일까지 홈페이지에 새로 가입하는 2006~2008년생 신규 회원에게 쿠폰팩을 발급한다고 24일 밝혔습니다.",
+      "항공 운임 할인은 국내선 2만원 이상 결제 시 1만원, 국제선 30만원 이상 결제 시 3만원이 적용됩니다.",
+      "사전 좌석 지정과 위탁 수하물 5㎏ 추가 혜택을 묶은 '수하물팩'을 전 노선에서 1000원에 이용할 수 있는 쿠폰도 제공합니다.",
+      "발급된 쿠폰은 내년 2월 28일까지 운항하는 항공편을 예매할 때 사용할 수 있습니다.",
+      "진에어는 오는 11월 26일부터 12월 2일까지 부산발 국제선 항공편을 대상으로 최대 15% 운임 할인 행사도 진행할 예정입니다.",
+      "탑승 기간은 내년 3월 27일까지입니다.",
+      "진에어 온라인 채널에서 프로모션 코드를 입력하면 할인받을 수 있습니다.",
+      "진에어 관계자는 \"수학능력시험 준비로 고생한 수험생들은 물론, 각자의 자리에서 노력해 온 청춘들을 응원한다\"며 \"홀가분한 마음으로 여행의 설렘을 만끽하시길 바란다\"고 말했습니다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 항공권 운임 할인 쿠폰·프로모션",
+      "airlines": [
+       "진에어"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-31"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 15,
+      "seoul": null,
+      "at": "2026-11-24",
+      "model": "deepseek-v4-flash"
+     }
+    },
     {
      "id": "https://www.jemin.com/news/articleView.html|진에어 , 수험생 항공권 할인",
      "kind": "airline",
@@ -53224,108 +53405,26 @@
    },
    "lastDate": "2026-11-09T07:16:30.602Z",
    "lastFound": "2026-11-09"
-  },
-  {
-   "id": "c:https://cafe.naver.com/slotmania/3649|에어마카오, 마카오 항공권 연말 특가 행사!!",
-   "kind": "airline",
-   "community": true,
-   "title": "에어마카오, 마카오 항공권 연말 특가 행사!!",
-   "desc": "에어마카오가 마카오 항공권 연말 특가 행사를 실시중이네요..^^이코노미 편도 87,000원부터~~ 마카오 원정을 계획하시는 분은 참고하시길..^^ http://www.airmacau.co.kr/web/board/board_view.",
-   "summary": [
-    "에어마카오가 마카오 항공권 연말 특가 행사를 실시중이네요..^^이코노미 편도 87,000원부터~~ 마카오 원정을 계획하시는 분은 참고하시길..^^ http://www.airmacau.co.kr/web/board/board_view."
-   ],
-   "link": "https://cafe.naver.com/slotmania/3649",
-   "source": "네이버 카페 · 슬롯매니아 SLOTMANIA",
-   "date": "2026-11-09T07:16:30.602Z",
-   "found": "2026-11-09",
-   "cards": [],
-   "airlines": [],
-   "countries": [
-    "마카오"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": {
-    "amount": 87000,
-    "trip": "oneway"
-   },
-   "query": "Air Macau 특가",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "에어마카오 연말 항공권 특가",
-    "airlines": [
-     "에어마카오"
-    ],
-    "name": "연말 특가 행사",
-    "book": null,
-    "board": null,
-    "price": 87000,
-    "trip": "편도",
-    "pct": null,
-    "seoul": null,
-    "at": "2026-11-12",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-09T07:16:30.602Z",
-   "lastFound": "2026-11-09"
-  },
-  {
-   "id": "c:https://cafe.naver.com/adelaider/1931|콴타스 overseas return sale from adelaide",
-   "kind": "airline",
-   "community": true,
-   "title": "콴타스 overseas return sale from adelaide",
-   "desc": "",
-   "link": "https://cafe.naver.com/adelaider/1931",
-   "source": "네이버 카페 · 애들레이드 정착민촌 -남호주/Adelaide/아들레이드 거주민 모임!",
-   "date": "2026-11-09T07:16:30.602Z",
-   "found": "2026-11-09",
-   "cards": [],
-   "airlines": [],
-   "countries": [],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "Shanghai Airlines 세일",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "콴타스 해외 왕복 특가 세일",
-    "airlines": [
-     "콴타스"
-    ],
-    "name": "overseas return sale",
-    "book": null,
-    "board": null,
-    "price": null,
-    "trip": "왕복",
-    "pct": null,
-    "seoul": false,
-    "at": "2026-11-12",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-09T07:16:30.602Z",
-   "lastFound": "2026-11-09"
   }
  ],
- "updated": "2026-11-30T07:00:44.124Z",
- "runs": 354,
+ "updated": "2026-11-30T09:00:43.845Z",
+ "runs": 355,
  "checked": {
-  "베트남": "2026-11-30T07:00:44.124Z",
-  "태국": "2026-11-30T07:00:44.124Z",
-  "필리핀": "2026-11-30T07:00:44.124Z",
-  "인도네시아": "2026-11-30T07:00:44.124Z",
-  "말레이시아": "2026-11-30T07:00:44.124Z",
-  "싱가포르": "2026-11-30T07:00:44.124Z",
-  "일본": "2026-11-30T07:00:44.124Z",
-  "대만": "2026-11-30T07:00:44.124Z",
-  "홍콩": "2026-11-30T07:00:44.124Z",
-  "마카오": "2026-11-30T07:00:44.124Z",
-  "중국": "2026-11-30T07:00:44.124Z",
-  "미국령": "2026-11-30T07:00:44.124Z",
-  "미국": "2026-11-30T07:00:44.124Z"
+  "베트남": "2026-11-30T09:00:43.845Z",
+  "태국": "2026-11-30T09:00:43.845Z",
+  "필리핀": "2026-11-30T09:00:43.845Z",
+  "인도네시아": "2026-11-30T09:00:43.845Z",
+  "말레이시아": "2026-11-30T09:00:43.845Z",
+  "싱가포르": "2026-11-30T09:00:43.845Z",
+  "일본": "2026-11-30T09:00:43.845Z",
+  "대만": "2026-11-30T09:00:43.845Z",
+  "홍콩": "2026-11-30T09:00:43.845Z",
+  "마카오": "2026-11-30T09:00:43.845Z",
+  "중국": "2026-11-30T09:00:43.845Z",
+  "미국령": "2026-11-30T09:00:43.845Z",
+  "미국": "2026-11-30T09:00:43.845Z"
  },
- "auto": "2026-11-30T07:00:44.124Z",
+ "auto": "2026-11-30T09:00:43.845Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -53538,155 +53637,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "cruisein/34996",
-   "loyaltylife/371781",
-   "templar777/6174",
-   "20stars/32176",
-   "jmsong0829/77155",
-   "teafungseol/54571",
-   "itguro/14670",
-   "dngd/66381",
-   "stickcommuity/3904",
-   "wolhyangfarm/940",
-   "spicateam/31661",
-   "worldtravelcafe/1169921",
-   "vinpearl/574695",
-   "tybwondergirl5/119416",
-   "worldtravelcafe/1169916",
-   "tripspoon/558",
-   "worrytodream/1063829",
-   "stickcommuity/3896",
-   "happyibook/6365994",
-   "mindy7857/5549410",
-   "squaresever/38720",
-   "maximumimpactgaming/102842",
-   "mindy7857/5549547",
-   "mindy7857/5549512",
-   "mindy7857/5549501",
-   "vinpearl/574697",
-   "fobn/167837",
-   "minecraftpe/4022756",
-   "mindy7857/5549476",
-   "minecraftpe/4022739",
-   "vinpearl/574664",
-   "warcraftgamemap/3543469",
-   "ysm5828/9653696",
-   "minecraftpe/4022709",
-   "worldtravelcafe/1169902",
-   "20daelee/954305",
-   "dailytour1/4874",
-   "cutebell/3275573",
-   "sibjl/112584",
-   "laeasusan/10148",
-   "010freebaram/266595",
-   "getamped2/853754",
-   "010freebaram/266633",
-   "010freebaram/266627",
-   "bjphone/3919971",
-   "bmwdclub/2080211",
-   "dbskwkd/151820",
-   "anyi/320546",
-   "healthnavigator/478",
-   "sbus/1349",
-   "moneyx2000/7405",
-   "jpnstory/4433990",
-   "20daelee/954307",
-   "airplanetiket/1484",
-   "water74/8851",
-   "warcraftgamemap/3543477",
-   "skyblueai3qz/57",
-   "jejudoonemonth/19301",
-   "jejutip/2684223",
-   "haejukdl/226567",
-   "fintechwarehouse/163720",
-   "dowajo/1618204",
-   "busanjungonara/6165670",
-   "joonggonara/1138671149",
-   "beautycool/464182",
-   "dbskwkd/151819",
-   "joonggonara/1138669406",
-   "cafemakecafebest/102971",
-   "freetourincebu/1760",
-   "zzop/4357859",
-   "warcraftgamemap/3543522",
-   "ysm5828/9653751",
-   "vinpearl/574707",
-   "vinpearl/574706",
-   "happyibook/6365988",
-   "happyibook/6365983",
-   "vinpearl/574703",
-   "happyibook/6365968",
-   "happyibook/6365976",
-   "happyibook/6365933",
-   "happyibook/6365964",
-   "worrytodream/1063851",
-   "jmsong0829/77181",
-   "warcraftgamemap/3543494",
-   "happyibook/6365896",
-   "zmzm6506/88453",
-   "macaunoblesse/246352",
-   "wedding0gu/1605",
-   "bebettergirls/2104206",
-   "mindy7857/5549351",
-   "firenze/9002938",
-   "joonggonara/1138672682",
-   "20daelee/954299",
-   "black4impr/50",
-   "jobtoeic/12631",
-   "beautycool/464154",
-   "ungsangjang/888570",
-   "posudotcom/120761",
-   "stocktraining/1228301",
-   "dgmoms/293695",
-   "dondondondon/348146",
-   "nyctourdesign/1207807",
-   "nyctourdesign/1207798",
-   "ungsangjang/888564",
-   "loveloveloveovelove/1044866",
-   "lovelycafeluck/50105",
-   "vainwithzeus/43496",
-   "vainwithzeus/43495",
-   "bebettergirls/2104209",
-   "skyblue9012/2791",
-   "skyblue9012/2788",
-   "war0ca/164974",
-   "purplegn0wb/462",
-   "festivalsoo/2353",
-   "campingfirst/3440273",
-   "joonggonara/1138671264",
-   "joonggonara/1138671000",
-   "worrytodream/1064317",
-   "rulesfamily/22697",
-   "worrytodream/1064098",
-   "dnfnf/231679",
-   "worrytodream/1063746",
-   "raonobgy1/83",
-   "jpnstory/4453688",
-   "noonebungee/137277",
-   "noonebungee/137275",
-   "airplanetiket/1334",
-   "cfrooftop/24202",
-   "checkincafe/149194",
-   "20stars/32189",
-   "pinkmaldives/2928",
-   "dkrnl2/2237",
-   "feelchina/10695",
-   "jungamironware/21357",
-   "worrytodream/1065457",
-   "worldtravelcafe/1169944",
-   "worrytodream/1065399",
-   "stickcommuity/3907",
-   "worldtravelcafe/1169941",
-   "worldtravelcafe/1169940",
-   "worrytodream/1065296",
-   "cafebeautyup/172922",
-   "worrytodream/1065250",
-   "worrytodream/1065236",
-   "sumonnerdeokoo/122456",
-   "sumonnerdeokoo/122455",
-   "tgpia/1050454",
-   "bebettergirls/2104211",
-   "mindy7857/5549622",
    "mindy7857/5549610",
    "mindy7857/5549607",
    "mindy7857/5549565",
@@ -59537,7 +59487,156 @@
    "hassrd/31328",
    "hassrd/31326",
    "dgmom365/7454207",
-   "happyibook/6370945"
+   "happyibook/6370945",
+   "nyctourdesign/1208385",
+   "sumonnerdeokoo/123214",
+   "dtcityhospital/6502",
+   "dtcityhospital/6501",
+   "dtcityhospital/6499",
+   "cafebeautyup/176007",
+   "worldtravelcafe/1171288",
+   "worrytodream/1116522",
+   "wldus7158/109131",
+   "cafebeautyup/176001",
+   "worrytodream/1116385",
+   "worrytodream/1116345",
+   "worrytodream/1116335",
+   "smartravelapp/1456",
+   "mindy7857/5557894",
+   "mindy7857/5557957",
+   "mindy7857/5557956",
+   "warcraftgamemap/3547600",
+   "mindy7857/5557933",
+   "warcraftgamemap/3547566",
+   "mindy7857/5557896",
+   "mindy7857/5557880",
+   "bluesmwjy/154",
+   "mindy7857/5557873",
+   "helponline/41427",
+   "worldtravelcafe/1171274",
+   "jpnstory/4458470",
+   "rfskorea/33216",
+   "golmarket/13207495",
+   "okinawago/618312",
+   "okinawago/618304",
+   "thaiinfo/681381",
+   "postmore/108957",
+   "ethcoin/206",
+   "dgmom365/7454411",
+   "dgmom365/7454406",
+   "010freebaram/269369",
+   "3778bosang/269020",
+   "010freebaram/269379",
+   "worldtravelcafe/1171273",
+   "010freebaram/269344",
+   "costco12/804329",
+   "redgx7zk/239",
+   "bbsalon/95",
+   "dzl/20818",
+   "dlxogns01/452737",
+   "shimmergames/6274",
+   "dgmom365/7454440",
+   "busantropicalfishs/636233",
+   "dieselmania/47686417",
+   "mindy7857/5557871",
+   "mindy7857/5557867",
+   "mindy7857/5557856",
+   "jejudoonemonth/19447",
+   "koreagift/31707",
+   "loyaltylife/373259",
+   "cheepboracay/865640",
+   "loyaltylife/373240",
+   "dailytour1/4967",
+   "dailytour1/4966",
+   "dailytour1/4963",
+   "dailytour1/4962",
+   "sogam0515/2065422",
+   "koreagift/31705",
+   "01064818727/30746",
+   "mindy7857/5557999",
+   "mindy7857/5557995",
+   "mindy7857/5557994",
+   "mindy7857/5557993",
+   "mindy7857/5557992",
+   "mindy7857/5557991",
+   "mindy7857/5557990",
+   "mindy7857/5557988",
+   "mindy7857/5557986",
+   "mindy7857/5557985",
+   "mindy7857/5557973",
+   "vinpearl/577393",
+   "happyibook/6371163",
+   "happyibook/6371154",
+   "ems8282/2651",
+   "ems8282/2650",
+   "ysm5828/9655903",
+   "honeymoonp/6617",
+   "happyibook/6370903",
+   "mindy7857/5557982",
+   "nctownnet11/219281",
+   "warcraftgamemap/3547610",
+   "ysm5828/9655920",
+   "warcraftgamemap/3547590",
+   "mindy7857/5557937",
+   "ysm5828/9655909",
+   "vinpearl/577381",
+   "nctownnet11/219288",
+   "warcraftgamemap/3547582",
+   "warcraftgamemap/3547572",
+   "aooniworldse/10544",
+   "hawaiiphoto/1616951",
+   "yesboracay/73679",
+   "okinawago/618306",
+   "mindy7857/5557897",
+   "mindy7857/5557872",
+   "mindy7857/5557852",
+   "mindy7857/5557838",
+   "mindy7857/5557836",
+   "mindy7857/5557833",
+   "mindy7857/5557790",
+   "leedalhae/5549",
+   "samuel1004/3463",
+   "samuel1004/3461",
+   "thaiinfo/682279",
+   "scorpionshop/1300",
+   "investeasy/6200",
+   "wphonew/610632",
+   "loyaltylife/373277",
+   "ungsangjang/889555",
+   "nctownnet11/219286",
+   "whiskycognac/972156",
+   "nyctourdesign/1208378",
+   "cebu100x/1784047",
+   "lutodot12/36356",
+   "vainwithzeus/43507",
+   "ttokjae/13702",
+   "loveloveloveovelove/1046159",
+   "lovelycafeluck/50113",
+   "wooyeon1/33144",
+   "loveloveloveovelove/1046144",
+   "antiphilippines/652781",
+   "warcraftgamemap/3547560",
+   "jejusch/159249",
+   "musicstar2/37161547",
+   "sfpark/2135",
+   "kyungmammo/6638580",
+   "freetourincebu/1820",
+   "worrytodream/1116386",
+   "masanmam/7573936",
+   "sp2c/374",
+   "jejutip/2684988",
+   "uouv96/120406",
+   "insurance73/77",
+   "directwedding/9618323",
+   "wphonew/610623",
+   "15668981/4703285",
+   "15668981/4703250",
+   "imsanbu/80647277",
+   "worrytodream/1115824",
+   "allthemepark/994",
+   "noonebungee/137412",
+   "noonebungee/137411",
+   "loyaltylife/373253"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"
