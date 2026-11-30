@@ -1,6 +1,41 @@
 [
  {
   "at": "2026-12-01",
+  "title": "트리니티항공, SNS 팔로워 연계 국제선 할인 이벤트",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "국제선 할인 쿠폰 이벤트",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "SNS 팔로워 연계 국제선 할인 이벤트",
+   "book": {
+    "from": null,
+    "to": "2026-11-29"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-11-29"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-01",
   "title": "특가 항공권 예매 방법, 제주 항공 찜특가 안내된 금액대부터 확인하는 타이....",
   "community": true,
   "ai": {
@@ -10532,40 +10567,5 @@
   "diff": [
    "할인율 규칙 6 / AI -"
   ]
- },
- {
-  "at": "2026-11-21",
-  "title": "'파란여행'■ [특가항공권] ■ 최저가 보장 ■ 토론토-인천 왕복/편도 항공권 ■ 에어캐나다 세일 오늘까지! ■ 실시간 세일소식 ▶카카오톡: 파",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어캐나다 한국행 특가 세일",
-   "airlines": [
-    "에어캐나다"
-   ],
-   "name": "에어캐나다 깜짝세일",
-   "book": {
-    "from": null,
-    "to": "2026-11-15"
-   },
-   "board": null,
-   "price": null,
-   "trip": "왕복",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-11-21",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-15"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
