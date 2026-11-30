@@ -1,6 +1,175 @@
 [
  {
   "at": "2026-11-30",
+  "title": "베트남 항공 18주년 기념 이벤트~",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 예약 할인코드 이벤트",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": "18주년 기념 이벤트",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-11-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-11-30",
+  "title": "내년 설·추석도 할인 대상…에어아시아, 기본 운임 25% 내려",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어아시아 기본 운임 할인 프로모션",
+   "airlines": [
+    "에어아시아"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 35,
+   "seoul": true,
+   "at": "2026-11-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 35,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-11-30",
+  "title": "에어아시아, 운항 25주년 기념 25% 할인 프로모션",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 운임 25~35% 할인 프로모션",
+   "airlines": [
+    "에어아시아"
+   ],
+   "name": "운항 25주년 기념 프로모션",
+   "book": {
+    "from": null,
+    "to": "2026-12-08"
+   },
+   "board": {
+    "from": "2027-01-11",
+    "to": "2027-10-23"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 35,
+   "seoul": true,
+   "at": "2026-11-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-08"
+   },
+   "board": {
+    "from": "2027-01-11",
+    "to": "2027-10-23"
+   },
+   "pct": 35,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-11-30",
+  "title": "에어아시아, 운항 25주년 맞아 전 노선 할인 프로모션 …한국발 직항 노...",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어아시아 전 노선 할인 프로모션",
+   "airlines": [
+    "에어아시아"
+   ],
+   "name": "운항 25주년 프로모션",
+   "book": {
+    "from": null,
+    "to": "2026-12-08"
+   },
+   "board": {
+    "from": "2027-01-11",
+    "to": "2027-10-23"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-11-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-08"
+   },
+   "board": {
+    "from": "2027-01-11",
+    "to": "2027-10-23"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-11-30",
+  "title": "(정보) 하나투어 × 대한 항공 , 전 노선 최대 30% 할인! 12/2 단독 특가 ✈️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "하나투어 대한항공 전노선 할인 특가",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": "하나투어 단독 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 30,
+   "seoul": null,
+   "at": "2026-11-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 30,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-11-30",
   "title": "피치항공 세일",
   "community": true,
   "ai": {
@@ -10472,180 +10641,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-11-20",
-  "title": "네이버, 여행 슈퍼위크 진행…항공권 최대 90% 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 할인 프로모션 진행",
-   "airlines": [],
-   "name": "네이버여행 슈퍼위크",
-   "book": {
-    "from": null,
-    "to": "2026-11-29"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 90,
-   "seoul": null,
-   "at": "2026-11-20",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-29"
-   },
-   "board": null,
-   "pct": 90,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-20",
-  "title": "[ 대한항공 ] 니가타현 제휴 프로모션 !",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공사 제휴 프로모션, 운임할인 불명확",
-   "airlines": [
-    "대한항공"
-   ],
-   "name": "니가타현 제휴 프로모션",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-20",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-11-20",
-  "title": "네이버여행 슈퍼위크 진행…항공권 90% 할인·호텔 100원 행사",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "여행사 항공권 할인 프로모션",
-   "airlines": [],
-   "name": "네이버여행 슈퍼위크",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 90,
-   "seoul": null,
-   "at": "2026-11-20",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 90,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-20",
-  "title": "트리니티항공 , 겨울철 해외여행 프로모션 ...국제선 항공 권 최대 25% 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "국제선 항공권 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "겨울철 해외여행 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-01-31"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 25,
-   "seoul": null,
-   "at": "2026-11-20",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-01-31"
-   },
-   "pct": 25,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-20",
-  "title": "트리니티항공 , 동계 국제선 항공 권 할인 프로모션 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "국제선 항공권 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "동계 국제선 항공권 할인 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-01-31"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 25,
-   "seoul": null,
-   "at": "2026-11-20",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-01-31"
-   },
-   "pct": 25,
-   "price": 30000
-  },
-  "diff": [
-   "가격 규칙 30000 / AI -"
-  ]
  }
 ]
