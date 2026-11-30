@@ -1,6 +1,103 @@
 [
  {
   "at": "2026-11-30",
+  "title": "[앵콜 특가 ] 진에어 나트랑노선 소아 최대25%할인 왕복 항공권",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "진에어 나트랑 노선 소아 할인 특가",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "앵콜 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": "왕복",
+   "pct": 25,
+   "seoul": true,
+   "at": "2026-11-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 25,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-11-30",
+  "title": "NOL, 겨울 미식 여행 기획전…국내외 숙소·항공권 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 70% 할인 쿠폰 발급",
+   "airlines": [],
+   "name": "겨울 NOLDAY 미식 여행 기획전",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 70,
+   "seoul": null,
+   "at": "2026-11-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 70,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-11-30",
+  "title": "에어아시아, 운항 25주년 맞아 전 노선·전 좌석 기본 운임 25% 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "전 노선 기본 운임 25% 할인 프로모션",
+   "airlines": [
+    "에어아시아"
+   ],
+   "name": "서프라이즈 타임 세일",
+   "book": {
+    "from": null,
+    "to": "2026-12-08"
+   },
+   "board": {
+    "from": "2027-01-11",
+    "to": "2027-10-23"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 35,
+   "seoul": true,
+   "at": "2026-11-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-08"
+   },
+   "board": {
+    "from": "2027-01-11",
+    "to": "2027-10-23"
+   },
+   "pct": 35,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-11-30",
   "title": "베트남 항공 18주년 기념 이벤트~",
   "community": true,
   "ai": {
@@ -10546,98 +10643,6 @@
     "to": "2027-01-31"
    },
    "pct": 25,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-20",
-  "title": "[이벤트] 대한항공 고마쓰 응모, 기프트카드 5만원 (~12/20)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공권 경품 이벤트",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-20",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-20"
-   },
-   "board": null,
-   "pct": null,
-   "price": 50000
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2026-12-20 / AI -",
-   "가격 규칙 50000 / AI -"
-  ]
- },
- {
-  "at": "2026-11-20",
-  "title": "항공권 ·패키지 할인 ·적립 제공…네이버여행, '슈퍼위크' 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공권은 추첨 경품, 패키지·호텔 중심",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-11-20",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-11-20",
-  "title": "[ 대한항공 ] 뉴욕 신규 취항 기념 항공 권 할인 이벤트!",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 기념 항공권 할인",
-   "airlines": [
-    "대한항공"
-   ],
-   "name": "뉴욕 신규 취항 기념 항공권 할인 이벤트",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-20",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
    "price": null
   },
   "diff": []
