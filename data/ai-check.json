@@ -1,6 +1,88 @@
 [
  {
   "at": "2026-11-30",
+  "title": "에어아시아, 전 좌석·전 노선 25% 할인 프로모션",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "전 노선 항공권 25% 할인 프로모션",
+   "airlines": [
+    "에어아시아"
+   ],
+   "name": "운항 25주년 기념 프로모션",
+   "book": {
+    "from": null,
+    "to": "2026-12-08"
+   },
+   "board": {
+    "from": "2027-01-11",
+    "to": "2027-10-23"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 35,
+   "seoul": true,
+   "at": "2026-11-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-08"
+   },
+   "board": {
+    "from": "2027-01-11",
+    "to": "2027-10-23"
+   },
+   "pct": 35,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-11-30",
+  "title": "\"여보, 올겨울엔 필리핀 놀러갈까\" 제주항공, 반값 50% 비행기값 할인 프로모션",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 신규노선 특가 프로모션",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "부산~마닐라 신규취항 프로모션",
+   "book": {
+    "from": null,
+    "to": "2026-12-09"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-03-27"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 50,
+   "seoul": false,
+   "at": "2026-11-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-09"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-03-27"
+   },
+   "pct": 50,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-11-30",
   "title": "진에어 다낭 노선 소아 최대 25% 할인 왕복 항공권",
   "community": true,
   "ai": {
@@ -10508,82 +10590,5 @@
   "diff": [
    "예약 마감 규칙 - / AI 2027-01-31"
   ]
- },
- {
-  "at": "2026-11-21",
-  "title": "[하늘길] 11월 4주, 수능 끝! 할인 받고 여행 시작!…제주항공 외 4가지...",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 국제선 특가·할인 프로모션",
-   "airlines": [
-    "제주항공",
-    "이스타항공",
-    "트리니티항공",
-    "파라타항공",
-    "핀에어"
-   ],
-   "name": "블랙프라이데이 특가",
-   "book": null,
-   "board": null,
-   "price": 113900,
-   "trip": "편도",
-   "pct": 25,
-   "seoul": true,
-   "at": "2026-11-21",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 20,
-   "price": null
-  },
-  "diff": [
-   "할인율 규칙 20 / AI 25",
-   "가격 규칙 - / AI 113900"
-  ]
- },
- {
-  "at": "2026-11-21",
-  "title": "[여행 뉴스브리핑] 오카야마 직항 35주년…놀유니버스, 왕복 항공권 최대 5만원 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "대한항공 오카야마 노선 항공권 할인",
-   "airlines": [
-    "대한항공"
-   ],
-   "name": "오카야마 직항 35주년 기획전",
-   "book": {
-    "from": null,
-    "to": "2026-12-09"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-03-10"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-11-21",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-09"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-03-10"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
