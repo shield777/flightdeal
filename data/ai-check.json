@@ -1,6 +1,358 @@
 [
  {
   "at": "2026-12-01",
+  "title": "✈️ 12월 트리니티 항공 할인 소식! 동남아 최대 12% 할인에 3만원 쿠폰까지",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "트리니티항공 동남아 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "12월 트리니티 항공 할인",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 12,
+   "seoul": null,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 12,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-01",
+  "title": "두꺼운 외투는 공항에… 제주항공 , 코트룸 이용료 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "외투 보관료 할인, 항공권 운임 아님",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 10,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "할인율 규칙 10 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-01",
+  "title": "진에어, 연말 국내선 특가 항공권 판매..제주 편도 2만원대",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "국내선 특가 항공권 판매",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "12월 제철코어 국내선 특집",
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": "2026-12-01",
+    "to": "2026-12-23"
+   },
+   "price": null,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": "2026-12-01",
+    "to": "2026-12-23"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-01",
+  "title": "제주항공 \"두꺼운 외투 보관해드려요\" 코트룸 서비스 10% 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "외투 보관 서비스 할인",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 10,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "할인율 규칙 10 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-01",
+  "title": "진에어, 겨울 국내선 수요 공략…국내 여행 특가 ·국제선 서비스 혜택 ...",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "국내선 특가·국제선 부가서비스 할인",
+   "airlines": [
+    "진에어"
+   ],
+   "name": null,
+   "book": null,
+   "board": {
+    "from": "2026-12-01",
+    "to": "2026-12-23"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-01",
+    "to": "2026-12-27"
+   },
+   "board": {
+    "from": "2026-12-01",
+    "to": "2026-12-23"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "예약 마감 규칙 2026-12-27 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-01",
+  "title": "진에어, 국내선 10개 노선 연말 특가⋯제주행 2만원대부터",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "국내선 항공권 특가 프로모션",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "12월 제철코어 국내선 특집",
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": "2026-12-01",
+    "to": "2026-12-23"
+   },
+   "price": null,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": "2026-12-01",
+    "to": "2026-12-23"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-01",
+  "title": "진에어, 겨울 여행 수요 겨냥…국내선 운임·국제선 부가서비스 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "진에어 국내선 특가 운임",
+   "airlines": [
+    "진에어"
+   ],
+   "name": null,
+   "book": null,
+   "board": {
+    "from": "2026-12-01",
+    "to": "2026-12-23"
+   },
+   "price": null,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": {
+    "from": "2026-12-01",
+    "to": "2026-12-23"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-01",
+  "title": "진에어, 겨울 국내선 수요 공략…국내 여행 특가·국제선 서비스 혜택 확대",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "국내선 특가 중심, 국제선은 부가서비스 할인",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "제철코어",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-01",
+  "title": "진에어 국내선 특가, 제주 2만9400원부터… 국제선 부가서비스도 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "국내선 특가·부가서비스 할인 중심",
+   "airlines": [
+    "진에어"
+   ],
+   "name": null,
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-01",
+  "title": "진에어, 국내선 10개 노선 연말 특가…제주행 2만원대부터",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "국내선 특가, 국제선은 쿠폰만",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "12월 제철코어 국내선 특집",
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-01",
   "title": "제주 도 진에어 연말 특가 행사 진행, 국내선 항공 권과 국제선 쿠폰 확인하....",
   "community": true,
   "ai": {
@@ -10123,327 +10475,6 @@
    "v": 2,
    "promo": false,
    "why": "농구 경기 무료입장 이벤트",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-23",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-11-23",
-  "title": "'괌' 겨울 여행, 항공권·환율 부담 줄어…5개 호텔 ‘가을 페이백’ 최대 79% 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "호텔 숙박 할인 중심 기사",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-23",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": null,
-   "pct": 79,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2026-11-30 / AI -",
-   "할인율 규칙 79 / AI -"
-  ]
- },
- {
-  "at": "2026-11-23",
-  "title": "OK저축은행, 24일 대한 항공 전 수험표 인증시 무료 관람 이벤트",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공권 경품 이벤트, 운임 할인 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-23",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-11-23",
-  "title": "제주항공 특가 라이브",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "이미 진행된 특가 후기·불만",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-23",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-11-23",
-  "title": "카타르항공, 블랙프라이데이 맞아 항공권 최대 20% 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 최대 20% 할인 프로모션",
-   "airlines": [
-    "카타르항공"
-   ],
-   "name": "블랙프라이데이 특별 프로모션",
-   "book": {
-    "from": "2026-11-23",
-    "to": "2026-11-29"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-06-30"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 20,
-   "seoul": null,
-   "at": "2026-11-23",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-23",
-    "to": "2026-11-29"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-06-30"
-   },
-   "pct": 20,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-23",
-  "title": "카타르항공 블랙프라이데이 항공권 최대 20% 할인…노선별 적용률·제외 날짜 확인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "카타르항공 블프 항공권 최대 20% 할인",
-   "airlines": [
-    "카타르항공"
-   ],
-   "name": "블랙프라이데이 항공권 할인",
-   "book": {
-    "from": "2026-11-19",
-    "to": "2026-11-29"
-   },
-   "board": {
-    "from": "2026-11-19",
-    "to": "2027-06-30"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 20,
-   "seoul": true,
-   "at": "2026-11-23",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-19",
-    "to": "2026-11-29"
-   },
-   "board": {
-    "from": "2026-11-19",
-    "to": "2027-06-30"
-   },
-   "pct": 20,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-23",
-  "title": "파라타항공, LA 취항 기념 특가 프로모션 …마이리얼트립·e심 할인 도",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 기념 항공권 특가 프로모션",
-   "airlines": [
-    "파라타항공"
-   ],
-   "name": "LA 취항 기념 특가 프로모션",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-11-23",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-23",
-  "title": "에어로케이항공, 청주~클락 노선 취항 3주년…고객 감사 이벤트 개최",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공권은 경품 증정, 운임 할인 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-11-23",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-11-23",
-  "title": "트리니티항공 , 국제선 겨울 시즌 특가",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 겨울 시즌 특가 소식",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "국제선 겨울 시즌 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-23",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-23",
-  "title": "[ 제주항공 ] 일본 센다이 신규취항 특가 ! 최대 20% 할인코드",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규취항 특가·할인코드",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "센다이 신규취항 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 20,
-   "seoul": null,
-   "at": "2026-11-23",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 20,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-23",
-  "title": "대한항공 기프트카드 5만원 이벤트 참여하세요",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "기프트카드 경품 이벤트",
    "airlines": [],
    "name": null,
    "book": null,
