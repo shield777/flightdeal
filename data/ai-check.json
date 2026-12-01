@@ -1,5 +1,233 @@
 [
  {
+  "at": "2026-12-02",
+  "title": "✈️ 진에어 호치민 신규 취항! 항공권 15% 할인, 내일까지!",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "신규 취항 항공권 할인 프로모션",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "호치민 신규 취항 특가",
+   "book": {
+    "from": null,
+    "to": "2026-12-03"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 15,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 15,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-03"
+  ]
+ },
+ {
+  "at": "2026-12-02",
+  "title": "대한항공 스카이샵 bmw쿠폰 및 적용 가능 바틀(발베니21년 / 부나하벤18년 / ....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "면세점 쿠폰·위스키 구매 글",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-02",
+  "title": "마카오패키지여행 홍콩 항공 권 특가 고민이라면 이것부터 보세요",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "패키지여행 중심 글",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-02",
+  "title": "항공권 반값에 호텔 최대 75% 할인…트래블 튜즈데이 오늘까지",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 반값 할인 중심",
+   "airlines": [
+    "알래스카항공",
+    "브리즈항공",
+    "싱가포르항공",
+    "카타르항공"
+   ],
+   "name": "트래블 튜즈데이",
+   "book": {
+    "from": null,
+    "to": "2026-12-01"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 50,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-12-30"
+   },
+   "board": null,
+   "pct": 75,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 2027-12-30 / AI 2026-12-01",
+   "할인율 규칙 75 / AI 50"
+  ]
+ },
+ {
+  "at": "2026-12-02",
+  "title": "[보라카이 항공 권] 보라카이 직항 트리니티항공 겨울여행 할인 이벤트",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "트리니티항공 겨울 할인 이벤트",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "홀리데이 기프트 할인 이벤트",
+   "book": null,
+   "board": {
+    "from": "2026-12-01",
+    "to": "2027-02-28"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-02",
+  "title": "대한 항공 다낭 항공 권 10% 할인 소식 (12월 예약 / 3월까지 출발)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대한항공 다낭 노선 10% 할인 프로모션",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 10,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-03-31"
+   },
+   "board": null,
+   "pct": 10,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 2027-03-31 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-02",
+  "title": "롯데면세점, 연말 겨울여행 프로모션... 멜버른·베트남·대만 항공권 쏜다",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "면세점 행사, 항공권은 경품",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
   "at": "2026-12-01",
   "title": "제주항공 탑승객 짐캐리 코트룸 10% 할인 (12월 한 달)",
   "community": true,
@@ -10255,248 +10483,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-11-24",
-  "title": "트리니티항공, 나고야 주부 국제공항과 공동 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 특가·할인코드 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "나고야 주부 국제공항 공동 프로모션",
-   "book": {
-    "from": "2026-11-23",
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2026-12-18",
-    "to": "2027-03-27"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 8,
-   "seoul": true,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-23",
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2026-12-18",
-    "to": "2027-03-27"
-   },
-   "pct": 8,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-24",
-  "title": "인천~나고야 항공권 8% 할인…트리니티항공, 주부 국제공항과 공동 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규취항 항공권 할인코드 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "인천-나고야 공동 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2026-12-18",
-    "to": "2027-03-27"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 8,
-   "seoul": true,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2026-12-18",
-    "to": "2027-03-27"
-   },
-   "pct": 8,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-24",
-  "title": "핀에어, 블랙프라이데이 맞아 유럽 16개 노선 항공권 최대 25% 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "핀에어 유럽노선 항공권 할인 프로모션",
-   "airlines": [
-    "핀에어"
-   ],
-   "name": "블랙프라이데이 특별 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-03-31"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 25,
-   "seoul": null,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-03-31"
-   },
-   "pct": 25,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-24",
-  "title": "[이벤트] 제주항공 앱 알림 동의, 매일 500P (~12/06)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "포인트 적립 이벤트",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-06"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2026-12-06 / AI -"
-  ]
- },
- {
-  "at": "2026-11-24",
-  "title": "트리니티 항공 특가 항공 권 11월 일본 시드니 밴쿠버 유럽 동남아 노선",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "트리니티항공 특가 항공권 소식",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "11월 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-24",
-  "title": "배구 보러가자… OK저축은행, 24일 대한항공전 수험생 무료입장 이벤트",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "배구 경기 무료입장 이벤트",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-11-23",
-  "title": "대한항공 이벤트 당첨자 발표!!",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "이벤트 당첨자 발표 글",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-23",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
