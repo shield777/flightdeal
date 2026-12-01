@@ -1,6 +1,1296 @@
 {
  "items": [
   {
+   "id": "c:https://cafe.naver.com/warcraftgamemap/3537919|이스타항공 얼리버드 특가 !",
+   "kind": "airline",
+   "community": true,
+   "title": "이스타항공 얼리버드 특가 !",
+   "desc": "탑승기간:2027년1월~2월 11월18일부터 24일까지 티켓팅! 요즘은 편도가 10만원후반대라 어찌 특가 가 특가 가 아닌 느낌 들지만요~^^ 아이들 방학시즌이라 비싼 달인데 방학시즌 관심있으면 고고~요~^^.",
+   "summary": [
+    "탑승기간:2027년1월~2월 11월18일부터 24일까지 티켓팅! 요즘은 편도가 10만원후반대라 어찌 특가 가 특가 가 아닌 느낌 들지만요~^^ 아이들 방학시즌이라 비싼 달인데 방학시즌 관심있으면 고고~요~^^."
+   ],
+   "link": "https://cafe.naver.com/warcraftgamemap/3537919",
+   "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
+   "date": "2026-11-18T02:37:52.693Z",
+   "found": "2026-11-18",
+   "cards": [],
+   "airlines": [
+    "ZE"
+   ],
+   "countries": [
+    "홍콩",
+    "베트남",
+    "태국",
+    "일본",
+    "대만"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 100000,
+    "trip": "oneway"
+   },
+   "query": "이스타항공 특가",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "이스타항공 얼리버드 특가 판매",
+    "airlines": [
+     "이스타항공"
+    ],
+    "name": "얼리버드 특가",
+    "book": {
+     "from": "2026-11-18",
+     "to": "2026-11-24"
+    },
+    "board": {
+     "from": "2027-01-01",
+     "to": "2027-02-28"
+    },
+    "price": null,
+    "trip": "편도",
+    "pct": null,
+    "seoul": null,
+    "at": "2026-11-18",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-01T11:00:46.456Z",
+   "lastFound": "2026-12-01",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1344|이스타항공 동남아 특가 홍콩 할인코드",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 동남아 특가 홍콩 할인코드",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1344",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-11-14T13:00:42.785Z",
+     "found": "2026-11-14",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "홍콩"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 동남아 특가 할인코드",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "동남아 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-14",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/tybwondergirl5/117881|✈️수능 끝나면 여행 가야쥬! 이스타항공 최대 25% 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️수능 끝나면 여행 가야쥬! 이스타항공 최대 25% 할인",
+     "desc": "물론 부모님들도요~~~ 이제 문제집 대신 여권 들고! 시험장 대신 공항으로~!! 출동해 보는 건 어떨까요? ✈️ # 이스타항공 #수험생 할인 # 항공 권 할인 #수능이벤트 #베트남여행.",
+     "summary": [
+      "물론 부모님들도요~~~ 이제 문제집 대신 여권 들고! 시험장 대신 공항으로~!! 출동해 보는 건 어떨까요? ✈️ # 이스타항공 #수험생 할인 # 항공 권 할인 #수능이벤트 #베트남여행."
+     ],
+     "link": "https://cafe.naver.com/tybwondergirl5/117881",
+     "source": "네이버 카페 · 베트남 디고-다낭나트랑자유여행,맛집,호텔,리조트,마사지,골프",
+     "date": "2026-11-16T18:57:45.661Z",
+     "found": "2026-11-17",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 항공권 할인 프로모션",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "수능 이벤트",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 25,
+      "seoul": null,
+      "at": "2026-11-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/20daelee/953530|이스타항공 , 1월~2월 출발 얼리버드 특가 (~11/24)",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 , 1월~2월 출발 얼리버드 특가 (~11/24)",
+     "desc": "",
+     "link": "https://cafe.naver.com/20daelee/953530",
+     "source": "네이버 카페 · 체크인데이#일본여행,도쿄여행,후쿠오카여행,오사카,교토,삿포로",
+     "date": "2026-11-18T05:00:41.713Z",
+     "found": "2026-11-18",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 얼리버드 특가",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "얼리버드 특가",
+      "book": {
+       "from": null,
+       "to": "2026-11-24"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-18",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1152|[ 이스타항공 ] 국내/국제선 할인 항공 권 수험생 할인 이벤트! (최대",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 이스타항공 ] 국내/국제선 할인 항공 권 수험생 할인 이벤트! (최대25% 할인 )",
+     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1152",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-19T05:00:41.518Z",
+     "found": "2026-11-19",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 수험생 할인 이벤트",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "수험생 할인 이벤트",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 25,
+      "seoul": null,
+      "at": "2026-11-19",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/tybwondergirl5/111626|✈️ 이스타항공 12월~1월 얼리버드 특가 오픈!",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 이스타항공 12월~1월 얼리버드 특가 오픈!",
+     "desc": "이스타항공 에서 겨울여행 얼리버드 특가를 진행하네요!",
+     "summary": [
+      "이스타항공 에서 겨울여행 얼리버드 특가를 진행하네요!…"
+     ],
+     "link": "https://cafe.naver.com/tybwondergirl5/111626",
+     "source": "네이버 카페 · 베트남 디고-다낭나트랑자유여행,맛집,호텔,리조트,마사지,골프",
+     "date": "2026-11-09T09:00:50.367Z",
+     "found": "2026-11-09",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "베트남",
+      "태국",
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 얼리버드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 얼리버드 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "겨울여행 얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1189661|♥️♥️ 이스타항공 얼리버드 특가 ♥️♥️",
+     "kind": "airline",
+     "community": true,
+     "title": "♥️♥️ 이스타항공 얼리버드 특가 ♥️♥️",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1189661",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-11-18T01:00:43.319Z",
+     "found": "2026-11-18",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 얼리버드 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-18",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1386|이스타항공 얼리버드 특가 내년 1-2월",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 얼리버드 특가 내년 1-2월",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1386",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-11-18T07:00:43.439Z",
+     "found": "2026-11-18",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 얼리버드 특가",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-18",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/thaiinfo/681381|이스타항공 , 1월~2월 출발 얼리버드 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 , 1월~2월 출발 얼리버드 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/thaiinfo/681381",
+     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
+     "date": "2026-11-19T02:03:58.082Z",
+     "found": "2026-11-19",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 얼리버드 특가",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-19",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1151|[ 이스타항공 ] 12월 항공 권할인 / 대만&홍콩 항공 특가 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 이스타항공 ] 12월 항공 권할인 / 대만&홍콩 항공 특가 !",
+     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1151",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-19T05:00:41.518Z",
+     "found": "2026-11-19",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "대만",
+      "홍콩"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 대만·홍콩 특가",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "12월 항공 권할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-19",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1493|이스타항공 동남아 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 동남아 특가",
+     "desc": "저는 후쿠오카에 ㅋㅋㅋ.",
+     "link": "https://cafe.naver.com/airplanetiket/1493",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-11-26T01:00:44.053Z",
+     "found": "2026-11-26",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 동남아 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "동남아 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-26",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/thaiinfo/681991|이스타항공 , 태국 여행 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 , 태국 여행 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/thaiinfo/681991",
+     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
+     "date": "2026-11-26T03:31:02.497Z",
+     "found": "2026-11-26",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "태국"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 태국 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "태국 여행 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-26",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/promocode/39|이스타항공 특가 항공 권 11월 프로모션 일본 대만 동남아 노선",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 특가 항공 권 11월 프로모션 일본 대만 동남아 노선",
+     "desc": "",
+     "link": "https://cafe.naver.com/promocode/39",
+     "source": "네이버 카페 · 코드의날",
+     "date": "2026-11-28T21:00:48.759Z",
+     "found": "2026-11-29",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "일본",
+      "대만"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 프로모션",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 11월 특가 프로모션 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "11월 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-29",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/thaiinfo/682268|이스타항공 , 12월~1월 임박 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 , 12월~1월 임박 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/thaiinfo/682268",
+     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
+     "date": "2026-11-30T07:00:44.124Z",
+     "found": "2026-11-30",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 임박 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "12월~1월 임박 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-30",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/mindy7857/5559034|✈️ 나트랑 특가 프로모션 : 이스타항공",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 나트랑 특가 프로모션 : 이스타항공",
+     "desc": "",
+     "link": "https://cafe.naver.com/mindy7857/5559034",
+     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
+     "date": "2026-12-01T03:00:48.139Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 나트랑 특가 프로모션",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "나트랑 특가 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1549|이스타항공 임박 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 임박 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1549",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-12-01T11:00:46.456Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 임박 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "임박 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/jpnstory/4437988|특가 가 이스타항공 이던데",
+     "kind": "airline",
+     "community": true,
+     "title": "특가 가 이스타항공 이던데",
+     "desc": "혹시 이용해보신분들 비행기 출발 늦거나 그런 사건 많은 곳인가요? 특가 라서 저렴한맛에 가는 거지만 목숨값보다 중요하진 않아서 그냥 비싸더라도 국내 항공 사 홈페이지에서 구입할까.",
+     "summary": [
+      "혹시 이용해보신분들 비행기 출발 늦거나 그런 사건 많은 곳인가요? 특가 라서 저렴한맛에 가는 거지만 목숨값보다 중요하진 않아서 그냥 비싸더라도 국내 항공 사 홈페이지에서 구입할까."
+     ],
+     "link": "https://cafe.naver.com/jpnstory/4437988",
+     "source": "네이버 카페 · 네일동 : 일본여행카페",
+     "date": "2026-11-09T07:00:43.574Z",
+     "found": "2026-11-09",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "특가 항공권 문의·항공사 안전 질문",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/golmarket/13187756|[ 이스타항공 ] 태국 로얄 치앙마이 골프텔 특가 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 이스타항공 ] 태국 로얄 치앙마이 골프텔 특가 !",
+     "desc": "상이 ※ 이스타항공 선발권 특가 적용 기한 : 11월 20일 ※ 항공 권 개별 발권 고객은 골프텔 지상비 별도 견적 가능 ※ 총 라운딩 홀 수는 항공 일정과 현지 티타임에 따라 달라질 수 있습니다.",
+     "summary": [
+      "상이 ※ 이스타항공 선발권 특가 적용 기한 : 11월 20일 ※ 항공 권 개별 발권 고객은 골프텔 지상비 별도 견적 가능 ※ 총 라운딩 홀 수는 항공 일정과 현지 티타임에 따라 달라질 수 있습니다."
+     ],
+     "link": "https://cafe.naver.com/golmarket/13187756",
+     "source": "네이버 카페 · 골마켓 | 골프 대표 카페 |",
+     "date": "2026-11-11T07:00:46.194Z",
+     "found": "2026-11-11",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "태국"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "골프텔 상품이 중심, 항공권은 곁가지",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "NhUEV4UThBWjZiZGRHQVhsOUZvbWtETzM5M3hxNm9OcGFVZUFCUm5scmI5TEx3X1FuSGlLTm1vdWd5VGtIOG1HSmw0VUdJeUVpVmlSaFJoME9OTEZmUEhtMA|진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영",
+   "kind": "airline",
+   "title": "진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영",
+   "desc": "진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영 이코노미사이언스",
+   "summary": [
+    "진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영 이코노미사이언스…"
+   ],
+   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141121",
+   "source": "이코노미사이언스",
+   "date": "2026-12-01T01:10:25.000Z",
+   "found": "2026-12-01",
+   "cards": [],
+   "airlines": [
+    "LJ"
+   ],
+   "countries": [],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 20000,
+    "trip": "oneway?"
+   },
+   "query": "에어서울 {특가말}",
+   "bodyAt": "2026-12-01",
+   "body": [
+    "진에어는 12월 13일까지 '12월 제철코어 국내선 특집'을 진행하고 국제선 부가서비스 할인 행사를 12월 27일까지 연다고 밝혔다.",
+    "탑승 기간은 12월 1일부터 12월 23일까지다.",
+    "제주행 편도 총액 최저 운임은 청주발 2만9400원, 대구발 2만9600원, 김포발 2만9800원으로 2만원대부터 시작한다.",
+    "부산발은 3만500원, 광주발은 3만800원이다.",
+    "포항경주·원주·군산발은 3만9200원부터다.",
+    "내륙 노선은 김포~여수 3만4200원, 김포~사천 4만5200원부터 판매한다.",
+    "진에어는 이를 테마로 홈페이지에 겨울 국내 여행 코스를 소개한다.",
+    "할인액은 사전 좌석 4000원, 수하물팩 2만5000원, 초과 수하물 2만원, 빠른 짐 찾기 2000원, 기내식 2000원이다.",
+    "초과 수하물은 출발 4시간 전까지 사전 구매하면 공항 현장보다 저렴하게 위탁수하물 허용량을 늘릴 수 있다.",
+    "기내식은 출발 48시간 전까지 메뉴를 미리 주문해야 한다.",
+    "운임 구성을 보면 이번 특가는 제주 노선에 집중돼 있고 출발지가 지방 공항까지 폭넓게 분포한다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": false,
+    "why": "국내선 특가·부가서비스 할인, 국제선 운임 아님",
+    "airlines": [
+     "진에어"
+    ],
+    "name": null,
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-01",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-01T09:58:00.000Z",
+   "lastFound": "2026-12-01",
+   "more": [
+    {
+     "id": "FVX3lxTFBJUHhuMldGaXEweS16cUlJMjZ6MExvVlVDeUhDMmhXTkJtLVNsM3V6YTdsU2k3NlJPeUVQaTFfdk9SeGFIczVsZGxSNVZmUzhjTW5HWl9mcThnZw|진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인",
+     "kind": "airline",
+     "title": "진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인",
+     "desc": "진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인 브릿지경제",
+     "summary": [
+      "진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인 브릿지경제…"
+     ],
+     "link": "https://www.viva100.com/article/20261201501130",
+     "source": "브릿지경제",
+     "date": "2026-12-01T06:35:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인",
+      "국내선 편도 2만원대부터 판매… 국제선 할인 쿠폰 5종 제공",
+      "진에어가 연말 국내외 여행 수요를 겨냥해 항공권 특가 판매와 부가서비스 할인 행사를 진행한다.",
+      "진에어는 오는 13일까지 국내선 10개 노선을 대상으로 ‘제철코어’ 프로모션을 진행한다고 1일 밝혔다.",
+      "편도 총액 기준 청주발 제주행 2만9400원, 대구발 2만9600원, 김포발 2만9800원부터다.",
+      "탑승 기간은 오는 23일까지로 무료 위탁 수하물 15㎏이 제공된다.",
+      "국제선 이용객에게는 오는 27일까지",
+      "사전 좌석 4000원",
+      "수하물팩 2만5000원",
+      "초과 수하물 2만원",
+      "빠른 짐 찾기 2000원",
+      "기내식 2000원 등 할인 쿠폰 5종을 제공한다.",
+      "연말 탑승객을 대상으로 국내외 항공권 특가 판매와 사전 수하물 구매 할인 등을 진행하고 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 특가·국제선 부가서비스 할인",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "제철코어",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2026-12-23"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.m-i.kr/news/articleView.html|진에어, 겨울 여행 수요 겨냥…국내선 운임·국제선 부가서비스 할인",
+     "kind": "airline",
+     "title": "진에어, 겨울 여행 수요 겨냥…국내선 운임·국제선 부가서비스 할인",
+     "desc": "진에어는 겨울철 국내 여행지를 소개하는 동시에 해당 지역으로 향하는 항공 편에 특가 운임을 적용한다. 할인 대상은 김포, 청주, 부산, 광주, 대구, 포항경주, 원주, 군산에서 제주 로 향하는 8개 노선과 김포~여수...",
+     "summary": [
+      "진에어는 겨울철 국내 여행지를 소개하는 동시에 해당 지역으로 향하는 항공 편에 특가 운임을 적용한다.",
+      "할인 대상은 김포, 청주, 부산, 광주, 대구, 포항경주, 원주, 군산에서 제주 로 향하는 8개 노선과 김포~여수…"
+     ],
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025767",
+     "source": "네이버 뉴스",
+     "date": "2026-12-01T07:44:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "진에어는 겨울철 국내 여행지를 소개하는 동시에 해당 지역으로 향하는 항공편에 특가 운임을 적용한다.",
+      "제주행 편도 총액 최저 운임은 청주 출발 2만9400원, 대구 출발 2만9600원, 김포 출발 2만9800원이다.",
+      "부산과 광주 출발 항공편은 각각 3만500원, 3만800원부터 이용할 수 있다.",
+      "김포~여수는 3만4200원, 김포~사천은 4만5200원부터다.",
+      "특가 항공권의 탑승 가능 기간은 이달 1일부터 23일까지다.",
+      "진에어는 여행지별 겨울 명소도 함께 안내한다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 국내선 특가 운임",
+      "airlines": [
+       "진에어"
+      ],
+      "name": null,
+      "book": null,
+      "board": {
+       "from": "2026-12-01",
+       "to": "2026-12-23"
+      },
+      "price": null,
+      "trip": "편도",
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://news.bbsi.co.kr/news/articleView.html|진에어, 연말 맞아 국내선 특가·국제선 부가서비스 할인",
+     "kind": "airline",
+     "title": "진에어, 연말 맞아 국내선 특가·국제선 부가서비스 할인",
+     "desc": "진에어가 연말을 맞아 국내선 특가 항공권과 국제선 부가서비스 할인 혜택을 선보입니다.진에어는 한 달간 국내선 10개 노선 특가와 국제선 부가서비스 할인 쿠폰 5종을 제공한다고 오늘 밝혔습니다.먼저 오는 13일까지 ‘12월 제철코어 국내선 특집’을 진행합니다.제철코어는 특정 계절에 즐길 ...",
+     "summary": [
+      "진에어가 연말을 맞아 국내선 특가 항공권과 국제선 부가서비스 할인 혜택을 선보입니다.",
+      "진에어는 한 달간 국내선 10개 노선 특가와 국제선 부가서비스 할인 쿠폰 5종을 제공한다고 오늘 밝혔습니다.",
+      "먼저 오는 13일까지 ‘12월 제철코어 국내선 특집’을 진행합니다."
+     ],
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122085",
+     "source": "BBS NEWS",
+     "date": "2026-11-30T12:57:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "진에어가 연말을 맞아 국내선 특가 항공권과 국제선 부가서비스 할인 혜택을 선보입니다.",
+      "진에어는 한 달간 국내선 10개 노선 특가와 국제선 부가서비스 할인 쿠폰 5종을 제공한다고 오늘 밝혔습니다.",
+      "먼저 오는 13일까지 ‘12월 제철코어 국내선 특집’을 진행합니다.",
+      "제주행 편도 총액 최저 운임은 청주발 2만 9천400원, 대구발 2만 9천600원, 김포발 2만 9천800원부터입니다.",
+      "부산발과 광주발은 각각 3만 500원, 3만 800원부터이며, 포항경주·원주·군산발은 3만 9천200원부터 판매합니다.",
+      "내륙 노선은 김포~여수 3만 4천200원, 김포~사천 4만 5천200원부터 이용할 수 있습니다.",
+      "탑승 기간은 23일까지이며, 특가 항공권에도 15㎏의 무료 위탁 수하물이 기본 제공됩니다.",
+      "국제선 부가서비스 할인 행사는 27일까지 진행합니다.",
+      "할인 쿠폰은 사전 좌석 4천 원, 수하물팩 2만 5천 원, 초과 수하물 2만 원, 빠른 짐 찾기 2천 원, 기내식 2천 원 등입니다.",
+      "짐이 많은 여행객은 출발 4시간 전까지 초과 수하물을 사전 구매하면 공항 현장보다 저렴하게 위탁 수하물 허용량을 늘릴 수 있습니다.",
+      "기내식은 출발 48시간 전까지 원하는 메뉴를 사전 주문하면 됩니다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 특가·국제선 부가서비스 할인",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "12월 제철코어 국내선 특집",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2026-12-23"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "%8A%B9%EA%B0%80-%EA%B5%AD%EC%A0%9C%EC%84%A0-%EB%B6%80%EA%B0%80%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%95%A0%EC%9D%B8/ar-AA2iAANH|진에어, 국내선 10개 노선 특가·국제선 부가서비스 할인",
+     "kind": "airline",
+     "title": "진에어, 국내선 10개 노선 특가·국제선 부가서비스 할인",
+     "desc": "진에어가 연말을 맞아 12월 13일까지 국내선 10개 노선의 특가 항공권을 판매한다. 국제선 부가서비스 할인 쿠폰 5종은 12월 27일까지 제공한다.‘12월 제철코어 국내선 특집’의 대상은 김포·청주·부산·광주·대구·포항경주·원주·군산에서 출발하는 제주행 8개 노선과 김포~여수, 김포~사천 노선이다. 탑승 기간은 12월 1일부터 23일까지이며 특가 항공권에 ...",
+     "summary": [
+      "진에어가 연말을 맞아 12월 13일까지 국내선 10개 노선의 특가 항공권을 판매한다.",
+      "국제선 부가서비스 할인 쿠폰 5종은 12월 27일까지 제공한다.",
+      "‘12월 제철코어 국내선 특집’의 대상은 김포·청주·부산·광주·대구·포항경주·원주·군산에서 출발하는 제주행 8개 노선과 김포~여수, 김포~사천 노선이다."
+     ],
+     "link": "https://www.msn.com/ko-kr/travel/%ED%95%AD%EA%B3%B5-%EC%97%AC%ED%96%89/%EC%A7%84%EC%97%90%EC%96%B4-%EA%B5%AD%EB%82%B4%EC%84%A0-10%EA%B0%9C-%EB%85%B8%EC%84%A0-%ED%8A%B9%EA%B0%80-%EA%B5%AD%EC%A0%9C%EC%84%A0-%EB%B6%80%EA%B0%80%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%95%A0%EC%9D%B8/ar-AA2iAANH",
+     "source": "싱글리스트 on MSN",
+     "date": "2026-11-30T17:36:43.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-12-01",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 특가·국제선 부가서비스 할인",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "12월 제철코어 국내선 특집",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": "2026-12-01",
+       "to": "2026-12-23"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "lDT0RPXzJLVGhob3JjX0p4M1hMWUxyNGlnLXJnRFYzWVRWNm1JTXB6UUlVMXZpQjMtT09SM0EzdEs0TXZRMG5BSTllYXJkRE1Mc05QekU1SEpxQVRGMWd2TQ|진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공",
+     "kind": "airline",
+     "title": "진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공",
+     "desc": "진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공 인사이트코리아",
+     "summary": [
+      "진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공 인사이트코리아…"
+     ],
+     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260119",
+     "source": "인사이트코리아",
+     "date": "2026-12-01T00:26:29.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "에어서울 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "[인사이트코리아 = 김호진 기자] 진에어가 연말 여행 수요에 맞춰 국내선 10개 노선의 특가 항공권을 판매한다.",
+      "진에어는 오는 13일까지 12월 제철코어 국내선 특집 프로모션을 진행한다고 1일 밝혔다.",
+      "탑승 기간은 이날 부터 23일까지다.",
+      "진에어는 홈페이지를 통해 계절별 특색을 살린 국내 여행지도 소개한다.",
+      "국제선 이용객을 위한 부가서비스 할인 행사는 27일까지 진행한다.",
+      "수하물팩은 2만5000원 할인하고 초과 수하물에는 2만원 할인 쿠폰을 제공한다.",
+      "사전 좌석 지정은 4000원 할인받을 수 있으며 빠른 짐 찾기와 기내식에는 각각 2000원의 할인 혜택을 적용한다.",
+      "초과 수하물은 항공편 출발 4시간 전까지 사전 구매하면 공항에서 신청하는 것보다 저렴하게 이용할 수 있다.",
+      "기내식은 출발 48시간 전까지 주문할 수 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 특가·국제선 부가서비스 할인",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "12월 제철코어 국내선 특집 프로모션",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": "2026-12-01",
+       "to": "2026-12-23"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.inthenews.co.kr/news/article.html|진에어, 제주 행 항공 권 2만원대 특가 …국제선 부가서비스도 할인",
+     "kind": "airline",
+     "title": "진에어, 제주 행 항공 권 2만원대 특가 …국제선 부가서비스도 할인",
+     "desc": "대상으로 제주 행 항공 권을 2만원대부터 판매하는 국내선 특가 행사를 진행합니다. 국제선 이용객에게는 사전 좌석 지정과 수하물, 기내식 등 부가서비스 할인 쿠폰을 제공합니다. 진에어는 오는 13일까지 '12월...",
+     "summary": [
+      "대상으로 제주 행 항공 권을 2만원대부터 판매하는 국내선 특가 행사를 진행합니다.",
+      "국제선 이용객에게는 사전 좌석 지정과 수하물, 기내식 등 부가서비스 할인 쿠폰을 제공합니다.",
+      "진에어는 오는 13일까지 '12월…"
+     ],
+     "link": "https://www.inthenews.co.kr/news/article.html?no=95263",
+     "source": "네이버 뉴스",
+     "date": "2026-12-01T05:26:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 20000,
+      "trip": "oneway?"
+     },
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "인더뉴스 김용운 기자ㅣ진에어가 연말 여행객을 대상으로 제주행 항공권을 2만원대부터 판매하는 국내선 특가 행사를 진행합니다.",
+      "진에어는 오는 13일까지 '12월 제철코어 국내선 특집'을 진행한다고 1일 밝혔습니다.",
+      "진에어는 홈페이지를 통해 겨울 풍경과 제철 음식, 체험 활동 등을 즐길 수 있는 국내 여행지도 소개합니다.",
+      "제주행 편도 총액 최저 운임은 청주 출발 2만9400원, 대구 출발 2만9600원, 김포 출발 2만9800원부터입니다.",
+      "부산 출발은 3만500원, 광주 출발은 3만800원부터이며 포항경주·원주·군산 출발 노선은 3만9200원부터 판매합니다.",
+      "내륙 노선은 김포~여수 3만4200원, 김포~사천 4만5200원부터 이용할 수 있습니다.",
+      "특가 항공권의 탑승 기간은 이달 1일부터 23일까지입니다.",
+      "진에어는 이달 1일부터 27일까지 국제선 부가서비스 할인 쿠폰 5종을 제공합니다.",
+      "할인 금액은 사전 좌석 지정 4000원, 수하물팩 2만5000원, 초과 수하물 2만원, 빠른 짐 찾기 2000원, 기내식 2000원입니다.",
+      "초과 수하물은 출발 4시간 전까지 사전 구매할 수 있으며, 기내식은 출발 48시간 전까지 주문할 수 있습니다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 특가, 국제선은 부가서비스 할인",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "12월 제철코어 국내선 특집",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": "2026-12-01",
+       "to": "2026-12-23"
+      },
+      "price": null,
+      "trip": "편도",
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.kyongbuk.co.kr/news/articleView.html|진에어 제주행 특가 …대구발 2만9600원·포항경주발 3만9200원부터",
+     "kind": "airline",
+     "title": "진에어 제주행 특가 …대구발 2만9600원·포항경주발 3만9200원부터",
+     "desc": "진에어 가 연말을 맞아 오는 23일까지 국내선 특가 와 국제선 부가서비스 할인 혜택을 선보인다. 1일 진에어 에 따르면, 이번 프로모션 의 테마는 '12월 제철코어 국내선 특집'은 '제철'과 '코어(Core)'의 합성어인 '제철코어...",
+     "summary": [
+      "진에어 가 연말을 맞아 오는 23일까지 국내선 특가 와 국제선 부가서비스 할인 혜택을 선보인다.",
+      "1일 진에어 에 따르면, 이번 프로모션 의 테마는 '12월 제철코어 국내선 특집'은 '제철'과 '코어(Core)'의 합성어인 '제철코어…"
+     ],
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092802",
+     "source": "네이버 뉴스",
+     "date": "2026-12-01T09:58:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 29600,
+      "trip": "oneway?"
+     },
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "진에어가 연말을 맞아 오는 23일까지 국내선 특가와 국제선 부가서비스 할인 혜택을 선보인다.",
+      "1일 진에어에 따르면, 이번 프로모션의 테마는 ‘12월 제철코어 국내선 특집’은 ‘제철’과 ‘코어(Core)’의 합성어인 ‘제철코어’다.",
+      "제주행 편도 총액 최저 운임은 대구발(發) 2만9600원, 청주발 2만9400원, 김포발 2만9800원 등 2만 원대부터 제공된다.",
+      "포항경주·원주·군산발은 3만9200원부터, 부산·광주발은 각각 3만500원, 3만800원에 선보인다.",
+      "내륙 노선은 김포∼여수 3만4200원, 김포∼사천 4만5200원부터 판매된다.",
+      "탑승 기간은 오는 23일까지며, 특가 항공권에도 15kg의 무료 위탁 수하물이 기본 제공된다.",
+      "크리스마스와 연말을 맞아 해외로 떠나는 여행객을 위한 국제선 부가서비스 할인 행사도 이달 27일까지 진행될 예정이다.",
+      "혜택은 총 5가지로 △사전 좌석 4000원 △수하물팩 2만5000원 △초과 수하물 2만 원 △빠른 짐 찾기 2000원 △기내식 2000원 등의 할인 쿠폰이 제공된다.",
+      "짐이 많은 여행객은 출발 4시간 전까지 ‘초과 수하물’을 사전에 구매하면 공항 현장보다 저렴한 비용으로 위탁 수하물 허용량을 늘릴 수 있다.",
+      "기내에서 든든한 식사를 원한다면 출발 48시간 전까지 취향에 맞는 ‘기내식’ 메뉴를 사전 주문하면 된다.",
+      "진에어 관계자는 “이번 행사는 해외여행 중 마주할 수 있는 다양한 상황에 맞춰 유용한 부가서비스를 알기 쉽게 소개하고, 고객이 자신의 여행 스타일과 일정에 따라 원하는 혜택을 직접 선택해 활용할 수 있도록 준비됐다”며 “자세한 사항은 진에어 홈페이지에서 확인하면 된다”고 전했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 특가·국제선 부가서비스 할인",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "12월 제철코어 국내선 특집",
+      "book": {
+       "from": null,
+       "to": "2026-12-23"
+      },
+      "board": {
+       "from": null,
+       "to": "2026-12-23"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://thetravelnews.co.kr/2026/12/jinair-december-domestic-flight-sale/|진에어 국내선 특가, 제주 2만9400원부터… 국제선 부가서비스도 할인",
+     "kind": "airline",
+     "title": "진에어 국내선 특가, 제주 2만9400원부터… 국제선 부가서비스도 할인",
+     "desc": "진에어 국내선 특가가 12월 13일까지 진행된다. 청주발 제주행은 편도 총액 2만9400원부터이며 무료 위탁수하물 15kg이 포함된다. 국내선 10개 노선별 운임과 국제선 수하물·좌석·기내식 등 부가서비스 할인 혜택을 소개한다.",
+     "summary": [
+      "진에어 국내선 특가가 12월 13일까지 진행된다.",
+      "청주발 제주행은 편도 총액 2만9400원부터이며 무료 위탁수하물 15kg이 포함된다.",
+      "국내선 10개 노선별 운임과 국제선 수하물·좌석·기내식 등 부가서비스 할인 혜택을 소개한다."
+     ],
+     "link": "https://thetravelnews.co.kr/2026/12/jinair-december-domestic-flight-sale/",
+     "source": "여행레저신문",
+     "date": "2026-11-30T23:26:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 29400,
+      "trip": "oneway"
+     },
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-12-01",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 특가·부가서비스 할인 중심",
+      "airlines": [
+       "진에어"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "97%B0%EB%A7%90-%ED%8A%B9%EA%B0%80-%EC%A0%9C%EC%A3%BC%ED%96%89-2%EB%A7%8C%EC%9B%90%EB%8C%80%EB%B6%80%ED%84%B0/ar-AA2iBOt9|진에어, 국내선 10개 노선 연말 특가…제주행 2만원대부터",
+     "kind": "airline",
+     "title": "진에어, 국내선 10개 노선 연말 특가…제주행 2만원대부터",
+     "desc": "진에어가 연말 여행 수요를 겨냥해 제주·여수·사천 등 국내선 10개 노선의 항공권을 특가 판매한다. 국제선 이용객에게는 수하물과 사전 좌석, 기내식 등 부가서비스 할인 쿠폰 5종을 제공한다.진에어는 오는 13일까지 ‘12월 제철코어 국내선 특집’ 프로모션을 진행한다. 특정 계절에 즐길 수 있는 음식과 장소, 체험을 찾아 소비하는 트렌드인 제철코어를 반영해 ...",
+     "summary": [
+      "진에어가 연말 여행 수요를 겨냥해 제주·여수·사천 등 국내선 10개 노선의 항공권을 특가 판매한다.",
+      "국제선 이용객에게는 수하물과 사전 좌석, 기내식 등 부가서비스 할인 쿠폰 5종을 제공한다.",
+      "진에어는 오는 13일까지 ‘12월 제철코어 국내선 특집’ 프로모션을 진행한다."
+     ],
+     "link": "https://www.msn.com/ko-kr/news/other/%EC%A7%84%EC%97%90%EC%96%B4-%EA%B5%AD%EB%82%B4%EC%84%A0-10%EA%B0%9C-%EB%85%B8%EC%84%A0-%EC%97%B0%EB%A7%90-%ED%8A%B9%EA%B0%80-%EC%A0%9C%EC%A3%BC%ED%96%89-2%EB%A7%8C%EC%9B%90%EB%8C%80%EB%B6%80%ED%84%B0/ar-AA2iBOt9",
+     "source": "M투데이 on MSN",
+     "date": "2026-11-30T23:55:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 20000,
+      "trip": "oneway?"
+     },
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-12-01",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 특가, 국제선은 쿠폰만",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "12월 제철코어 국내선 특집",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
    "id": "c:https://cafe.naver.com/tybwondergirl5/120676|✈️ 12월 트리니티 항공 할인 소식! 동남아 최대 12% 할인에 3만원",
    "kind": "airline",
    "community": true,
@@ -1211,504 +2501,6 @@
    },
    "lastDate": "2026-12-01T08:00:00.000Z",
    "lastFound": "2026-12-01"
-  },
-  {
-   "id": "NhUEV4UThBWjZiZGRHQVhsOUZvbWtETzM5M3hxNm9OcGFVZUFCUm5scmI5TEx3X1FuSGlLTm1vdWd5VGtIOG1HSmw0VUdJeUVpVmlSaFJoME9OTEZmUEhtMA|진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영",
-   "kind": "airline",
-   "title": "진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영",
-   "desc": "진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영 이코노미사이언스",
-   "summary": [
-    "진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영 이코노미사이언스…"
-   ],
-   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141121",
-   "source": "이코노미사이언스",
-   "date": "2026-12-01T01:10:25.000Z",
-   "found": "2026-12-01",
-   "cards": [],
-   "airlines": [
-    "LJ"
-   ],
-   "countries": [],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 20000,
-    "trip": "oneway?"
-   },
-   "query": "에어서울 {특가말}",
-   "bodyAt": "2026-12-01",
-   "body": [
-    "진에어는 12월 13일까지 '12월 제철코어 국내선 특집'을 진행하고 국제선 부가서비스 할인 행사를 12월 27일까지 연다고 밝혔다.",
-    "탑승 기간은 12월 1일부터 12월 23일까지다.",
-    "제주행 편도 총액 최저 운임은 청주발 2만9400원, 대구발 2만9600원, 김포발 2만9800원으로 2만원대부터 시작한다.",
-    "부산발은 3만500원, 광주발은 3만800원이다.",
-    "포항경주·원주·군산발은 3만9200원부터다.",
-    "내륙 노선은 김포~여수 3만4200원, 김포~사천 4만5200원부터 판매한다.",
-    "진에어는 이를 테마로 홈페이지에 겨울 국내 여행 코스를 소개한다.",
-    "할인액은 사전 좌석 4000원, 수하물팩 2만5000원, 초과 수하물 2만원, 빠른 짐 찾기 2000원, 기내식 2000원이다.",
-    "초과 수하물은 출발 4시간 전까지 사전 구매하면 공항 현장보다 저렴하게 위탁수하물 허용량을 늘릴 수 있다.",
-    "기내식은 출발 48시간 전까지 메뉴를 미리 주문해야 한다.",
-    "운임 구성을 보면 이번 특가는 제주 노선에 집중돼 있고 출발지가 지방 공항까지 폭넓게 분포한다."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": false,
-    "why": "국내선 특가·부가서비스 할인, 국제선 운임 아님",
-    "airlines": [
-     "진에어"
-    ],
-    "name": null,
-    "book": null,
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-12-01",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-01T07:44:00.000Z",
-   "lastFound": "2026-12-01",
-   "more": [
-    {
-     "id": "FVX3lxTFBJUHhuMldGaXEweS16cUlJMjZ6MExvVlVDeUhDMmhXTkJtLVNsM3V6YTdsU2k3NlJPeUVQaTFfdk9SeGFIczVsZGxSNVZmUzhjTW5HWl9mcThnZw|진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인",
-     "kind": "airline",
-     "title": "진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인",
-     "desc": "진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인 브릿지경제",
-     "summary": [
-      "진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인 브릿지경제…"
-     ],
-     "link": "https://www.viva100.com/article/20261201501130",
-     "source": "브릿지경제",
-     "date": "2026-12-01T06:35:00.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인",
-      "국내선 편도 2만원대부터 판매… 국제선 할인 쿠폰 5종 제공",
-      "진에어가 연말 국내외 여행 수요를 겨냥해 항공권 특가 판매와 부가서비스 할인 행사를 진행한다.",
-      "진에어는 오는 13일까지 국내선 10개 노선을 대상으로 ‘제철코어’ 프로모션을 진행한다고 1일 밝혔다.",
-      "편도 총액 기준 청주발 제주행 2만9400원, 대구발 2만9600원, 김포발 2만9800원부터다.",
-      "탑승 기간은 오는 23일까지로 무료 위탁 수하물 15㎏이 제공된다.",
-      "국제선 이용객에게는 오는 27일까지",
-      "사전 좌석 4000원",
-      "수하물팩 2만5000원",
-      "초과 수하물 2만원",
-      "빠른 짐 찾기 2000원",
-      "기내식 2000원 등 할인 쿠폰 5종을 제공한다.",
-      "연말 탑승객을 대상으로 국내외 항공권 특가 판매와 사전 수하물 구매 할인 등을 진행하고 있다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "국내선 특가·국제선 부가서비스 할인",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "제철코어",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2026-12-23"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.m-i.kr/news/articleView.html|진에어, 겨울 여행 수요 겨냥…국내선 운임·국제선 부가서비스 할인",
-     "kind": "airline",
-     "title": "진에어, 겨울 여행 수요 겨냥…국내선 운임·국제선 부가서비스 할인",
-     "desc": "진에어는 겨울철 국내 여행지를 소개하는 동시에 해당 지역으로 향하는 항공 편에 특가 운임을 적용한다. 할인 대상은 김포, 청주, 부산, 광주, 대구, 포항경주, 원주, 군산에서 제주 로 향하는 8개 노선과 김포~여수...",
-     "summary": [
-      "진에어는 겨울철 국내 여행지를 소개하는 동시에 해당 지역으로 향하는 항공 편에 특가 운임을 적용한다.",
-      "할인 대상은 김포, 청주, 부산, 광주, 대구, 포항경주, 원주, 군산에서 제주 로 향하는 8개 노선과 김포~여수…"
-     ],
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025767",
-     "source": "네이버 뉴스",
-     "date": "2026-12-01T07:44:00.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "진에어는 겨울철 국내 여행지를 소개하는 동시에 해당 지역으로 향하는 항공편에 특가 운임을 적용한다.",
-      "제주행 편도 총액 최저 운임은 청주 출발 2만9400원, 대구 출발 2만9600원, 김포 출발 2만9800원이다.",
-      "부산과 광주 출발 항공편은 각각 3만500원, 3만800원부터 이용할 수 있다.",
-      "김포~여수는 3만4200원, 김포~사천은 4만5200원부터다.",
-      "특가 항공권의 탑승 가능 기간은 이달 1일부터 23일까지다.",
-      "진에어는 여행지별 겨울 명소도 함께 안내한다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 국내선 특가 운임",
-      "airlines": [
-       "진에어"
-      ],
-      "name": null,
-      "book": null,
-      "board": {
-       "from": "2026-12-01",
-       "to": "2026-12-23"
-      },
-      "price": null,
-      "trip": "편도",
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://news.bbsi.co.kr/news/articleView.html|진에어, 연말 맞아 국내선 특가·국제선 부가서비스 할인",
-     "kind": "airline",
-     "title": "진에어, 연말 맞아 국내선 특가·국제선 부가서비스 할인",
-     "desc": "진에어가 연말을 맞아 국내선 특가 항공권과 국제선 부가서비스 할인 혜택을 선보입니다.진에어는 한 달간 국내선 10개 노선 특가와 국제선 부가서비스 할인 쿠폰 5종을 제공한다고 오늘 밝혔습니다.먼저 오는 13일까지 ‘12월 제철코어 국내선 특집’을 진행합니다.제철코어는 특정 계절에 즐길 ...",
-     "summary": [
-      "진에어가 연말을 맞아 국내선 특가 항공권과 국제선 부가서비스 할인 혜택을 선보입니다.",
-      "진에어는 한 달간 국내선 10개 노선 특가와 국제선 부가서비스 할인 쿠폰 5종을 제공한다고 오늘 밝혔습니다.",
-      "먼저 오는 13일까지 ‘12월 제철코어 국내선 특집’을 진행합니다."
-     ],
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122085",
-     "source": "BBS NEWS",
-     "date": "2026-11-30T12:57:00.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "진에어가 연말을 맞아 국내선 특가 항공권과 국제선 부가서비스 할인 혜택을 선보입니다.",
-      "진에어는 한 달간 국내선 10개 노선 특가와 국제선 부가서비스 할인 쿠폰 5종을 제공한다고 오늘 밝혔습니다.",
-      "먼저 오는 13일까지 ‘12월 제철코어 국내선 특집’을 진행합니다.",
-      "제주행 편도 총액 최저 운임은 청주발 2만 9천400원, 대구발 2만 9천600원, 김포발 2만 9천800원부터입니다.",
-      "부산발과 광주발은 각각 3만 500원, 3만 800원부터이며, 포항경주·원주·군산발은 3만 9천200원부터 판매합니다.",
-      "내륙 노선은 김포~여수 3만 4천200원, 김포~사천 4만 5천200원부터 이용할 수 있습니다.",
-      "탑승 기간은 23일까지이며, 특가 항공권에도 15㎏의 무료 위탁 수하물이 기본 제공됩니다.",
-      "국제선 부가서비스 할인 행사는 27일까지 진행합니다.",
-      "할인 쿠폰은 사전 좌석 4천 원, 수하물팩 2만 5천 원, 초과 수하물 2만 원, 빠른 짐 찾기 2천 원, 기내식 2천 원 등입니다.",
-      "짐이 많은 여행객은 출발 4시간 전까지 초과 수하물을 사전 구매하면 공항 현장보다 저렴하게 위탁 수하물 허용량을 늘릴 수 있습니다.",
-      "기내식은 출발 48시간 전까지 원하는 메뉴를 사전 주문하면 됩니다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "국내선 특가·국제선 부가서비스 할인",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "12월 제철코어 국내선 특집",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2026-12-23"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "%8A%B9%EA%B0%80-%EA%B5%AD%EC%A0%9C%EC%84%A0-%EB%B6%80%EA%B0%80%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%95%A0%EC%9D%B8/ar-AA2iAANH|진에어, 국내선 10개 노선 특가·국제선 부가서비스 할인",
-     "kind": "airline",
-     "title": "진에어, 국내선 10개 노선 특가·국제선 부가서비스 할인",
-     "desc": "진에어가 연말을 맞아 12월 13일까지 국내선 10개 노선의 특가 항공권을 판매한다. 국제선 부가서비스 할인 쿠폰 5종은 12월 27일까지 제공한다.‘12월 제철코어 국내선 특집’의 대상은 김포·청주·부산·광주·대구·포항경주·원주·군산에서 출발하는 제주행 8개 노선과 김포~여수, 김포~사천 노선이다. 탑승 기간은 12월 1일부터 23일까지이며 특가 항공권에 ...",
-     "summary": [
-      "진에어가 연말을 맞아 12월 13일까지 국내선 10개 노선의 특가 항공권을 판매한다.",
-      "국제선 부가서비스 할인 쿠폰 5종은 12월 27일까지 제공한다.",
-      "‘12월 제철코어 국내선 특집’의 대상은 김포·청주·부산·광주·대구·포항경주·원주·군산에서 출발하는 제주행 8개 노선과 김포~여수, 김포~사천 노선이다."
-     ],
-     "link": "https://www.msn.com/ko-kr/travel/%ED%95%AD%EA%B3%B5-%EC%97%AC%ED%96%89/%EC%A7%84%EC%97%90%EC%96%B4-%EA%B5%AD%EB%82%B4%EC%84%A0-10%EA%B0%9C-%EB%85%B8%EC%84%A0-%ED%8A%B9%EA%B0%80-%EA%B5%AD%EC%A0%9C%EC%84%A0-%EB%B6%80%EA%B0%80%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%95%A0%EC%9D%B8/ar-AA2iAANH",
-     "source": "싱글리스트 on MSN",
-     "date": "2026-11-30T17:36:43.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-12-01",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "국내선 특가·국제선 부가서비스 할인",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "12월 제철코어 국내선 특집",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": "2026-12-01",
-       "to": "2026-12-23"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "lDT0RPXzJLVGhob3JjX0p4M1hMWUxyNGlnLXJnRFYzWVRWNm1JTXB6UUlVMXZpQjMtT09SM0EzdEs0TXZRMG5BSTllYXJkRE1Mc05QekU1SEpxQVRGMWd2TQ|진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공",
-     "kind": "airline",
-     "title": "진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공",
-     "desc": "진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공 인사이트코리아",
-     "summary": [
-      "진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공 인사이트코리아…"
-     ],
-     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260119",
-     "source": "인사이트코리아",
-     "date": "2026-12-01T00:26:29.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "[인사이트코리아 = 김호진 기자] 진에어가 연말 여행 수요에 맞춰 국내선 10개 노선의 특가 항공권을 판매한다.",
-      "진에어는 오는 13일까지 12월 제철코어 국내선 특집 프로모션을 진행한다고 1일 밝혔다.",
-      "탑승 기간은 이날 부터 23일까지다.",
-      "진에어는 홈페이지를 통해 계절별 특색을 살린 국내 여행지도 소개한다.",
-      "국제선 이용객을 위한 부가서비스 할인 행사는 27일까지 진행한다.",
-      "수하물팩은 2만5000원 할인하고 초과 수하물에는 2만원 할인 쿠폰을 제공한다.",
-      "사전 좌석 지정은 4000원 할인받을 수 있으며 빠른 짐 찾기와 기내식에는 각각 2000원의 할인 혜택을 적용한다.",
-      "초과 수하물은 항공편 출발 4시간 전까지 사전 구매하면 공항에서 신청하는 것보다 저렴하게 이용할 수 있다.",
-      "기내식은 출발 48시간 전까지 주문할 수 있다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "국내선 특가·국제선 부가서비스 할인",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "12월 제철코어 국내선 특집 프로모션",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": "2026-12-01",
-       "to": "2026-12-23"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.inthenews.co.kr/news/article.html|진에어, 제주 행 항공 권 2만원대 특가 …국제선 부가서비스도 할인",
-     "kind": "airline",
-     "title": "진에어, 제주 행 항공 권 2만원대 특가 …국제선 부가서비스도 할인",
-     "desc": "대상으로 제주 행 항공 권을 2만원대부터 판매하는 국내선 특가 행사를 진행합니다. 국제선 이용객에게는 사전 좌석 지정과 수하물, 기내식 등 부가서비스 할인 쿠폰을 제공합니다. 진에어는 오는 13일까지 '12월...",
-     "summary": [
-      "대상으로 제주 행 항공 권을 2만원대부터 판매하는 국내선 특가 행사를 진행합니다.",
-      "국제선 이용객에게는 사전 좌석 지정과 수하물, 기내식 등 부가서비스 할인 쿠폰을 제공합니다.",
-      "진에어는 오는 13일까지 '12월…"
-     ],
-     "link": "https://www.inthenews.co.kr/news/article.html?no=95263",
-     "source": "네이버 뉴스",
-     "date": "2026-12-01T05:26:00.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": {
-      "amount": 20000,
-      "trip": "oneway?"
-     },
-     "query": "제주항공 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "인더뉴스 김용운 기자ㅣ진에어가 연말 여행객을 대상으로 제주행 항공권을 2만원대부터 판매하는 국내선 특가 행사를 진행합니다.",
-      "진에어는 오는 13일까지 '12월 제철코어 국내선 특집'을 진행한다고 1일 밝혔습니다.",
-      "진에어는 홈페이지를 통해 겨울 풍경과 제철 음식, 체험 활동 등을 즐길 수 있는 국내 여행지도 소개합니다.",
-      "제주행 편도 총액 최저 운임은 청주 출발 2만9400원, 대구 출발 2만9600원, 김포 출발 2만9800원부터입니다.",
-      "부산 출발은 3만500원, 광주 출발은 3만800원부터이며 포항경주·원주·군산 출발 노선은 3만9200원부터 판매합니다.",
-      "내륙 노선은 김포~여수 3만4200원, 김포~사천 4만5200원부터 이용할 수 있습니다.",
-      "특가 항공권의 탑승 기간은 이달 1일부터 23일까지입니다.",
-      "진에어는 이달 1일부터 27일까지 국제선 부가서비스 할인 쿠폰 5종을 제공합니다.",
-      "할인 금액은 사전 좌석 지정 4000원, 수하물팩 2만5000원, 초과 수하물 2만원, 빠른 짐 찾기 2000원, 기내식 2000원입니다.",
-      "초과 수하물은 출발 4시간 전까지 사전 구매할 수 있으며, 기내식은 출발 48시간 전까지 주문할 수 있습니다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "국내선 특가, 국제선은 부가서비스 할인",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "12월 제철코어 국내선 특집",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": "2026-12-01",
-       "to": "2026-12-23"
-      },
-      "price": null,
-      "trip": "편도",
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://thetravelnews.co.kr/2026/12/jinair-december-domestic-flight-sale/|진에어 국내선 특가, 제주 2만9400원부터… 국제선 부가서비스도 할인",
-     "kind": "airline",
-     "title": "진에어 국내선 특가, 제주 2만9400원부터… 국제선 부가서비스도 할인",
-     "desc": "진에어 국내선 특가가 12월 13일까지 진행된다. 청주발 제주행은 편도 총액 2만9400원부터이며 무료 위탁수하물 15kg이 포함된다. 국내선 10개 노선별 운임과 국제선 수하물·좌석·기내식 등 부가서비스 할인 혜택을 소개한다.",
-     "summary": [
-      "진에어 국내선 특가가 12월 13일까지 진행된다.",
-      "청주발 제주행은 편도 총액 2만9400원부터이며 무료 위탁수하물 15kg이 포함된다.",
-      "국내선 10개 노선별 운임과 국제선 수하물·좌석·기내식 등 부가서비스 할인 혜택을 소개한다."
-     ],
-     "link": "https://thetravelnews.co.kr/2026/12/jinair-december-domestic-flight-sale/",
-     "source": "여행레저신문",
-     "date": "2026-11-30T23:26:00.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": {
-      "amount": 29400,
-      "trip": "oneway"
-     },
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-12-01",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "국내선 특가·부가서비스 할인 중심",
-      "airlines": [
-       "진에어"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "97%B0%EB%A7%90-%ED%8A%B9%EA%B0%80-%EC%A0%9C%EC%A3%BC%ED%96%89-2%EB%A7%8C%EC%9B%90%EB%8C%80%EB%B6%80%ED%84%B0/ar-AA2iBOt9|진에어, 국내선 10개 노선 연말 특가…제주행 2만원대부터",
-     "kind": "airline",
-     "title": "진에어, 국내선 10개 노선 연말 특가…제주행 2만원대부터",
-     "desc": "진에어가 연말 여행 수요를 겨냥해 제주·여수·사천 등 국내선 10개 노선의 항공권을 특가 판매한다. 국제선 이용객에게는 수하물과 사전 좌석, 기내식 등 부가서비스 할인 쿠폰 5종을 제공한다.진에어는 오는 13일까지 ‘12월 제철코어 국내선 특집’ 프로모션을 진행한다. 특정 계절에 즐길 수 있는 음식과 장소, 체험을 찾아 소비하는 트렌드인 제철코어를 반영해 ...",
-     "summary": [
-      "진에어가 연말 여행 수요를 겨냥해 제주·여수·사천 등 국내선 10개 노선의 항공권을 특가 판매한다.",
-      "국제선 이용객에게는 수하물과 사전 좌석, 기내식 등 부가서비스 할인 쿠폰 5종을 제공한다.",
-      "진에어는 오는 13일까지 ‘12월 제철코어 국내선 특집’ 프로모션을 진행한다."
-     ],
-     "link": "https://www.msn.com/ko-kr/news/other/%EC%A7%84%EC%97%90%EC%96%B4-%EA%B5%AD%EB%82%B4%EC%84%A0-10%EA%B0%9C-%EB%85%B8%EC%84%A0-%EC%97%B0%EB%A7%90-%ED%8A%B9%EA%B0%80-%EC%A0%9C%EC%A3%BC%ED%96%89-2%EB%A7%8C%EC%9B%90%EB%8C%80%EB%B6%80%ED%84%B0/ar-AA2iBOt9",
-     "source": "M투데이 on MSN",
-     "date": "2026-11-30T23:55:00.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": {
-      "amount": 20000,
-      "trip": "oneway?"
-     },
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-12-01",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "국내선 특가, 국제선은 쿠폰만",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "12월 제철코어 국내선 특집",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
   },
   {
    "id": "http://www.srtimes.kr/news/articleView.html|하나 카드 , 베트남 현지 소비 공략…롯데마트·그랩 할인 혜택 확대",
@@ -7285,698 +8077,6 @@
       "pct": null,
       "seoul": null,
       "at": "2026-11-27",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
-   "id": "c:https://cafe.naver.com/warcraftgamemap/3537919|이스타항공 얼리버드 특가 !",
-   "kind": "airline",
-   "community": true,
-   "title": "이스타항공 얼리버드 특가 !",
-   "desc": "탑승기간:2027년1월~2월 11월18일부터 24일까지 티켓팅! 요즘은 편도가 10만원후반대라 어찌 특가 가 특가 가 아닌 느낌 들지만요~^^ 아이들 방학시즌이라 비싼 달인데 방학시즌 관심있으면 고고~요~^^.",
-   "summary": [
-    "탑승기간:2027년1월~2월 11월18일부터 24일까지 티켓팅! 요즘은 편도가 10만원후반대라 어찌 특가 가 특가 가 아닌 느낌 들지만요~^^ 아이들 방학시즌이라 비싼 달인데 방학시즌 관심있으면 고고~요~^^."
-   ],
-   "link": "https://cafe.naver.com/warcraftgamemap/3537919",
-   "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
-   "date": "2026-11-18T02:37:52.693Z",
-   "found": "2026-11-18",
-   "cards": [],
-   "airlines": [
-    "ZE"
-   ],
-   "countries": [
-    "홍콩",
-    "베트남",
-    "태국",
-    "일본",
-    "대만"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 100000,
-    "trip": "oneway"
-   },
-   "query": "이스타항공 특가",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "이스타항공 얼리버드 특가 판매",
-    "airlines": [
-     "이스타항공"
-    ],
-    "name": "얼리버드 특가",
-    "book": {
-     "from": "2026-11-18",
-     "to": "2026-11-24"
-    },
-    "board": {
-     "from": "2027-01-01",
-     "to": "2027-02-28"
-    },
-    "price": null,
-    "trip": "편도",
-    "pct": null,
-    "seoul": null,
-    "at": "2026-11-18",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-01T03:00:48.139Z",
-   "lastFound": "2026-12-01",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1344|이스타항공 동남아 특가 홍콩 할인코드",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 동남아 특가 홍콩 할인코드",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1344",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-14T13:00:42.785Z",
-     "found": "2026-11-14",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "홍콩"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 동남아 특가 할인코드",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "동남아 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-14",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/tybwondergirl5/117881|✈️수능 끝나면 여행 가야쥬! 이스타항공 최대 25% 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️수능 끝나면 여행 가야쥬! 이스타항공 최대 25% 할인",
-     "desc": "물론 부모님들도요~~~ 이제 문제집 대신 여권 들고! 시험장 대신 공항으로~!! 출동해 보는 건 어떨까요? ✈️ # 이스타항공 #수험생 할인 # 항공 권 할인 #수능이벤트 #베트남여행.",
-     "summary": [
-      "물론 부모님들도요~~~ 이제 문제집 대신 여권 들고! 시험장 대신 공항으로~!! 출동해 보는 건 어떨까요? ✈️ # 이스타항공 #수험생 할인 # 항공 권 할인 #수능이벤트 #베트남여행."
-     ],
-     "link": "https://cafe.naver.com/tybwondergirl5/117881",
-     "source": "네이버 카페 · 베트남 디고-다낭나트랑자유여행,맛집,호텔,리조트,마사지,골프",
-     "date": "2026-11-16T18:57:45.661Z",
-     "found": "2026-11-17",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 항공권 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수능 이벤트",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 25,
-      "seoul": null,
-      "at": "2026-11-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/20daelee/953530|이스타항공 , 1월~2월 출발 얼리버드 특가 (~11/24)",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 , 1월~2월 출발 얼리버드 특가 (~11/24)",
-     "desc": "",
-     "link": "https://cafe.naver.com/20daelee/953530",
-     "source": "네이버 카페 · 체크인데이#일본여행,도쿄여행,후쿠오카여행,오사카,교토,삿포로",
-     "date": "2026-11-18T05:00:41.713Z",
-     "found": "2026-11-18",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 얼리버드 특가",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "얼리버드 특가",
-      "book": {
-       "from": null,
-       "to": "2026-11-24"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-18",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1152|[ 이스타항공 ] 국내/국제선 할인 항공 권 수험생 할인 이벤트! (최대",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 이스타항공 ] 국내/국제선 할인 항공 권 수험생 할인 이벤트! (최대25% 할인 )",
-     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1152",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-19T05:00:41.518Z",
-     "found": "2026-11-19",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 수험생 할인 이벤트",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수험생 할인 이벤트",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 25,
-      "seoul": null,
-      "at": "2026-11-19",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/tybwondergirl5/111626|✈️ 이스타항공 12월~1월 얼리버드 특가 오픈!",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 이스타항공 12월~1월 얼리버드 특가 오픈!",
-     "desc": "이스타항공 에서 겨울여행 얼리버드 특가를 진행하네요!",
-     "summary": [
-      "이스타항공 에서 겨울여행 얼리버드 특가를 진행하네요!…"
-     ],
-     "link": "https://cafe.naver.com/tybwondergirl5/111626",
-     "source": "네이버 카페 · 베트남 디고-다낭나트랑자유여행,맛집,호텔,리조트,마사지,골프",
-     "date": "2026-11-09T09:00:50.367Z",
-     "found": "2026-11-09",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "베트남",
-      "태국",
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 얼리버드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 얼리버드 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "겨울여행 얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1189661|♥️♥️ 이스타항공 얼리버드 특가 ♥️♥️",
-     "kind": "airline",
-     "community": true,
-     "title": "♥️♥️ 이스타항공 얼리버드 특가 ♥️♥️",
-     "desc": "",
-     "link": "https://cafe.naver.com/grownman/1189661",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-11-18T01:00:43.319Z",
-     "found": "2026-11-18",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 얼리버드 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-18",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1386|이스타항공 얼리버드 특가 내년 1-2월",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 얼리버드 특가 내년 1-2월",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1386",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-18T07:00:43.439Z",
-     "found": "2026-11-18",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 얼리버드 특가",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-18",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/thaiinfo/681381|이스타항공 , 1월~2월 출발 얼리버드 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 , 1월~2월 출발 얼리버드 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/thaiinfo/681381",
-     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
-     "date": "2026-11-19T02:03:58.082Z",
-     "found": "2026-11-19",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 얼리버드 특가",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-19",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1151|[ 이스타항공 ] 12월 항공 권할인 / 대만&홍콩 항공 특가 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 이스타항공 ] 12월 항공 권할인 / 대만&홍콩 항공 특가 !",
-     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1151",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-19T05:00:41.518Z",
-     "found": "2026-11-19",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "대만",
-      "홍콩"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 대만·홍콩 특가",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "12월 항공 권할인",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-19",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1493|이스타항공 동남아 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 동남아 특가",
-     "desc": "저는 후쿠오카에 ㅋㅋㅋ.",
-     "link": "https://cafe.naver.com/airplanetiket/1493",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-26T01:00:44.053Z",
-     "found": "2026-11-26",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 동남아 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "동남아 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-26",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/thaiinfo/681991|이스타항공 , 태국 여행 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 , 태국 여행 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/thaiinfo/681991",
-     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
-     "date": "2026-11-26T03:31:02.497Z",
-     "found": "2026-11-26",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "태국"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 태국 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "태국 여행 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-26",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/promocode/39|이스타항공 특가 항공 권 11월 프로모션 일본 대만 동남아 노선",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 특가 항공 권 11월 프로모션 일본 대만 동남아 노선",
-     "desc": "",
-     "link": "https://cafe.naver.com/promocode/39",
-     "source": "네이버 카페 · 코드의날",
-     "date": "2026-11-28T21:00:48.759Z",
-     "found": "2026-11-29",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "일본",
-      "대만"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 프로모션",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 11월 특가 프로모션 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "11월 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-29",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/thaiinfo/682268|이스타항공 , 12월~1월 임박 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 , 12월~1월 임박 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/thaiinfo/682268",
-     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
-     "date": "2026-11-30T07:00:44.124Z",
-     "found": "2026-11-30",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 임박 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "12월~1월 임박 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-30",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/mindy7857/5559034|✈️ 나트랑 특가 프로모션 : 이스타항공",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 나트랑 특가 프로모션 : 이스타항공",
-     "desc": "",
-     "link": "https://cafe.naver.com/mindy7857/5559034",
-     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
-     "date": "2026-12-01T03:00:48.139Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 나트랑 특가 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "나트랑 특가 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/jpnstory/4437988|특가 가 이스타항공 이던데",
-     "kind": "airline",
-     "community": true,
-     "title": "특가 가 이스타항공 이던데",
-     "desc": "혹시 이용해보신분들 비행기 출발 늦거나 그런 사건 많은 곳인가요? 특가 라서 저렴한맛에 가는 거지만 목숨값보다 중요하진 않아서 그냥 비싸더라도 국내 항공 사 홈페이지에서 구입할까.",
-     "summary": [
-      "혹시 이용해보신분들 비행기 출발 늦거나 그런 사건 많은 곳인가요? 특가 라서 저렴한맛에 가는 거지만 목숨값보다 중요하진 않아서 그냥 비싸더라도 국내 항공 사 홈페이지에서 구입할까."
-     ],
-     "link": "https://cafe.naver.com/jpnstory/4437988",
-     "source": "네이버 카페 · 네일동 : 일본여행카페",
-     "date": "2026-11-09T07:00:43.574Z",
-     "found": "2026-11-09",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "특가 항공권 문의·항공사 안전 질문",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/golmarket/13187756|[ 이스타항공 ] 태국 로얄 치앙마이 골프텔 특가 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 이스타항공 ] 태국 로얄 치앙마이 골프텔 특가 !",
-     "desc": "상이 ※ 이스타항공 선발권 특가 적용 기한 : 11월 20일 ※ 항공 권 개별 발권 고객은 골프텔 지상비 별도 견적 가능 ※ 총 라운딩 홀 수는 항공 일정과 현지 티타임에 따라 달라질 수 있습니다.",
-     "summary": [
-      "상이 ※ 이스타항공 선발권 특가 적용 기한 : 11월 20일 ※ 항공 권 개별 발권 고객은 골프텔 지상비 별도 견적 가능 ※ 총 라운딩 홀 수는 항공 일정과 현지 티타임에 따라 달라질 수 있습니다."
-     ],
-     "link": "https://cafe.naver.com/golmarket/13187756",
-     "source": "네이버 카페 · 골마켓 | 골프 대표 카페 |",
-     "date": "2026-11-11T07:00:46.194Z",
-     "found": "2026-11-11",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "태국"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "골프텔 상품이 중심, 항공권은 곁가지",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
       "model": "deepseek-v4-flash"
      }
     }
@@ -15177,16 +15277,16 @@
    "lastFound": "2026-12-01"
   },
   {
-   "id": "lR0EtM25yWm53azZvMGN4RGdMOHJyUmpieFZ4andqdnVMZFBTUWxEQXhJNElDdGRBcEtZeWI3eFhvS25WcHFoZzNhYjVxWURsWXFCaHlJRFNUajVWUnlWVHc|진에어, 국내선 1만원·국제선 3만원 운임 할인…2006~2008년생 대",
+   "id": "wTUxJVlRIYlRIWjcyR1lwSF9CdjdTRTRuMVc0RXNFMXc5bnNGN2FscklFeTdWSUNfUnZSUzAtT3BPdEFmLXlkV0VfNDNzZlVwRFJ3ZExLMWdkbERMU0pSbVQ|진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공",
    "kind": "airline",
-   "title": "진에어, 국내선 1만원·국제선 3만원 운임 할인…2006~2008년생 대상 프로모션",
-   "desc": "진에어, 국내선 1만원·국제선 3만원 운임 할인…2006~2008년생 대상 프로모션 컨슈머타임스",
+   "title": "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공",
+   "desc": "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공 데일리안",
    "summary": [
-    "진에어, 국내선 1만원·국제선 3만원 운임 할인…2006~2008년생 대상 프로모션 컨슈머타임스…"
+    "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공 데일리안…"
    ],
-   "link": "https://www.cstimes.com/news/articleView.html?idxno=729099",
-   "source": "컨슈머타임스",
-   "date": "2026-11-23T23:43:31.000Z",
+   "link": "https://www.dailian.co.kr/news/view/1718770/%EC%A7%84%EC%97%90%EC%96%B4-20062008%EB%85%84%EC%83%9D-%EB%8C%80%EC%83%81-%ED%95%AD%EA%B3%B5-2026",
+   "source": "데일리안",
+   "date": "2026-11-24T00:00:00.000Z",
    "found": "2026-11-24",
    "cards": [],
    "airlines": [
@@ -15209,31 +15309,26 @@
    "query": "진에어 {특가말}",
    "bodyAt": "2026-11-24",
    "body": [
-    "진에어, 국내선 1만원·국제선 3만원 운임 할인…2006~2008년생 대상 프로모션",
-    "컨슈머타임스=이정화 기자 | 진에어가 2027학년도 대학수학능력시험을 마친 수험생 등 2006~2008년생 신규 회원을 대상으로 항공 운임과 부가서비스 할인 혜택을 담은 '스페셜 쿠폰팩'을 증정한다.",
-    "진에어는 이번 프로모션이 다음 달 말까지 진행된다고 24일 밝혔다.",
-    "2006~2008년생이라면 수능 응시 여부와 관계없이 홈페이지 회원가입만으로 쿠폰팩을 받을 수 있다.",
-    "항공권 예매 시 국내선 2만원 이상 결제하면 1만원, 국제선 30만원 이상 결제하면 3만원이 즉시 할인된다.",
-    "사전 좌석 지정과 위탁 수하물 5kg 추가 혜택이 묶인 '수하물팩'을 전 노선 균일가 1000원에 이용할 수 있는 쿠폰도 함께 지급한다.",
-    "발급받은 쿠폰은 내년 2월 28일까지 운항하는 항공편 예매 시 사용할 수 있다.",
-    "진에어 관계자는 \"수학능력시험 준비로 고생한 수험생들은 물론 각자의 자리에서 노력해 온 청춘들을 응원한다\"며 \"홀가분한 마음으로 여행의 설렘을 만끽하시길 바란다\"고 말했다."
+    "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공",
+    "입력 2026.11.24 09:00",
+    "수정 2026.11.24 09:00",
+    "내달 31일까지 신규 회원 가입자 대상",
+    "국내선 2만원 이상 1만원, 국제선 30만원 이상 예매 시 3만원 할인",
+    "사전 좌석 지정·수하물 5kg '수하물팩'도 1000원에 이용 가능"
    ],
    "ai": {
     "v": 2,
     "promo": true,
-    "why": "진에어 운임 할인 쿠폰 프로모션",
+    "why": "항공권 할인 쿠폰팩 제공",
     "airlines": [
      "진에어"
     ],
-    "name": "스페셜 쿠폰팩",
+    "name": null,
     "book": {
      "from": null,
      "to": "2026-12-31"
     },
-    "board": {
-     "from": null,
-     "to": "2027-02-28"
-    },
+    "board": null,
     "price": null,
     "trip": null,
     "pct": null,
@@ -15244,61 +15339,6 @@
    "lastDate": "2026-11-30T11:35:00.000Z",
    "lastFound": "2026-12-01",
    "more": [
-    {
-     "id": "http://news.lghellovision.net/news/articleView.html|진에어 , 2006~2008년생 신규 회원에 할인 쿠폰 제공",
-     "kind": "airline",
-     "title": "진에어 , 2006~2008년생 신규 회원에 할인 쿠폰 제공",
-     "desc": "진에어 가 12월 31일까지 수능 응시 여부와 관계없이 2006년부터 2008년생 홈페이지 신규 가입 회원에게 할인 쿠폰을 제공합니다. 항공 운임은 국내선 2만 원 이상 결제 시 1만 원, 국제선 30만 원 이상 결제 시 3만 원을...",
-     "summary": [
-      "진에어 가 12월 31일까지 수능 응시 여부와 관계없이 2006년부터 2008년생 홈페이지 신규 가입 회원에게 할인 쿠폰을 제공합니다.",
-      "항공 운임은 국내선 2만 원 이상 결제 시 1만 원, 국제선 30만 원 이상 결제 시 3만 원을…"
-     ],
-     "link": "http://news.lghellovision.net/news/articleView.html?idxno=563463",
-     "source": "네이버 뉴스",
-     "date": "2026-11-24T00:36:00.000Z",
-     "found": "2026-11-24",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": {
-      "amount": 10000,
-      "trip": "oneway?"
-     },
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-11-24",
-     "body": [
-      "진에어가 12월 31일까지 수능 응시 여부와 관계없이 2006년부터 2008년생 홈페이지 신규 가입 회원에게 할인 쿠폰을 제공합니다.",
-      "항공 운임은 국내선 2만 원 이상 결제 시 1만 원, 국제선 30만 원 이상 결제 시 3만 원을 할인합니다.",
-      "쿠폰은 내년 2월 28일까지 운항하는 항공편 예매에 사용할 수 있으며, 사전 좌석 지정과 위탁 수하물 5킬로그램 추가를 묶은 ‘수하물팩’을 전 노선에서 천 원에 이용하는 쿠폰도 제공됩니다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "신규회원 항공권 할인쿠폰",
-      "airlines": [
-       "진에어"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-24",
-      "model": "deepseek-v4-flash"
-     }
-    },
     {
      "id": "https://www.pinpointnews.co.kr/news/articleView.html|진에어 , 수능생·청년 대상 '스페셜 쿠폰팩' 제공",
      "kind": "airline",
@@ -15343,61 +15383,6 @@
        "to": "2026-12-31"
       },
       "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-24",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.viva100.com/article/20261124501128|진에어 , 2006~2008년생 대상 항공권 할인 … 스페셜 쿠폰팩 제공",
-     "kind": "airline",
-     "title": "진에어 , 2006~2008년생 대상 항공권 할인 … 스페셜 쿠폰팩 제공",
-     "desc": "진에어 가 대학수학능력시험을 마친 수험생을 비롯한 2006~2008년생을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다. 수능 응시 여부와 관계없이 해당 연령대의 신규 회원이라면 누구나 이용할 수 있다....",
-     "summary": [
-      "진에어 가 대학수학능력시험을 마친 수험생을 비롯한 2006~2008년생을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다.",
-      "수능 응시 여부와 관계없이 해당 연령대의 신규 회원이라면 누구나 이용할 수 있다."
-     ],
-     "link": "https://www.viva100.com/article/20261124501128",
-     "source": "네이버 뉴스",
-     "date": "2026-11-24T07:06:00.000Z",
-     "found": "2026-11-24",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-11-24",
-     "body": [
-      "진에어가 대학수학능력시험을 마친 수험생을 비롯한 2006~2008년생을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다.",
-      "진에어는 다음 달 31일까지 2006~2008년생 신규 가입 회원에게 ‘스페셜 쿠폰팩’을 지급한다고 24일 밝혔다.",
-      "쿠폰팩에는 국내선 항공권 2만원 이상 결제 시 1만원, 국제선 30만원 이상 결제 시 3만원을 할인받을 수 있는 쿠폰이 포함됐다.",
-      "사전 좌석 지정과 위탁 수하물 5kg 추가 서비스를 묶은 ‘수하물팩’도 1000원에 이용할 수 있다.",
-      "발급된 쿠폰은 내년 2월 28일까지 운항하는 항공편 예약에 사용할 수 있다.",
-      "기존 무료 위탁 수하물 허용량인 15kg도 그대로 제공되며, 괌 노선은 23kg 수하물 2개까지 무료로 맡길 수 있다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 항공권 할인 쿠폰 제공",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "스페셜 쿠폰팩",
-      "book": {
-       "from": null,
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
       "price": null,
       "trip": null,
       "pct": null,
@@ -15455,63 +15440,6 @@
      }
     },
     {
-     "id": "SNUdJTVphSVpYNVVHSU5XN0lKc1YwQ19oWWJqdHEtUjlYODhaOXBINGpDTm9uT19fOHVJdGliZk4xcXJhNFczNUNSWXU1LXdqejV5X2VzQTl6Z2FMX2ZfRm8|진에어, 2006~2008년생 신규 회원에 항공권 할인",
-     "kind": "airline",
-     "title": "진에어, 2006~2008년생 신규 회원에 항공권 할인",
-     "desc": "진에어, 2006~2008년생 신규 회원에 항공권 할인 인사이트코리아",
-     "summary": [
-      "진에어, 2006~2008년생 신규 회원에 항공권 할인 인사이트코리아…"
-     ],
-     "link": "https://www.insightkorea.co.kr/news/articleViewAmp.html?idxno=259593",
-     "source": "인사이트코리아",
-     "date": "2026-11-24T01:10:53.000Z",
-     "found": "2026-11-24",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-11-24",
-     "body": [
-      "[인사이트코리아 = 김호진 기자] 진에어가 2006년부터 2008년 사이 출생한 신규 회원을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다.",
-      "진에어는 오는 12월 31일까지 2006~2008년생 신규 가입 회원에게 ‘스페셜 쿠폰팩’을 제공한다고 24일 밝혔다.",
-      "국내선은 2만원 이상 결제하면 1만원을 할인한다.",
-      "국제선은 30만원 이상 구매할 경우 3만원을 낮춰준다.",
-      "사전 좌석 지정과 위탁수하물 5kg 추가 혜택을 묶은 ‘수하물팩’을 전 노선에서 1000원에 이용할 수 있는 쿠폰이 지급된다.",
-      "발급받은 쿠폰은 2027년 2월 28일까지 운항하는 항공편을 예약할 때 사용할 수 있다.",
-      "겨울방학과 봄철 여행을 준비하는 고객까지 이용할 수 있도록 사용 기간을 설정했다.",
-      "일반 노선은 위탁수하물 15kg을 무료로 제공하며 괌 노선은 23kg 수하물 2개까지 이용할 수 있다.",
-      "진에어 관계자는 “수능을 마친 수험생뿐 아니라 새로운 시작을 준비하는 청년층을 응원하기 위해 행사를 마련했다”며 “여행 비용 부담을 줄이고 편하게 여행을 준비할 수 있도록 혜택을 구성했다”고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "신규 회원 항공권 할인 쿠폰",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "스페셜 쿠폰팩",
-      "book": {
-       "from": null,
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-24",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
      "id": "https://www.jnilbo.com/news/articleView.html|진에어 \"수험표 없이 간편하게 하늘길 할인 받으세요\"",
      "kind": "airline",
      "title": "진에어 \"수험표 없이 간편하게 하늘길 할인 받으세요\"",
@@ -15555,58 +15483,6 @@
       "name": null,
       "book": null,
       "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-24",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "rticles/CBMiUEFVX3lxTFAzWG1TaXZya2NHZ0ZydWgxeWM4c01rcHRTLUd5V2drOHFXVnZpV3N3aXpLa05PS1d5OWpMMW9sWTAzMXBZTjdQd1FIRWNjc0oz|진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자”",
-     "kind": "airline",
-     "title": "진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자”",
-     "desc": "진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자” 문화일보",
-     "summary": [
-      "진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자” 문화일보…"
-     ],
-     "link": "https://www.munhwa.com/article/11633764",
-     "source": "문화일보",
-     "date": "2026-11-24T08:25:39.000Z",
-     "found": "2026-11-24",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-11-24",
-     "body": [
-      "진에어는 2027학년도 대학수학능력 시험을 마친 수험생을 포함해 만 18~20세(2006년~2008년생) 청년들을 위해 항공 운임과 부가서비스 할인 등의 혜택을 담은 ‘스페셜 쿠폰팩’을 제공한다고 24일 밝혔다.",
-      "진에어는 수험표나 원서 접수증 등의 확인 절차를 생략해 편의성을 높였다고 설명했다.",
-      "쿠폰은 국내선 2만 원 이상 결제 시 1만 원, 국제선 30만 원 이상 결제 시 3만 원의 할인이 적용된다.",
-      "부가서비스를 1000원에 누릴 수 있는 혜택도 포함된다.",
-      "진에어는 사전 좌석 지정과 위탁 수하물 5㎏ 추가 혜택을 묶은 ‘수하물팩’을 전 노선 균일가 1000원에 이용할 수 있는 쿠폰도 증정한다.",
-      "발급 쿠폰은 내년 2월 28일까지 운항하는 항공편 예매 시 자유롭게 사용할 수 있다.",
-      "진에어 관계자는 “수학능력시험 준비로 고생한 수험생들은 물론, 각자의 자리에서 노력해 온 청춘들을 응원한다”며 “홀가분한 마음으로 여행의 설렘을 만끽하시길 바란다”고 전했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공운임 할인 쿠폰팩 제공",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "스페셜 쿠폰팩",
-      "book": null,
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
       "price": null,
       "trip": null,
       "pct": null,
@@ -27132,6 +27008,72 @@
       "at": "2026-11-25",
       "model": "deepseek-v4-flash"
      }
+    },
+    {
+     "id": "lR0EtM25yWm53azZvMGN4RGdMOHJyUmpieFZ4andqdnVMZFBTUWxEQXhJNElDdGRBcEtZeWI3eFhvS25WcHFoZzNhYjVxWURsWXFCaHlJRFNUajVWUnlWVHc|진에어, 국내선 1만원·국제선 3만원 운임 할인…2006~2008년생 대",
+     "kind": "airline",
+     "title": "진에어, 국내선 1만원·국제선 3만원 운임 할인…2006~2008년생 대상 프로모션",
+     "desc": "진에어, 국내선 1만원·국제선 3만원 운임 할인…2006~2008년생 대상 프로모션 컨슈머타임스",
+     "summary": [
+      "진에어, 국내선 1만원·국제선 3만원 운임 할인…2006~2008년생 대상 프로모션 컨슈머타임스…"
+     ],
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=729099",
+     "source": "컨슈머타임스",
+     "date": "2026-11-23T23:43:31.000Z",
+     "found": "2026-11-24",
+     "cards": [],
+     "airlines": [
+      "LJ",
+      "ZE",
+      "TW"
+     ],
+     "countries": [
+      "일본",
+      "중국",
+      "홍콩",
+      "마카오"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 10000,
+      "trip": "oneway?"
+     },
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-11-24",
+     "body": [
+      "진에어, 국내선 1만원·국제선 3만원 운임 할인…2006~2008년생 대상 프로모션",
+      "컨슈머타임스=이정화 기자 | 진에어가 2027학년도 대학수학능력시험을 마친 수험생 등 2006~2008년생 신규 회원을 대상으로 항공 운임과 부가서비스 할인 혜택을 담은 '스페셜 쿠폰팩'을 증정한다.",
+      "진에어는 이번 프로모션이 다음 달 말까지 진행된다고 24일 밝혔다.",
+      "2006~2008년생이라면 수능 응시 여부와 관계없이 홈페이지 회원가입만으로 쿠폰팩을 받을 수 있다.",
+      "항공권 예매 시 국내선 2만원 이상 결제하면 1만원, 국제선 30만원 이상 결제하면 3만원이 즉시 할인된다.",
+      "사전 좌석 지정과 위탁 수하물 5kg 추가 혜택이 묶인 '수하물팩'을 전 노선 균일가 1000원에 이용할 수 있는 쿠폰도 함께 지급한다.",
+      "발급받은 쿠폰은 내년 2월 28일까지 운항하는 항공편 예매 시 사용할 수 있다.",
+      "진에어 관계자는 \"수학능력시험 준비로 고생한 수험생들은 물론 각자의 자리에서 노력해 온 청춘들을 응원한다\"며 \"홀가분한 마음으로 여행의 설렘을 만끽하시길 바란다\"고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 운임 할인 쿠폰 프로모션",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "스페셜 쿠폰팩",
+      "book": {
+       "from": null,
+       "to": "2026-12-31"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-24",
+      "model": "deepseek-v4-flash"
+     }
     }
    ]
   },
@@ -28865,6 +28807,229 @@
    ]
   },
   {
+   "id": "http://news.lghellovision.net/news/articleView.html|진에어 , 2006~2008년생 신규 회원에 할인 쿠폰 제공",
+   "kind": "airline",
+   "title": "진에어 , 2006~2008년생 신규 회원에 할인 쿠폰 제공",
+   "desc": "진에어 가 12월 31일까지 수능 응시 여부와 관계없이 2006년부터 2008년생 홈페이지 신규 가입 회원에게 할인 쿠폰을 제공합니다. 항공 운임은 국내선 2만 원 이상 결제 시 1만 원, 국제선 30만 원 이상 결제 시 3만 원을...",
+   "summary": [
+    "진에어 가 12월 31일까지 수능 응시 여부와 관계없이 2006년부터 2008년생 홈페이지 신규 가입 회원에게 할인 쿠폰을 제공합니다.",
+    "항공 운임은 국내선 2만 원 이상 결제 시 1만 원, 국제선 30만 원 이상 결제 시 3만 원을…"
+   ],
+   "link": "http://news.lghellovision.net/news/articleView.html?idxno=563463",
+   "source": "네이버 뉴스",
+   "date": "2026-11-24T00:36:00.000Z",
+   "found": "2026-11-24",
+   "cards": [],
+   "airlines": [
+    "LJ"
+   ],
+   "countries": [],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 10000,
+    "trip": "oneway?"
+   },
+   "query": "진에어 {특가말}",
+   "bodyAt": "2026-11-24",
+   "body": [
+    "진에어가 12월 31일까지 수능 응시 여부와 관계없이 2006년부터 2008년생 홈페이지 신규 가입 회원에게 할인 쿠폰을 제공합니다.",
+    "항공 운임은 국내선 2만 원 이상 결제 시 1만 원, 국제선 30만 원 이상 결제 시 3만 원을 할인합니다.",
+    "쿠폰은 내년 2월 28일까지 운항하는 항공편 예매에 사용할 수 있으며, 사전 좌석 지정과 위탁 수하물 5킬로그램 추가를 묶은 ‘수하물팩’을 전 노선에서 천 원에 이용하는 쿠폰도 제공됩니다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "신규회원 항공권 할인쿠폰",
+    "airlines": [
+     "진에어"
+    ],
+    "name": null,
+    "book": {
+     "from": null,
+     "to": "2026-12-31"
+    },
+    "board": {
+     "from": null,
+     "to": "2027-02-28"
+    },
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-11-24",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-11-24T08:25:39.000Z",
+   "lastFound": "2026-11-24",
+   "more": [
+    {
+     "id": "https://www.viva100.com/article/20261124501128|진에어 , 2006~2008년생 대상 항공권 할인 … 스페셜 쿠폰팩 제공",
+     "kind": "airline",
+     "title": "진에어 , 2006~2008년생 대상 항공권 할인 … 스페셜 쿠폰팩 제공",
+     "desc": "진에어 가 대학수학능력시험을 마친 수험생을 비롯한 2006~2008년생을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다. 수능 응시 여부와 관계없이 해당 연령대의 신규 회원이라면 누구나 이용할 수 있다....",
+     "summary": [
+      "진에어 가 대학수학능력시험을 마친 수험생을 비롯한 2006~2008년생을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다.",
+      "수능 응시 여부와 관계없이 해당 연령대의 신규 회원이라면 누구나 이용할 수 있다."
+     ],
+     "link": "https://www.viva100.com/article/20261124501128",
+     "source": "네이버 뉴스",
+     "date": "2026-11-24T07:06:00.000Z",
+     "found": "2026-11-24",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-11-24",
+     "body": [
+      "진에어가 대학수학능력시험을 마친 수험생을 비롯한 2006~2008년생을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다.",
+      "진에어는 다음 달 31일까지 2006~2008년생 신규 가입 회원에게 ‘스페셜 쿠폰팩’을 지급한다고 24일 밝혔다.",
+      "쿠폰팩에는 국내선 항공권 2만원 이상 결제 시 1만원, 국제선 30만원 이상 결제 시 3만원을 할인받을 수 있는 쿠폰이 포함됐다.",
+      "사전 좌석 지정과 위탁 수하물 5kg 추가 서비스를 묶은 ‘수하물팩’도 1000원에 이용할 수 있다.",
+      "발급된 쿠폰은 내년 2월 28일까지 운항하는 항공편 예약에 사용할 수 있다.",
+      "기존 무료 위탁 수하물 허용량인 15kg도 그대로 제공되며, 괌 노선은 23kg 수하물 2개까지 무료로 맡길 수 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 항공권 할인 쿠폰 제공",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "스페셜 쿠폰팩",
+      "book": {
+       "from": null,
+       "to": "2026-12-31"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-24",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "SNUdJTVphSVpYNVVHSU5XN0lKc1YwQ19oWWJqdHEtUjlYODhaOXBINGpDTm9uT19fOHVJdGliZk4xcXJhNFczNUNSWXU1LXdqejV5X2VzQTl6Z2FMX2ZfRm8|진에어, 2006~2008년생 신규 회원에 항공권 할인",
+     "kind": "airline",
+     "title": "진에어, 2006~2008년생 신규 회원에 항공권 할인",
+     "desc": "진에어, 2006~2008년생 신규 회원에 항공권 할인 인사이트코리아",
+     "summary": [
+      "진에어, 2006~2008년생 신규 회원에 항공권 할인 인사이트코리아…"
+     ],
+     "link": "https://www.insightkorea.co.kr/news/articleViewAmp.html?idxno=259593",
+     "source": "인사이트코리아",
+     "date": "2026-11-24T01:10:53.000Z",
+     "found": "2026-11-24",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-11-24",
+     "body": [
+      "[인사이트코리아 = 김호진 기자] 진에어가 2006년부터 2008년 사이 출생한 신규 회원을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다.",
+      "진에어는 오는 12월 31일까지 2006~2008년생 신규 가입 회원에게 ‘스페셜 쿠폰팩’을 제공한다고 24일 밝혔다.",
+      "국내선은 2만원 이상 결제하면 1만원을 할인한다.",
+      "국제선은 30만원 이상 구매할 경우 3만원을 낮춰준다.",
+      "사전 좌석 지정과 위탁수하물 5kg 추가 혜택을 묶은 ‘수하물팩’을 전 노선에서 1000원에 이용할 수 있는 쿠폰이 지급된다.",
+      "발급받은 쿠폰은 2027년 2월 28일까지 운항하는 항공편을 예약할 때 사용할 수 있다.",
+      "겨울방학과 봄철 여행을 준비하는 고객까지 이용할 수 있도록 사용 기간을 설정했다.",
+      "일반 노선은 위탁수하물 15kg을 무료로 제공하며 괌 노선은 23kg 수하물 2개까지 이용할 수 있다.",
+      "진에어 관계자는 “수능을 마친 수험생뿐 아니라 새로운 시작을 준비하는 청년층을 응원하기 위해 행사를 마련했다”며 “여행 비용 부담을 줄이고 편하게 여행을 준비할 수 있도록 혜택을 구성했다”고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "신규 회원 항공권 할인 쿠폰",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "스페셜 쿠폰팩",
+      "book": {
+       "from": null,
+       "to": "2026-12-31"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-24",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "rticles/CBMiUEFVX3lxTFAzWG1TaXZya2NHZ0ZydWgxeWM4c01rcHRTLUd5V2drOHFXVnZpV3N3aXpLa05PS1d5OWpMMW9sWTAzMXBZTjdQd1FIRWNjc0oz|진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자”",
+     "kind": "airline",
+     "title": "진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자”",
+     "desc": "진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자” 문화일보",
+     "summary": [
+      "진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자” 문화일보…"
+     ],
+     "link": "https://www.munhwa.com/article/11633764",
+     "source": "문화일보",
+     "date": "2026-11-24T08:25:39.000Z",
+     "found": "2026-11-24",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-11-24",
+     "body": [
+      "진에어는 2027학년도 대학수학능력 시험을 마친 수험생을 포함해 만 18~20세(2006년~2008년생) 청년들을 위해 항공 운임과 부가서비스 할인 등의 혜택을 담은 ‘스페셜 쿠폰팩’을 제공한다고 24일 밝혔다.",
+      "진에어는 수험표나 원서 접수증 등의 확인 절차를 생략해 편의성을 높였다고 설명했다.",
+      "쿠폰은 국내선 2만 원 이상 결제 시 1만 원, 국제선 30만 원 이상 결제 시 3만 원의 할인이 적용된다.",
+      "부가서비스를 1000원에 누릴 수 있는 혜택도 포함된다.",
+      "진에어는 사전 좌석 지정과 위탁 수하물 5㎏ 추가 혜택을 묶은 ‘수하물팩’을 전 노선 균일가 1000원에 이용할 수 있는 쿠폰도 증정한다.",
+      "발급 쿠폰은 내년 2월 28일까지 운항하는 항공편 예매 시 자유롭게 사용할 수 있다.",
+      "진에어 관계자는 “수학능력시험 준비로 고생한 수험생들은 물론, 각자의 자리에서 노력해 온 청춘들을 응원한다”며 “홀가분한 마음으로 여행의 설렘을 만끽하시길 바란다”고 전했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공운임 할인 쿠폰팩 제공",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "스페셜 쿠폰팩",
+      "book": null,
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-24",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
    "id": "https://www.catchnews.kr/news/articleView.html|\" 할인 ·포인트적립에 생활· 해외 결제 혜택까지\" 신한카드 , 아디다스",
    "kind": "card",
    "title": "\" 할인 ·포인트적립에 생활· 해외 결제 혜택까지\" 신한카드 , 아디다스 첫...",
@@ -29188,62 +29353,6 @@
     "model": "deepseek-v4-flash"
    },
    "lastDate": "2026-11-24T00:25:47.544Z",
-   "lastFound": "2026-11-24"
-  },
-  {
-   "id": "wTUxJVlRIYlRIWjcyR1lwSF9CdjdTRTRuMVc0RXNFMXc5bnNGN2FscklFeTdWSUNfUnZSUzAtT3BPdEFmLXlkV0VfNDNzZlVwRFJ3ZExLMWdkbERMU0pSbVQ|진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공",
-   "kind": "airline",
-   "title": "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공",
-   "desc": "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공 데일리안",
-   "summary": [
-    "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공 데일리안…"
-   ],
-   "link": "https://www.dailian.co.kr/news/view/1718770/%EC%A7%84%EC%97%90%EC%96%B4-20062008%EB%85%84%EC%83%9D-%EB%8C%80%EC%83%81-%ED%95%AD%EA%B3%B5-2026",
-   "source": "데일리안",
-   "date": "2026-11-24T00:00:00.000Z",
-   "found": "2026-11-24",
-   "cards": [],
-   "airlines": [
-    "LJ"
-   ],
-   "countries": [],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 10000,
-    "trip": "oneway?"
-   },
-   "query": "진에어 {특가말}",
-   "bodyAt": "2026-11-24",
-   "body": [
-    "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공",
-    "입력 2026.11.24 09:00",
-    "수정 2026.11.24 09:00",
-    "내달 31일까지 신규 회원 가입자 대상",
-    "국내선 2만원 이상 1만원, 국제선 30만원 이상 예매 시 3만원 할인",
-    "사전 좌석 지정·수하물 5kg '수하물팩'도 1000원에 이용 가능"
-   ],
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "항공권 할인 쿠폰팩 제공",
-    "airlines": [
-     "진에어"
-    ],
-    "name": null,
-    "book": {
-     "from": null,
-     "to": "2026-12-31"
-    },
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-11-24",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-24T00:00:00.000Z",
    "lastFound": "2026-11-24"
   },
   {
@@ -53881,24 +53990,24 @@
    ]
   }
  ],
- "updated": "2026-12-01T09:36:44.504Z",
- "runs": 366,
+ "updated": "2026-12-01T11:00:46.456Z",
+ "runs": 367,
  "checked": {
-  "베트남": "2026-12-01T09:36:44.504Z",
-  "태국": "2026-12-01T09:36:44.504Z",
-  "필리핀": "2026-12-01T09:36:44.504Z",
-  "인도네시아": "2026-12-01T09:36:44.504Z",
-  "말레이시아": "2026-12-01T09:36:44.504Z",
-  "싱가포르": "2026-12-01T09:36:44.504Z",
-  "일본": "2026-12-01T09:36:44.504Z",
-  "대만": "2026-12-01T09:36:44.504Z",
-  "홍콩": "2026-12-01T09:36:44.504Z",
-  "마카오": "2026-12-01T09:36:44.504Z",
-  "중국": "2026-12-01T09:36:44.504Z",
-  "미국령": "2026-12-01T09:36:44.504Z",
-  "미국": "2026-12-01T09:36:44.504Z"
+  "베트남": "2026-12-01T11:00:46.456Z",
+  "태국": "2026-12-01T11:00:46.456Z",
+  "필리핀": "2026-12-01T11:00:46.456Z",
+  "인도네시아": "2026-12-01T11:00:46.456Z",
+  "말레이시아": "2026-12-01T11:00:46.456Z",
+  "싱가포르": "2026-12-01T11:00:46.456Z",
+  "일본": "2026-12-01T11:00:46.456Z",
+  "대만": "2026-12-01T11:00:46.456Z",
+  "홍콩": "2026-12-01T11:00:46.456Z",
+  "마카오": "2026-12-01T11:00:46.456Z",
+  "중국": "2026-12-01T11:00:46.456Z",
+  "미국령": "2026-12-01T11:00:46.456Z",
+  "미국": "2026-12-01T11:00:46.456Z"
  },
- "auto": "2026-12-01T09:36:44.504Z",
+ "auto": "2026-12-01T11:00:46.456Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -54111,103 +54220,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "koreagift/31671",
-   "nfsclub12/2470295",
-   "mindy7857/5551779",
-   "loyaltylife/372168",
-   "jejusch/159523",
-   "jpnstory/4455061",
-   "golfkwang/1156002",
-   "redzn0aw/190",
-   "loveloveloveovelove/1045203",
-   "redzn0aw/189",
-   "worldtravelcafe/1170253",
-   "sunjintour/32",
-   "skybluelnccx/2663",
-   "airplanetiket/1498",
-   "wegovy1/43542",
-   "joonggonara/1138738616",
-   "newtowndaejang/20788",
-   "mindy7857/5551832",
-   "mindy7857/5551831",
-   "mindy7857/5551829",
-   "mindy7857/5551828",
-   "mindy7857/5551827",
-   "mindy7857/5551826",
-   "mindy7857/5551824",
-   "mindy7857/5551823",
-   "mindy7857/5551822",
-   "ems8282/2644",
-   "happyibook/6367453",
-   "ems8282/2643",
-   "ems8282/2642",
-   "ems8282/2641",
-   "ems8282/2640",
-   "ysm5828/9654367",
-   "guitarnsong/299954",
-   "minecraftpe/4023616",
-   "ysm5828/9654369",
-   "warcraftgamemap/3544427",
-   "mindy7857/5551771",
-   "mindy7857/5551768",
-   "minecraftpe/4023604",
-   "ysm5828/9649245",
-   "minecraftpe/4012690",
-   "mindy7857/5551746",
-   "nyctourdesign/1207969",
-   "mindy7857/5551783",
-   "ttokjae/13679",
-   "f1kr/64425",
-   "nobletour/2573",
-   "beautycool/470875",
-   "mindy7857/5551756",
-   "mindy7857/5551744",
-   "worrytodream/1077688",
-   "spicateam/32239",
-   "loyaltylife/372177",
-   "dh2424/440",
-   "minecraftpe/4023587",
-   "hancraft/583",
-   "imsanbu/80620559",
-   "jpinside/21343",
-   "kain119/34811",
-   "bigbigenglish/256431",
-   "vinpearl/572549",
-   "zhfldktyvld/146",
-   "beautycool/471130",
-   "worrytodream/1078034",
-   "momdh/933287",
-   "dowajo/1618391",
-   "nyblog/2181911",
-   "dacrazy/368",
-   "smartelectro/179106",
-   "taeyeon7989/503809",
-   "okinawago/618027",
-   "bezzeraclub/515678",
-   "culturebloom/3448292",
-   "crazylegend/46",
-   "joonggonara/1138736627",
-   "nfsclub12/2470333",
-   "audiodudu/875542",
-   "nfsclub12/2470325",
-   "imsanbu/80620465",
-   "doorkong/3610089",
-   "idz/880764",
-   "seafishingking/14423",
-   "redekpvg/1121",
-   "redzn0aw/147",
-   "gamesbs/679",
-   "noonebungee/137302",
-   "noonebungee/137301",
-   "noonebungee/137300",
-   "joonggonara/1138735221",
-   "loyaltylife/368167",
-   "mindy7857/5542493",
-   "loyaltylife/372169",
-   "leander/4974",
-   "skybluelnccx/2679",
-   "skybluelnccx/2675",
-   "mjann/3805922",
    "smartravelapp/1389",
    "wolhyangfarm/1125",
    "zmzm6506/88875",
@@ -60110,7 +60122,104 @@
    "momsolleh/934481",
    "zhcafe/852708",
    "loyaltylife/373587",
-   "hotellife/1974884"
+   "hotellife/1974884",
+   "worldtravelcafe/1171682",
+   "cafebeautyup/178833",
+   "cafebeautyup/178827",
+   "worldtravelcafe/1171680",
+   "worldtravelcafe/1171678",
+   "cafebeautyup/178747",
+   "sumonnerdeokoo/123789",
+   "cafebeautyup/178696",
+   "worldtravelcafe/1171676",
+   "cafebeautyup/178676",
+   "sumonnerdeokoo/123787",
+   "mindy7857/5560065",
+   "vinpearl/578015",
+   "mindy7857/5560058",
+   "mindy7857/5560050",
+   "loyaltylife/373601",
+   "wphonew/620830",
+   "golmarket/13203672",
+   "v9850/46506",
+   "airplanetiket/1549",
+   "greenxmmjl/169",
+   "joonggonara/1138990225",
+   "wphonew/620416",
+   "skyblueobyay/158",
+   "holicsonline/32945",
+   "ssamter/253365",
+   "010freebaram/269955",
+   "010freebaram/269969",
+   "joonggonara/1138989542",
+   "010freebaram/269929",
+   "mindy7857/5560049",
+   "wphonew/620480",
+   "loveloveloveovelove/1046475",
+   "yul2moms/354595",
+   "sheiszzz/1236005",
+   "mindy7857/5560068",
+   "mindy7857/5560067",
+   "mindy7857/5560066",
+   "mindy7857/5560064",
+   "mindy7857/5560063",
+   "mindy7857/5560062",
+   "mindy7857/5560060",
+   "wooyeon1/33148",
+   "mindy7857/5560028",
+   "vinpearl/578004",
+   "happyibook/6372401",
+   "wphonew/620287",
+   "happyibook/6372396",
+   "happyibook/6372394",
+   "wphonew/620075",
+   "nctownnet11/219486",
+   "mindy7857/5560051",
+   "nctownnet11/219485",
+   "mindy7857/5560046",
+   "minecraftpe/4026457",
+   "mindy7857/5559978",
+   "wphonew/620647",
+   "wphonew/620724",
+   "wphonew/620713",
+   "wphonew/620633",
+   "bebettergirls/2104474",
+   "mindy7857/5559969",
+   "worldtravelcafe/1171685",
+   "wphonew/620757",
+   "wphonew/620698",
+   "beautycool/510445",
+   "beautycool/510426",
+   "wphonew/620122",
+   "wphonew/619928",
+   "wtac/8521406",
+   "dogbottom/4600",
+   "lutodot12/36360",
+   "jalanjalanindonesia/292282",
+   "miznett/5174380",
+   "mindy7857/5560014",
+   "daesgeoricom/259300",
+   "010freebaram/269924",
+   "urisports/16781",
+   "beautycool/510702",
+   "wphonew/620666",
+   "intojosun/80872",
+   "joonggonara/1138989667",
+   "imsanbu/80656284",
+   "wphonew/620126",
+   "wphonew/620119",
+   "andersonkr/146490",
+   "ketogenic/561610",
+   "promocode/25",
+   "hassrd/31382",
+   "cafebeautyup/178707",
+   "tmxktjqjdla/9782",
+   "mindy7857/5559990",
+   "hassrd/31378",
+   "mindy7857/5559970",
+   "loyaltylife/373593",
+   "zhcafe/852715",
+   "intojosun/80861"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"
