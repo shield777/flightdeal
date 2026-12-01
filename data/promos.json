@@ -52,7 +52,7 @@
     "at": "2026-11-13",
     "model": "deepseek-v4-flash"
    },
-   "lastDate": "2026-12-01T05:00:43.949Z",
+   "lastDate": "2026-12-01T07:00:42.978Z",
    "lastFound": "2026-12-01",
    "more": [
     {
@@ -889,6 +889,43 @@
      }
     },
     {
+     "id": "c:https://cafe.naver.com/bluefild/37262|제주 도 진에어 연말 특가 행사 진행, 국내선 항공 권과 국제선 쿠폰 확",
+     "kind": "airline",
+     "community": true,
+     "title": "제주 도 진에어 연말 특가 행사 진행, 국내선 항공 권과 국제선 쿠폰 확인하....",
+     "desc": "",
+     "link": "https://cafe.naver.com/bluefild/37262",
+     "source": "네이버 카페 · 괌플레이(Guamplay) - 괌 자유여행의 모든 것",
+     "date": "2026-12-01T07:00:42.978Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 연말 특가 행사",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "연말 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
      "id": "c:https://cafe.naver.com/jpnstory/4432919|진에어 좌석팩 1만원 할인 쿠폰 이벤트해요",
      "kind": "airline",
      "community": true,
@@ -1041,6 +1078,1561 @@
      }
     }
    ]
+  },
+  {
+   "id": "c:https://cafe.naver.com/20guide/1382|대한항공 x하나투어 라이브 특가 (~12/3)",
+   "kind": "airline",
+   "community": true,
+   "title": "대한항공 x하나투어 라이브 특가 (~12/3)",
+   "desc": "일단 저요♀️ 12월 유류할증료 인하 예정인데 이게 반영된 대한항공 x하나투어 라이브 특가 래요! 왕복 항공 권 최저 20만원부터 전 노선 30%할인에 3만원 할인 쿠폰까지 주더라구요?",
+   "summary": [
+    "일단 저요♀️ 12월 유류할증료 인하 예정인데 이게 반영된 대한항공 x하나투어 라이브 특가 래요! 왕복 항공 권 최저 20만원부터 전 노선 30%할인에 3만원 할인 쿠폰까지 주더라구요?…"
+   ],
+   "link": "https://cafe.naver.com/20guide/1382",
+   "source": "네이버 카페 · 영리치 가이드북",
+   "date": "2026-11-30T23:00:42.843Z",
+   "found": "2026-12-01",
+   "cards": [],
+   "airlines": [
+    "KE",
+    "OZ"
+   ],
+   "countries": [
+    "일본"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 200000,
+    "trip": "round"
+   },
+   "query": "대한항공 특가",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "항공권 특가·할인 소식",
+    "airlines": [
+     "대한항공"
+    ],
+    "name": "하나투어 라이브 특가",
+    "book": {
+     "from": null,
+     "to": "2026-12-03"
+    },
+    "board": null,
+    "price": 200000,
+    "trip": "왕복",
+    "pct": 30,
+    "seoul": null,
+    "at": "2026-12-01",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-01T07:00:42.978Z",
+   "lastFound": "2026-12-01",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/loyaltylife/373470|대한항공 할인 이벤트",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 할인 이벤트",
+     "desc": "12월 한달 동안 노선별 할일율 5-10% 해준데요~ 링크 남기오니 필요하신분 살펴보세요~~ https://www.koreanair.com/contents/promotion/list/2026/2027kgskorko?pageNum=1.",
+     "summary": [
+      "12월 한달 동안 노선별 할일율 5-10% 해준데요~ 링크 남기오니 필요하신분 살펴보세요~~ https://www.koreanair.com/contents/promotion/list/2026/2027kgskorko?pageNum=1."
+     ],
+     "link": "https://cafe.naver.com/loyaltylife/373470",
+     "source": "네이버 카페 · [뉴스사사] 뉴스사사 스마트 컨슈머들의 호텔/항공 여행이야기",
+     "date": "2026-12-01T03:00:48.139Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 노선별 운임 할인 이벤트",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 10,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/guamfree/3016561|어제자로 끝난 노랑풍선 타임 특가 대한항공 슈페리어워터파크뷰 499만원 ",
+     "kind": "airline",
+     "community": true,
+     "title": "어제자로 끝난 노랑풍선 타임 특가 대한항공 슈페리어워터파크뷰 499만원 가....",
+     "desc": "",
+     "link": "https://cafe.naver.com/guamfree/3016561",
+     "source": "네이버 카페 · 괌 자유여행 길잡이",
+     "date": "2026-11-26T05:00:54.391Z",
+     "found": "2026-11-26",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 4990000,
+      "trip": "oneway?"
+     },
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "이미 끝난 여행사 패키지 특가",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-26",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/aipromptlab26/669|[게임형 경품] 타자 치면 응모권 5장 — 대한항공 100만원부터 커피 ",
+     "kind": "airline",
+     "community": true,
+     "title": "[게임형 경품] 타자 치면 응모권 5장 — 대한항공 100만원부터 커피 1만원권....",
+     "desc": "",
+     "link": "https://cafe.naver.com/aipromptlab26/669",
+     "source": "네이버 카페 · 짠테크 연구소 - 앱테크·핫딜·절약 꿀정보",
+     "date": "2026-11-27T05:00:45.265Z",
+     "found": "2026-11-27",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 10000,
+      "trip": "oneway?"
+     },
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "게임형 경품 이벤트, 항공권은 경품",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-27",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1166|[ 대한항공 ] 니가타현 제휴 프로모션 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 대한항공 ] 니가타현 제휴 프로모션 !",
+     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1166",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-20T07:00:41.100Z",
+     "found": "2026-11-20",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 프로모션",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공사 제휴 프로모션, 운임할인 불명확",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "니가타현 제휴 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-20",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/guamsaipanstory/76911|대한항공 이벤트 당첨자 발표!!",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 이벤트 당첨자 발표!!",
+     "desc": "이거 응모하셨던 분 계신가요??? 오늘 당첨자 발표했어요!! 근데요~~ ??",
+     "summary": [
+      "이거 응모하셨던 분 계신가요??? 오늘 당첨자 발표했어요!! 근데요~~ ??…"
+     ],
+     "link": "https://cafe.naver.com/guamsaipanstory/76911",
+     "source": "네이버 카페 · 괌사이판스토리",
+     "date": "2026-11-23T13:00:43.384Z",
+     "found": "2026-11-23",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어서울 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "이벤트 당첨자 발표 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-23",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/joonggonara/446492797|[2월신규, 이벤트 ] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,",
+     "kind": "airline",
+     "community": true,
+     "title": "[2월신규, 이벤트 ] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다이....",
+     "desc": "",
+     "link": "https://cafe.naver.com/joonggonara/446492797",
+     "source": "네이버 카페 · 중고나라",
+     "date": "2026-11-25T07:00:45.156Z",
+     "found": "2026-11-25",
+     "cards": [],
+     "airlines": [
+      "KE",
+      "OZ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "Ethiopian Airlines 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공기 모형 판매 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-25",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/bravokids/16227|대한항공 | 제트밴더 출시 이벤트",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 | 제트밴더 출시 이벤트",
+     "desc": "연구소장입니다 (1) Instagram \" \" \" 대한항공 과 헬로카봇의 콜라보 제품이 곧 출시됩니다.",
+     "summary": [
+      "연구소장입니다 (1) Instagram \" \" \" 대한항공 과 헬로카봇의 콜라보 제품이 곧 출시됩니다."
+     ],
+     "link": "https://cafe.naver.com/bravokids/16227",
+     "source": "네이버 카페 · 초이락프렌즈",
+     "date": "2026-12-01T07:00:42.978Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공사 콜라보 상품 출시 이벤트",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://www.khan.co.kr/article/202612011555001|엔저에 유류할증료 인하까지 “연말 해외여행 상품 경쟁 치열”",
+   "kind": "card",
+   "title": "엔저에 유류할증료 인하까지 “연말 해외여행 상품 경쟁 치열”",
+   "desc": "특가와 항공권 ·호텔 할인 , 라이브 방송도 선보인다. 일본은 규슈부터 홋카이도까지 온천 패키지를... 특히 신한카드 와 제휴해 해외 패키지와 에어텔 상품에 기본 3% 할인 과 최대 5% 추가 할인 을 더해 최대 8% 혜택을...",
+   "summary": [
+    "특가와 항공권 ·호텔 할인 , 라이브 방송도 선보인다.",
+    "일본은 규슈부터 홋카이도까지 온천 패키지를...",
+    "특히 신한카드 와 제휴해 해외 패키지와 에어텔 상품에 기본 3% 할인 과 최대 5% 추가 할인 을 더해 최대 8% 혜택을…"
+   ],
+   "link": "https://www.khan.co.kr/article/202612011555001",
+   "source": "네이버 뉴스",
+   "date": "2026-12-01T06:55:00.000Z",
+   "found": "2026-12-01",
+   "cards": [
+    "신한카드"
+   ],
+   "airlines": [],
+   "countries": [
+    "일본",
+    "베트남",
+    "말레이시아"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "신한카드 항공권 할인",
+   "bodyAt": "2026-12-01",
+   "body": [
+    "모두투어는 이달 24일까지 ‘2026 메가세일’을 열고 고객 모시기에 나선다.",
+    "총 1억원 규모의 랜덤 할인쿠폰과 매일 최대 5만원 마일리지, 예약금액에 따른 최대 2% 마일리지 페이백 등을 비롯해 위클리 특가와 항공권·호텔 할인, 라이브 방송도 선보인다.",
+    "일본은 규슈부터 홋카이도까지 온천 패키지를 선보이는 ‘겨울엔 일본 온천여행 베스트’ 기획전을, 동남아는 코타키나발루의 호핑투어와 반딧불투어, 나트랑·달랏의 5성급 호텔 여행 등을 준비했다.",
+    "특히 신한카드와 제휴해 해외 패키지와 에어텔 상품에 기본 3% 할인과 최대 5% 추가 할인을 더해 최대 8% 혜택을 제공한다.",
+    "예약 기간은 12월 31일까지이며 내년 3월까지 출발하는 상품이 대상이다.",
+    "개인정보 보유 및 이용기간 - 원칙적으로 개인정보 수집 및 이용목적이 달성된 후에 해당정보를 지체없이 파기합니다.",
+    "단, 관계법령의 규정에 의하여 보존할 필요가 있는 경우 일정기간 동안 개인정보를 보관할 수 있습니다."
+   ],
+   "ai": {
+    "v": 2,
+    "cv": 3,
+    "card": {
+     "ok": true,
+     "why": "신한카드 여행상품 할인",
+     "cards": [
+      "신한카드"
+     ],
+     "use": "여행예약",
+     "airlines": [],
+     "countries": [],
+     "amount": null,
+     "pct": 8,
+     "min": null,
+     "period": {
+      "from": null,
+      "to": "2026-12-31"
+     }
+    },
+    "at": "2026-12-01",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-01T06:55:00.000Z",
+   "lastFound": "2026-12-01"
+  },
+  {
+   "id": "https://www.mk.co.kr/news/business/12221593|“부산서 마닐라로 뜬다”… 제주항공, 반값 특가 쏜다",
+   "kind": "airline",
+   "title": "“부산서 마닐라로 뜬다”… 제주항공, 반값 특가 쏜다",
+   "desc": "제주항공은 부산~마닐라 신규 취항을 맞아 오는 12월 9일까지 부산~마닐라 최대 50%, 부산~보홀 최대 20% 항공권 할인 코드 프로모션을 진행한다. 탑승 기간은 내년 3월 27일까지며, 12월 17일 부산~마닐라 노선 첫 편에 탑승하는 승객 전원에게는 4일간 무료 외투 보관 서비스를 제공한다.",
+   "summary": [
+    "제주항공은 부산~마닐라 신규 취항을 맞아 오는 12월 9일까지 부산~마닐라 최대 50%, 부산~보홀 최대 20% 항공권 할인 코드 프로모션을 진행한다.",
+    "탑승 기간은 내년 3월 27일까지며, 12월 17일 부산~마닐라 노선 첫 편에 탑승하는 승객 전원에게는 4일간 무료 외투 보관 서비스를 제공한다."
+   ],
+   "link": "https://www.mk.co.kr/news/business/12221593",
+   "source": "매일경제",
+   "date": "2026-11-29T15:34:00.000Z",
+   "found": "2026-11-30",
+   "cards": [],
+   "airlines": [
+    "7C",
+    "WE"
+   ],
+   "countries": [
+    "필리핀",
+    "싱가포르",
+    "일본",
+    "중국",
+    "미국령"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": null,
+   "query": "제주항공 {특가말}",
+   "bodyAt": "2026-11-30",
+   "body": [
+    "제주항공은 부산~마닐라 신규 취항을 맞아 오는 12월 9일까지 부산~마닐라 최대 50%, 부산~보홀 최대 20% 항공권 할인 코드 프로모션을 진행한다.",
+    "탑승 기간은 내년 3월 27일까지며, 12월 17일 부산~마닐라 노선 첫 편에 탑승하는 승객 전원에게는 4일간 무료 외투 보관 서비스를 제공한다.",
+    "한편, 제주항공은 차별화된 노선 개발과 지방공항발 국제선 확대를 통해 고객들에게 다양한 여행 기회를 제공하고 여행 편의성을 높이고 있다.",
+    "제주항공은 일본 4개(인천~히로시마/마쓰야마/시즈오카/하코다테), 중국 6개(인천~웨이하이/자무쓰/스자좡, 부산~스자좡/구이린, 제주~베이징(다싱)), 동남아 3개(인천~바탐, 부산~보홀/싱가포르), 대양주 1개(인천~사이판) 등 총 14개의 국적사 단독 노선을 운항중이다.",
+    "차별화된 노선 운영은 안정적인 탑승 수요를 바탕으로 양호한 실적을 이어가고 있다.",
+    "올해 1월부터 10월까지 제주항공이 운항하는 단독 노선의 누적 탑승객 수는 109만여 명으로, 평균 탑승률은 80% 후반대를 기록했다.",
+    "노선별로는 제주~베이징(다싱) 노선이 90% 초반대로 가장 높았으며, 인천~히로시마와 인천~스자좡도 90%에 가까운 탑승률을 기록했다.",
+    "제주항공 단독 노선의 12월 예약률 역시 80% 후반대를 기록내고 있다.",
+    "제주항공은 부산과 제주 등 지방공항을 출발하는 국제선을 꾸준히 확대하며 지역 여행객들의 해외여행 접근성을 높이고 있다.",
+    "제주항공 관계자는 “새로운 노선 개발은 고객들에게 기존에 없던 여행 선택지를 제공하고, 지방공항발 국제선 확대는 지역 여행객들의 해외여행 접근성을 높인다는 점에서 의미가 있다”며 “앞으로도 시장과 여행 수요 변화를 고려한 차별화된 노선 개발과 전략적인 노선 운영을 통해 고객들의 여행 편의를 높이고 다양한 여행 기회를 제공하겠다”고 말했다.",
+    "제주항공이 12월 17일부터 부산~마닐라 신규취항 에 나서 주 5회 운항합니다.",
+    "부산발 국제선 이용객은 10월까지 143만8500여 명으로 전년 동기보다 12% 늘었고, 탑승률은 88%를 기록했습니다.",
+    "업계에서는 지방공항발 단독 노선 확대를 통한 안정적 탑승 수요 확보가 실적 성장의 마중물이 될 것으로 보고 있습니다.",
+    "제주항공 지방공항 국제선 확대의 배경은?",
+    "최근 금융위원회가 공개한 디지털자산기본법 정부안은 은행이 지분 과반을 가진 컨소시엄부터 발행을 허용하되, 기술기업도 최대주주로 참여할 길을 열었다.",
+    "원베일리 84㎡ 보유세 4544만원?",
+    "공시가 상승률 33%로 적용해보니 내년 주요아파트 보유세 최대 2배 아크로리버하임 575만→1122만 종부세 완화기대불구 稅부담 가중정부의 종합부동산세 완화 개편안이 국회를 통과하더라도 내년 공시가격이 올해와 같은 비율로 오르면 서울 주요 아파트 1주택자의 보유세가 최대 2배 가까이 늘어날 수 있다는 추산이 나왔다.",
+    "“내 아내는 9만5천원 받고 나는 왜 5만원?",
+    "손보사 4곳 독감관련 보험금 지급 작년 1253억…전년 3배 웃돌아 올해는 같은 기간대비 35% 감소본격적인 겨울철을 앞두고 독감 치료비에 대한 관심이 높아지고 있다.",
+    "독감 검사부터 먹는 항바이러스제, 수액 치료까지 실손의료보험을 통해 치료비 부담을 덜 수 있지만 가입 시기와 특약에 따라 돌려받는 보험금은 달라진다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "제주항공 신규취항 항공권 할인코드",
+    "airlines": [
+     "제주항공"
+    ],
+    "name": "부산~마닐라 신규 취항 특가",
+    "book": {
+     "from": null,
+     "to": "2026-12-09"
+    },
+    "board": {
+     "from": null,
+     "to": "2027-03-27"
+    },
+    "price": null,
+    "trip": null,
+    "pct": 50,
+    "seoul": false,
+    "at": "2026-11-30",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-01T06:44:16.000Z",
+   "lastFound": "2026-12-01",
+   "more": [
+    {
+     "id": "8xbnRfYnJyVGMwenNYSjZFYUxNUmdCYkpJM0FPaUxWUGVOWXppMUl0MXNHdnpJbXowMmJpS2lOdmVoMnlPRVdWTWxHT0tGT1NXTlVYTmJRYXd3Yl85S1R5MA|“두꺼운 외투 공항에 맡기세요”…제주항공, 12월 보관료 할인",
+     "kind": "airline",
+     "title": "“두꺼운 외투 공항에 맡기세요”…제주항공, 12월 보관료 할인",
+     "desc": "“두꺼운 외투 공항에 맡기세요”…제주항공, 12월 보관료 할인 헤럴드경제 미주판",
+     "summary": [
+      "“두꺼운 외투 공항에 맡기세요”…제주항공, 12월 보관료 할인 헤럴드경제 미주판…"
+     ],
+     "link": "https://www.heraldk.com/article/2026113016510855900",
+     "source": "헤럴드경제 미주판",
+     "date": "2026-11-30T07:50:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "“두꺼운 외투 공항에 맡기세요”…제주항공, 12월 보관료 할인",
+      "인천·김해공항서 외투 보관료 10% 할인",
+      "짐캐리 매장서 제주항공 탑승권 제시",
+      "부산~마닐라 첫 운항편 탑승객 최대 4일 무료",
+      "제주항공은 이달 한 달간 인천국제공항과 김해국제공항에서 외투 보관료를 10% 할인하는 ‘코트룸 서비스’ 프로모션을 진행한다.",
+      "[헤럴드경제=정경수 기자] 제주항공이 겨울철 동남아시아 등 따뜻한 지역으로 떠나는 여행객의 짐 부담을 줄이기 위해 공항 외투 보관 서비스 할인에 나선다.",
+      "제주항공은 이달 한 달간 인천국제공항과 김해국제공항에서 외투 보관료를 10% 할인하는 ‘코트룸 서비스’ 프로모션을 진행한다고 1일 밝혔다.",
+      "제주항공은 짐 보관·배송 전문기업 짐캐리와 제휴해 해당 서비스를 제공한다.",
+      "제주항공 탑승객은 해당 매장에서 탑승권을 제시하면 외투 한 벌당 일일 보관료를 정상가보다 10% 저렴하게 이용할 수 있다.",
+      "오는 17일 첫 운항편에 탑승하는 승객 전원은 1인당 외투 한 벌을 최대 4일간 무료로 맡길 수 있다.",
+      "제주항공 관계자는 “올겨울 엘니뇨의 영향으로 국내에는 평년보다 많은 눈과 비가 내리는 반면 동남아시아 일부 지역은 강수량이 줄고 평년보다 따뜻한 날씨가 이어질 것으로 전망된다”며 “코트룸 서비스를 이용해 두꺼운 겨울 외투로 인한 짐 부담을 덜고 한층 가벼운 여행을 즐기시길 바란다”고 말했다.",
+      "한편, 제주항공은 오는 17일 부산~마닐라 노선에 신규 취항한다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "외투 보관료 할인, 항공권 운임 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://news.tf.co.kr/read/economy/2395368.htm|제주항공, 12월 한달간 인천·김해공항서 '코트룸' 할인",
+     "kind": "airline",
+     "title": "제주항공, 12월 한달간 인천·김해공항서 '코트룸' 할인",
+     "desc": "[더팩트 | 문은혜 기자] 제주항공은 12월 한 달간 인천국제공항과 김해국제공항에서 '코트룸 서비스' 할인에 나선다고 1일 밝혔다. 해당 서비스는 겨울철 따뜻한 해외 여행지로 떠나는 고객들의 두꺼운 외투를 공항에 보관해 가볍게 여행할 수 있도록 지원하는 서비스다.",
+     "summary": [
+      "제주항공은 12월 한 달간 인천국제공항과 김해국제공항에서 '코트룸 서비스' 할인에 나선다고 1일 밝혔다.",
+      "해당 서비스는 겨울철 따뜻한 해외 여행지로 떠나는 고객들의 두꺼운 외투를 공항에 보관해 가볍게 여행할 수 있도록 지원하는 서비스다."
+     ],
+     "link": "https://news.tf.co.kr/read/economy/2395368.htm",
+     "source": "더팩트",
+     "date": "2026-11-30T12:39:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "[더팩트 | 문은혜 기자] 제주항공은 12월 한 달간 인천국제공항과 김해국제공항에서 '코트룸 서비스' 할인에 나선다고 1일 밝혔다.",
+      "제주항공은 짐 보관 및 배송 서비스 전문기업인 짐캐리와 제휴해 인천국제공항 제1여객터미널 3층 동쪽과 서쪽, 김해국제공항 국제선 1층에 위치한 짐캐리 매장에서 코트룸 서비스를 제공한다.",
+      "제주항공 이용객은 탑승권을 제시하면 외투 한 벌당 하루 보관 요금이 정상가 대비 10% 할인된다.",
+      "또 부산~마닐라 노선 신규 취항을 맞아 오는 17일 첫 운항편 탑승객 전원을 대상으로 1인당 외투 한 벌을 최대 4일간 무료로 보관할 수 있는 혜택도 제공한다.",
+      "제주항공 관계자는 \"코트룸 서비스를 이용해 두꺼운 겨울 외투로 인한 짐 부담을 덜고 한층 가벼운 여행을 즐기시길 바란다\"고 말했다"
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "코트룸 서비스 할인, 항공권 운임 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "1OUd6czBySWozMVd4Slk2aVl6aWltUkt4alFyUmRsNTZGclAyRC02dVZfQXl2eXRWcmVub3FFN0ZwaFFiOXZ0ZURWaDk2bkY3Ti0zbEFON2dudXBVUVdRQ2c|제주항공, 코트룸 서비스 10% 할인…겨울 여행객 짐 부담 덜어",
+     "kind": "airline",
+     "title": "제주항공, 코트룸 서비스 10% 할인…겨울 여행객 짐 부담 덜어",
+     "desc": "제주항공, 코트룸 서비스 10% 할인…겨울 여행객 짐 부담 덜어 데일리안",
+     "summary": [
+      "제주항공, 코트룸 서비스 10% 할인…겨울 여행객 짐 부담 덜어 데일리안…"
+     ],
+     "link": "https://www.dailian.co.kr/news/view/1721714/%EC%A0%9C%EC%A3%BC%ED%95%AD%EA%B3%B5-%EC%BD%94%ED%8A%B8%EB%A3%B8-%EC%84%9C%EB%B9%84%EC%8A%A4-10-%ED%95%A0%EC%9D%B8%EA%B2%A8%EC%9A%B8-2026",
+     "source": "데일리안",
+     "date": "2026-12-01T00:35:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "제주항공, 코트룸 서비스 10% 할인…겨울 여행객 짐 부담 덜어",
+      "입력 2026.12.01 09:35",
+      "수정 2026.12.01 09:35",
+      "12월 한달간 인천·김해공항 외투 보관료 할인",
+      "다음달 17일 부산~마닐라 첫 운항편 탑승객 전원은 무료"
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "외투 보관 서비스 할인",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "xuWUwyZlZFN0hKOEdSekRWYmo5MWpHMmNmZlRxZ0VLZ0NiclhsU1k0N2ZTY19qczBQaTFCMGdUcVB0UGxOWktzeGtiUWJMQVRMN3Q5THltcXIwYlcySy00bw|제주항공, 겨울 해외여행객 대상 코트룸 할인…두꺼운 외투 공항에 맡긴다",
+     "kind": "airline",
+     "title": "제주항공, 겨울 해외여행객 대상 코트룸 할인…두꺼운 외투 공항에 맡긴다",
+     "desc": "제주항공, 겨울 해외여행객 대상 코트룸 할인…두꺼운 외투 공항에 맡긴다 이코노미사이언스",
+     "summary": [
+      "제주항공, 겨울 해외여행객 대상 코트룸 할인…두꺼운 외투 공항에 맡긴다 이코노미사이언스…"
+     ],
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141125",
+     "source": "이코노미사이언스",
+     "date": "2026-12-01T01:03:47.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "제주항공이 12월 한 달간 인천국제공항과 김해국제공항에서 '코트룸 서비스' 할인 혜택을 제공한다고 밝혔다.",
+      "제주항공은 짐 보관·배송 전문기업 짐캐리와 제휴해 서비스를 운영한다.",
+      "제주항공 이용객이 탑승권을 제시하면 외투 한 벌당 하루 보관 요금을 정상가보다 10% 낮은 가격에 이용할 수 있다.",
+      "12월 17일 첫 운항편 탑승객 전원은 1인당 외투 한 벌을 최대 4일간 무료로 맡길 수 있다.",
+      "신규 노선 첫 편 탑승객에게 보관 혜택을 주는 것은 취항 초기 수요를 겨냥한 프로모션으로 풀이된다.",
+      "제주항공 관계자는 올겨울 엘니뇨의 영향으로 국내에는 평년보다 많은 눈과 비가 내리는 반면 동남아시아 일부 지역은 강수량이 줄고 평년보다 따뜻한 날씨가 이어질 것으로 전망된다고 설명했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "코트룸 보관 서비스 할인",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "dSZFZPWld5SmRrSVI1cDY2QVdlRjFMSXBLcFlIbjJpa3lvRzljMEhKUUtQNGw0THJmTGlCYXRXNENWcVVBUy1saEFSdVQxV2xCZlRrMFc5azZfQTRyay1EZw|제주항공, 인천·김해공항 외투 보관료 10% 할인",
+     "kind": "airline",
+     "title": "제주항공, 인천·김해공항 외투 보관료 10% 할인",
+     "desc": "제주항공, 인천·김해공항 외투 보관료 10% 할인 싱글리스트",
+     "summary": [
+      "제주항공, 인천·김해공항 외투 보관료 10% 할인 싱글리스트…"
+     ],
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786175",
+     "source": "싱글리스트",
+     "date": "2026-12-01T01:23:37.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "제주항공, 인천·김해공항 외투 보관료 10% 할인",
+      "제주항공이 12월 한 달간 인천국제공항과 김해국제공항에서 탑승객의 외투 보관료를 10% 할인한다.",
+      "제주항공 탑승권을 제시하면 외투 한 벌당 하루 보관료에서 10% 할인을 받는다.",
+      "제주항공은 부산~마닐라 노선 신규 취항을 맞아 12월 17일 첫 운항편 탑승객 전원에게 1인당 외투 한 벌을 최대 4일간 무료로 보관해 준다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "외투 보관료 할인, 항공권 운임 아님",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "5tbGxVSTFaX1Q0cmRVYkdyMVYtXzhVT0VaM0VXdVVwNU1EZ2tnRmZfN3lNZEJJWXpwSWRRQmQ0VHAwbnlQVlNvSkU2WVRsZVpFSEs4YnZnVkpFTmtxdWVLUA|따뜻한 나라로 떠나는 여행객 주목…제주항공, 외투 보관 10% 할인",
+     "kind": "airline",
+     "title": "따뜻한 나라로 떠나는 여행객 주목…제주항공, 외투 보관 10% 할인",
+     "desc": "따뜻한 나라로 떠나는 여행객 주목…제주항공, 외투 보관 10% 할인 ER 이코노믹리뷰",
+     "summary": [
+      "따뜻한 나라로 떠나는 여행객 주목…제주항공, 외투 보관 10% 할인 ER 이코노믹리뷰…"
+     ],
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759032",
+     "source": "ER 이코노믹리뷰",
+     "date": "2026-12-01T01:45:09.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "따뜻한 나라로 떠나는 여행객 주목…제주항공, 외투 보관 10% 할인",
+      "제주항공이 공항에서 출국 전 외투를 보관하고 귀국 후 찾아갈 수 있는 서비스를 운영하면서 보다 편리한 여행이 가능할 전망이다.",
+      "제주항공은 12월 한 달간 인천국제공항과 김해국제공항에서 ‘코트룸 서비스’ 할인 혜택을 제공한다고 1일 밝혔다.",
+      "제주항공은 짐 보관 및 배송 전문기업인 짐캐리와 제휴해 인천국제공항 제1여객터미널 3층 동쪽과 서쪽, 김해국제공항 국제선 1층에 마련된 짐캐리 매장에서 해당 서비스를 운영한다.",
+      "제주항공 탑승객은 매장에서 탑승권을 제시하면 외투 한 벌당 하루 보관 요금을 정상가보다 10% 할인된 가격에 이용할 수 있다.",
+      "이와 함께 부산-마닐라 노선 신규 취항을 기념해 오는 12월 17일 첫 운항편 탑승객 전원에게 1인당 외투 한 벌을 최대 4일간 무료로 보관할 수 있는 혜택을 제공한다.",
+      "제주항공 관계자는 “올겨울 엘니뇨의 영향으로 국내에는 평년보다 많은 눈과 비가 내리는 반면 동남아시아 일부 지역은 강수량이 줄고 평년보다 따뜻한 날씨가 이어질 것으로 전망된다”며 “코트룸 서비스를 이용해 두꺼운 겨울 외투로 인한 짐 부담을 덜고 한층 가벼운 여행을 즐기시길 바란다”고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "외투 보관 서비스 할인",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "cGdvakdFQ1BZX1FaZUdqRGc2VHNCb1lKUFUyQ2IycUNSTXVhbTJvVFJEdWlZOXBhV19SOEZPN1ZkUE1tcjZPbEpxWk9xZG9hRzFnODBnTS1tMzRiQ0VsdDJ3|제주항공, 12월 인천·김해공항 코트룸 서비스 할인",
+     "kind": "airline",
+     "title": "제주항공, 12월 인천·김해공항 코트룸 서비스 할인",
+     "desc": "제주항공, 12월 인천·김해공항 코트룸 서비스 할인 BBS불교방송",
+     "summary": [
+      "제주항공, 12월 인천·김해공항 코트룸 서비스 할인 BBS불교방송…"
+     ],
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122082",
+     "source": "BBS불교방송",
+     "date": "2026-12-01T01:52:18.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "제주항공, 12월 인천·김해공항 코트룸 서비스 할인",
+      "탑승권 제시하면 외투 한 벌당 보관료 10% 할인",
+      "부산~마닐라 첫 운항편 탑승객은 최대 4일 무료 보관",
+      "제주항공이 한 달간 인천국제공항과 김해국제공항에서 코트룸 서비스 할인 혜택을 제공합니다.",
+      "제주항공은 짐 보관·배송 서비스 전문기업 짐캐리와 제휴해 공항 내 짐캐리 매장에서 외투 보관료를 정상가보다 10% 할인한다고 오늘 밝혔습니다.",
+      "제주항공 이용객은 탑승권을 제시하면 외투 한 벌당 하루 보관 요금을 정상가 대비 10% 할인받을 수 있습니다.",
+      "또 부산~마닐라 노선 신규 취항을 기념해 오는 17일 첫 운항편 탑승객 전원에게 1인당 외투 한 벌을 최대 4일간 무료로 보관할 수 있는 혜택을 제공합니다.",
+      "제주항공 관계자는 “올겨울 엘니뇨의 영향으로 국내에는 평년보다 많은 눈과 비가 내리는 반면 동남아시아 일부 지역은 강수량이 줄고 평년보다 따뜻한 날씨가 이어질 것으로 전망된다”며 “코트룸 서비스를 이용해 두꺼운 겨울 외투로 인한 짐 부담을 덜고 한층 가벼운 여행을 즐기시길 바란다”고 말했습니다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "코트룸 보관료 할인, 항공권 운임 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "0tWThITFpCRzdzNVBqeF9VZzFweC1vRFdaWFFPRExUUlc1ejV6ZmhNaFc5WnpEbWpOVGVoU2xmVWliY0tyYlQ5MXVjYlBsM19BNVQ4V2QtREEzVkdzVWhaUg|제주항공, 12월 인천·김해공항 코트룸 서비스 10% 할인",
+     "kind": "airline",
+     "title": "제주항공, 12월 인천·김해공항 코트룸 서비스 10% 할인",
+     "desc": "제주항공, 12월 인천·김해공항 코트룸 서비스 10% 할인 뉴스락",
+     "summary": [
+      "제주항공, 12월 인천·김해공항 코트룸 서비스 10% 할인 뉴스락…"
+     ],
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141413",
+     "source": "뉴스락",
+     "date": "2026-12-01T02:01:12.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "제주항공, 12월 인천·김해공항 코트룸 서비스 10% 할인",
+      "[뉴스락] 제주항공은 12월 한 달간 인천국제공항과 김해국제공항에서 코트룸 서비스 할인 혜택을 제공한다고 1일 밝혔다.",
+      "제주항공은 짐 보관 및 배송 서비스 전문기업 짐캐리와 제휴해 인천공항 제1여객터미널 3층 동쪽과 서쪽, 김해국제공항 국제선 1층에 매장에서 서비스를 운영한다.",
+      "탑승권을 제시한 제주항공 이용객은 외투 한 벌당 하루 보관 요금을 정상가보다 10% 할인받을 수 있다.",
+      "부산~마닐라 신규 취항을 기념해 오는 17일 첫 운항편 탑승객 전원에게는 1인당 외투 한 벌을 최대 4일간 무료로 보관해 준다.",
+      "제주항공 관계자는 \"올겨울 엘니뇨의 영향으로 국내에는 평년보다 많은 눈과 비가 내리는 반면 동남아시아 일부 지역은 강수량이 줄고 평년보다 따뜻한 날씨가 이어질 것으로 전망된다\"며 \"코트룸 서비스를 이용해 두꺼운 겨울 외투로 인한 짐 부담을 덜고 한층 가벼운 여행을 즐기시길 바란다\"고 말했다.",
+      "LH, 공공토지 비축 사업 접수…\"보상 전담에 계약금 10%로 토지 사용\""
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "코트룸 서비스 할인, 항공권 운임 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.viva100.com/article/20261201500615|제주항공 , 겨울 외투 보관료 10% 할인 … 동남아 여행객 편의 강화",
+     "kind": "airline",
+     "title": "제주항공 , 겨울 외투 보관료 10% 할인 … 동남아 여행객 편의 강화",
+     "desc": "제주항공 이 겨울철 따뜻한 해외 여행지로 떠나는 고객들의 짐 부담을 줄이기 위해 외투 보관 서비스 할인 에 나선다. 제주항공 은 12월 한 달간 인천국제공항과 김해국제공항에서 외투 보관 서비스인 ‘코트룸 서비스’...",
+     "summary": [
+      "제주항공 이 겨울철 따뜻한 해외 여행지로 떠나는 고객들의 짐 부담을 줄이기 위해 외투 보관 서비스 할인 에 나선다.",
+      "제주항공 은 12월 한 달간 인천국제공항과 김해국제공항에서 외투 보관 서비스인 ‘코트룸 서비스’…"
+     ],
+     "link": "https://www.viva100.com/article/20261201500615",
+     "source": "네이버 뉴스",
+     "date": "2026-12-01T02:02:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "제주항공이 겨울철 따뜻한 해외 여행지로 떠나는 고객들의 짐 부담을 줄이기 위해 외투 보관 서비스 할인에 나선다.",
+      "제주항공은 12월 한 달간 인천국제공항과 김해국제공항에서 외투 보관 서비스인 ‘코트룸 서비스’ 이용료를 할인한다고 1일 밝혔다.",
+      "제주항공은 짐 보관·배송 전문기업 짐캐리와 제휴해 인천공항 제1여객터미널 3층 동·서편과 김해공항 국제선 1층에 있는 짐캐리 매장에서 이 서비스를 제공한다.",
+      "제주항공 탑승객은 탑승권을 제시하면 외투 한 벌당 하루 보관료의 10%를 할인받을 수 있다.",
+      "오는 17일 부산-마닐라 노선 첫 운항편에 탑승하는 승객에게는 1인당 외투 한 벌을 최대 4일간 무료로 보관해 준다.",
+      "제주항공은 올겨울 엘니뇨의 영향으로 국내 강수량이 평년보다 많아지는 반면, 동남아시아 일부 지역은 강수량이 줄고 기온이 높을 것으로 내다봤다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "외투 보관 서비스 할인",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://news.tvchosun.com/site/data/html_dir/2026/12/01/2026120190185.html|\"겨울 외투, 잠시 맡겨두세요\"… 제주항공 , 보관료 할인 어디서?",
+     "kind": "airline",
+     "title": "\"겨울 외투, 잠시 맡겨두세요\"… 제주항공 , 보관료 할인 어디서?",
+     "desc": "제주항공 을 이용하면 두꺼운 외투를 공항에 맡길 때 보관료를 할인 받을 수 있다. 제주항공 은 12월 한 달간 인천국제공항과 김해국제공항에서 외투 보관료를 10% 할인 해 주는 '코트룸 서비스'를 운영한다고 1일 밝혔다....",
+     "summary": [
+      "제주항공 을 이용하면 두꺼운 외투를 공항에 맡길 때 보관료를 할인 받을 수 있다.",
+      "제주항공 은 12월 한 달간 인천국제공항과 김해국제공항에서 외투 보관료를 10% 할인 해 주는 '코트룸 서비스'를 운영한다고 1일 밝혔다."
+     ],
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/01/2026120190185.html",
+     "source": "네이버 뉴스",
+     "date": "2026-12-01T05:45:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "제주항공을 이용하면 두꺼운 외투를 공항에 맡길 때 보관료를 할인받을 수 있다.",
+      "제주항공은 12월 한 달간 인천국제공항과 김해국제공항에서 외투 보관료를 10% 할인해 주는 '코트룸 서비스'를 운영한다고 1일 밝혔다.",
+      "제주항공은 짐 보관·배송 전문업체인 짐캐리와 제휴해 인천국제공항 제1여객터미널 3층 동쪽과 서쪽, 김해국제공항 국제선 청사 1층에 위치한 짐캐리 매장에서 서비스를 제공한다.",
+      "제주항공 이용객은 탑승권을 제시하면 외투 한 벌당 하루 보관료를 정상가보다 10% 할인받을 수 있다.",
+      "제주항공 관계자는 \"코트룸 서비스를 통해 두꺼운 겨울 외투로 인한 짐 부담을 덜고 한층 가벼운 여행을 즐기길 바란다\"고 밝혔다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "외투 보관료 할인, 항공권 운임 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "R1BUTXhvTDNSWThHdkVFdnJ5dUtRMzNNc1FZaEM0Y3pPa0x3YUFKSHZzSV9lWFVESndSN3RMUk5LZVJ6UEx1WEZJbUN4T3JsMG96UnRnenNuMTJLbGpDWHl3|제주항공, 12월 코트룸 할인…인천·김해공항서 외투 보관 10% 싸게",
+     "kind": "airline",
+     "title": "제주항공, 12월 코트룸 할인…인천·김해공항서 외투 보관 10% 싸게",
+     "desc": "제주항공, 12월 코트룸 할인…인천·김해공항서 외투 보관 10% 싸게 로이슈",
+     "summary": [
+      "제주항공, 12월 코트룸 할인…인천·김해공항서 외투 보관 10% 싸게 로이슈…"
+     ],
+     "link": "https://www.lawissue.co.kr/view.php?ud=20261201145410239867191f6c6e_12",
+     "source": "로이슈",
+     "date": "2026-12-01T05:54:42.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "제주항공, 12월 코트룸 할인…인천·김해공항서 외투 보관 10% 싸게",
+      "2026.12.01(화)",
+      "제주항공 코트룸 서비스 이미지.(사진=제주항공)",
+      "[로이슈 최영록 기자] 제주항공이 12월 한 달간 인천국제공항과 김해국제공항에서 ‘코트룸 서비스’ 할인 혜택을 제공한다.",
+      "제주항공은 짐 보관·배송 전문기업 짐캐리와 제휴해 인천공항 제1여객터미널 3층 동·서쪽과 김해공항 국제선 1층 짐캐리 매장에서 서비스를 제공한다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "외투 보관 서비스 할인",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "0WGJRZXBZTWxxU3ByQTc3d0NQVXlveURfeGcxQ2hiZzhPQmJxQ3RaMTZTb0prNVRuYmZodFFJMkdjVmV5Y1RBQldZWHZQOUpRQ0pGYnNOVUlkSUJlLTNwM0w|제주항공, 겨울철 여행객 편의 강화…코트룸 서비스 할인",
+     "kind": "airline",
+     "title": "제주항공, 겨울철 여행객 편의 강화…코트룸 서비스 할인",
+     "desc": "제주항공, 겨울철 여행객 편의 강화…코트룸 서비스 할인 매일일보",
+     "summary": [
+      "제주항공, 겨울철 여행객 편의 강화…코트룸 서비스 할인 매일일보…"
+     ],
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025722",
+     "source": "매일일보",
+     "date": "2026-12-01T06:44:16.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "매일일보 = 허지선 기자 | 제주항공이 겨울철 동남아 등 따뜻한 해외 여행지로 떠나는 고객의 짐 부담을 줄이기 위해 코트룸 서비스 할인 혜택을 마련했다.",
+      "제주항공은 이달 말까지 인천국제공항, 김해국제공항에서 코트룸 서비스 이용료를 10% 할인한다고 1일 밝혔다.",
+      "제주항공은 수하물 보관·배송 전문업체 짐캐리와 제휴해 서비스를 운영한다.",
+      "이용객은 인천공항 제1여객터미널 3층 동편, 서편 및 김해공항 국제선 1층에 위치한 짐캐리 매장에서 탑승권을 제시하면 외투 한 벌당 하루 보관료를 정상가보다 10% 할인받을 수 있다.",
+      "오는 17일 부산~마닐라 노선 첫 운항편 탑승객 전원에게 1인당 외투 한 벌을 최대 4일간 무료로 보관해 준다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "코트룸 서비스 할인, 항공권 운임 아님",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "cles/CBMiUkFVX3lxTE5XY3Y4RXd5b3oxMTl1bW8wNGVmQklXeElnemd3ZnJjUVNhR3h3b2Q3UFZUMWdfVlVZTTFESlczaHAyU2wzakNKdnpMVlY1QmhfZnc|[플라이 H!] 노선 다변화에 특가까지..제주항공 '센다이'·파라타항공 ",
+     "kind": "airline",
+     "title": "[플라이 H!] 노선 다변화에 특가까지..제주항공 '센다이'·파라타항공 'LA' 뜬다",
+     "desc": "[플라이 H!] 노선 다변화에 특가까지..제주항공 '센다이'·파라타항공 'LA' 뜬다 한국정경신문",
+     "summary": [
+      "[플라이 H!] 노선 다변화에 특가까지..제주항공 '센다이'·파라타항공 'LA' 뜬다 한국정경신문…"
+     ],
+     "link": "https://kpenews.com/View.aspx?No=4325006",
+     "source": "한국정경신문",
+     "date": "2026-11-23T04:53:27.000Z",
+     "found": "2026-11-23",
+     "cards": [],
+     "airlines": [
+      "7C",
+      "WE"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-11-23",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "신규 노선 취항 특가 소식",
+      "airlines": [
+       "제주항공",
+       "파라타항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-23",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "WW9LY2FLWGFmWW45RlBaZ1IwenNWT1ZBUU1WcHJ5a0RxaWE1dWtKa2RFUVFCUC15LW9reFY4VHVqdmhtbjUxMFNYR2QwN2l6b3kzWnppS3A4U3A0ay1iWFZt|\"외투 벗고 가벼운 여행 즐기세요\"···제주항공, 12월 '코트룸 서비스",
+     "kind": "airline",
+     "title": "\"외투 벗고 가벼운 여행 즐기세요\"···제주항공, 12월 '코트룸 서비스' 할인",
+     "desc": "\"외투 벗고 가벼운 여행 즐기세요\"···제주항공, 12월 '코트룸 서비스' 할인 현대경제신문",
+     "summary": [
+      "\"외투 벗고 가벼운 여행 즐기세요\"···제주항공, 12월 '코트룸 서비스' 할인 현대경제신문…"
+     ],
+     "link": "https://www.finomy.com/news/articleView.html?idxno=268423",
+     "source": "현대경제신문",
+     "date": "2026-12-01T03:44:25.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "\"외투 벗고 가벼운 여행 즐기세요\"···제주항공, 12월 '코트룸 서비스' 할인"
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "코트룸 서비스 할인, 항공권 운임 아님",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "NhUEV4UThBWjZiZGRHQVhsOUZvbWtETzM5M3hxNm9OcGFVZUFCUm5scmI5TEx3X1FuSGlLTm1vdWd5VGtIOG1HSmw0VUdJeUVpVmlSaFJoME9OTEZmUEhtMA|진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영",
+   "kind": "airline",
+   "title": "진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영",
+   "desc": "진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영 이코노미사이언스",
+   "summary": [
+    "진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영 이코노미사이언스…"
+   ],
+   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141121",
+   "source": "이코노미사이언스",
+   "date": "2026-12-01T01:10:25.000Z",
+   "found": "2026-12-01",
+   "cards": [],
+   "airlines": [
+    "LJ"
+   ],
+   "countries": [],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 20000,
+    "trip": "oneway?"
+   },
+   "query": "에어서울 {특가말}",
+   "bodyAt": "2026-12-01",
+   "body": [
+    "진에어는 12월 13일까지 '12월 제철코어 국내선 특집'을 진행하고 국제선 부가서비스 할인 행사를 12월 27일까지 연다고 밝혔다.",
+    "탑승 기간은 12월 1일부터 12월 23일까지다.",
+    "제주행 편도 총액 최저 운임은 청주발 2만9400원, 대구발 2만9600원, 김포발 2만9800원으로 2만원대부터 시작한다.",
+    "부산발은 3만500원, 광주발은 3만800원이다.",
+    "포항경주·원주·군산발은 3만9200원부터다.",
+    "내륙 노선은 김포~여수 3만4200원, 김포~사천 4만5200원부터 판매한다.",
+    "진에어는 이를 테마로 홈페이지에 겨울 국내 여행 코스를 소개한다.",
+    "할인액은 사전 좌석 4000원, 수하물팩 2만5000원, 초과 수하물 2만원, 빠른 짐 찾기 2000원, 기내식 2000원이다.",
+    "초과 수하물은 출발 4시간 전까지 사전 구매하면 공항 현장보다 저렴하게 위탁수하물 허용량을 늘릴 수 있다.",
+    "기내식은 출발 48시간 전까지 메뉴를 미리 주문해야 한다.",
+    "운임 구성을 보면 이번 특가는 제주 노선에 집중돼 있고 출발지가 지방 공항까지 폭넓게 분포한다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": false,
+    "why": "국내선 특가·부가서비스 할인, 국제선 운임 아님",
+    "airlines": [
+     "진에어"
+    ],
+    "name": null,
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-01",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-01T06:35:00.000Z",
+   "lastFound": "2026-12-01",
+   "more": [
+    {
+     "id": "FVX3lxTFBJUHhuMldGaXEweS16cUlJMjZ6MExvVlVDeUhDMmhXTkJtLVNsM3V6YTdsU2k3NlJPeUVQaTFfdk9SeGFIczVsZGxSNVZmUzhjTW5HWl9mcThnZw|진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인",
+     "kind": "airline",
+     "title": "진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인",
+     "desc": "진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인 브릿지경제",
+     "summary": [
+      "진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인 브릿지경제…"
+     ],
+     "link": "https://www.viva100.com/article/20261201501130",
+     "source": "브릿지경제",
+     "date": "2026-12-01T06:35:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인",
+      "국내선 편도 2만원대부터 판매… 국제선 할인 쿠폰 5종 제공",
+      "진에어가 연말 국내외 여행 수요를 겨냥해 항공권 특가 판매와 부가서비스 할인 행사를 진행한다.",
+      "진에어는 오는 13일까지 국내선 10개 노선을 대상으로 ‘제철코어’ 프로모션을 진행한다고 1일 밝혔다.",
+      "편도 총액 기준 청주발 제주행 2만9400원, 대구발 2만9600원, 김포발 2만9800원부터다.",
+      "탑승 기간은 오는 23일까지로 무료 위탁 수하물 15㎏이 제공된다.",
+      "국제선 이용객에게는 오는 27일까지",
+      "사전 좌석 4000원",
+      "수하물팩 2만5000원",
+      "초과 수하물 2만원",
+      "빠른 짐 찾기 2000원",
+      "기내식 2000원 등 할인 쿠폰 5종을 제공한다.",
+      "연말 탑승객을 대상으로 국내외 항공권 특가 판매와 사전 수하물 구매 할인 등을 진행하고 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 특가·국제선 부가서비스 할인",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "제철코어",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2026-12-23"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://news.bbsi.co.kr/news/articleView.html|진에어, 연말 맞아 국내선 특가·국제선 부가서비스 할인",
+     "kind": "airline",
+     "title": "진에어, 연말 맞아 국내선 특가·국제선 부가서비스 할인",
+     "desc": "진에어가 연말을 맞아 국내선 특가 항공권과 국제선 부가서비스 할인 혜택을 선보입니다.진에어는 한 달간 국내선 10개 노선 특가와 국제선 부가서비스 할인 쿠폰 5종을 제공한다고 오늘 밝혔습니다.먼저 오는 13일까지 ‘12월 제철코어 국내선 특집’을 진행합니다.제철코어는 특정 계절에 즐길 ...",
+     "summary": [
+      "진에어가 연말을 맞아 국내선 특가 항공권과 국제선 부가서비스 할인 혜택을 선보입니다.",
+      "진에어는 한 달간 국내선 10개 노선 특가와 국제선 부가서비스 할인 쿠폰 5종을 제공한다고 오늘 밝혔습니다.",
+      "먼저 오는 13일까지 ‘12월 제철코어 국내선 특집’을 진행합니다."
+     ],
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122085",
+     "source": "BBS NEWS",
+     "date": "2026-11-30T12:57:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "진에어가 연말을 맞아 국내선 특가 항공권과 국제선 부가서비스 할인 혜택을 선보입니다.",
+      "진에어는 한 달간 국내선 10개 노선 특가와 국제선 부가서비스 할인 쿠폰 5종을 제공한다고 오늘 밝혔습니다.",
+      "먼저 오는 13일까지 ‘12월 제철코어 국내선 특집’을 진행합니다.",
+      "제주행 편도 총액 최저 운임은 청주발 2만 9천400원, 대구발 2만 9천600원, 김포발 2만 9천800원부터입니다.",
+      "부산발과 광주발은 각각 3만 500원, 3만 800원부터이며, 포항경주·원주·군산발은 3만 9천200원부터 판매합니다.",
+      "내륙 노선은 김포~여수 3만 4천200원, 김포~사천 4만 5천200원부터 이용할 수 있습니다.",
+      "탑승 기간은 23일까지이며, 특가 항공권에도 15㎏의 무료 위탁 수하물이 기본 제공됩니다.",
+      "국제선 부가서비스 할인 행사는 27일까지 진행합니다.",
+      "할인 쿠폰은 사전 좌석 4천 원, 수하물팩 2만 5천 원, 초과 수하물 2만 원, 빠른 짐 찾기 2천 원, 기내식 2천 원 등입니다.",
+      "짐이 많은 여행객은 출발 4시간 전까지 초과 수하물을 사전 구매하면 공항 현장보다 저렴하게 위탁 수하물 허용량을 늘릴 수 있습니다.",
+      "기내식은 출발 48시간 전까지 원하는 메뉴를 사전 주문하면 됩니다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 특가·국제선 부가서비스 할인",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "12월 제철코어 국내선 특집",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2026-12-23"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "%8A%B9%EA%B0%80-%EA%B5%AD%EC%A0%9C%EC%84%A0-%EB%B6%80%EA%B0%80%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%95%A0%EC%9D%B8/ar-AA2iAANH|진에어, 국내선 10개 노선 특가·국제선 부가서비스 할인",
+     "kind": "airline",
+     "title": "진에어, 국내선 10개 노선 특가·국제선 부가서비스 할인",
+     "desc": "진에어가 연말을 맞아 12월 13일까지 국내선 10개 노선의 특가 항공권을 판매한다. 국제선 부가서비스 할인 쿠폰 5종은 12월 27일까지 제공한다.‘12월 제철코어 국내선 특집’의 대상은 김포·청주·부산·광주·대구·포항경주·원주·군산에서 출발하는 제주행 8개 노선과 김포~여수, 김포~사천 노선이다. 탑승 기간은 12월 1일부터 23일까지이며 특가 항공권에 ...",
+     "summary": [
+      "진에어가 연말을 맞아 12월 13일까지 국내선 10개 노선의 특가 항공권을 판매한다.",
+      "국제선 부가서비스 할인 쿠폰 5종은 12월 27일까지 제공한다.",
+      "‘12월 제철코어 국내선 특집’의 대상은 김포·청주·부산·광주·대구·포항경주·원주·군산에서 출발하는 제주행 8개 노선과 김포~여수, 김포~사천 노선이다."
+     ],
+     "link": "https://www.msn.com/ko-kr/travel/%ED%95%AD%EA%B3%B5-%EC%97%AC%ED%96%89/%EC%A7%84%EC%97%90%EC%96%B4-%EA%B5%AD%EB%82%B4%EC%84%A0-10%EA%B0%9C-%EB%85%B8%EC%84%A0-%ED%8A%B9%EA%B0%80-%EA%B5%AD%EC%A0%9C%EC%84%A0-%EB%B6%80%EA%B0%80%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%95%A0%EC%9D%B8/ar-AA2iAANH",
+     "source": "싱글리스트 on MSN",
+     "date": "2026-11-30T17:36:43.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-12-01",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 특가·국제선 부가서비스 할인",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "12월 제철코어 국내선 특집",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": "2026-12-01",
+       "to": "2026-12-23"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "lDT0RPXzJLVGhob3JjX0p4M1hMWUxyNGlnLXJnRFYzWVRWNm1JTXB6UUlVMXZpQjMtT09SM0EzdEs0TXZRMG5BSTllYXJkRE1Mc05QekU1SEpxQVRGMWd2TQ|진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공",
+     "kind": "airline",
+     "title": "진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공",
+     "desc": "진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공 인사이트코리아",
+     "summary": [
+      "진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공 인사이트코리아…"
+     ],
+     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260119",
+     "source": "인사이트코리아",
+     "date": "2026-12-01T00:26:29.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "에어서울 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "[인사이트코리아 = 김호진 기자] 진에어가 연말 여행 수요에 맞춰 국내선 10개 노선의 특가 항공권을 판매한다.",
+      "진에어는 오는 13일까지 12월 제철코어 국내선 특집 프로모션을 진행한다고 1일 밝혔다.",
+      "탑승 기간은 이날 부터 23일까지다.",
+      "진에어는 홈페이지를 통해 계절별 특색을 살린 국내 여행지도 소개한다.",
+      "국제선 이용객을 위한 부가서비스 할인 행사는 27일까지 진행한다.",
+      "수하물팩은 2만5000원 할인하고 초과 수하물에는 2만원 할인 쿠폰을 제공한다.",
+      "사전 좌석 지정은 4000원 할인받을 수 있으며 빠른 짐 찾기와 기내식에는 각각 2000원의 할인 혜택을 적용한다.",
+      "초과 수하물은 항공편 출발 4시간 전까지 사전 구매하면 공항에서 신청하는 것보다 저렴하게 이용할 수 있다.",
+      "기내식은 출발 48시간 전까지 주문할 수 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 특가·국제선 부가서비스 할인",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "12월 제철코어 국내선 특집 프로모션",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": "2026-12-01",
+       "to": "2026-12-23"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.inthenews.co.kr/news/article.html|진에어, 제주 행 항공 권 2만원대 특가 …국제선 부가서비스도 할인",
+     "kind": "airline",
+     "title": "진에어, 제주 행 항공 권 2만원대 특가 …국제선 부가서비스도 할인",
+     "desc": "대상으로 제주 행 항공 권을 2만원대부터 판매하는 국내선 특가 행사를 진행합니다. 국제선 이용객에게는 사전 좌석 지정과 수하물, 기내식 등 부가서비스 할인 쿠폰을 제공합니다. 진에어는 오는 13일까지 '12월...",
+     "summary": [
+      "대상으로 제주 행 항공 권을 2만원대부터 판매하는 국내선 특가 행사를 진행합니다.",
+      "국제선 이용객에게는 사전 좌석 지정과 수하물, 기내식 등 부가서비스 할인 쿠폰을 제공합니다.",
+      "진에어는 오는 13일까지 '12월…"
+     ],
+     "link": "https://www.inthenews.co.kr/news/article.html?no=95263",
+     "source": "네이버 뉴스",
+     "date": "2026-12-01T05:26:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 20000,
+      "trip": "oneway?"
+     },
+     "query": "제주항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "body": [
+      "인더뉴스 김용운 기자ㅣ진에어가 연말 여행객을 대상으로 제주행 항공권을 2만원대부터 판매하는 국내선 특가 행사를 진행합니다.",
+      "진에어는 오는 13일까지 '12월 제철코어 국내선 특집'을 진행한다고 1일 밝혔습니다.",
+      "진에어는 홈페이지를 통해 겨울 풍경과 제철 음식, 체험 활동 등을 즐길 수 있는 국내 여행지도 소개합니다.",
+      "제주행 편도 총액 최저 운임은 청주 출발 2만9400원, 대구 출발 2만9600원, 김포 출발 2만9800원부터입니다.",
+      "부산 출발은 3만500원, 광주 출발은 3만800원부터이며 포항경주·원주·군산 출발 노선은 3만9200원부터 판매합니다.",
+      "내륙 노선은 김포~여수 3만4200원, 김포~사천 4만5200원부터 이용할 수 있습니다.",
+      "특가 항공권의 탑승 기간은 이달 1일부터 23일까지입니다.",
+      "진에어는 이달 1일부터 27일까지 국제선 부가서비스 할인 쿠폰 5종을 제공합니다.",
+      "할인 금액은 사전 좌석 지정 4000원, 수하물팩 2만5000원, 초과 수하물 2만원, 빠른 짐 찾기 2000원, 기내식 2000원입니다.",
+      "초과 수하물은 출발 4시간 전까지 사전 구매할 수 있으며, 기내식은 출발 48시간 전까지 주문할 수 있습니다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 특가, 국제선은 부가서비스 할인",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "12월 제철코어 국내선 특집",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": "2026-12-01",
+       "to": "2026-12-23"
+      },
+      "price": null,
+      "trip": "편도",
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "JZlNUX2dzOG5SVTZ0WG5oZ2UzTHFxM2tOcE5JdXBkb1diVjFGWkFnNk9MbW01QzloaXZSeVByeGJ2X0NCOHlIU0gwRGlZSEJocXYxQmZ3Uk52MWFYdmdKVjk|진에어, 연말 국내선 10개 노선 특가…제주행 2만원대부터",
+   "kind": "airline",
+   "title": "진에어, 연말 국내선 10개 노선 특가…제주행 2만원대부터",
+   "desc": "진에어, 연말 국내선 10개 노선 특가…제주행 2만원대부터 https://www.ppss.kr/",
+   "summary": [
+    "진에어, 연말 국내선 10개 노선 특가…제주행 2만원대부터 https://www.ppss.kr/…"
+   ],
+   "link": "https://www.ppss.kr/news/articleView.html?idxno=324127",
+   "source": "https://www.ppss.kr/",
+   "date": "2026-12-01T05:44:22.000Z",
+   "found": "2026-12-01",
+   "cards": [],
+   "airlines": [
+    "LJ"
+   ],
+   "countries": [],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 20000,
+    "trip": "oneway?"
+   },
+   "query": "진에어 {특가말}",
+   "bodyAt": "2026-12-01",
+   "body": [
+    "진에어, 연말 국내선 10개 노선 특가…제주행 2만원대부터",
+    "12월 13일까지 국내선 특가 판매…23일까지 탑승 가능",
+    "국제선 수하물팩 2만5000원 할인…27일까지 행사 진행",
+    "(PPSS 진유미 기자)진에어가 연말 국내외 여행객들의 비용 부담을 덜어주기 위해 국내선 특가 항공권과 국제선 부가서비스 할인 혜택을 마련했다.",
+    "진에어는 오는 13일까지 국내선 10개 노선을 대상으로 ‘12월 제철코어 국내선 특집’을 진행하고 국제선 이용객에게는 27일까지 부가서비스 할인쿠폰 5종을 제공한다고 1일 밝혔다.",
+    "진에어는 이에 맞춰 한라산 1100고지의 설경과 동백꽃 명소, 제주 대방어와 감귤 수확 체험을 비롯해 여수 향일암의 일출, 사천 실안의 낙조 등 겨울철 국내 여행지를 소개한다.",
+    "특가 판매 대상은 김포·청주·부산·광주·대구·포항경주·원주·군산에서 출발하는 제주행 8개 노선과 김포~여수, 김포~사천 등 내륙 2개 노선이다.",
+    "제주행 편도 총액 최저 운임은 청주발 2만9400원, 대구발 2만9600원, 김포발 2만9800원이다.",
+    "부산발과 광주발은 각각 3만500원과 3만800원이며 포항경주·원주·군산발은 3만9200원부터 판매된다.",
+    "내륙 노선인 김포~여수는 3만4200원, 김포~사천은 4만5200원부터 이용할 수 있다.",
+    "탑승 기간은 1일부터 23일까지로 특가 항공권에도 15㎏의 무료 위탁수하물이 기본 제공된다.",
+    "할인쿠폰은 사전 좌석 지정 4000원, 수하물팩 2만5000원, 초과 수하물 2만원, 빠른 짐 찾기 2000원, 기내식 2000원 등 총 5종이다.",
+    "짐이 많은 여행객은 출발 4시간 전까지 초과 수하물을 사전 구매해 공항 현장보다 저렴한 비용으로 위탁수하물 허용량을 늘릴 수 있다.",
+    "기내식은 출발 48시간 전까지 사전 주문하면 된다.",
+    "이래서 골프는 몰라도 '유현주는 안다'고 하는구나...볼륨감까지 급이 다른 몸매"
+   ],
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "국내선 특가 항공권 판매",
+    "airlines": [
+     "진에어"
+    ],
+    "name": "12월 제철코어 국내선 특집",
+    "book": {
+     "from": "2026-12-01",
+     "to": "2026-12-13"
+    },
+    "board": {
+     "from": "2026-12-01",
+     "to": "2026-12-23"
+    },
+    "price": null,
+    "trip": "편도",
+    "pct": null,
+    "seoul": true,
+    "at": "2026-12-01",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-01T05:44:22.000Z",
+   "lastFound": "2026-12-01"
   },
   {
    "id": "c:https://cafe.naver.com/mindy7857/5551059|✈️ 나트랑 특가 프로모션 : 에어부산",
@@ -4901,291 +6493,6 @@
    ]
   },
   {
-   "id": "c:https://cafe.naver.com/20guide/1382|대한항공 x하나투어 라이브 특가 (~12/3)",
-   "kind": "airline",
-   "community": true,
-   "title": "대한항공 x하나투어 라이브 특가 (~12/3)",
-   "desc": "일단 저요♀️ 12월 유류할증료 인하 예정인데 이게 반영된 대한항공 x하나투어 라이브 특가 래요! 왕복 항공 권 최저 20만원부터 전 노선 30%할인에 3만원 할인 쿠폰까지 주더라구요?",
-   "summary": [
-    "일단 저요♀️ 12월 유류할증료 인하 예정인데 이게 반영된 대한항공 x하나투어 라이브 특가 래요! 왕복 항공 권 최저 20만원부터 전 노선 30%할인에 3만원 할인 쿠폰까지 주더라구요?…"
-   ],
-   "link": "https://cafe.naver.com/20guide/1382",
-   "source": "네이버 카페 · 영리치 가이드북",
-   "date": "2026-11-30T23:00:42.843Z",
-   "found": "2026-12-01",
-   "cards": [],
-   "airlines": [
-    "KE",
-    "OZ"
-   ],
-   "countries": [
-    "일본"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 200000,
-    "trip": "round"
-   },
-   "query": "대한항공 특가",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "항공권 특가·할인 소식",
-    "airlines": [
-     "대한항공"
-    ],
-    "name": "하나투어 라이브 특가",
-    "book": {
-     "from": null,
-     "to": "2026-12-03"
-    },
-    "board": null,
-    "price": 200000,
-    "trip": "왕복",
-    "pct": 30,
-    "seoul": null,
-    "at": "2026-12-01",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-01T03:00:48.139Z",
-   "lastFound": "2026-12-01",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/loyaltylife/373470|대한항공 할인 이벤트",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 할인 이벤트",
-     "desc": "12월 한달 동안 노선별 할일율 5-10% 해준데요~ 링크 남기오니 필요하신분 살펴보세요~~ https://www.koreanair.com/contents/promotion/list/2026/2027kgskorko?pageNum=1.",
-     "summary": [
-      "12월 한달 동안 노선별 할일율 5-10% 해준데요~ 링크 남기오니 필요하신분 살펴보세요~~ https://www.koreanair.com/contents/promotion/list/2026/2027kgskorko?pageNum=1."
-     ],
-     "link": "https://cafe.naver.com/loyaltylife/373470",
-     "source": "네이버 카페 · [뉴스사사] 뉴스사사 스마트 컨슈머들의 호텔/항공 여행이야기",
-     "date": "2026-12-01T03:00:48.139Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 노선별 운임 할인 이벤트",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 10,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/guamfree/3016561|어제자로 끝난 노랑풍선 타임 특가 대한항공 슈페리어워터파크뷰 499만원 ",
-     "kind": "airline",
-     "community": true,
-     "title": "어제자로 끝난 노랑풍선 타임 특가 대한항공 슈페리어워터파크뷰 499만원 가....",
-     "desc": "",
-     "link": "https://cafe.naver.com/guamfree/3016561",
-     "source": "네이버 카페 · 괌 자유여행 길잡이",
-     "date": "2026-11-26T05:00:54.391Z",
-     "found": "2026-11-26",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 4990000,
-      "trip": "oneway?"
-     },
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "이미 끝난 여행사 패키지 특가",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-26",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/aipromptlab26/669|[게임형 경품] 타자 치면 응모권 5장 — 대한항공 100만원부터 커피 ",
-     "kind": "airline",
-     "community": true,
-     "title": "[게임형 경품] 타자 치면 응모권 5장 — 대한항공 100만원부터 커피 1만원권....",
-     "desc": "",
-     "link": "https://cafe.naver.com/aipromptlab26/669",
-     "source": "네이버 카페 · 짠테크 연구소 - 앱테크·핫딜·절약 꿀정보",
-     "date": "2026-11-27T05:00:45.265Z",
-     "found": "2026-11-27",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 10000,
-      "trip": "oneway?"
-     },
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "게임형 경품 이벤트, 항공권은 경품",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-27",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1166|[ 대한항공 ] 니가타현 제휴 프로모션 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 대한항공 ] 니가타현 제휴 프로모션 !",
-     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1166",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-20T07:00:41.100Z",
-     "found": "2026-11-20",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 프로모션",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공사 제휴 프로모션, 운임할인 불명확",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "니가타현 제휴 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-20",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/guamsaipanstory/76911|대한항공 이벤트 당첨자 발표!!",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 이벤트 당첨자 발표!!",
-     "desc": "이거 응모하셨던 분 계신가요??? 오늘 당첨자 발표했어요!! 근데요~~ ??",
-     "summary": [
-      "이거 응모하셨던 분 계신가요??? 오늘 당첨자 발표했어요!! 근데요~~ ??…"
-     ],
-     "link": "https://cafe.naver.com/guamsaipanstory/76911",
-     "source": "네이버 카페 · 괌사이판스토리",
-     "date": "2026-11-23T13:00:43.384Z",
-     "found": "2026-11-23",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "이벤트 당첨자 발표 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-23",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/joonggonara/446492797|[2월신규, 이벤트 ] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,",
-     "kind": "airline",
-     "community": true,
-     "title": "[2월신규, 이벤트 ] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다이....",
-     "desc": "",
-     "link": "https://cafe.naver.com/joonggonara/446492797",
-     "source": "네이버 카페 · 중고나라",
-     "date": "2026-11-25T07:00:45.156Z",
-     "found": "2026-11-25",
-     "cards": [],
-     "airlines": [
-      "KE",
-      "OZ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "Ethiopian Airlines 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공기 모형 판매 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-25",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
    "id": "c:https://cafe.naver.com/mindy7857/5538652|제주항공 온니 3월특가",
    "kind": "airline",
    "community": true,
@@ -5646,797 +6953,6 @@
       "model": "deepseek-v4-flash"
      },
      "notified": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "id": "https://www.mk.co.kr/news/business/12221593|“부산서 마닐라로 뜬다”… 제주항공, 반값 특가 쏜다",
-   "kind": "airline",
-   "title": "“부산서 마닐라로 뜬다”… 제주항공, 반값 특가 쏜다",
-   "desc": "제주항공은 부산~마닐라 신규 취항을 맞아 오는 12월 9일까지 부산~마닐라 최대 50%, 부산~보홀 최대 20% 항공권 할인 코드 프로모션을 진행한다. 탑승 기간은 내년 3월 27일까지며, 12월 17일 부산~마닐라 노선 첫 편에 탑승하는 승객 전원에게는 4일간 무료 외투 보관 서비스를 제공한다.",
-   "summary": [
-    "제주항공은 부산~마닐라 신규 취항을 맞아 오는 12월 9일까지 부산~마닐라 최대 50%, 부산~보홀 최대 20% 항공권 할인 코드 프로모션을 진행한다.",
-    "탑승 기간은 내년 3월 27일까지며, 12월 17일 부산~마닐라 노선 첫 편에 탑승하는 승객 전원에게는 4일간 무료 외투 보관 서비스를 제공한다."
-   ],
-   "link": "https://www.mk.co.kr/news/business/12221593",
-   "source": "매일경제",
-   "date": "2026-11-29T15:34:00.000Z",
-   "found": "2026-11-30",
-   "cards": [],
-   "airlines": [
-    "7C",
-    "WE"
-   ],
-   "countries": [
-    "필리핀",
-    "싱가포르",
-    "일본",
-    "중국",
-    "미국령"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": null,
-   "query": "제주항공 {특가말}",
-   "bodyAt": "2026-11-30",
-   "body": [
-    "제주항공은 부산~마닐라 신규 취항을 맞아 오는 12월 9일까지 부산~마닐라 최대 50%, 부산~보홀 최대 20% 항공권 할인 코드 프로모션을 진행한다.",
-    "탑승 기간은 내년 3월 27일까지며, 12월 17일 부산~마닐라 노선 첫 편에 탑승하는 승객 전원에게는 4일간 무료 외투 보관 서비스를 제공한다.",
-    "한편, 제주항공은 차별화된 노선 개발과 지방공항발 국제선 확대를 통해 고객들에게 다양한 여행 기회를 제공하고 여행 편의성을 높이고 있다.",
-    "제주항공은 일본 4개(인천~히로시마/마쓰야마/시즈오카/하코다테), 중국 6개(인천~웨이하이/자무쓰/스자좡, 부산~스자좡/구이린, 제주~베이징(다싱)), 동남아 3개(인천~바탐, 부산~보홀/싱가포르), 대양주 1개(인천~사이판) 등 총 14개의 국적사 단독 노선을 운항중이다.",
-    "차별화된 노선 운영은 안정적인 탑승 수요를 바탕으로 양호한 실적을 이어가고 있다.",
-    "올해 1월부터 10월까지 제주항공이 운항하는 단독 노선의 누적 탑승객 수는 109만여 명으로, 평균 탑승률은 80% 후반대를 기록했다.",
-    "노선별로는 제주~베이징(다싱) 노선이 90% 초반대로 가장 높았으며, 인천~히로시마와 인천~스자좡도 90%에 가까운 탑승률을 기록했다.",
-    "제주항공 단독 노선의 12월 예약률 역시 80% 후반대를 기록내고 있다.",
-    "제주항공은 부산과 제주 등 지방공항을 출발하는 국제선을 꾸준히 확대하며 지역 여행객들의 해외여행 접근성을 높이고 있다.",
-    "제주항공 관계자는 “새로운 노선 개발은 고객들에게 기존에 없던 여행 선택지를 제공하고, 지방공항발 국제선 확대는 지역 여행객들의 해외여행 접근성을 높인다는 점에서 의미가 있다”며 “앞으로도 시장과 여행 수요 변화를 고려한 차별화된 노선 개발과 전략적인 노선 운영을 통해 고객들의 여행 편의를 높이고 다양한 여행 기회를 제공하겠다”고 말했다.",
-    "제주항공이 12월 17일부터 부산~마닐라 신규취항 에 나서 주 5회 운항합니다.",
-    "부산발 국제선 이용객은 10월까지 143만8500여 명으로 전년 동기보다 12% 늘었고, 탑승률은 88%를 기록했습니다.",
-    "업계에서는 지방공항발 단독 노선 확대를 통한 안정적 탑승 수요 확보가 실적 성장의 마중물이 될 것으로 보고 있습니다.",
-    "제주항공 지방공항 국제선 확대의 배경은?",
-    "최근 금융위원회가 공개한 디지털자산기본법 정부안은 은행이 지분 과반을 가진 컨소시엄부터 발행을 허용하되, 기술기업도 최대주주로 참여할 길을 열었다.",
-    "원베일리 84㎡ 보유세 4544만원?",
-    "공시가 상승률 33%로 적용해보니 내년 주요아파트 보유세 최대 2배 아크로리버하임 575만→1122만 종부세 완화기대불구 稅부담 가중정부의 종합부동산세 완화 개편안이 국회를 통과하더라도 내년 공시가격이 올해와 같은 비율로 오르면 서울 주요 아파트 1주택자의 보유세가 최대 2배 가까이 늘어날 수 있다는 추산이 나왔다.",
-    "“내 아내는 9만5천원 받고 나는 왜 5만원?",
-    "손보사 4곳 독감관련 보험금 지급 작년 1253억…전년 3배 웃돌아 올해는 같은 기간대비 35% 감소본격적인 겨울철을 앞두고 독감 치료비에 대한 관심이 높아지고 있다.",
-    "독감 검사부터 먹는 항바이러스제, 수액 치료까지 실손의료보험을 통해 치료비 부담을 덜 수 있지만 가입 시기와 특약에 따라 돌려받는 보험금은 달라진다."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "제주항공 신규취항 항공권 할인코드",
-    "airlines": [
-     "제주항공"
-    ],
-    "name": "부산~마닐라 신규 취항 특가",
-    "book": {
-     "from": null,
-     "to": "2026-12-09"
-    },
-    "board": {
-     "from": null,
-     "to": "2027-03-27"
-    },
-    "price": null,
-    "trip": null,
-    "pct": 50,
-    "seoul": false,
-    "at": "2026-11-30",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-01T02:02:00.000Z",
-   "lastFound": "2026-12-01",
-   "more": [
-    {
-     "id": "8xbnRfYnJyVGMwenNYSjZFYUxNUmdCYkpJM0FPaUxWUGVOWXppMUl0MXNHdnpJbXowMmJpS2lOdmVoMnlPRVdWTWxHT0tGT1NXTlVYTmJRYXd3Yl85S1R5MA|“두꺼운 외투 공항에 맡기세요”…제주항공, 12월 보관료 할인",
-     "kind": "airline",
-     "title": "“두꺼운 외투 공항에 맡기세요”…제주항공, 12월 보관료 할인",
-     "desc": "“두꺼운 외투 공항에 맡기세요”…제주항공, 12월 보관료 할인 헤럴드경제 미주판",
-     "summary": [
-      "“두꺼운 외투 공항에 맡기세요”…제주항공, 12월 보관료 할인 헤럴드경제 미주판…"
-     ],
-     "link": "https://www.heraldk.com/article/2026113016510855900",
-     "source": "헤럴드경제 미주판",
-     "date": "2026-11-30T07:50:00.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "“두꺼운 외투 공항에 맡기세요”…제주항공, 12월 보관료 할인",
-      "인천·김해공항서 외투 보관료 10% 할인",
-      "짐캐리 매장서 제주항공 탑승권 제시",
-      "부산~마닐라 첫 운항편 탑승객 최대 4일 무료",
-      "제주항공은 이달 한 달간 인천국제공항과 김해국제공항에서 외투 보관료를 10% 할인하는 ‘코트룸 서비스’ 프로모션을 진행한다.",
-      "[헤럴드경제=정경수 기자] 제주항공이 겨울철 동남아시아 등 따뜻한 지역으로 떠나는 여행객의 짐 부담을 줄이기 위해 공항 외투 보관 서비스 할인에 나선다.",
-      "제주항공은 이달 한 달간 인천국제공항과 김해국제공항에서 외투 보관료를 10% 할인하는 ‘코트룸 서비스’ 프로모션을 진행한다고 1일 밝혔다.",
-      "제주항공은 짐 보관·배송 전문기업 짐캐리와 제휴해 해당 서비스를 제공한다.",
-      "제주항공 탑승객은 해당 매장에서 탑승권을 제시하면 외투 한 벌당 일일 보관료를 정상가보다 10% 저렴하게 이용할 수 있다.",
-      "오는 17일 첫 운항편에 탑승하는 승객 전원은 1인당 외투 한 벌을 최대 4일간 무료로 맡길 수 있다.",
-      "제주항공 관계자는 “올겨울 엘니뇨의 영향으로 국내에는 평년보다 많은 눈과 비가 내리는 반면 동남아시아 일부 지역은 강수량이 줄고 평년보다 따뜻한 날씨가 이어질 것으로 전망된다”며 “코트룸 서비스를 이용해 두꺼운 겨울 외투로 인한 짐 부담을 덜고 한층 가벼운 여행을 즐기시길 바란다”고 말했다.",
-      "한편, 제주항공은 오는 17일 부산~마닐라 노선에 신규 취항한다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "외투 보관료 할인, 항공권 운임 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://news.tf.co.kr/read/economy/2395368.htm|제주항공, 12월 한달간 인천·김해공항서 '코트룸' 할인",
-     "kind": "airline",
-     "title": "제주항공, 12월 한달간 인천·김해공항서 '코트룸' 할인",
-     "desc": "[더팩트 | 문은혜 기자] 제주항공은 12월 한 달간 인천국제공항과 김해국제공항에서 '코트룸 서비스' 할인에 나선다고 1일 밝혔다. 해당 서비스는 겨울철 따뜻한 해외 여행지로 떠나는 고객들의 두꺼운 외투를 공항에 보관해 가볍게 여행할 수 있도록 지원하는 서비스다.",
-     "summary": [
-      "제주항공은 12월 한 달간 인천국제공항과 김해국제공항에서 '코트룸 서비스' 할인에 나선다고 1일 밝혔다.",
-      "해당 서비스는 겨울철 따뜻한 해외 여행지로 떠나는 고객들의 두꺼운 외투를 공항에 보관해 가볍게 여행할 수 있도록 지원하는 서비스다."
-     ],
-     "link": "https://news.tf.co.kr/read/economy/2395368.htm",
-     "source": "더팩트",
-     "date": "2026-11-30T12:39:00.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "[더팩트 | 문은혜 기자] 제주항공은 12월 한 달간 인천국제공항과 김해국제공항에서 '코트룸 서비스' 할인에 나선다고 1일 밝혔다.",
-      "제주항공은 짐 보관 및 배송 서비스 전문기업인 짐캐리와 제휴해 인천국제공항 제1여객터미널 3층 동쪽과 서쪽, 김해국제공항 국제선 1층에 위치한 짐캐리 매장에서 코트룸 서비스를 제공한다.",
-      "제주항공 이용객은 탑승권을 제시하면 외투 한 벌당 하루 보관 요금이 정상가 대비 10% 할인된다.",
-      "또 부산~마닐라 노선 신규 취항을 맞아 오는 17일 첫 운항편 탑승객 전원을 대상으로 1인당 외투 한 벌을 최대 4일간 무료로 보관할 수 있는 혜택도 제공한다.",
-      "제주항공 관계자는 \"코트룸 서비스를 이용해 두꺼운 겨울 외투로 인한 짐 부담을 덜고 한층 가벼운 여행을 즐기시길 바란다\"고 말했다"
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "코트룸 서비스 할인, 항공권 운임 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "1OUd6czBySWozMVd4Slk2aVl6aWltUkt4alFyUmRsNTZGclAyRC02dVZfQXl2eXRWcmVub3FFN0ZwaFFiOXZ0ZURWaDk2bkY3Ti0zbEFON2dudXBVUVdRQ2c|제주항공, 코트룸 서비스 10% 할인…겨울 여행객 짐 부담 덜어",
-     "kind": "airline",
-     "title": "제주항공, 코트룸 서비스 10% 할인…겨울 여행객 짐 부담 덜어",
-     "desc": "제주항공, 코트룸 서비스 10% 할인…겨울 여행객 짐 부담 덜어 데일리안",
-     "summary": [
-      "제주항공, 코트룸 서비스 10% 할인…겨울 여행객 짐 부담 덜어 데일리안…"
-     ],
-     "link": "https://www.dailian.co.kr/news/view/1721714/%EC%A0%9C%EC%A3%BC%ED%95%AD%EA%B3%B5-%EC%BD%94%ED%8A%B8%EB%A3%B8-%EC%84%9C%EB%B9%84%EC%8A%A4-10-%ED%95%A0%EC%9D%B8%EA%B2%A8%EC%9A%B8-2026",
-     "source": "데일리안",
-     "date": "2026-12-01T00:35:00.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "제주항공, 코트룸 서비스 10% 할인…겨울 여행객 짐 부담 덜어",
-      "입력 2026.12.01 09:35",
-      "수정 2026.12.01 09:35",
-      "12월 한달간 인천·김해공항 외투 보관료 할인",
-      "다음달 17일 부산~마닐라 첫 운항편 탑승객 전원은 무료"
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "외투 보관 서비스 할인",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "xuWUwyZlZFN0hKOEdSekRWYmo5MWpHMmNmZlRxZ0VLZ0NiclhsU1k0N2ZTY19qczBQaTFCMGdUcVB0UGxOWktzeGtiUWJMQVRMN3Q5THltcXIwYlcySy00bw|제주항공, 겨울 해외여행객 대상 코트룸 할인…두꺼운 외투 공항에 맡긴다",
-     "kind": "airline",
-     "title": "제주항공, 겨울 해외여행객 대상 코트룸 할인…두꺼운 외투 공항에 맡긴다",
-     "desc": "제주항공, 겨울 해외여행객 대상 코트룸 할인…두꺼운 외투 공항에 맡긴다 이코노미사이언스",
-     "summary": [
-      "제주항공, 겨울 해외여행객 대상 코트룸 할인…두꺼운 외투 공항에 맡긴다 이코노미사이언스…"
-     ],
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141125",
-     "source": "이코노미사이언스",
-     "date": "2026-12-01T01:03:47.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "제주항공이 12월 한 달간 인천국제공항과 김해국제공항에서 '코트룸 서비스' 할인 혜택을 제공한다고 밝혔다.",
-      "제주항공은 짐 보관·배송 전문기업 짐캐리와 제휴해 서비스를 운영한다.",
-      "제주항공 이용객이 탑승권을 제시하면 외투 한 벌당 하루 보관 요금을 정상가보다 10% 낮은 가격에 이용할 수 있다.",
-      "12월 17일 첫 운항편 탑승객 전원은 1인당 외투 한 벌을 최대 4일간 무료로 맡길 수 있다.",
-      "신규 노선 첫 편 탑승객에게 보관 혜택을 주는 것은 취항 초기 수요를 겨냥한 프로모션으로 풀이된다.",
-      "제주항공 관계자는 올겨울 엘니뇨의 영향으로 국내에는 평년보다 많은 눈과 비가 내리는 반면 동남아시아 일부 지역은 강수량이 줄고 평년보다 따뜻한 날씨가 이어질 것으로 전망된다고 설명했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "코트룸 보관 서비스 할인",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "dSZFZPWld5SmRrSVI1cDY2QVdlRjFMSXBLcFlIbjJpa3lvRzljMEhKUUtQNGw0THJmTGlCYXRXNENWcVVBUy1saEFSdVQxV2xCZlRrMFc5azZfQTRyay1EZw|제주항공, 인천·김해공항 외투 보관료 10% 할인",
-     "kind": "airline",
-     "title": "제주항공, 인천·김해공항 외투 보관료 10% 할인",
-     "desc": "제주항공, 인천·김해공항 외투 보관료 10% 할인 싱글리스트",
-     "summary": [
-      "제주항공, 인천·김해공항 외투 보관료 10% 할인 싱글리스트…"
-     ],
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786175",
-     "source": "싱글리스트",
-     "date": "2026-12-01T01:23:37.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "제주항공, 인천·김해공항 외투 보관료 10% 할인",
-      "제주항공이 12월 한 달간 인천국제공항과 김해국제공항에서 탑승객의 외투 보관료를 10% 할인한다.",
-      "제주항공 탑승권을 제시하면 외투 한 벌당 하루 보관료에서 10% 할인을 받는다.",
-      "제주항공은 부산~마닐라 노선 신규 취항을 맞아 12월 17일 첫 운항편 탑승객 전원에게 1인당 외투 한 벌을 최대 4일간 무료로 보관해 준다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "외투 보관료 할인, 항공권 운임 아님",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "5tbGxVSTFaX1Q0cmRVYkdyMVYtXzhVT0VaM0VXdVVwNU1EZ2tnRmZfN3lNZEJJWXpwSWRRQmQ0VHAwbnlQVlNvSkU2WVRsZVpFSEs4YnZnVkpFTmtxdWVLUA|따뜻한 나라로 떠나는 여행객 주목…제주항공, 외투 보관 10% 할인",
-     "kind": "airline",
-     "title": "따뜻한 나라로 떠나는 여행객 주목…제주항공, 외투 보관 10% 할인",
-     "desc": "따뜻한 나라로 떠나는 여행객 주목…제주항공, 외투 보관 10% 할인 ER 이코노믹리뷰",
-     "summary": [
-      "따뜻한 나라로 떠나는 여행객 주목…제주항공, 외투 보관 10% 할인 ER 이코노믹리뷰…"
-     ],
-     "link": "https://www.econovill.com/news/articleView.html?idxno=759032",
-     "source": "ER 이코노믹리뷰",
-     "date": "2026-12-01T01:45:09.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "따뜻한 나라로 떠나는 여행객 주목…제주항공, 외투 보관 10% 할인",
-      "제주항공이 공항에서 출국 전 외투를 보관하고 귀국 후 찾아갈 수 있는 서비스를 운영하면서 보다 편리한 여행이 가능할 전망이다.",
-      "제주항공은 12월 한 달간 인천국제공항과 김해국제공항에서 ‘코트룸 서비스’ 할인 혜택을 제공한다고 1일 밝혔다.",
-      "제주항공은 짐 보관 및 배송 전문기업인 짐캐리와 제휴해 인천국제공항 제1여객터미널 3층 동쪽과 서쪽, 김해국제공항 국제선 1층에 마련된 짐캐리 매장에서 해당 서비스를 운영한다.",
-      "제주항공 탑승객은 매장에서 탑승권을 제시하면 외투 한 벌당 하루 보관 요금을 정상가보다 10% 할인된 가격에 이용할 수 있다.",
-      "이와 함께 부산-마닐라 노선 신규 취항을 기념해 오는 12월 17일 첫 운항편 탑승객 전원에게 1인당 외투 한 벌을 최대 4일간 무료로 보관할 수 있는 혜택을 제공한다.",
-      "제주항공 관계자는 “올겨울 엘니뇨의 영향으로 국내에는 평년보다 많은 눈과 비가 내리는 반면 동남아시아 일부 지역은 강수량이 줄고 평년보다 따뜻한 날씨가 이어질 것으로 전망된다”며 “코트룸 서비스를 이용해 두꺼운 겨울 외투로 인한 짐 부담을 덜고 한층 가벼운 여행을 즐기시길 바란다”고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "외투 보관 서비스 할인",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "cGdvakdFQ1BZX1FaZUdqRGc2VHNCb1lKUFUyQ2IycUNSTXVhbTJvVFJEdWlZOXBhV19SOEZPN1ZkUE1tcjZPbEpxWk9xZG9hRzFnODBnTS1tMzRiQ0VsdDJ3|제주항공, 12월 인천·김해공항 코트룸 서비스 할인",
-     "kind": "airline",
-     "title": "제주항공, 12월 인천·김해공항 코트룸 서비스 할인",
-     "desc": "제주항공, 12월 인천·김해공항 코트룸 서비스 할인 BBS불교방송",
-     "summary": [
-      "제주항공, 12월 인천·김해공항 코트룸 서비스 할인 BBS불교방송…"
-     ],
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122082",
-     "source": "BBS불교방송",
-     "date": "2026-12-01T01:52:18.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "제주항공, 12월 인천·김해공항 코트룸 서비스 할인",
-      "탑승권 제시하면 외투 한 벌당 보관료 10% 할인",
-      "부산~마닐라 첫 운항편 탑승객은 최대 4일 무료 보관",
-      "제주항공이 한 달간 인천국제공항과 김해국제공항에서 코트룸 서비스 할인 혜택을 제공합니다.",
-      "제주항공은 짐 보관·배송 서비스 전문기업 짐캐리와 제휴해 공항 내 짐캐리 매장에서 외투 보관료를 정상가보다 10% 할인한다고 오늘 밝혔습니다.",
-      "제주항공 이용객은 탑승권을 제시하면 외투 한 벌당 하루 보관 요금을 정상가 대비 10% 할인받을 수 있습니다.",
-      "또 부산~마닐라 노선 신규 취항을 기념해 오는 17일 첫 운항편 탑승객 전원에게 1인당 외투 한 벌을 최대 4일간 무료로 보관할 수 있는 혜택을 제공합니다.",
-      "제주항공 관계자는 “올겨울 엘니뇨의 영향으로 국내에는 평년보다 많은 눈과 비가 내리는 반면 동남아시아 일부 지역은 강수량이 줄고 평년보다 따뜻한 날씨가 이어질 것으로 전망된다”며 “코트룸 서비스를 이용해 두꺼운 겨울 외투로 인한 짐 부담을 덜고 한층 가벼운 여행을 즐기시길 바란다”고 말했습니다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "코트룸 보관료 할인, 항공권 운임 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "0tWThITFpCRzdzNVBqeF9VZzFweC1vRFdaWFFPRExUUlc1ejV6ZmhNaFc5WnpEbWpOVGVoU2xmVWliY0tyYlQ5MXVjYlBsM19BNVQ4V2QtREEzVkdzVWhaUg|제주항공, 12월 인천·김해공항 코트룸 서비스 10% 할인",
-     "kind": "airline",
-     "title": "제주항공, 12월 인천·김해공항 코트룸 서비스 10% 할인",
-     "desc": "제주항공, 12월 인천·김해공항 코트룸 서비스 10% 할인 뉴스락",
-     "summary": [
-      "제주항공, 12월 인천·김해공항 코트룸 서비스 10% 할인 뉴스락…"
-     ],
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141413",
-     "source": "뉴스락",
-     "date": "2026-12-01T02:01:12.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "제주항공, 12월 인천·김해공항 코트룸 서비스 10% 할인",
-      "[뉴스락] 제주항공은 12월 한 달간 인천국제공항과 김해국제공항에서 코트룸 서비스 할인 혜택을 제공한다고 1일 밝혔다.",
-      "제주항공은 짐 보관 및 배송 서비스 전문기업 짐캐리와 제휴해 인천공항 제1여객터미널 3층 동쪽과 서쪽, 김해국제공항 국제선 1층에 매장에서 서비스를 운영한다.",
-      "탑승권을 제시한 제주항공 이용객은 외투 한 벌당 하루 보관 요금을 정상가보다 10% 할인받을 수 있다.",
-      "부산~마닐라 신규 취항을 기념해 오는 17일 첫 운항편 탑승객 전원에게는 1인당 외투 한 벌을 최대 4일간 무료로 보관해 준다.",
-      "제주항공 관계자는 \"올겨울 엘니뇨의 영향으로 국내에는 평년보다 많은 눈과 비가 내리는 반면 동남아시아 일부 지역은 강수량이 줄고 평년보다 따뜻한 날씨가 이어질 것으로 전망된다\"며 \"코트룸 서비스를 이용해 두꺼운 겨울 외투로 인한 짐 부담을 덜고 한층 가벼운 여행을 즐기시길 바란다\"고 말했다.",
-      "LH, 공공토지 비축 사업 접수…\"보상 전담에 계약금 10%로 토지 사용\""
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "코트룸 서비스 할인, 항공권 운임 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.viva100.com/article/20261201500615|제주항공 , 겨울 외투 보관료 10% 할인 … 동남아 여행객 편의 강화",
-     "kind": "airline",
-     "title": "제주항공 , 겨울 외투 보관료 10% 할인 … 동남아 여행객 편의 강화",
-     "desc": "제주항공 이 겨울철 따뜻한 해외 여행지로 떠나는 고객들의 짐 부담을 줄이기 위해 외투 보관 서비스 할인 에 나선다. 제주항공 은 12월 한 달간 인천국제공항과 김해국제공항에서 외투 보관 서비스인 ‘코트룸 서비스’...",
-     "summary": [
-      "제주항공 이 겨울철 따뜻한 해외 여행지로 떠나는 고객들의 짐 부담을 줄이기 위해 외투 보관 서비스 할인 에 나선다.",
-      "제주항공 은 12월 한 달간 인천국제공항과 김해국제공항에서 외투 보관 서비스인 ‘코트룸 서비스’…"
-     ],
-     "link": "https://www.viva100.com/article/20261201500615",
-     "source": "네이버 뉴스",
-     "date": "2026-12-01T02:02:00.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "제주항공이 겨울철 따뜻한 해외 여행지로 떠나는 고객들의 짐 부담을 줄이기 위해 외투 보관 서비스 할인에 나선다.",
-      "제주항공은 12월 한 달간 인천국제공항과 김해국제공항에서 외투 보관 서비스인 ‘코트룸 서비스’ 이용료를 할인한다고 1일 밝혔다.",
-      "제주항공은 짐 보관·배송 전문기업 짐캐리와 제휴해 인천공항 제1여객터미널 3층 동·서편과 김해공항 국제선 1층에 있는 짐캐리 매장에서 이 서비스를 제공한다.",
-      "제주항공 탑승객은 탑승권을 제시하면 외투 한 벌당 하루 보관료의 10%를 할인받을 수 있다.",
-      "오는 17일 부산-마닐라 노선 첫 운항편에 탑승하는 승객에게는 1인당 외투 한 벌을 최대 4일간 무료로 보관해 준다.",
-      "제주항공은 올겨울 엘니뇨의 영향으로 국내 강수량이 평년보다 많아지는 반면, 동남아시아 일부 지역은 강수량이 줄고 기온이 높을 것으로 내다봤다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "외투 보관 서비스 할인",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "cles/CBMiUkFVX3lxTE5XY3Y4RXd5b3oxMTl1bW8wNGVmQklXeElnemd3ZnJjUVNhR3h3b2Q3UFZUMWdfVlVZTTFESlczaHAyU2wzakNKdnpMVlY1QmhfZnc|[플라이 H!] 노선 다변화에 특가까지..제주항공 '센다이'·파라타항공 ",
-     "kind": "airline",
-     "title": "[플라이 H!] 노선 다변화에 특가까지..제주항공 '센다이'·파라타항공 'LA' 뜬다",
-     "desc": "[플라이 H!] 노선 다변화에 특가까지..제주항공 '센다이'·파라타항공 'LA' 뜬다 한국정경신문",
-     "summary": [
-      "[플라이 H!] 노선 다변화에 특가까지..제주항공 '센다이'·파라타항공 'LA' 뜬다 한국정경신문…"
-     ],
-     "link": "https://kpenews.com/View.aspx?No=4325006",
-     "source": "한국정경신문",
-     "date": "2026-11-23T04:53:27.000Z",
-     "found": "2026-11-23",
-     "cards": [],
-     "airlines": [
-      "7C",
-      "WE"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 {특가말}",
-     "bodyAt": "2026-11-23",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "신규 노선 취항 특가 소식",
-      "airlines": [
-       "제주항공",
-       "파라타항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-23",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
-   "id": "NhUEV4UThBWjZiZGRHQVhsOUZvbWtETzM5M3hxNm9OcGFVZUFCUm5scmI5TEx3X1FuSGlLTm1vdWd5VGtIOG1HSmw0VUdJeUVpVmlSaFJoME9OTEZmUEhtMA|진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영",
-   "kind": "airline",
-   "title": "진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영",
-   "desc": "진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영 이코노미사이언스",
-   "summary": [
-    "진에어, 국제선 부가서비스 할인쿠폰 5종 발급...12월 27일까지 운영 이코노미사이언스…"
-   ],
-   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141121",
-   "source": "이코노미사이언스",
-   "date": "2026-12-01T01:10:25.000Z",
-   "found": "2026-12-01",
-   "cards": [],
-   "airlines": [
-    "LJ"
-   ],
-   "countries": [],
-   "allRoutes": true,
-   "routes": [],
-   "price": null,
-   "query": "에어서울 {특가말}",
-   "bodyAt": "2026-12-01",
-   "body": [
-    "진에어는 12월 13일까지 '12월 제철코어 국내선 특집'을 진행하고 국제선 부가서비스 할인 행사를 12월 27일까지 연다고 밝혔다.",
-    "탑승 기간은 12월 1일부터 12월 23일까지다.",
-    "제주행 편도 총액 최저 운임은 청주발 2만9400원, 대구발 2만9600원, 김포발 2만9800원으로 2만원대부터 시작한다.",
-    "부산발은 3만500원, 광주발은 3만800원이다.",
-    "포항경주·원주·군산발은 3만9200원부터다.",
-    "내륙 노선은 김포~여수 3만4200원, 김포~사천 4만5200원부터 판매한다.",
-    "진에어는 이를 테마로 홈페이지에 겨울 국내 여행 코스를 소개한다.",
-    "할인액은 사전 좌석 4000원, 수하물팩 2만5000원, 초과 수하물 2만원, 빠른 짐 찾기 2000원, 기내식 2000원이다.",
-    "초과 수하물은 출발 4시간 전까지 사전 구매하면 공항 현장보다 저렴하게 위탁수하물 허용량을 늘릴 수 있다.",
-    "기내식은 출발 48시간 전까지 메뉴를 미리 주문해야 한다.",
-    "운임 구성을 보면 이번 특가는 제주 노선에 집중돼 있고 출발지가 지방 공항까지 폭넓게 분포한다."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": false,
-    "why": "국내선 특가·부가서비스 할인, 국제선 운임 아님",
-    "airlines": [
-     "진에어"
-    ],
-    "name": null,
-    "book": null,
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-12-01",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-01T01:10:25.000Z",
-   "lastFound": "2026-12-01",
-   "more": [
-    {
-     "id": "https://news.bbsi.co.kr/news/articleView.html|진에어, 연말 맞아 국내선 특가·국제선 부가서비스 할인",
-     "kind": "airline",
-     "title": "진에어, 연말 맞아 국내선 특가·국제선 부가서비스 할인",
-     "desc": "진에어가 연말을 맞아 국내선 특가 항공권과 국제선 부가서비스 할인 혜택을 선보입니다.진에어는 한 달간 국내선 10개 노선 특가와 국제선 부가서비스 할인 쿠폰 5종을 제공한다고 오늘 밝혔습니다.먼저 오는 13일까지 ‘12월 제철코어 국내선 특집’을 진행합니다.제철코어는 특정 계절에 즐길 ...",
-     "summary": [
-      "진에어가 연말을 맞아 국내선 특가 항공권과 국제선 부가서비스 할인 혜택을 선보입니다.",
-      "진에어는 한 달간 국내선 10개 노선 특가와 국제선 부가서비스 할인 쿠폰 5종을 제공한다고 오늘 밝혔습니다.",
-      "먼저 오는 13일까지 ‘12월 제철코어 국내선 특집’을 진행합니다."
-     ],
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122085",
-     "source": "BBS NEWS",
-     "date": "2026-11-30T12:57:00.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "진에어가 연말을 맞아 국내선 특가 항공권과 국제선 부가서비스 할인 혜택을 선보입니다.",
-      "진에어는 한 달간 국내선 10개 노선 특가와 국제선 부가서비스 할인 쿠폰 5종을 제공한다고 오늘 밝혔습니다.",
-      "먼저 오는 13일까지 ‘12월 제철코어 국내선 특집’을 진행합니다.",
-      "제주행 편도 총액 최저 운임은 청주발 2만 9천400원, 대구발 2만 9천600원, 김포발 2만 9천800원부터입니다.",
-      "부산발과 광주발은 각각 3만 500원, 3만 800원부터이며, 포항경주·원주·군산발은 3만 9천200원부터 판매합니다.",
-      "내륙 노선은 김포~여수 3만 4천200원, 김포~사천 4만 5천200원부터 이용할 수 있습니다.",
-      "탑승 기간은 23일까지이며, 특가 항공권에도 15㎏의 무료 위탁 수하물이 기본 제공됩니다.",
-      "국제선 부가서비스 할인 행사는 27일까지 진행합니다.",
-      "할인 쿠폰은 사전 좌석 4천 원, 수하물팩 2만 5천 원, 초과 수하물 2만 원, 빠른 짐 찾기 2천 원, 기내식 2천 원 등입니다.",
-      "짐이 많은 여행객은 출발 4시간 전까지 초과 수하물을 사전 구매하면 공항 현장보다 저렴하게 위탁 수하물 허용량을 늘릴 수 있습니다.",
-      "기내식은 출발 48시간 전까지 원하는 메뉴를 사전 주문하면 됩니다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "국내선 특가·국제선 부가서비스 할인",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "12월 제철코어 국내선 특집",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2026-12-23"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "%8A%B9%EA%B0%80-%EA%B5%AD%EC%A0%9C%EC%84%A0-%EB%B6%80%EA%B0%80%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%95%A0%EC%9D%B8/ar-AA2iAANH|진에어, 국내선 10개 노선 특가·국제선 부가서비스 할인",
-     "kind": "airline",
-     "title": "진에어, 국내선 10개 노선 특가·국제선 부가서비스 할인",
-     "desc": "진에어가 연말을 맞아 12월 13일까지 국내선 10개 노선의 특가 항공권을 판매한다. 국제선 부가서비스 할인 쿠폰 5종은 12월 27일까지 제공한다.‘12월 제철코어 국내선 특집’의 대상은 김포·청주·부산·광주·대구·포항경주·원주·군산에서 출발하는 제주행 8개 노선과 김포~여수, 김포~사천 노선이다. 탑승 기간은 12월 1일부터 23일까지이며 특가 항공권에 ...",
-     "summary": [
-      "진에어가 연말을 맞아 12월 13일까지 국내선 10개 노선의 특가 항공권을 판매한다.",
-      "국제선 부가서비스 할인 쿠폰 5종은 12월 27일까지 제공한다.",
-      "‘12월 제철코어 국내선 특집’의 대상은 김포·청주·부산·광주·대구·포항경주·원주·군산에서 출발하는 제주행 8개 노선과 김포~여수, 김포~사천 노선이다."
-     ],
-     "link": "https://www.msn.com/ko-kr/travel/%ED%95%AD%EA%B3%B5-%EC%97%AC%ED%96%89/%EC%A7%84%EC%97%90%EC%96%B4-%EA%B5%AD%EB%82%B4%EC%84%A0-10%EA%B0%9C-%EB%85%B8%EC%84%A0-%ED%8A%B9%EA%B0%80-%EA%B5%AD%EC%A0%9C%EC%84%A0-%EB%B6%80%EA%B0%80%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%95%A0%EC%9D%B8/ar-AA2iAANH",
-     "source": "싱글리스트 on MSN",
-     "date": "2026-11-30T17:36:43.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-12-01",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "국내선 특가·국제선 부가서비스 할인",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "12월 제철코어 국내선 특집",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": "2026-12-01",
-       "to": "2026-12-23"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "lDT0RPXzJLVGhob3JjX0p4M1hMWUxyNGlnLXJnRFYzWVRWNm1JTXB6UUlVMXZpQjMtT09SM0EzdEs0TXZRMG5BSTllYXJkRE1Mc05QekU1SEpxQVRGMWd2TQ|진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공",
-     "kind": "airline",
-     "title": "진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공",
-     "desc": "진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공 인사이트코리아",
-     "summary": [
-      "진에어, 연말 국내선 특가 판매…국제선은 할인 쿠폰 5종 제공 인사이트코리아…"
-     ],
-     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260119",
-     "source": "인사이트코리아",
-     "date": "2026-12-01T00:26:29.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 {특가말}",
-     "bodyAt": "2026-12-01",
-     "body": [
-      "[인사이트코리아 = 김호진 기자] 진에어가 연말 여행 수요에 맞춰 국내선 10개 노선의 특가 항공권을 판매한다.",
-      "진에어는 오는 13일까지 12월 제철코어 국내선 특집 프로모션을 진행한다고 1일 밝혔다.",
-      "탑승 기간은 이날 부터 23일까지다.",
-      "진에어는 홈페이지를 통해 계절별 특색을 살린 국내 여행지도 소개한다.",
-      "국제선 이용객을 위한 부가서비스 할인 행사는 27일까지 진행한다.",
-      "수하물팩은 2만5000원 할인하고 초과 수하물에는 2만원 할인 쿠폰을 제공한다.",
-      "사전 좌석 지정은 4000원 할인받을 수 있으며 빠른 짐 찾기와 기내식에는 각각 2000원의 할인 혜택을 적용한다.",
-      "초과 수하물은 항공편 출발 4시간 전까지 사전 구매하면 공항에서 신청하는 것보다 저렴하게 이용할 수 있다.",
-      "기내식은 출발 48시간 전까지 주문할 수 있다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "국내선 특가·국제선 부가서비스 할인",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "12월 제철코어 국내선 특집 프로모션",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": "2026-12-01",
-       "to": "2026-12-23"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
     }
    ]
   },
@@ -9804,16 +10320,16 @@
    "lastFound": "2026-12-01"
   },
   {
-   "id": "MjF5QW9ocDhHb0djem9SR3QxNDdKXzVKVzZGa2hSRzlqNEh6dC03XzUzaUVKSVBWdkFma21yOFY2SlQ5ZFM1NGdyR0p3amVKZVpxZUpvQklfZ0ZSdTZWbXdX|“국제선 3만원 할인·수하물팩 1천원”…진에어, 2006~2008년생 여",
+   "id": "BCLXdiY25ySXgwaFBKdlNIRkp5MXVZdmQ3dmtNck9PZFJyNVJzbC14ZWloNkdNc0JvYW02RDl4YlpoSjc3UjBIX2NlclhfNkVZOGIyQWNGOHdVcHZqUEh4bg|진에어, 2006~2008년생 대상 항공권 할인…수하물팩 1000원 혜택",
    "kind": "airline",
-   "title": "“국제선 3만원 할인·수하물팩 1천원”…진에어, 2006~2008년생 여행 혜택",
-   "desc": "“국제선 3만원 할인·수하물팩 1천원”…진에어, 2006~2008년생 여행 혜택 더게이트",
+   "title": "진에어, 2006~2008년생 대상 항공권 할인…수하물팩 1000원 혜택",
+   "desc": "진에어, 2006~2008년생 대상 항공권 할인…수하물팩 1000원 혜택 스포츠한국",
    "summary": [
-    "“국제선 3만원 할인·수하물팩 1천원”…진에어, 2006~2008년생 여행 혜택 더게이트…"
+    "진에어, 2006~2008년생 대상 항공권 할인…수하물팩 1000원 혜택 스포츠한국…"
    ],
-   "link": "http://www.spochoo.com/news/articleView.html?idxno=132354",
-   "source": "더게이트",
-   "date": "2026-11-24T07:30:00.000Z",
+   "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944103",
+   "source": "스포츠한국",
+   "date": "2026-11-24T08:34:45.000Z",
    "found": "2026-11-24",
    "cards": [],
    "airlines": [
@@ -9834,24 +10350,26 @@
     "amount": 10000,
     "trip": "oneway?"
    },
-   "query": "에어부산 {특가말}",
+   "query": "진에어 {특가말}",
    "bodyAt": "2026-11-24",
    "body": [
-    "“국제선 3만원 할인·수하물팩 1천원”…진에어, 2006~2008년생 여행 혜택",
-    "진에어가 대학수학능력시험을 마친 수험생을 비롯해 새로운 출발을 앞둔 청춘들을 위해 항공권과 부가서비스 할인 혜택을 묶은 쿠폰팩을 선보인다.",
-    "진에어는 다음달 31일까지 2006~2008년생 신규 가입 회원을 대상으로 ‘스페셜 쿠폰팩’을 제공한다고 24일 밝혔다.",
+    "진에어, 2006~2008년생 대상 항공권 할인…수하물팩 1000원 혜택",
+    "[스포츠한국 홍성완 기자] 진에어가 2027학년도 대학수학능력시험을 마친 수험생과 청년층을 대상으로 항공권 및 부가서비스 할인 혜택을 제공한다.",
+    "진에어는 오는 12월31일까지 2006~2008년생 신규 가입 회원에게 항공 운임과 부가서비스 할인 혜택을 담은 ‘스페셜 쿠폰팩’을 제공한다고 24일 밝혔다.",
     "국내선은 2만원 이상 결제 시 1만원, 국제선은 30만원 이상 결제 시 3만원을 할인받을 수 있다.",
-    "사전 좌석 지정과 위탁 수하물 5kg 추가 혜택을 묶은 ‘수하물팩’도 전 노선에서 1000원에 이용할 수 있는 쿠폰을 제공한다.",
-    "발급된 쿠폰은 내년 2월 28일까지 운항하는 항공편 예약에 사용할 수 있다.",
-    "진에어는 네이버페이와 카카오페이 등 월별 제휴 결제사 할인 혜택도 별도 이벤트 페이지를 통해 제공해 겨울방학과 봄 여행을 준비하는 고객의 비용 부담을 낮춘다는 계획이다.",
-    "진에어는 오는 26일부터 내달 2일까지 부산발 국제선 항공편을 대상으로 최대 15% 운임 할인 행사를 실시할 예정이다.",
-    "탑승 기간은 내년 3월 27일까지이며, 이용객은 프로모션 코드를 적용해 진에어 온라인 채널에서 할인된 운임으로 항공권을 구매할 수 있다.",
-    "진에어 관계자는 “수학능력시험 준비로 고생한 수험생들은 물론, 각자의 자리에서 노력해 온 청춘들을 응원한다”며 “홀가분한 마음으로 여행의 설렘을 만끽하시길 바란다”고 말했다."
+    "사전 좌석 지정과 위탁 수하물 5㎏ 추가 혜택을 묶은 ‘수하물팩’을 1000원에 이용할 수 있는 쿠폰도 제공한다.",
+    "쿠폰은 2027년 2월28일까지 운항하는 항공편을 예매할 때 사용할 수 있다.",
+    "진에어는 네이버페이와 카카오페이 등 제휴 결제사를 통한 월별 할인 행사도 별도 이벤트 페이지에서 안내하고 있다.",
+    "이번 쿠폰 혜택과 별개로 탑승객에게 기본 제공되는 위탁 수하물 15㎏도 유지된다.",
+    "진에어 관계자는 “수학능력시험 준비로 고생한 수험생들은 물론, 각자의 자리에서 노력해 온 청춘들을 응원한다”며 “홀가분한 마음으로 여행의 설렘을 만끽하시길 바란다”고 말했다.",
+    "한편 진에어는 부산 출발 국제선 이용객을 대상으로 한 운임 할인 행사도 진행할 예정이다.",
+    "11월26일부터 12월2일까지 부산발 국제선 항공편을 대상으로 최대 15% 할인을 제공한다.",
+    "탑승 기간은 2027년 3월27일까지이며, 프로모션 코드를 입력해 진에어 온라인 채널에서 항공권을 구매하면 된다."
    ],
    "ai": {
     "v": 2,
     "promo": true,
-    "why": "진에어 항공권 할인 쿠폰·운임 할인",
+    "why": "진에어 항공권 할인 쿠폰 제공",
     "airlines": [
      "진에어"
     ],
@@ -9874,66 +10392,6 @@
    "lastDate": "2026-11-30T11:35:00.000Z",
    "lastFound": "2026-12-01",
    "more": [
-    {
-     "id": "BCLXdiY25ySXgwaFBKdlNIRkp5MXVZdmQ3dmtNck9PZFJyNVJzbC14ZWloNkdNc0JvYW02RDl4YlpoSjc3UjBIX2NlclhfNkVZOGIyQWNGOHdVcHZqUEh4bg|진에어, 2006~2008년생 대상 항공권 할인…수하물팩 1000원 혜택",
-     "kind": "airline",
-     "title": "진에어, 2006~2008년생 대상 항공권 할인…수하물팩 1000원 혜택",
-     "desc": "진에어, 2006~2008년생 대상 항공권 할인…수하물팩 1000원 혜택 스포츠한국",
-     "summary": [
-      "진에어, 2006~2008년생 대상 항공권 할인…수하물팩 1000원 혜택 스포츠한국…"
-     ],
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944103",
-     "source": "스포츠한국",
-     "date": "2026-11-24T08:34:45.000Z",
-     "found": "2026-11-24",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-11-24",
-     "body": [
-      "진에어, 2006~2008년생 대상 항공권 할인…수하물팩 1000원 혜택",
-      "[스포츠한국 홍성완 기자] 진에어가 2027학년도 대학수학능력시험을 마친 수험생과 청년층을 대상으로 항공권 및 부가서비스 할인 혜택을 제공한다.",
-      "진에어는 오는 12월31일까지 2006~2008년생 신규 가입 회원에게 항공 운임과 부가서비스 할인 혜택을 담은 ‘스페셜 쿠폰팩’을 제공한다고 24일 밝혔다.",
-      "국내선은 2만원 이상 결제 시 1만원, 국제선은 30만원 이상 결제 시 3만원을 할인받을 수 있다.",
-      "사전 좌석 지정과 위탁 수하물 5㎏ 추가 혜택을 묶은 ‘수하물팩’을 1000원에 이용할 수 있는 쿠폰도 제공한다.",
-      "쿠폰은 2027년 2월28일까지 운항하는 항공편을 예매할 때 사용할 수 있다.",
-      "진에어는 네이버페이와 카카오페이 등 제휴 결제사를 통한 월별 할인 행사도 별도 이벤트 페이지에서 안내하고 있다.",
-      "이번 쿠폰 혜택과 별개로 탑승객에게 기본 제공되는 위탁 수하물 15㎏도 유지된다.",
-      "진에어 관계자는 “수학능력시험 준비로 고생한 수험생들은 물론, 각자의 자리에서 노력해 온 청춘들을 응원한다”며 “홀가분한 마음으로 여행의 설렘을 만끽하시길 바란다”고 말했다.",
-      "한편 진에어는 부산 출발 국제선 이용객을 대상으로 한 운임 할인 행사도 진행할 예정이다.",
-      "11월26일부터 12월2일까지 부산발 국제선 항공편을 대상으로 최대 15% 할인을 제공한다.",
-      "탑승 기간은 2027년 3월27일까지이며, 프로모션 코드를 입력해 진에어 온라인 채널에서 항공권을 구매하면 된다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 항공권 할인 쿠폰 제공",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "스페셜 쿠폰팩",
-      "book": {
-       "from": null,
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 15,
-      "seoul": null,
-      "at": "2026-11-24",
-      "model": "deepseek-v4-flash"
-     }
-    },
     {
      "id": "k1N05aQ2VGdFlQMTQtaGlscWZPc0pyRnVlRnJpOFBwX0x3TU9ud0M5clRzckRKT0haR0hQQlVNTVFxM2ZxVlVmRTZLM0hlWVhfVXRJdUVpbGl5eEs4bkpTNA|진에어, 2006~2008년생 신규 회원에 항공권 최대 3만원 할인…수능",
      "kind": "airline",
@@ -27658,6 +28116,77 @@
      "notified": "2026-11-21"
     }
    ]
+  },
+  {
+   "id": "MjF5QW9ocDhHb0djem9SR3QxNDdKXzVKVzZGa2hSRzlqNEh6dC03XzUzaUVKSVBWdkFma21yOFY2SlQ5ZFM1NGdyR0p3amVKZVpxZUpvQklfZ0ZSdTZWbXdX|“국제선 3만원 할인·수하물팩 1천원”…진에어, 2006~2008년생 여",
+   "kind": "airline",
+   "title": "“국제선 3만원 할인·수하물팩 1천원”…진에어, 2006~2008년생 여행 혜택",
+   "desc": "“국제선 3만원 할인·수하물팩 1천원”…진에어, 2006~2008년생 여행 혜택 더게이트",
+   "summary": [
+    "“국제선 3만원 할인·수하물팩 1천원”…진에어, 2006~2008년생 여행 혜택 더게이트…"
+   ],
+   "link": "http://www.spochoo.com/news/articleView.html?idxno=132354",
+   "source": "더게이트",
+   "date": "2026-11-24T07:30:00.000Z",
+   "found": "2026-11-24",
+   "cards": [],
+   "airlines": [
+    "LJ",
+    "ZE",
+    "TW"
+   ],
+   "countries": [
+    "필리핀",
+    "일본",
+    "중국",
+    "홍콩",
+    "마카오"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 10000,
+    "trip": "oneway?"
+   },
+   "query": "에어부산 {특가말}",
+   "bodyAt": "2026-11-24",
+   "body": [
+    "“국제선 3만원 할인·수하물팩 1천원”…진에어, 2006~2008년생 여행 혜택",
+    "진에어가 대학수학능력시험을 마친 수험생을 비롯해 새로운 출발을 앞둔 청춘들을 위해 항공권과 부가서비스 할인 혜택을 묶은 쿠폰팩을 선보인다.",
+    "진에어는 다음달 31일까지 2006~2008년생 신규 가입 회원을 대상으로 ‘스페셜 쿠폰팩’을 제공한다고 24일 밝혔다.",
+    "국내선은 2만원 이상 결제 시 1만원, 국제선은 30만원 이상 결제 시 3만원을 할인받을 수 있다.",
+    "사전 좌석 지정과 위탁 수하물 5kg 추가 혜택을 묶은 ‘수하물팩’도 전 노선에서 1000원에 이용할 수 있는 쿠폰을 제공한다.",
+    "발급된 쿠폰은 내년 2월 28일까지 운항하는 항공편 예약에 사용할 수 있다.",
+    "진에어는 네이버페이와 카카오페이 등 월별 제휴 결제사 할인 혜택도 별도 이벤트 페이지를 통해 제공해 겨울방학과 봄 여행을 준비하는 고객의 비용 부담을 낮춘다는 계획이다.",
+    "진에어는 오는 26일부터 내달 2일까지 부산발 국제선 항공편을 대상으로 최대 15% 운임 할인 행사를 실시할 예정이다.",
+    "탑승 기간은 내년 3월 27일까지이며, 이용객은 프로모션 코드를 적용해 진에어 온라인 채널에서 할인된 운임으로 항공권을 구매할 수 있다.",
+    "진에어 관계자는 “수학능력시험 준비로 고생한 수험생들은 물론, 각자의 자리에서 노력해 온 청춘들을 응원한다”며 “홀가분한 마음으로 여행의 설렘을 만끽하시길 바란다”고 말했다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "진에어 항공권 할인 쿠폰·운임 할인",
+    "airlines": [
+     "진에어"
+    ],
+    "name": "스페셜 쿠폰팩",
+    "book": {
+     "from": null,
+     "to": "2026-12-31"
+    },
+    "board": {
+     "from": null,
+     "to": "2027-02-28"
+    },
+    "price": null,
+    "trip": null,
+    "pct": 15,
+    "seoul": null,
+    "at": "2026-11-24",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-11-24T07:30:00.000Z",
+   "lastFound": "2026-11-24"
   },
   {
    "id": "https://www.catchnews.kr/news/articleView.html|\" 할인 ·포인트적립에 생활· 해외 결제 혜택까지\" 신한카드 , 아디다스",
@@ -53440,277 +53969,26 @@
      }
     }
    ]
-  },
-  {
-   "id": "%97%90%EC%96%B4%EC%84%9C%EC%9A%B8-%EA%B2%A8%EC%9A%B8-%EC%97%AC%ED%96%89-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98/ar-AA2h6viJ|제주 왕복 최대 2만원 할인… 에어서울, 겨울 여행 프로모션",
-   "kind": "airline",
-   "title": "제주 왕복 최대 2만원 할인… 에어서울, 겨울 여행 프로모션",
-   "desc": "[서울경제TV=김지송 인턴기자] 에어서울이 제주관광공사와 함께 겨울철 제주 여행객을 대상으로 항공권과 렌터카 할인 혜택을 제공한다. 김포~제주 노선 왕복 운임을 최대 2만 원 할인하고 전기차 렌터카 이용객에게는 상품권도 증정한다.에어서울은 오는 30일까지 공식 홈페이지와 모바일 앱에서 제주 노선 할인 프로모션을 진행한다고 10일 밝혔다. 전용 할인 코드를 ...",
-   "summary": [
-    "에어서울이 제주관광공사와 함께 겨울철 제주 여행객을 대상으로 항공권과 렌터카 할인 혜택을 제공한다.",
-    "김포~제주 노선 왕복 운임을 최대 2만 원 할인하고 전기차 렌터카 이용객에게는 상품권도 증정한다.",
-    "에어서울은 오는 30일까지 공식 홈페이지와 모바일 앱에서 제주 노선 할인 프로모션을 진행한다고 10일 밝혔다."
-   ],
-   "link": "https://www.msn.com/ko-kr/news/other/%EC%A0%9C%EC%A3%BC-%EC%99%95%EB%B3%B5-%EC%B5%9C%EB%8C%80-2%EB%A7%8C%EC%9B%90-%ED%95%A0%EC%9D%B8-%EC%97%90%EC%96%B4%EC%84%9C%EC%9A%B8-%EA%B2%A8%EC%9A%B8-%EC%97%AC%ED%96%89-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98/ar-AA2h6viJ",
-   "source": "서울경제TV SEN on MSN",
-   "date": "2026-11-09T17:24:18.000Z",
-   "found": "2026-11-10",
-   "cards": [],
-   "airlines": [
-    "RS"
-   ],
-   "countries": [],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "에어서울 {특가말}",
-   "bodyAt": "2026-11-10",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "에어서울 제주 노선 운임 할인 프로모션",
-    "airlines": [
-     "에어서울"
-    ],
-    "name": "겨울 여행 프로모션",
-    "book": {
-     "from": null,
-     "to": "2026-11-30"
-    },
-    "board": null,
-    "price": null,
-    "trip": "왕복",
-    "pct": null,
-    "seoul": true,
-    "at": "2026-11-12",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-10T06:18:00.000Z",
-   "lastFound": "2026-11-10",
-   "more": [
-    {
-     "id": "https://www.megaeconomy.co.kr/news/newsview.php|에어서울 , 제주 겨울여행 수요 잡는다…항공권·렌터카 할인 혜택 확대",
-     "kind": "airline",
-     "title": "에어서울 , 제주 겨울여행 수요 잡는다…항공권·렌터카 할인 혜택 확대",
-     "desc": "에어서울 은 제주관광공사와 협력해 오는 11월 30일까지 김포~제주 노선 할인 프로모션 을 진행한다고 10일 밝혔다. 겨울철 제주 여행 수요를 선점하고 항공과 현지 교통을 연계한 여행 혜택을 강화하기 위한 취지다....",
-     "summary": [
-      "에어서울 은 제주관광공사와 협력해 오는 11월 30일까지 김포~제주 노선 할인 프로모션 을 진행한다고 10일 밝혔다.",
-      "겨울철 제주 여행 수요를 선점하고 항공과 현지 교통을 연계한 여행 혜택을 강화하기 위한 취지다."
-     ],
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065593636081260",
-     "source": "네이버 뉴스",
-     "date": "2026-11-10T06:18:00.000Z",
-     "found": "2026-11-10",
-     "cards": [],
-     "airlines": [
-      "RS"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 {특가말}",
-     "bodyAt": "2026-11-10",
-     "body": [
-      "에어서울은 제주관광공사와 협력해 오는 11월 30일까지 김포~제주 노선 할인 프로모션을 진행한다고 10일 밝혔다.",
-      "탑승 기간은 2026년 11월 5일부터 2027년 1월 31일까지다.",
-      "에어서울은 프로모션 페이지를 통해 제주관광공사가 추진하는 전기차 렌터카 이용 캠페인 '전기차로 Green Drive'를 안내한다.",
-      "에어서울 관계자는 \"앞으로도 고객들이 체감할 수 있는 여행 혜택을 확대해 지속 가능한 제주 여행 문화 확산에 동참하고, 지역 관광 활성화에도 기여할 수 있도록 노력하겠다\"고 말했다.",
-      "한편, 에어서울은 올해 1월부터 7월까지 제주 노선 평균 탑승률 96.6%를 기록하며 전 국적사 가운데 가장 높은 수준을 나타냈다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "김포~제주 항공권 할인 프로모션",
-      "airlines": [
-       "에어서울"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-11-30"
-      },
-      "board": {
-       "from": "2026-11-05",
-       "to": "2027-01-31"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "1%9C%EB%AA%A8%EC%85%98-%ED%95%AD%EA%B3%B5%EA%B6%8C-%EC%B5%9C%EB%8C%80-2%EB%A7%8C%EC%9B%90-%ED%95%A0%EC%9D%B8/ar-AA2h5FYa|에어서울, 제주관광공사와 겨울 여행 프로모션…항공권 최대 2만원 할인",
-     "kind": "airline",
-     "title": "에어서울, 제주관광공사와 겨울 여행 프로모션…항공권 최대 2만원 할인",
-     "desc": "[파이낸셜뉴스] 에어서울이 제주관광공사와 손잡고 겨울철 제주 여행객을 대상으로 항공권과 렌터카 할인 프로모션을 진행한다. 에어서울은 오는 30일까지 김포~제주 노선 항공권 할인과 렌터카 제휴 혜택을 제공하는 겨울 시즌 제주 프로모션을 실시한다고 10일 밝혔다. 이번 프로모션은 겨울철 제주 여행객의 교통비 부담을 줄이고 친환경 관광 등 지속 가능한 제주 여행 ...",
-     "summary": [
-      "[파이낸셜뉴스] 에어서울이 제주관광공사와 손잡고 겨울철 제주 여행객을 대상으로 항공권과 렌터카 할인 프로모션을 진행한다.",
-      "에어서울은 오는 30일까지 김포~제주 노선 항공권 할인과 렌터카 제휴 혜택을 제공하는 겨울 시즌 제주 프로모션을 실시한다고 10일 밝혔다.",
-      "이번 프로모션은 겨울철 제주 여행객의 교통비 부담을 줄이고 친환경 관광 등 지속 가능한 제주 여행…"
-     ],
-     "link": "https://www.msn.com/ko-kr/news/other/%EC%97%90%EC%96%B4%EC%84%9C%EC%9A%B8-%EC%A0%9C%EC%A3%BC%EA%B4%80%EA%B4%91%EA%B3%B5%EC%82%AC%EC%99%80-%EA%B2%A8%EC%9A%B8-%EC%97%AC%ED%96%89-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98-%ED%95%AD%EA%B3%B5%EA%B6%8C-%EC%B5%9C%EB%8C%80-2%EB%A7%8C%EC%9B%90-%ED%95%A0%EC%9D%B8/ar-AA2h5FYa",
-     "source": "파이낸셜뉴스 on MSN",
-     "date": "2026-11-09T16:19:21.000Z",
-     "found": "2026-11-10",
-     "cards": [],
-     "airlines": [
-      "RS"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 {특가말}",
-     "bodyAt": "2026-11-10",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 할인 프로모션",
-      "airlines": [
-       "에어서울"
-      ],
-      "name": "겨울 시즌 제주 프로모션",
-      "book": {
-       "from": null,
-       "to": "2026-11-30"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
-   "id": "https://www.ibabynews.com/news/articleView.html|[오늘의 브랜드] KGM, ‘무쏘 패밀리데이’ 참가자 모집…시승·글램핑.",
-   "kind": "card",
-   "title": "[오늘의 브랜드] KGM, ‘무쏘 패밀리데이’ 참가자 모집…시승·글램핑...",
-   "desc": "추첨 경품으로 순금 5돈 골드바(1명), 대한항공 300만 원 기프트카드(1명)도 제공한다. 해당 프로모션 은 G마켓과 현대카드의 기존 제휴카드 이용 이력이 없고, 꼭 멤버십 가입 이력이 없는 신규 고객을 대상으로 한다....",
-   "summary": [
-    "추첨 경품으로 순금 5돈 골드바(1명), 대한항공 300만 원 기프트카드(1명)도 제공한다.",
-    "해당 프로모션 은 G마켓과 현대카드의 기존 제휴카드 이용 이력이 없고, 꼭 멤버십 가입 이력이 없는 신규 고객을 대상으로 한다."
-   ],
-   "link": "https://www.ibabynews.com/news/articleView.html?idxno=156747",
-   "source": "네이버 뉴스",
-   "date": "2026-11-10T05:36:00.000Z",
-   "found": "2026-11-10",
-   "cards": [
-    "현대카드"
-   ],
-   "airlines": [
-    "KE"
-   ],
-   "countries": [],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "대한항공 {특가말}",
-   "bodyAt": "2026-11-10",
-   "body": [
-    "추첨 경품으로 순금 5돈 골드바(1명), 대한항공 300만 원 기프트카드(1명)도 제공한다.",
-    "A. KG모빌리티가 고객 초청 행사 ‘무쏘 패밀리데이’ 참가자를 17일까지 모집해요.",
-    "행사는 11월 27~28일 1박 2일간 충남 글램핑장에서 열리며, 인플루언서 윤키라이드와 협업해 시승과 글램핑을 결합한 프로그램을 운영해요.",
-    "무쏘 가솔린·디젤, 토레스 가솔린, 액티언 하이브리드, 무쏘 EV 등 5종을 시승할 수 있고, 10팀에 팀당 최대 4명까지 신청할 수 있어요.",
-    "A. 교보문고가 11월 11일 서점의 날 10주년을 맞아 12월 31일까지 기념 프로모션을 진행해요.",
-    "책등 이미지 만들기 이벤트는 11월 30일까지이고, 좋아하는 책 4권의 책등으로 숫자 ‘1111’ 모양 이미지를 만들어 SNS에 공유하면 참여할 수 있어요.",
-    "월 4900원에 디즈니+ 광고형 스탠다드 멤버십 이용 혜택, G마켓 결제금액 최대 4% 적립, 스타배송 상품 무료반품 등을 제공해요."
-   ],
-   "ai": {
-    "v": 2,
-    "cv": 3,
-    "card": {
-     "ok": false,
-     "why": "경품 추첨·차량 행사 소식",
-     "cards": [],
-     "use": null,
-     "airlines": [],
-     "countries": [],
-     "amount": null,
-     "pct": null,
-     "min": null,
-     "period": null
-    },
-    "at": "2026-11-13",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-10T05:36:00.000Z",
-   "lastFound": "2026-11-10"
-  },
-  {
-   "id": "c:https://cafe.naver.com/mindy7857/5525839|비엣젯 항공 11월 이벤트 합니다",
-   "kind": "airline",
-   "community": true,
-   "title": "비엣젯 항공 11월 이벤트 합니다",
-   "desc": "내일부터 비엣젯에서 더블데이 특가 한다고 해요 탑승기간은 내년 5월까지라고 하니 여행계획 있으신 분들은 꼭 확인하세요~ 저도 내년 여행 일정에 티켓 알아봐야겠어요 ^^.",
-   "summary": [
-    "내일부터 비엣젯에서 더블데이 특가 한다고 해요 탑승기간은 내년 5월까지라고 하니 여행계획 있으신 분들은 꼭 확인하세요~ 저도 내년 여행 일정에 티켓 알아봐야겠어요 ^^."
-   ],
-   "link": "https://cafe.naver.com/mindy7857/5525839",
-   "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
-   "date": "2026-11-10T05:00:46.618Z",
-   "found": "2026-11-10",
-   "cards": [],
-   "airlines": [
-    "VJ"
-   ],
-   "countries": [],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "베트남 항공권 특가",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "비엣젯 더블데이 특가 소식",
-    "airlines": [
-     "비엣젯"
-    ],
-    "name": "더블데이 특가",
-    "book": {
-     "from": "2026-11-11",
-     "to": null
-    },
-    "board": {
-     "from": null,
-     "to": "2027-05-31"
-    },
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-11-12",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-10T05:00:46.618Z",
-   "lastFound": "2026-11-10"
   }
  ],
- "updated": "2026-12-01T05:00:43.949Z",
- "runs": 363,
+ "updated": "2026-12-01T07:00:42.978Z",
+ "runs": 364,
  "checked": {
-  "베트남": "2026-12-01T05:00:43.949Z",
-  "태국": "2026-12-01T05:00:43.949Z",
-  "필리핀": "2026-12-01T05:00:43.949Z",
-  "인도네시아": "2026-12-01T05:00:43.949Z",
-  "말레이시아": "2026-12-01T05:00:43.949Z",
-  "싱가포르": "2026-12-01T05:00:43.949Z",
-  "일본": "2026-12-01T05:00:43.949Z",
-  "대만": "2026-12-01T05:00:43.949Z",
-  "홍콩": "2026-12-01T05:00:43.949Z",
-  "마카오": "2026-12-01T05:00:43.949Z",
-  "중국": "2026-12-01T05:00:43.949Z",
-  "미국령": "2026-12-01T05:00:43.949Z",
-  "미국": "2026-12-01T05:00:43.949Z"
+  "베트남": "2026-12-01T07:00:42.978Z",
+  "태국": "2026-12-01T07:00:42.978Z",
+  "필리핀": "2026-12-01T07:00:42.978Z",
+  "인도네시아": "2026-12-01T07:00:42.978Z",
+  "말레이시아": "2026-12-01T07:00:42.978Z",
+  "싱가포르": "2026-12-01T07:00:42.978Z",
+  "일본": "2026-12-01T07:00:42.978Z",
+  "대만": "2026-12-01T07:00:42.978Z",
+  "홍콩": "2026-12-01T07:00:42.978Z",
+  "마카오": "2026-12-01T07:00:42.978Z",
+  "중국": "2026-12-01T07:00:42.978Z",
+  "미국령": "2026-12-01T07:00:42.978Z",
+  "미국": "2026-12-01T07:00:42.978Z"
  },
- "auto": "2026-12-01T05:00:43.949Z",
+ "auto": "2026-12-01T07:00:42.978Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -53923,189 +54201,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "minecraftpe/4023282",
-   "dailytour1/4893",
-   "squaresever/38802",
-   "dailytour1/4891",
-   "thaiinfo/681988",
-   "erika1/130802",
-   "mindy7857/5551224",
-   "dgmom365/7451188",
-   "jpnstory/4454869",
-   "010freebaram/267082",
-   "bassjoonggonara/2193672",
-   "phonehot/784428",
-   "010freebaram/267118",
-   "joonggonara/1138720243",
-   "010freebaram/267091",
-   "codud8134/727987",
-   "getamped2/853805",
-   "amazing7775/1847",
-   "browndlaj9/1459",
-   "redlda2j/7821",
-   "beautycool/468408",
-   "allkindfruit/55608",
-   "clubmedholic/37166",
-   "dngd/74382",
-   "joonggonara/1138722011",
-   "loveloveloveovelove/1045107",
-   "rebirthpeople/3634",
-   "loveloveloveovelove/1045102",
-   "cheepboracay/865169",
-   "loveloveloveovelove/1045091",
-   "orangempqwp/15",
-   "harringtonmareuam1/574",
-   "busanjungonara/6166359",
-   "bukdc/94427",
-   "grownman/1193682",
-   "d2d2d2/2289256",
-   "rankingking/15864",
-   "worldtravelcafe/1170196",
-   "worldtravelcafe/1170179",
-   "grownman/1193653",
-   "mindy7857/5551059",
-   "ungsangjang/888770",
-   "ungsangjang/888768",
-   "happyibook/6367056",
-   "luvya/320385",
-   "mindy7857/5551212",
-   "grownman/1193697",
-   "okinawago/617993",
-   "dohak27/2587182",
-   "loveloveloveovelove/1045083",
-   "mindy7857/5551214",
-   "warcraftgamemap/3544142",
-   "happyibook/6367050",
-   "happyibook/6367042",
-   "happyibook/6367038",
-   "ysm5828/9654196",
-   "ysm5828/9654188",
-   "happyibook/6367017",
-   "ilovephuquoc/111183",
-   "minecraftpe/4023290",
-   "warcraftgamemap/3544147",
-   "nctownnet11/218724",
-   "vinpearl/575203",
-   "warcraftgamemap/3544086",
-   "minecraftpe/4023316",
-   "nctownnet11/218713",
-   "nctownnet11/218712",
-   "nyctourdesign/1207920",
-   "hawaiiphoto/1619948",
-   "taesarang/897206",
-   "taesarang/897180",
-   "pinkmaldives/2920",
-   "finata/291",
-   "dgmom365/7451224",
-   "beautycool/468437",
-   "sreports/31170",
-   "hawaiiphoto/1619976",
-   "worldtravelcafe/1170193",
-   "tourngoodmans/198426",
-   "vainwithzeus/43498",
-   "lifemarket000/661",
-   "radamnote/260",
-   "guamsaipanstory/77202",
-   "scottycameron/1256767",
-   "eom5816/84060",
-   "jungamironware/21781",
-   "anyousports/97854",
-   "tyranno10/31242",
-   "wooyeon1/33136",
-   "colco101/33513",
-   "lovelycafeluck/50107",
-   "macaunoblesse/246854",
-   "dfither/21828452",
-   "010freebaram/267132",
-   "mindy7857/5551205",
-   "laeasusan/10151",
-   "tossda/3125",
-   "tossda/3124",
-   "joonggonara/1138723828",
-   "joonggonara/1138723067",
-   "hongsam09/7343586",
-   "blueio75h/456",
-   "joonggonara/1138721370",
-   "tossda/3120",
-   "rankingking/15867",
-   "jymom/1191211",
-   "dngd/73697",
-   "campinganthell/97588",
-   "dngd/74111",
-   "maplestorytbd/11879",
-   "worldsuccess777/985003",
-   "dgmom365/7451210",
-   "dgmom365/7451193",
-   "dgmom365/7451175",
-   "leander/4869",
-   "leander/4866",
-   "checkincafe/149234",
-   "chinatripatoz/33003",
-   "loyaltylife/372097",
-   "treevia/410",
-   "loveald/1592",
-   "yegsgolf/70",
-   "8282home/874967",
-   "mumumhoju/401434",
-   "babyscoming/608397",
-   "worldtravelcafe/1170224",
-   "worldtravelcafe/1170221",
-   "worrytodream/1075057",
-   "sumonnerdeokoo/122570",
-   "guitarnsong/299886",
-   "worldtravelcafe/1170217",
-   "worldtravelcafe/1170213",
-   "sumonnerdeokoo/122566",
-   "skybluelnccx/2628",
-   "dtcityhospital/4658",
-   "dtcityhospital/4655",
-   "dtcityhospital/4649",
-   "sumonnerdeokoo/122562",
-   "foodballmanager/1807453",
-   "dngd/74937",
-   "zzop/4359723",
-   "warcraftgamemap/3544212",
-   "zzop/4359703",
-   "mindy7857/5551348",
-   "warcraftgamemap/3544190",
-   "tybwondergirl5/119668",
-   "guitarnsong/299882",
-   "mindy7857/5551307",
-   "golfkwang/1155869",
-   "ysm5828/9654258",
-   "golmarket/13203262",
-   "worldtravelcafe/1170202",
-   "djmomschools/234",
-   "smnt0/5785",
-   "busppomppu/705060",
-   "mindy7857/5551262",
-   "msiu100/687497",
-   "codud8134/728096",
-   "joonggonara/1138726085",
-   "codud8134/728078",
-   "codud8134/728076",
-   "codud8134/728075",
-   "imsanbu/80617834",
-   "jejutip/2684420",
-   "goodinfo53/2418",
-   "happyibook/6367102",
-   "skybluelnccx/2613",
-   "worrytodream/1075000",
-   "mindy7857/5551399",
-   "saju1002/1255",
-   "joonggonara/1138726318",
-   "joonggonara/1138726288",
-   "joonggonara/1138726154",
-   "joonggonara/1138726136",
-   "01064818727/30744",
-   "01064818727/30743",
-   "guitarnsong/299872",
-   "loyaltylife/370730",
-   "guitarnsong/299879",
-   "airportshopping/1161",
-   "mindy7857/5551403",
-   "mindy7857/5551382",
-   "mindy7857/5551380",
    "mindy7857/5551376",
    "saint24/200299",
    "mindy7857/5551357",
@@ -59922,7 +60017,190 @@
    "loyaltylife/373504",
    "loyaltylife/373499",
    "yamipapa/10181",
-   "jimncarry/96019"
+   "jimncarry/96019",
+   "dgmom365/7455370",
+   "dgmom365/7455366",
+   "worldtravelcafe/1171618",
+   "worldtravelcafe/1171616",
+   "cafebeautyup/177710",
+   "sumonnerdeokoo/123742",
+   "worldtravelcafe/1171612",
+   "cafebeautyup/177684",
+   "cafebeautyup/177681",
+   "redekpvg/1219",
+   "dgmom365/7455328",
+   "cafebeautyup/177512",
+   "cafebeautyup/177406",
+   "yongchondown/187186",
+   "airportshopping/1200",
+   "vinpearl/577899",
+   "waateam/166646",
+   "jpnstory/4459554",
+   "mindy7857/5559553",
+   "zzop/4367524",
+   "dgmom365/7455337",
+   "dolphintour/9170",
+   "dgmom365/7455325",
+   "smnt0/6045",
+   "loyaltylife/372061",
+   "skybluezw4rh/15046632",
+   "jpnstory/4459582",
+   "wphonew/618196",
+   "purplesmr1c/1062",
+   "purplesmr1c/1061",
+   "taesarang/897611",
+   "parkgolfinfo/1558",
+   "010freebaram/269807",
+   "true8/4032144",
+   "joonggonara/1138976332",
+   "dobajjang/4962",
+   "010freebaram/269834",
+   "gorillacampingpaju/17580",
+   "openruns/151",
+   "worldtravelcafe/1171604",
+   "cktmdduf/468172",
+   "joonggonara/1138977532",
+   "anyi/321437",
+   "rassetyj2012/842184",
+   "ustock/5444660",
+   "igmom/233764",
+   "mindy7857/5559686",
+   "redekpvg/1223",
+   "jpnstory/4459649",
+   "bluefild/37262",
+   "mindy7857/5559561",
+   "taesarang/897613",
+   "powerrua/26926",
+   "konkukgolf2/70",
+   "sunjintour/34",
+   "sunjintour/33",
+   "yamipapa/10198",
+   "golfkwang/1157726",
+   "happyibook/6372125",
+   "yjcarteam/7406",
+   "sogam0515/2065865",
+   "sogam0515/2065861",
+   "lgallin1/587",
+   "worldtravelcafe/1171600",
+   "codud8134/729180",
+   "rkskekfk121/31179",
+   "joonggonara/1138979895",
+   "parkgolfinfo/1557",
+   "okinawago/618382",
+   "worldtravelcafe/1171605",
+   "jpnstory/4459566",
+   "cebu100x/1784293",
+   "mindy7857/5559691",
+   "mindy7857/5559690",
+   "mindy7857/5559688",
+   "mindy7857/5559687",
+   "mindy7857/5559685",
+   "mindy7857/5559684",
+   "mindy7857/5559683",
+   "mindy7857/5559682",
+   "mindy7857/5559681",
+   "happyibook/6372219",
+   "wphonew/618478",
+   "mindy7857/5559659",
+   "mindy7857/5559655",
+   "mindy7857/5559645",
+   "warcraftgamemap/3548422",
+   "warcraftgamemap/3548417",
+   "nctownnet11/219444",
+   "happyibook/6372105",
+   "happyibook/6372048",
+   "happyibook/6372204",
+   "mindy7857/5559517",
+   "mindy7857/5559457",
+   "mindy7857/5559577",
+   "warcraftgamemap/3548370",
+   "mindy7857/5559516",
+   "warcraftgamemap/3548350",
+   "warcraftgamemap/3548342",
+   "yamipapa/10190",
+   "nctownnet11/219429",
+   "vietnamsee/64697",
+   "taesarang/897588",
+   "wphonew/618567",
+   "happyibook/6372078",
+   "squaresever/38394",
+   "holicsonline/33204",
+   "joonggonara/1138975948",
+   "joonggonara/1138975831",
+   "sheiszzz/1235716",
+   "radamnote/175",
+   "dolphintour/9171",
+   "mindy7857/5559648",
+   "cafebeautyup/177443",
+   "mymalaysia/497735",
+   "mindy7857/5559523",
+   "tourconnect/1817",
+   "mindy7857/5559501",
+   "jpnstory/4459667",
+   "joonggonara/1138979277",
+   "caminosuwon/1637",
+   "beautycool/506262",
+   "beautycool/506107",
+   "sumonnerdeokoo/123674",
+   "beautycool/505547",
+   "checkincafe/149442",
+   "coredenim/1923982",
+   "wphonew/617161",
+   "whiskycognac/972704",
+   "thaiinfo/682329",
+   "nyctourdesign/1208498",
+   "bravokids/16227",
+   "woosra/53668",
+   "d2d2d2/2289777",
+   "whiskycognac/972664",
+   "beautycool/504923",
+   "freetourincebu/1826",
+   "sreports/31165",
+   "loveloveloveovelove/1046441",
+   "loveloveloveovelove/1046437",
+   "loveloveloveovelove/1046434",
+   "loveloveloveovelove/1046430",
+   "colco101/33525",
+   "loveloveloveovelove/1046416",
+   "antiphilippines/652799",
+   "macaunoblesse/247076",
+   "jsseo43/61302",
+   "elpistour/1458",
+   "cafebeautyup/177755",
+   "skyblue9012/2952",
+   "cafebeautyup/177396",
+   "miznett/5174083",
+   "010freebaram/269798",
+   "intojosun/80540",
+   "insurance73/246",
+   "tmxktjqjdla/9492",
+   "h0cnevo8ofkt/183",
+   "beautycool/506646",
+   "wphonew/618342",
+   "cafebeautyup/177608",
+   "tmxktjqjdla/9410",
+   "ourbestpick/122",
+   "15668981/4703651",
+   "ksj861117/764440",
+   "ubin0106/72963",
+   "ttoksun2/8909178",
+   "taiwantour/1161814",
+   "taiwantour/1161808",
+   "noonebungee/137444",
+   "noonebungee/137443",
+   "start336655/626",
+   "noonebungee/137439",
+   "todaybigboss/6834",
+   "100historyofkorea/3315",
+   "mindy7857/5559653",
+   "mindy7857/5559651",
+   "mindy7857/5559602",
+   "100historyofkorea/3277",
+   "wphonew/618562",
+   "beautycool/506896",
+   "8282home/876049",
+   "chinaxinjiang/3037",
+   "tpmom/1256529"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"
