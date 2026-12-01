@@ -1,6 +1,224 @@
 [
  {
   "at": "2026-12-01",
+  "title": "[261201 긴급모객/땡처리 여행정보] 도쿠시마x대한 항공 전세기 특가",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대한항공 전세기 특가 소식",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": "도쿠시마 전세기 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-01",
+  "title": "이스타 항공 임박 특가 (12/1~12/7)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 임박 특가 소식",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": "임박 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-01",
+    "to": "2026-12-07"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 2026-12-07 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-01",
+  "title": "제주항공 삿포로 하코다테 특가",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 삿포로 특가 소식",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-01",
+  "title": "[261201 긴급모객/땡처리 여행정보] [방콕 진에어 얼리버드 최저가 499 특가 !]",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "진에어 방콕 얼리버드 특가",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "얼리버드 특가",
+   "book": null,
+   "board": {
+    "from": "2027-02-13",
+    "to": "2027-02-14"
+   },
+   "price": 499900,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "가격 규칙 - / AI 499900"
+  ]
+ },
+ {
+  "at": "2026-12-01",
+  "title": "제주항공, 코트룸 서비스 10% 할인…겨울 여행객 짐 부담 덜어",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "외투 보관 서비스 할인",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 10,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "할인율 규칙 10 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-01",
+  "title": "“두꺼운 외투 공항에 맡기세요”…제주항공, 12월 보관료 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "외투 보관료 할인, 항공권 운임 아님",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 10,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "할인율 규칙 10 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-01",
+  "title": "[플라이H!] 연말 여객 모으는 LCC..진에어 특가·트리니티 마카오 취항",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "LCC 운임 할인·특가 소식",
+   "airlines": [
+    "진에어",
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-01",
   "title": "✈️ 푸꾸옥 제주 항공 할인 소식! 항공 운임 최대 10% + 추가 수하물 50% 할인 ....",
   "community": true,
   "ai": {
@@ -10308,252 +10526,5 @@
   "diff": [
    "AI: 특가 아님"
   ]
- },
- {
-  "at": "2026-11-21",
-  "title": "[항공 Pick] 진에어, LCC 통합 대비 합동 워크숍 진행…트리니티항공, 수험생 여행 수요 겨냥 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "트리니티항공 수험생 특별 운임",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "수험생 특별 운임",
-   "book": {
-    "from": null,
-    "to": "2027-01-31"
-   },
-   "board": {
-    "from": "2026-11-20",
-    "to": "2027-02-21"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-21",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2027-01-31"
-  ]
- },
- {
-  "at": "2026-11-21",
-  "title": "✈️ 진에어 × 여기어때 LIVE 단독 특가 소식!",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어·여기어때 항공권 특가",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "여기어때 LIVE 단독 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-21",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-21",
-  "title": "[이벤트] 제주항공 토요일 랜덤포인트, 최대 3천P (~11/27)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "포인트 이벤트, 운임할인 아님",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-21",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-27"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2026-11-27 / AI -"
-  ]
- },
- {
-  "at": "2026-11-21",
-  "title": "트리니티항공 '이달의 결제 할인 혜택' 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "네이버페이 결제 포인트 적립 항공권 혜택",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "이달의 결제 할인 혜택",
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-10-30"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-21",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-10-30"
-   },
-   "pct": 20,
-   "price": null
-  },
-  "diff": [
-   "할인율 규칙 20 / AI -"
-  ]
- },
- {
-  "at": "2026-11-21",
-  "title": "[이벤트] 노브랜드버거 제주항공 스크래치, 100% 당첨 (~11/30)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공권은 경품일 뿐인 이벤트",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-21",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2026-11-30 / AI -"
-  ]
- },
- {
-  "at": "2026-11-21",
-  "title": "트리니티항공, 페이팔 결제 항공권 최대 9% 할인… 해외 7개 지역 대상",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "페이팔 결제 항공권 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "페이팔 제휴 항공권 할인",
-   "book": {
-    "from": null,
-    "to": "2026-12-31"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-03-27"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 9,
-   "seoul": null,
-   "at": "2026-11-21",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-31"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-03-27"
-   },
-   "pct": 9,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-21",
-  "title": "(정보)❤️❤️이스타 항공 수험생 할인 ❤️❤️",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "이스타항공 수험생 할인 프로모션",
-   "airlines": [
-    "이스타항공"
-   ],
-   "name": "수험생 할인",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-21",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
