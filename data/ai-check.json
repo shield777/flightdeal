@@ -1,6 +1,47 @@
 [
  {
   "at": "2026-12-01",
+  "title": "“2만원대 항공권으로 제주 눈꽃·동백꽃 여행”…진에어, 국내선 10개 노선 연말 특가",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "진에어 국내선 특가 항공권 판매",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "12월 제철코어 국내선 특집",
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": "2026-12-01",
+    "to": "2026-12-23"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": "2026-12-01",
+    "to": "2026-12-23"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-01",
   "title": "✈️ 12월 트리니티 항공 할인 소식! 동남아 최대 12% 할인에 3만원 쿠폰까지",
   "community": true,
   "ai": {
@@ -10466,34 +10507,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-11-23",
-  "title": "'OK! 수능 끝났읏!'...OK 저축은행, 24일 대한항공전 수험행 '무료 입장' 포함 다채로운 이벤트 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "농구 경기 무료입장 이벤트",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-23",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
