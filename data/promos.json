@@ -1,6 +1,1343 @@
 {
  "items": [
   {
+   "id": "c:https://cafe.naver.com/bluefild/37308|트리니티 항공 해외 노선 최대 12% 할인 , 13일까지 쿠폰 중복 확인",
+   "kind": "airline",
+   "community": true,
+   "title": "트리니티 항공 해외 노선 최대 12% 할인 , 13일까지 쿠폰 중복 확인하세요",
+   "desc": "예매 시 특정 할인코드 를 입력하면 즉시 운임 할인 을 받을 수 있습니다.",
+   "summary": [
+    "예매 시 특정 할인코드 를 입력하면 즉시 운임 할인 을 받을 수 있습니다."
+   ],
+   "link": "https://cafe.naver.com/bluefild/37308",
+   "source": "네이버 카페 · 괌플레이(Guamplay) - 괌 자유여행의 모든 것",
+   "date": "2026-12-02T03:00:44.191Z",
+   "found": "2026-12-02",
+   "cards": [],
+   "airlines": [],
+   "countries": [],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "항공권 할인코드",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "항공사 운임 할인 프로모션",
+    "airlines": [
+     "트리니티항공"
+    ],
+    "name": null,
+    "book": {
+     "from": null,
+     "to": "2026-12-13"
+    },
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": 12,
+    "seoul": null,
+    "at": "2026-12-02",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-02T03:00:44.191Z",
+   "lastFound": "2026-12-02"
+  },
+  {
+   "id": "c:https://cafe.naver.com/malaysiaschools/63602|AIR ASIA 에어아시아 BIRTH DAY SALE Up to 25% ",
+   "kind": "airline",
+   "community": true,
+   "title": "AIR ASIA 에어아시아 BIRTH DAY SALE Up to 25% (~12/8)",
+   "desc": "안녕하세요, AIR ASIA 에어아시아 에서 BIRTH DAY 세일 최대 25% 까지를 아래와 같이 진행합니다.",
+   "summary": [
+    "안녕하세요, AIR ASIA 에어아시아 에서 BIRTH DAY 세일 최대 25% 까지를 아래와 같이 진행합니다."
+   ],
+   "link": "https://cafe.naver.com/malaysiaschools/63602",
+   "source": "네이버 카페 · 말국모 ★ 말레이시아 국제학교 정보 학비 답사 한달살기 스쿨링",
+   "date": "2026-12-02T03:00:44.191Z",
+   "found": "2026-12-02",
+   "cards": [],
+   "airlines": [
+    "AK",
+    "TR"
+   ],
+   "countries": [],
+   "allRoutes": true,
+   "routes": [],
+   "price": null,
+   "query": "에어아시아 할인",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "에어아시아 생일 세일 항공권 할인",
+    "airlines": [
+     "에어아시아"
+    ],
+    "name": "BIRTH DAY SALE",
+    "book": {
+     "from": null,
+     "to": "2026-12-08"
+    },
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": 25,
+    "seoul": null,
+    "at": "2026-12-02",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-02T03:00:44.191Z",
+   "lastFound": "2026-12-02",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/djmomschools/287|✈️ [여행·핫딜] 에어아시아 25주년 전 노선·전 좌석 기본 운임 25",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ [여행·핫딜] 에어아시아 25주년 전 노선·전 좌석 기본 운임 25% 할인! (~....",
+     "desc": "좌석 특가 소식을 가져왔어요.",
+     "link": "https://cafe.naver.com/djmomschools/287",
+     "source": "네이버 카페 · 동작맘스쿨",
+     "date": "2026-11-30T05:00:45.216Z",
+     "found": "2026-11-30",
+     "cards": [],
+     "airlines": [
+      "AK"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "베트남 항공권 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어아시아 전 노선 운임 할인",
+      "airlines": [
+       "에어아시아"
+      ],
+      "name": "25주년 전 노선·전 좌석 기본 운임 25% 할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 25,
+      "seoul": null,
+      "at": "2026-11-30",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/nextravel/278|카카오페이 제휴 혜택과 에어아시아 및 스쿠트 항공 등 외항사 프로모션을 ",
+     "kind": "airline",
+     "community": true,
+     "title": "카카오페이 제휴 혜택과 에어아시아 및 스쿠트 항공 등 외항사 프로모션을 ....",
+     "desc": "",
+     "link": "https://cafe.naver.com/nextravel/278",
+     "source": "네이버 카페 · 넥스트여행 미국 유럽 일본 중국 동남아 호텔 리조트 배낭 여행",
+     "date": "2026-11-26T21:00:43.519Z",
+     "found": "2026-11-27",
+     "cards": [],
+     "airlines": [
+      "AK",
+      "TR"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "스쿠트 세일",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "외항사 항공권 프로모션 소식",
+      "airlines": [
+       "에어아시아",
+       "스쿠트"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-27",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c:https://cafe.naver.com/loyaltylife/269928|싱가포르항공 얼리버드 특가(9월 15일까지 발권 / 2026년 4월 30",
+   "kind": "airline",
+   "community": true,
+   "title": "싱가포르항공 얼리버드 특가(9월 15일까지 발권 / 2026년 4월 30일까지 탑승)",
+   "desc": "싱가포르항공에서 얼리버드 특가를 시작합니다.",
+   "summary": [
+    "싱가포르항공에서 얼리버드 특가를 시작합니다."
+   ],
+   "link": "https://cafe.naver.com/loyaltylife/269928",
+   "source": "네이버 카페 · [뉴스사사] 뉴스사사 스마트 컨슈머들의 호텔/항공 여행이야기",
+   "date": "2026-12-02T03:00:44.191Z",
+   "found": "2026-12-02",
+   "cards": [],
+   "airlines": [
+    "SQ"
+   ],
+   "countries": [
+    "싱가포르"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "스쿠트 얼리버드",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "싱가포르항공 얼리버드 특가",
+    "airlines": [
+     "싱가포르항공"
+    ],
+    "name": "얼리버드 특가",
+    "book": {
+     "from": null,
+     "to": "2026-09-15"
+    },
+    "board": {
+     "from": null,
+     "to": "2026-04-30"
+    },
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-02",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-02T03:00:44.191Z",
+   "lastFound": "2026-12-02",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/hotelmembership4989/1021|2026년 여행의 시작을 싱가포르항공 얼리버드 특가와 함께하세요",
+     "kind": "airline",
+     "community": true,
+     "title": "2026년 여행의 시작을 싱가포르항공 얼리버드 특가와 함께하세요",
+     "desc": "얼리버드 특가 인기 목적지, 얼리버드 특가로 미리 예약하세요.",
+     "summary": [
+      "얼리버드 특가 인기 목적지, 얼리버드 특가로 미리 예약하세요."
+     ],
+     "link": "https://cafe.naver.com/hotelmembership4989/1021",
+     "source": "네이버 카페 · 호텔맴버십",
+     "date": "2026-12-02T03:00:44.191Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "SQ"
+     ],
+     "countries": [
+      "싱가포르"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "스쿠트 얼리버드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "싱가포르항공 얼리버드 특가",
+      "airlines": [
+       "싱가포르항공"
+      ],
+      "name": "얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c:https://cafe.naver.com/wphonew/629706|패키지여행사추천 싱가포르 항공 프로모션 코드 비교하다가 고른 이유",
+   "kind": "airline",
+   "community": true,
+   "title": "패키지여행사추천 싱가포르 항공 프로모션 코드 비교하다가 고른 이유",
+   "desc": "싱가포르 항공 프로모션 코드 까지 살펴보며 항공권 할인 과 여행 전체 구성을 견줬어요. 쇼핑 일정이 없는지, 관광을 어느 정도 담았는지가 제게는 더 큰 기준이었어요. 1.",
+   "summary": [
+    "싱가포르 항공 프로모션 코드 까지 살펴보며 항공권 할인 과 여행 전체 구성을 견줬어요.",
+    "쇼핑 일정이 없는지, 관광을 어느 정도 담았는지가 제게는 더 큰 기준이었어요."
+   ],
+   "link": "https://cafe.naver.com/wphonew/629706",
+   "source": "네이버 카페 · 겟잇뷰티♡스타일 화장품메이크업/스트릿패션/유행코디/다이어트",
+   "date": "2026-12-02T03:00:44.191Z",
+   "found": "2026-12-02",
+   "cards": [],
+   "airlines": [],
+   "countries": [
+    "싱가포르"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "항공권 할인코드",
+   "ai": {
+    "v": 2,
+    "promo": false,
+    "why": "패키지여행 중심 비교 글",
+    "airlines": [],
+    "name": null,
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-02",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-02T03:00:44.191Z",
+   "lastFound": "2026-12-02"
+  },
+  {
+   "id": "c:https://cafe.naver.com/malaysiaschools/63603|VIETNAM AIRLINE 베트남항공 BIRTH DAY 세일",
+   "kind": "airline",
+   "community": true,
+   "title": "VIETNAM AIRLINE 베트남항공 BIRTH DAY 세일",
+   "desc": "AIRLINE 베트남항공 역시 생일 세일을 한다고 하니 참고하시면 좋을 것 같습니다.",
+   "summary": [
+    "AIRLINE 베트남항공 역시 생일 세일을 한다고 하니 참고하시면 좋을 것 같습니다."
+   ],
+   "link": "https://cafe.naver.com/malaysiaschools/63603",
+   "source": "네이버 카페 · 말국모 ★ 말레이시아 국제학교 정보 학비 답사 한달살기 스쿨링",
+   "date": "2026-12-02T03:00:44.191Z",
+   "found": "2026-12-02",
+   "cards": [],
+   "airlines": [
+    "VN"
+   ],
+   "countries": [
+    "베트남"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "베트남항공 할인",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "베트남항공 생일 세일 소식",
+    "airlines": [
+     "베트남항공"
+    ],
+    "name": "BIRTH DAY 세일",
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-02",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-02T03:00:44.191Z",
+   "lastFound": "2026-12-02"
+  },
+  {
+   "id": "c:https://cafe.naver.com/bundangsuji22/2899|에어마카오 항공권 1+1에 우리카드 마스터카드 결제시 3만 2천원 즉시할",
+   "kind": "card",
+   "community": true,
+   "title": "에어마카오 항공권 1+1에 우리카드 마스터카드 결제시 3만 2천원 즉시할인",
+   "desc": "",
+   "link": "https://cafe.naver.com/bundangsuji22/2899",
+   "source": "네이버 카페 · [분당맘스클럽] 슬기로운 분당 생활",
+   "date": "2026-12-02T03:00:44.191Z",
+   "found": "2026-12-02",
+   "cards": [
+    "우리카드"
+   ],
+   "airlines": [],
+   "countries": [
+    "마카오"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": {
+    "amount": 32000,
+    "trip": "oneway?"
+   },
+   "query": "Air Macau 프로모션",
+   "ai": {
+    "v": 2,
+    "cv": 3,
+    "card": {
+     "ok": true,
+     "why": "에어마카오 항공권 카드 즉시할인",
+     "cards": [
+      "우리카드"
+     ],
+     "use": "항공권",
+     "airlines": [
+      "에어마카오"
+     ],
+     "countries": [],
+     "amount": 32000,
+     "pct": null,
+     "min": null,
+     "period": null
+    },
+    "at": "2026-12-02",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-02T03:00:44.191Z",
+   "lastFound": "2026-12-02"
+  },
+  {
+   "id": "c:https://cafe.naver.com/adelaider/1931|콴타스 overseas return sale from adelaide",
+   "kind": "airline",
+   "community": true,
+   "title": "콴타스 overseas return sale from adelaide",
+   "desc": "",
+   "link": "https://cafe.naver.com/adelaider/1931",
+   "source": "네이버 카페 · 애들레이드 정착민촌 -남호주/Adelaide/아들레이드 거주민 모임!",
+   "date": "2026-12-02T03:00:44.191Z",
+   "found": "2026-12-02",
+   "cards": [],
+   "airlines": [],
+   "countries": [],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "Shanghai Airlines 세일",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "콴타스 해외 왕복 특가 세일",
+    "airlines": [
+     "콴타스"
+    ],
+    "name": "overseas return sale",
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": "왕복",
+    "pct": null,
+    "seoul": false,
+    "at": "2026-12-02",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-02T03:00:44.191Z",
+   "lastFound": "2026-12-02"
+  },
+  {
+   "id": "https://www.shinailbo.co.kr/news/articleView.html|트리니티항공, 연말 해외여행 수요 공략…국제선 최대 12% 할인",
+   "kind": "airline",
+   "title": "트리니티항공, 연말 해외여행 수요 공략…국제선 최대 12% 할인",
+   "desc": "트리니티항공이 연말연시 해외여행 수요를 겨냥해 국제선 항공권 할인에 나선다. 트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다. 탑승 기간은 내년 2월28일까지로 노선별로 상이하다. 항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인 혜택을 받을 수 ...",
+   "summary": [
+    "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
+    "탑승 기간은 내년 2월28일까지로 노선별로 상이하다.",
+    "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인 혜택을 받을 수…"
+   ],
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090203",
+   "source": "신아일보",
+   "date": "2026-12-01T10:15:00.000Z",
+   "found": "2026-12-02",
+   "cards": [],
+   "airlines": [
+    "TW"
+   ],
+   "countries": [
+    "필리핀"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": null,
+   "query": "트리니티항공 {특가말}",
+   "bodyAt": "2026-12-02",
+   "body": [
+    "트리니티항공이 연말연시 해외여행 수요를 겨냥해 국제선 항공권 할인에 나선다.",
+    "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
+    "탑승 기간은 내년 2월28일까지로 노선별로 상이하다.",
+    "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인 혜택을 받을 수 있다.",
+    "해외 노선 항공권 결제금액에 따라 최대 3만원의 추가 할인 쿠폰도 제공한다.",
+    "트리니티항공 탑승객은 유럽 기차 최대 8% 할인과 빅버스 투어 20% 할인, 밀리의서재 제휴 서비스 등을 이용할 수 있다.",
+    "트리니티항공은 신규 회원 대상 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택도 상시 운영하고 있다.",
+    "트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다\"며 \"앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다\"고 말했다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "항공사 국제선 운임 할인 프로모션",
+    "airlines": [
+     "트리니티항공"
+    ],
+    "name": "연말 해외여행 프로모션",
+    "book": {
+     "from": null,
+     "to": "2026-12-13"
+    },
+    "board": {
+     "from": null,
+     "to": "2027-02-28"
+    },
+    "price": null,
+    "trip": null,
+    "pct": 12,
+    "seoul": null,
+    "at": "2026-12-02",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-02T02:35:00.000Z",
+   "lastFound": "2026-12-02",
+   "more": [
+    {
+     "id": "https://www.newsfreezone.co.kr/news/articleView.html|트리니티항공, 해외여행 수요 공략···국제선 최대 12% 할인",
+     "kind": "airline",
+     "title": "트리니티항공, 해외여행 수요 공략···국제선 최대 12% 할인",
+     "desc": "트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 국제선 항공권 할인 행사를 진행한다고 2일 밝혔다.탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%의 할인 혜택 ...",
+     "summary": [
+      "트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 국제선 항공권 할인 행사를 진행한다고 2일 밝혔다.",
+      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
+      "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%의 할인 혜택…"
+     ],
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722377",
+     "source": "뉴스프리존",
+     "date": "2026-12-01T10:29:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 국제선 항공권 할인 행사를 진행한다고 2일 밝혔다.",
+      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
+      "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%의 할인 혜택을 받을 수 있다.",
+      "국제선 항공권 결제 금액에 따라 최대 3만원의 추가 할인 쿠폰도 제공한다.",
+      "트리니티항공 탑승객을 대상으로 유럽 철도 이용권 최대 8% 할인, 빅버스 투어 20% 할인 등을 제공한다.",
+      "트리니티항공은 홈페이지 회원을 대상으로 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등의 멤버십 제도도 운영하고 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "국제선 항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.cstimes.com/news/articleView.html|트리니티항공, 오는 13일까지 해외 노선 항공권 혜택… 최대 12% 할인",
+     "kind": "airline",
+     "title": "트리니티항공, 오는 13일까지 해외 노선 항공권 혜택… 최대 12% 할인",
+     "desc": "컨슈머타임스=이정화 기자 | 트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다. 탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다. 우선 항공권 예매 단계에서 즉시 활용할 수 있는 전용 할인코드를 제공한다. 예매창에 할인코드 'DEC26'을 입력하면 운임 종류 ...",
+     "summary": [
+      "컨슈머타임스=이정화 기자 | 트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
+      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
+      "예매창에 할인코드 'DEC26'을 입력하면 운임 종류…"
+     ],
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730270",
+     "source": "컨슈머타임스",
+     "date": "2026-12-01T14:02:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "컨슈머타임스=이정화 기자 | 트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
+      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
+      "우선 항공권 예매 단계에서 즉시 활용할 수 있는 전용 할인코드를 제공한다.",
+      "예매창에 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%까지 운임 할인을 받을 수 있다.",
+      "특히 일부 노선의 경우 비즈니스석에도 할인코드가 적용돼 합리적인 가격에 프리미엄 좌석을 이용하려는 고객의 선택 폭을 넓혔다.",
+      "국제선 항공권 결제 시 금액 구간별로 최대 3만 원의 추가 할인 쿠폰이 지급되며, 결제 단계에서 쿠폰을 내려받아 즉시 사용할 수 있다.",
+      "트리니티항공 탑승객은 유럽 주요 노선 기차 이용권 최대 8% 할인과 글로벌 시티투어 '빅버스 투어' 20% 할인, 독서 플랫폼 제휴 서비스인 '밀리의서재 with TRINITY' 등의 혜택을 누릴 수 있다.",
+      "트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다\"며 \"앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다\"고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "8-%EB%85%B8%EC%84%A0-%ED%95%AD%EA%B3%B5%EA%B6%8C-%ED%95%A0%EC%9D%B8-%EC%8F%9C%EB%8B%A4-%EC%B5%9C%EB%8C%80-12/ar-AA2iErke|트리니티항공, 해외 노선 항공권 할인 쏜다… 최대 12%",
+     "kind": "airline",
+     "title": "트리니티항공, 해외 노선 항공권 할인 쏜다… 최대 12%",
+     "desc": "트리니티항공이 13일까지 해외 노선을 대상으로 최대 12% 할인된 가격에 항공권을 제공한다. 2일 트리니티항공에 따르면 이번 프로모션은 탑승 기간은 내년 2월28일까지다. 항공권 예매 시 할인코드 DEC26을 입력하면 최대 12% 할인 혜택을 받을 수 있다. 결제 금액에 따라 추가로 사용할 수 있는 할인 쿠폰도 제공된다. 항공권 결제 시 금액 구간별로 최대 ...",
+     "summary": [
+      "트리니티항공이 13일까지 해외 노선을 대상으로 최대 12% 할인된 가격에 항공권을 제공한다.",
+      "2일 트리니티항공에 따르면 이번 프로모션은 탑승 기간은 내년 2월28일까지다.",
+      "항공권 예매 시 할인코드 DEC26을 입력하면 최대 12% 할인 혜택을 받을 수 있다."
+     ],
+     "link": "https://www.msn.com/ko-kr/travel/%ED%95%AD%EA%B3%B5-%EC%97%AC%ED%96%89/%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%ED%95%B4%EC%99%B8-%EB%85%B8%EC%84%A0-%ED%95%AD%EA%B3%B5%EA%B6%8C-%ED%95%A0%EC%9D%B8-%EC%8F%9C%EB%8B%A4-%EC%B5%9C%EB%8C%80-12/ar-AA2iErke",
+     "source": "뉴시스 on MSN",
+     "date": "2026-12-01T15:38:36.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 해외노선 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "lpdGlkQWlpaTB2RkRRbUlyUktQMmpFMjJSSFdaQjBxRE1BMWhneU5MVTFLcGduVWZPVDdTczE4Q01zRERITXg4SUpsZEdfbmhhNzZkZkZZQWJNSkE3eEdfdg|트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\"",
+     "kind": "airline",
+     "title": "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\"",
+     "desc": "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\" 뉴시스",
+     "summary": [
+      "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\" 뉴시스…"
+     ],
+     "link": "https://www.newsis.com/view/NISX20261202_0003891734",
+     "source": "뉴시스",
+     "date": "2026-12-01T23:38:36.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\"",
+      "등록 2026.12.02 08:38:36",
+      "*재판매 및 DB 금지",
+      "[대구=뉴시스] 박준 기자 = 트리니티항공이 13일까지 해외 노선을 대상으로 최대 12% 할인된 가격에 항공권을 제공한다.",
+      "2일 트리니티항공에 따르면 이번 프로모션은 탑승 기간은 내년 2월28일까지다.",
+      "항공권 예매 시 할인코드 DEC26을 입력하면 최대 12% 할인 혜택을 받을 수 있다.",
+      "항공권 결제 시 금액 구간별로 최대 3만원의 추가 할인 혜택을 받을 수 있다.",
+      "트리니티항공 탑승객는 유럽 기차 최대 8% 할인 및 빅버스 투어 20% 할인, 밀리의서재 with TRINITY 등의 혜택을 누릴 수 있다.",
+      "트리니티항공은 홈페이지 신규 회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영 중이다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "JnZmpiYXJjYVVSQXFTZHQ1ckYxRXFvcmtnYzFVZGRPQ1lUX3BVVWdDYXNRZW42b1lqbXRycWhwWlhXeG9ub3lQWFljdm1rLVl3UlJoTHFPWkE3MmlTUk1YUQ|트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택",
+     "kind": "airline",
+     "title": "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택",
+     "desc": "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택 싱글리스트",
+     "summary": [
+      "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택 싱글리스트…"
+     ],
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786430",
+     "source": "싱글리스트",
+     "date": "2026-12-01T23:58:05.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택",
+      "연말연시를 맞아 해외여행을 계획하는 이들이 늘어나는 가운데 트리니티항공이 해외 노선 항공권 할인 프로모션을 오는 13일까지 진행한다.",
+      "탑승 기간은 내년 2월 28일까지로 노선별 상이하다.",
+      "먼저 항공권 예매 단계에서 즉시 사용 가능한 할인코드를 제공하며 ‘DEC26’을 입력하면 최대 12% 할인 혜택을 받을 수 있다.",
+      "항공권 예매 시 해당 코드를 적용하면 운임 종류, 탑승 기간, 노선에 따라 할인 혜택이 적용되며 일부 노선의 경우 비즈니스석 할인까지 포함해 고객 선택의 폭을 한층 넓혔다.",
+      "해외 노선 항공권 결제 시 금액 구간별로 최대 3만원의 추가 할인 쿠폰을 증정하며 결제 단계에서 쿠폰을 내려받아 즉시 적용할 수 있다.",
+      "트리니티항공 탑승객이라면 △유럽 기차 최대 8% 할인 △빅버스 투어 20% 할인 △밀리의서재 with TRINITY 등의 혜택을 누릴 수 있으며 프로모션 관련 자세한 내용은 트리니티항공 공식 홈페이지에서 확인 가능하다.",
+      "이와 함께 홈페이지 신규회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영하고 있어 이번 프로모션과 시너지를 더해 더욱 실속 있는 여행을 즐길 수 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "tN05YbTJ1UHZuQ1hjUEJpblV1enNqRkgwNk8tVmN4dTBiRTdnc2pQcUhCenU4UDdBWjhyZ19Hc0hTaVZvV29hNWRFekROS25iUjFiZzVqSWhkVkhRZllLVG4|“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션",
+     "kind": "airline",
+     "title": "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션",
+     "desc": "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션 서울경제TV",
+     "summary": [
+      "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션 서울경제TV…"
+     ],
+     "link": "https://www.sentv.co.kr/article/view/sentv202612020046",
+     "source": "서울경제TV",
+     "date": "2026-12-02T00:32:13.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션",
+      "할인코드 DEC26 입력 시 최대 12% 할인",
+      "일부 국제선 비즈니스석까지 할인 혜택 적용",
+      "[서울경제TV=김지송 인턴기자] 트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 운임 할인과 현지 교통수단 제휴 혜택을 제공한다.",
+      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다.",
+      "탑승 가능 기간은 노선별로 상이하며 최대 2027년 2월 28일까지다.",
+      "연말연초 해외여행 수요는 국제선 항공권 판매에도 영향을 미치는 주요 요인이다.",
+      "항공권 예매 시 할인코드 ‘DEC26’을 입력하면 최대 12%의 운임 할인을 받을 수 있다.",
+      "할인율은 운임 종류와 탑승 기간, 노선에 따라 달라지며 일부 노선에서는 비즈니스석에도 할인 혜택이 적용된다.",
+      "항공권 결제 금액에 따라 최대 3만 원의 추가 할인 쿠폰도 제공한다.",
+      "트리니티항공 탑승객은 △유럽 기차 최대 8% 할인 △빅버스 투어 20% 할인 △밀리의서재 제휴 서비스 등을 이용할 수 있다.",
+      "트리니티항공은 공식 홈페이지 신규 가입 회원을 대상으로 웰컴 쿠폰팩도 제공하고 있다.",
+      "발권 수수료 면제와 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택도 상시 운영 중이다.",
+      "노선별 할인율과 탑승 가능 기간, 세부 제휴 혜택은 트리니티항공 공식 홈페이지에서 확인할 수 있다.",
+      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 운임 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "연말 프로모션",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "MzhWTF81VUJib1otRUhDaGR2QnhrQm9ENTZZcHRvMjNKWXZyZF8wRU9YLTdtNFZ2VkE4VEMtaHc1aTliY3hTZUpob09uNDZIbng1eF91aWhHcWNvN2Qtclo0|트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션",
+     "kind": "airline",
+     "title": "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션",
+     "desc": "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션 BBS불교방송",
+     "summary": [
+      "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션 BBS불교방송…"
+     ],
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122361",
+     "source": "BBS불교방송",
+     "date": "2026-12-02T01:19:19.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션",
+      "13일까지 진행…내년 2월 28일까지 탑승 가능",
+      "결제 금액별 최대 3만 원 추가 할인…유럽 기차·빅버스 투어 제휴 혜택도",
+      "트리니티항공이 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행합니다.",
+      "트리니티항공은 오는 13일까지 항공권 예매 단계에서 즉시 사용할 수 있는 할인코드와 결제 금액별 추가 할인 쿠폰을 제공한다고 오늘 밝혔습니다.",
+      "이번 프로모션의 탑승 기간은 내년 2월 28일까지로 노선별로 다릅니다.",
+      "할인코드 ‘DEC26’을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인을 받을 수 있으며, 일부 노선은 비즈니스석에도 할인 혜택이 적용됩니다.",
+      "해외 노선 항공권 결제 금액에 따라 최대 3만 원의 추가 할인 쿠폰도 제공됩니다.",
+      "트리니티항공 탑승객은 유럽 기차 최대 8% 할인, 빅버스 투어 20% 할인, ‘밀리의서재 위드 트리니티’ 등의 혜택을 이용할 수 있습니다.",
+      "트리니티항공은 홈페이지 신규 회원에게 제공하는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택도 상시 운영하고 있습니다.",
+      "트리니티항공 관계자는 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 말했습니다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "ZlVy1YaGNmcG9qWk1VZk9ZbTFFbVVBY2w3T3NXY1RIYzFzNDdqTzdLc2swZHA4b0ptdFg5NS1uSF9iWVJmVE9sakZGbEt6eGl2MjI3OXR3U3BIa2xjUnRKZw|트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행",
+     "kind": "airline",
+     "title": "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행",
+     "desc": "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행 중앙이코노미뉴스",
+     "summary": [
+      "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행 중앙이코노미뉴스…"
+     ],
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568056",
+     "source": "중앙이코노미뉴스",
+     "date": "2026-12-02T02:35:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행",
+      "오는 13일까지 진행...탑승 기간 내년 2월 28일까지",
+      "결제 금액별 최대 3만원 추가 할인 및 제휴 혜택 제공",
+      "[중앙이코노미뉴스 송태원] 트리니티항공이 연말연초 해외여행 수요에 맞춰 항공권 할인과 현지 관광 서비스 제휴 혜택을 마련했다.",
+      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
+      "탑승 기간은 내년 2월 28일까지로 노선별로 상이하다.",
+      "고객은 항공권 예매 시 할인코드를 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%의 할인 혜택을 받을 수 있다.",
+      "항공권 결제 금액에 따라 최대 3만원의 추가 할인 쿠폰도 제공한다.",
+      "트리니티항공 탑승객은 유럽 기차 최대 8% 할인, 빅버스 투어 20% 할인, 밀리의서재 제휴 서비스 등을 이용할 수 있다.",
+      "트리니티항공은 이와 별도로 홈페이지 신규 가입 회원을 대상으로 웰컴 쿠폰팩을 제공하고 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영하고 있다.",
+      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "연말연초 해외여행객 대상 할인 프로모션",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.discoverynews.kr/news/articleView.html|트리니티항공 , 국제선 운임·제휴 연계 연말연초 이용객 대상 기획전 운.",
+     "kind": "airline",
+     "title": "트리니티항공 , 국제선 운임·제휴 연계 연말연초 이용객 대상 기획전 운...",
+     "desc": "트리니티항공 은 국제선 노선 이용객을 대상으로 항공 권 운임 조정 및 제휴 프로그램을 연계한 기획전을... ■ 예매 단계 할인 코드·결제 구간별 쿠폰 운영… 일부 노선 비즈니스석 포함 예매 과정에서는 전용 코드 입력...",
+     "summary": [
+      "트리니티항공 은 국제선 노선 이용객을 대상으로 항공 권 운임 조정 및 제휴 프로그램을 연계한 기획전을...",
+      "■ 예매 단계 할인 코드·결제 구간별 쿠폰 운영… 일부 노선 비즈니스석 포함 예매 과정에서는 전용 코드 입력…"
+     ],
+     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1108485",
+     "source": "네이버 뉴스",
+     "date": "2026-12-02T00:52:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공은 국제선 노선 이용객을 대상으로 항공권 운임 조정 및 제휴 프로그램을 연계한 기획전을 오는 13일까지 진행한다.",
+      "이번 기획전의 대상 탑승 기간은 내년 2월 28일까지로, 세부 적용 시기는 취항 노선별로 다르게 운영된다.",
+      "예매 단계 할인코드·결제 구간별 쿠폰 운영… 일부 노선 비즈니스석 포함",
+      "예매 과정에서는 전용 코드 입력 방식이 적용된다.",
+      "항공권 예약 단계에서 할인코드 ‘DEC26’을 입력하면 운임 종류와 탑승 기간, 노선 조건에 따라 운임 조정이 반영되며, 일부 노선의 경우 비즈니스석 운임에도 해당 조건이 포함된다.",
+      "항공권 외에 현지 이동과 문화 콘텐츠를 연계한 탑승객 대상 제휴 프로그램도 함께 마련됐다.",
+      "트리니티항공 탑승객을 대상으로",
+      "아울러 트리니티항공은 신규 회원 가입 시 제공되는 쿠폰팩과 발권 수수료 면제, 운임 알림 서비스, 회원 전용 코드 등 상시 멤버십 제도를 함께 운영하고 있다.",
+      "트리니티항공 관계자는 “연말연초 해외 이동을 계획하는 이용객들을 위해 노선별 운임 조건과 제휴 프로그램을 구성했다”며 “앞으로도 안전 운항을 최우선 과제로 두고 이용객 편의를 높이는 노선 운영과 제휴 서비스를 이어가겠다”고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 운임 할인코드 기획전",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "연말연초 기획전",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "D%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%EC%97%B0%EB%A7%90-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98/ar-AA2iETAX|항공권부터 현지 교통까지... 트리니티항공, 연말 프로모션",
+     "kind": "airline",
+     "title": "항공권부터 현지 교통까지... 트리니티항공, 연말 프로모션",
+     "desc": "[서울경제TV=김지송 인턴기자] 트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 운임 할인과 현지 교통수단 제휴 혜택을 제공한다.트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다. 탑승 가능 기간은 노선별로 상이하며 최대 2027년 2월 28일까지다.연말연초 해외여행 수요는 국제선 항공권 판매에도 영향을 ...",
+     "summary": [
+      "트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 운임 할인과 현지 교통수단 제휴 혜택을 제공한다.",
+      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다.",
+      "탑승 가능 기간은 노선별로 상이하며 최대 2027년 2월 28일까지다."
+     ],
+     "link": "https://www.msn.com/ko-kr/news/other/%ED%95%AD%EA%B3%B5%EA%B6%8C%EB%B6%80%ED%84%B0-%ED%98%84%EC%A7%80-%EA%B5%90%ED%86%B5%EA%B9%8C%EC%A7%80-%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%EC%97%B0%EB%A7%90-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98/ar-AA2iETAX",
+     "source": "서울경제TV SEN on MSN",
+     "date": "2026-12-01T16:32:13.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 운임 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "연말 프로모션",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eWViUlJZT21sN1QtdTFja3lENWtZbWk2MkZncDRRVkUyTW9SVXphb0VXbXRfbThpelFpQ0tseFlLWmdteDNmbUdLZE8zTHdMTk5LR3VFUENieXFOa0hIX1hN|[항공 Pick] 진에어, 스타링크 와이파이 도입…트리니티, 국제선 프로",
+   "kind": "airline",
+   "title": "[항공 Pick] 진에어, 스타링크 와이파이 도입…트리니티, 국제선 프로모션",
+   "desc": "[항공 Pick] 진에어, 스타링크 와이파이 도입…트리니티, 국제선 프로모션 라이센스뉴스",
+   "summary": [
+    "[항공 Pick] 진에어, 스타링크 와이파이 도입…트리니티, 국제선 프로모션 라이센스뉴스…"
+   ],
+   "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212394",
+   "source": "라이센스뉴스",
+   "date": "2026-12-02T01:15:00.000Z",
+   "found": "2026-12-02",
+   "cards": [],
+   "airlines": [
+    "LJ",
+    "ZE",
+    "TW"
+   ],
+   "countries": [
+    "일본",
+    "중국",
+    "홍콩",
+    "마카오"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 86900,
+    "trip": "oneway"
+   },
+   "query": "트리니티항공 {특가말}",
+   "bodyAt": "2026-12-02",
+   "body": [
+    "[항공 Pick] 진에어, 스타링크 와이파이 도입…트리니티, 국제선 프로모션",
+    "저궤도 위성통신망 기반의 스타링크 도입으로 탑승객은 기내에서 별도 요금 없이 동영상 스트리밍과 메신저 등 일반 데이터 서비스를 이용할 수 있게 됐다.",
+    "진에어는 순차적인 설비 작업을 거쳐 년말까지 전 항공기로 서비스를 확대할 방침이다.",
+    "진에어 관계자는 “앞으로도 차별화된 서비스를 지속적으로 선보일 것”이라고 밝혔다.",
+    "트리니티항공은 연말연초 해외 출국 수요에 대응해 안전 운항을 기반으로 한 운임 우대 및 제휴 프로그램을 내년 2월 28일까지 운영한다고 밝혔다.",
+    "이번 행사는 오는 13일까지 항공권을 예매하는 고객을 대상으로 한다.",
+    "예매 시 프로모션 코드를 입력하면 노선과 좌석 등급에 따라 운임을 최대 12% 할인받을 수 있다.",
+    "트리니티항공 관계자는 “고객을 대상으로 유럽 철도와 빅버스 투어 우대 등 현지 제휴 혜택을 제공할 예정”이라고 밝혔다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "트리니티항공 국제선 운임 할인 프로모션",
+    "airlines": [
+     "트리니티항공"
+    ],
+    "name": null,
+    "book": {
+     "from": null,
+     "to": "2026-12-13"
+    },
+    "board": {
+     "from": null,
+     "to": "2027-02-28"
+    },
+    "price": null,
+    "trip": null,
+    "pct": 12,
+    "seoul": null,
+    "at": "2026-12-02",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-02T01:15:00.000Z",
+   "lastFound": "2026-12-02",
+   "more": [
+    {
+     "id": "https://www.edaily.co.kr/News/Read|연말 수요 잡아라… 항공 업계, 노선 확대· 할인 공세로 특수 공략",
+     "kind": "airline",
+     "title": "연말 수요 잡아라… 항공 업계, 노선 확대· 할인 공세로 특수 공략",
+     "desc": "노선 특가 를 내놨다. 편도 총액 기준 부산발 일본 8만6900원, 중국 11만1900원, 동남아 15만7900원부터다. 진에어는 부산발 국제선 최대 15% 할인 에 2006~2008년생 대상 쿠폰팩을 더했고, 제주 항공 과 이스타항공 은 수험생...",
+     "summary": [
+      "노선 특가 를 내놨다.",
+      "편도 총액 기준 부산발 일본 8만6900원, 중국 11만1900원, 동남아 15만7900원부터다.",
+      "진에어는 부산발 국제선 최대 15% 할인 에 2006~2008년생 대상 쿠폰팩을 더했고, 제주 항공 과 이스타항공 은 수험생…"
+     ],
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03070086645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "source": "네이버 뉴스",
+     "date": "2026-11-30T06:56:00.000Z",
+     "found": "2026-11-30",
+     "cards": [],
+     "airlines": [
+      "LJ",
+      "ZE"
+     ],
+     "countries": [
+      "일본",
+      "중국",
+      "홍콩"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 86900,
+      "trip": "oneway"
+     },
+     "query": "이스타항공 {특가말}",
+     "bodyAt": "2026-11-30",
+     "body": [
+      "에어프레미아는 다음 달 6일 첫 중국 정기노선인 인천~닝보에 주 3회 취항한다.",
+      "취항 기념 최대 20% 할인을 적용해 왕복 총액 기준 이코노미 최저 35만8760원부터 판매 중이다.",
+      "에어부산은 국제선 28개 노선 특가를 내놨다.",
+      "편도 총액 기준 부산발 일본 8만6900원, 중국 11만1900원, 동남아 15만7900원부터다.",
+      "진에어는 부산발 국제선 최대 15% 할인에 2006~2008년생 대상 쿠폰팩을 더했고, 제주항공과 이스타항공은 수험생 할인에 나섰다.",
+      "파라타항공은 내년 5월 1일 인천~로스앤젤레스(LA) 노선에 A330-200(260석)을 투입해 매일 운항한다.",
+      "이를 기념해 30일까지 왕복 총액 기준 이코노미 99만6800원, 비즈니스 509만6800원부터 특가 운임을 판매하고, 마이리얼트립 투어·액티비티 최대 12% 할인과 이심(eSIM) 혜택도 붙였다.",
+      "에어서울은 다음 달 개막하는 ‘코리아그랜드세일’에 맞춰 해외발 인천행 전 노선을 최대 97% 할인하고 한복 대여 제휴 혜택을 내걸었다.",
+      "이스타항공도 부산~홍콩 취항을 기념해 환대 행사를 열었다.",
+      "항공업계 관계자는 “관건은 성수기 수요를 실적 개선으로 연결할 수 있느냐다”라면서 “노선 확대와 할인 경쟁이 동시에 격화하는 만큼, 신규 노선이 안착하고 운임 방어까지 이어질지가 연말 특수 효과를 가를 전망”이라고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 노선 특가·할인 소식",
+      "airlines": [
+       "에어프레미아",
+       "에어부산",
+       "진에어",
+       "제주항공",
+       "이스타항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": 86900,
+      "trip": "편도",
+      "pct": 20,
+      "seoul": true,
+      "at": "2026-11-30",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://thetravelnews.co.kr/2026/12/jinair-december-domestic-flight-sale/|진에어 국내선 특가, 제주 2만9400원부터… 국제선 부가서비스도 할인",
+     "kind": "airline",
+     "title": "진에어 국내선 특가, 제주 2만9400원부터… 국제선 부가서비스도 할인",
+     "desc": "진에어 국내선 특가가 12월 13일까지 진행된다. 청주발 제주행은 편도 총액 2만9400원부터이며 무료 위탁수하물 15kg이 포함된다. 국내선 10개 노선별 운임과 국제선 수하물·좌석·기내식 등 부가서비스 할인 혜택을 소개한다.",
+     "summary": [
+      "진에어 국내선 특가가 12월 13일까지 진행된다.",
+      "청주발 제주행은 편도 총액 2만9400원부터이며 무료 위탁수하물 15kg이 포함된다.",
+      "국내선 10개 노선별 운임과 국제선 수하물·좌석·기내식 등 부가서비스 할인 혜택을 소개한다."
+     ],
+     "link": "https://thetravelnews.co.kr/2026/12/jinair-december-domestic-flight-sale/",
+     "source": "여행레저신문",
+     "date": "2026-11-30T23:26:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 29400,
+      "trip": "oneway"
+     },
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-12-01",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 특가·부가서비스 할인 중심",
+      "airlines": [
+       "진에어"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "97%B0%EB%A7%90-%ED%8A%B9%EA%B0%80-%EC%A0%9C%EC%A3%BC%ED%96%89-2%EB%A7%8C%EC%9B%90%EB%8C%80%EB%B6%80%ED%84%B0/ar-AA2iBOt9|진에어, 국내선 10개 노선 연말 특가…제주행 2만원대부터",
+     "kind": "airline",
+     "title": "진에어, 국내선 10개 노선 연말 특가…제주행 2만원대부터",
+     "desc": "진에어가 연말 여행 수요를 겨냥해 제주·여수·사천 등 국내선 10개 노선의 항공권을 특가 판매한다. 국제선 이용객에게는 수하물과 사전 좌석, 기내식 등 부가서비스 할인 쿠폰 5종을 제공한다.진에어는 오는 13일까지 ‘12월 제철코어 국내선 특집’ 프로모션을 진행한다. 특정 계절에 즐길 수 있는 음식과 장소, 체험을 찾아 소비하는 트렌드인 제철코어를 반영해 ...",
+     "summary": [
+      "진에어가 연말 여행 수요를 겨냥해 제주·여수·사천 등 국내선 10개 노선의 항공권을 특가 판매한다.",
+      "국제선 이용객에게는 수하물과 사전 좌석, 기내식 등 부가서비스 할인 쿠폰 5종을 제공한다.",
+      "진에어는 오는 13일까지 ‘12월 제철코어 국내선 특집’ 프로모션을 진행한다."
+     ],
+     "link": "https://www.msn.com/ko-kr/news/other/%EC%A7%84%EC%97%90%EC%96%B4-%EA%B5%AD%EB%82%B4%EC%84%A0-10%EA%B0%9C-%EB%85%B8%EC%84%A0-%EC%97%B0%EB%A7%90-%ED%8A%B9%EA%B0%80-%EC%A0%9C%EC%A3%BC%ED%96%89-2%EB%A7%8C%EC%9B%90%EB%8C%80%EB%B6%80%ED%84%B0/ar-AA2iBOt9",
+     "source": "M투데이 on MSN",
+     "date": "2026-11-30T23:55:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 20000,
+      "trip": "oneway?"
+     },
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-12-01",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 특가, 국제선은 쿠폰만",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "12월 제철코어 국내선 특집",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://kpenews.com/View.aspx|[플라이H!] 연말 여객 모으는 LCC..진에어 특가·트리니티 마카오 취",
+     "kind": "airline",
+     "title": "[플라이H!] 연말 여객 모으는 LCC..진에어 특가·트리니티 마카오 취항",
+     "desc": "국내외 여러 항공사의 각종 할인, 이벤트, 노선 정보를 제공한다. 이를 통해 여행이나 출장 계획을 손쉽고 합리적으로 할 수 있도록 돕는다. [한국정경신문=정아람 기자] 저비용항공사(LCC)들이 연말 여행 성수기인 12월을 맞아 운임 할인과 신규 취항을 앞세워 국내외 여객 수요 확보에 주력하고 있다. 1일 항공업계에 따르면 진에어와 트리니티항공은 이날부터 연 ...",
+     "summary": [
+      "국내외 여러 항공사의 각종 할인, 이벤트, 노선 정보를 제공한다.",
+      "[한국정경신문=정아람 기자] 저비용항공사(LCC)들이 연말 여행 성수기인 12월을 맞아 운임 할인과 신규 취항을 앞세워 국내외 여객 수요 확보에 주력하고 있다.",
+      "1일 항공업계에 따르면 진에어와 트리니티항공은 이날부터 연…"
+     ],
+     "link": "https://kpenews.com/View.aspx?No=4337152",
+     "source": "한국정경신문",
+     "date": "2026-11-30T11:35:00.000Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ",
+      "TW"
+     ],
+     "countries": [
+      "마카오"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-01",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "LCC 운임 할인·특가 소식",
+      "airlines": [
+       "진에어",
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
    "id": "c:https://cafe.naver.com/hotellife/1366156|에어마카오 위대한 특가 오늘부터 시작합니다! (왕복 15만원대부터)",
    "kind": "airline",
    "community": true,
@@ -2047,515 +3384,6 @@
       "pct": null,
       "seoul": null,
       "at": "2026-11-27",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
-   "id": "https://www.shinailbo.co.kr/news/articleView.html|트리니티항공, 연말 해외여행 수요 공략…국제선 최대 12% 할인",
-   "kind": "airline",
-   "title": "트리니티항공, 연말 해외여행 수요 공략…국제선 최대 12% 할인",
-   "desc": "트리니티항공이 연말연시 해외여행 수요를 겨냥해 국제선 항공권 할인에 나선다. 트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다. 탑승 기간은 내년 2월28일까지로 노선별로 상이하다. 항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인 혜택을 받을 수 ...",
-   "summary": [
-    "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
-    "탑승 기간은 내년 2월28일까지로 노선별로 상이하다.",
-    "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인 혜택을 받을 수…"
-   ],
-   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090203",
-   "source": "신아일보",
-   "date": "2026-12-01T10:15:00.000Z",
-   "found": "2026-12-02",
-   "cards": [],
-   "airlines": [
-    "TW"
-   ],
-   "countries": [
-    "필리핀"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": null,
-   "query": "트리니티항공 {특가말}",
-   "bodyAt": "2026-12-02",
-   "body": [
-    "트리니티항공이 연말연시 해외여행 수요를 겨냥해 국제선 항공권 할인에 나선다.",
-    "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
-    "탑승 기간은 내년 2월28일까지로 노선별로 상이하다.",
-    "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인 혜택을 받을 수 있다.",
-    "해외 노선 항공권 결제금액에 따라 최대 3만원의 추가 할인 쿠폰도 제공한다.",
-    "트리니티항공 탑승객은 유럽 기차 최대 8% 할인과 빅버스 투어 20% 할인, 밀리의서재 제휴 서비스 등을 이용할 수 있다.",
-    "트리니티항공은 신규 회원 대상 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택도 상시 운영하고 있다.",
-    "트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다\"며 \"앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다\"고 말했다."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "항공사 국제선 운임 할인 프로모션",
-    "airlines": [
-     "트리니티항공"
-    ],
-    "name": "연말 해외여행 프로모션",
-    "book": {
-     "from": null,
-     "to": "2026-12-13"
-    },
-    "board": {
-     "from": null,
-     "to": "2027-02-28"
-    },
-    "price": null,
-    "trip": null,
-    "pct": 12,
-    "seoul": null,
-    "at": "2026-12-02",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-02T00:52:00.000Z",
-   "lastFound": "2026-12-02",
-   "more": [
-    {
-     "id": "https://www.newsfreezone.co.kr/news/articleView.html|트리니티항공, 해외여행 수요 공략···국제선 최대 12% 할인",
-     "kind": "airline",
-     "title": "트리니티항공, 해외여행 수요 공략···국제선 최대 12% 할인",
-     "desc": "트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 국제선 항공권 할인 행사를 진행한다고 2일 밝혔다.탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%의 할인 혜택 ...",
-     "summary": [
-      "트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 국제선 항공권 할인 행사를 진행한다고 2일 밝혔다.",
-      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
-      "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%의 할인 혜택…"
-     ],
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722377",
-     "source": "뉴스프리존",
-     "date": "2026-12-01T10:29:00.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 국제선 항공권 할인 행사를 진행한다고 2일 밝혔다.",
-      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
-      "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%의 할인 혜택을 받을 수 있다.",
-      "국제선 항공권 결제 금액에 따라 최대 3만원의 추가 할인 쿠폰도 제공한다.",
-      "트리니티항공 탑승객을 대상으로 유럽 철도 이용권 최대 8% 할인, 빅버스 투어 20% 할인 등을 제공한다.",
-      "트리니티항공은 홈페이지 회원을 대상으로 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등의 멤버십 제도도 운영하고 있다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "국제선 항공권 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.cstimes.com/news/articleView.html|트리니티항공, 오는 13일까지 해외 노선 항공권 혜택… 최대 12% 할인",
-     "kind": "airline",
-     "title": "트리니티항공, 오는 13일까지 해외 노선 항공권 혜택… 최대 12% 할인",
-     "desc": "컨슈머타임스=이정화 기자 | 트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다. 탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다. 우선 항공권 예매 단계에서 즉시 활용할 수 있는 전용 할인코드를 제공한다. 예매창에 할인코드 'DEC26'을 입력하면 운임 종류 ...",
-     "summary": [
-      "컨슈머타임스=이정화 기자 | 트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
-      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
-      "예매창에 할인코드 'DEC26'을 입력하면 운임 종류…"
-     ],
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730270",
-     "source": "컨슈머타임스",
-     "date": "2026-12-01T14:02:00.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "컨슈머타임스=이정화 기자 | 트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
-      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
-      "우선 항공권 예매 단계에서 즉시 활용할 수 있는 전용 할인코드를 제공한다.",
-      "예매창에 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%까지 운임 할인을 받을 수 있다.",
-      "특히 일부 노선의 경우 비즈니스석에도 할인코드가 적용돼 합리적인 가격에 프리미엄 좌석을 이용하려는 고객의 선택 폭을 넓혔다.",
-      "국제선 항공권 결제 시 금액 구간별로 최대 3만 원의 추가 할인 쿠폰이 지급되며, 결제 단계에서 쿠폰을 내려받아 즉시 사용할 수 있다.",
-      "트리니티항공 탑승객은 유럽 주요 노선 기차 이용권 최대 8% 할인과 글로벌 시티투어 '빅버스 투어' 20% 할인, 독서 플랫폼 제휴 서비스인 '밀리의서재 with TRINITY' 등의 혜택을 누릴 수 있다.",
-      "트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다\"며 \"앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다\"고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "8-%EB%85%B8%EC%84%A0-%ED%95%AD%EA%B3%B5%EA%B6%8C-%ED%95%A0%EC%9D%B8-%EC%8F%9C%EB%8B%A4-%EC%B5%9C%EB%8C%80-12/ar-AA2iErke|트리니티항공, 해외 노선 항공권 할인 쏜다… 최대 12%",
-     "kind": "airline",
-     "title": "트리니티항공, 해외 노선 항공권 할인 쏜다… 최대 12%",
-     "desc": "트리니티항공이 13일까지 해외 노선을 대상으로 최대 12% 할인된 가격에 항공권을 제공한다. 2일 트리니티항공에 따르면 이번 프로모션은 탑승 기간은 내년 2월28일까지다. 항공권 예매 시 할인코드 DEC26을 입력하면 최대 12% 할인 혜택을 받을 수 있다. 결제 금액에 따라 추가로 사용할 수 있는 할인 쿠폰도 제공된다. 항공권 결제 시 금액 구간별로 최대 ...",
-     "summary": [
-      "트리니티항공이 13일까지 해외 노선을 대상으로 최대 12% 할인된 가격에 항공권을 제공한다.",
-      "2일 트리니티항공에 따르면 이번 프로모션은 탑승 기간은 내년 2월28일까지다.",
-      "항공권 예매 시 할인코드 DEC26을 입력하면 최대 12% 할인 혜택을 받을 수 있다."
-     ],
-     "link": "https://www.msn.com/ko-kr/travel/%ED%95%AD%EA%B3%B5-%EC%97%AC%ED%96%89/%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%ED%95%B4%EC%99%B8-%EB%85%B8%EC%84%A0-%ED%95%AD%EA%B3%B5%EA%B6%8C-%ED%95%A0%EC%9D%B8-%EC%8F%9C%EB%8B%A4-%EC%B5%9C%EB%8C%80-12/ar-AA2iErke",
-     "source": "뉴시스 on MSN",
-     "date": "2026-12-01T15:38:36.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 해외노선 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "lpdGlkQWlpaTB2RkRRbUlyUktQMmpFMjJSSFdaQjBxRE1BMWhneU5MVTFLcGduVWZPVDdTczE4Q01zRERITXg4SUpsZEdfbmhhNzZkZkZZQWJNSkE3eEdfdg|트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\"",
-     "kind": "airline",
-     "title": "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\"",
-     "desc": "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\" 뉴시스",
-     "summary": [
-      "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\" 뉴시스…"
-     ],
-     "link": "https://www.newsis.com/view/NISX20261202_0003891734",
-     "source": "뉴시스",
-     "date": "2026-12-01T23:38:36.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\"",
-      "등록 2026.12.02 08:38:36",
-      "*재판매 및 DB 금지",
-      "[대구=뉴시스] 박준 기자 = 트리니티항공이 13일까지 해외 노선을 대상으로 최대 12% 할인된 가격에 항공권을 제공한다.",
-      "2일 트리니티항공에 따르면 이번 프로모션은 탑승 기간은 내년 2월28일까지다.",
-      "항공권 예매 시 할인코드 DEC26을 입력하면 최대 12% 할인 혜택을 받을 수 있다.",
-      "항공권 결제 시 금액 구간별로 최대 3만원의 추가 할인 혜택을 받을 수 있다.",
-      "트리니티항공 탑승객는 유럽 기차 최대 8% 할인 및 빅버스 투어 20% 할인, 밀리의서재 with TRINITY 등의 혜택을 누릴 수 있다.",
-      "트리니티항공은 홈페이지 신규 회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영 중이다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "JnZmpiYXJjYVVSQXFTZHQ1ckYxRXFvcmtnYzFVZGRPQ1lUX3BVVWdDYXNRZW42b1lqbXRycWhwWlhXeG9ub3lQWFljdm1rLVl3UlJoTHFPWkE3MmlTUk1YUQ|트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택",
-     "kind": "airline",
-     "title": "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택",
-     "desc": "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택 싱글리스트",
-     "summary": [
-      "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택 싱글리스트…"
-     ],
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786430",
-     "source": "싱글리스트",
-     "date": "2026-12-01T23:58:05.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택",
-      "연말연시를 맞아 해외여행을 계획하는 이들이 늘어나는 가운데 트리니티항공이 해외 노선 항공권 할인 프로모션을 오는 13일까지 진행한다.",
-      "탑승 기간은 내년 2월 28일까지로 노선별 상이하다.",
-      "먼저 항공권 예매 단계에서 즉시 사용 가능한 할인코드를 제공하며 ‘DEC26’을 입력하면 최대 12% 할인 혜택을 받을 수 있다.",
-      "항공권 예매 시 해당 코드를 적용하면 운임 종류, 탑승 기간, 노선에 따라 할인 혜택이 적용되며 일부 노선의 경우 비즈니스석 할인까지 포함해 고객 선택의 폭을 한층 넓혔다.",
-      "해외 노선 항공권 결제 시 금액 구간별로 최대 3만원의 추가 할인 쿠폰을 증정하며 결제 단계에서 쿠폰을 내려받아 즉시 적용할 수 있다.",
-      "트리니티항공 탑승객이라면 △유럽 기차 최대 8% 할인 △빅버스 투어 20% 할인 △밀리의서재 with TRINITY 등의 혜택을 누릴 수 있으며 프로모션 관련 자세한 내용은 트리니티항공 공식 홈페이지에서 확인 가능하다.",
-      "이와 함께 홈페이지 신규회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영하고 있어 이번 프로모션과 시너지를 더해 더욱 실속 있는 여행을 즐길 수 있다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "tN05YbTJ1UHZuQ1hjUEJpblV1enNqRkgwNk8tVmN4dTBiRTdnc2pQcUhCenU4UDdBWjhyZ19Hc0hTaVZvV29hNWRFekROS25iUjFiZzVqSWhkVkhRZllLVG4|“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션",
-     "kind": "airline",
-     "title": "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션",
-     "desc": "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션 서울경제TV",
-     "summary": [
-      "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션 서울경제TV…"
-     ],
-     "link": "https://www.sentv.co.kr/article/view/sentv202612020046",
-     "source": "서울경제TV",
-     "date": "2026-12-02T00:32:13.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션",
-      "할인코드 DEC26 입력 시 최대 12% 할인",
-      "일부 국제선 비즈니스석까지 할인 혜택 적용",
-      "[서울경제TV=김지송 인턴기자] 트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 운임 할인과 현지 교통수단 제휴 혜택을 제공한다.",
-      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다.",
-      "탑승 가능 기간은 노선별로 상이하며 최대 2027년 2월 28일까지다.",
-      "연말연초 해외여행 수요는 국제선 항공권 판매에도 영향을 미치는 주요 요인이다.",
-      "항공권 예매 시 할인코드 ‘DEC26’을 입력하면 최대 12%의 운임 할인을 받을 수 있다.",
-      "할인율은 운임 종류와 탑승 기간, 노선에 따라 달라지며 일부 노선에서는 비즈니스석에도 할인 혜택이 적용된다.",
-      "항공권 결제 금액에 따라 최대 3만 원의 추가 할인 쿠폰도 제공한다.",
-      "트리니티항공 탑승객은 △유럽 기차 최대 8% 할인 △빅버스 투어 20% 할인 △밀리의서재 제휴 서비스 등을 이용할 수 있다.",
-      "트리니티항공은 공식 홈페이지 신규 가입 회원을 대상으로 웰컴 쿠폰팩도 제공하고 있다.",
-      "발권 수수료 면제와 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택도 상시 운영 중이다.",
-      "노선별 할인율과 탑승 가능 기간, 세부 제휴 혜택은 트리니티항공 공식 홈페이지에서 확인할 수 있다.",
-      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 운임 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "연말 프로모션",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.discoverynews.kr/news/articleView.html|트리니티항공 , 국제선 운임·제휴 연계 연말연초 이용객 대상 기획전 운.",
-     "kind": "airline",
-     "title": "트리니티항공 , 국제선 운임·제휴 연계 연말연초 이용객 대상 기획전 운...",
-     "desc": "트리니티항공 은 국제선 노선 이용객을 대상으로 항공 권 운임 조정 및 제휴 프로그램을 연계한 기획전을... ■ 예매 단계 할인 코드·결제 구간별 쿠폰 운영… 일부 노선 비즈니스석 포함 예매 과정에서는 전용 코드 입력...",
-     "summary": [
-      "트리니티항공 은 국제선 노선 이용객을 대상으로 항공 권 운임 조정 및 제휴 프로그램을 연계한 기획전을...",
-      "■ 예매 단계 할인 코드·결제 구간별 쿠폰 운영… 일부 노선 비즈니스석 포함 예매 과정에서는 전용 코드 입력…"
-     ],
-     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1108485",
-     "source": "네이버 뉴스",
-     "date": "2026-12-02T00:52:00.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "트리니티항공은 국제선 노선 이용객을 대상으로 항공권 운임 조정 및 제휴 프로그램을 연계한 기획전을 오는 13일까지 진행한다.",
-      "이번 기획전의 대상 탑승 기간은 내년 2월 28일까지로, 세부 적용 시기는 취항 노선별로 다르게 운영된다.",
-      "예매 단계 할인코드·결제 구간별 쿠폰 운영… 일부 노선 비즈니스석 포함",
-      "예매 과정에서는 전용 코드 입력 방식이 적용된다.",
-      "항공권 예약 단계에서 할인코드 ‘DEC26’을 입력하면 운임 종류와 탑승 기간, 노선 조건에 따라 운임 조정이 반영되며, 일부 노선의 경우 비즈니스석 운임에도 해당 조건이 포함된다.",
-      "항공권 외에 현지 이동과 문화 콘텐츠를 연계한 탑승객 대상 제휴 프로그램도 함께 마련됐다.",
-      "트리니티항공 탑승객을 대상으로",
-      "아울러 트리니티항공은 신규 회원 가입 시 제공되는 쿠폰팩과 발권 수수료 면제, 운임 알림 서비스, 회원 전용 코드 등 상시 멤버십 제도를 함께 운영하고 있다.",
-      "트리니티항공 관계자는 “연말연초 해외 이동을 계획하는 이용객들을 위해 노선별 운임 조건과 제휴 프로그램을 구성했다”며 “앞으로도 안전 운항을 최우선 과제로 두고 이용객 편의를 높이는 노선 운영과 제휴 서비스를 이어가겠다”고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 운임 할인코드 기획전",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "연말연초 기획전",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "D%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%EC%97%B0%EB%A7%90-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98/ar-AA2iETAX|항공권부터 현지 교통까지... 트리니티항공, 연말 프로모션",
-     "kind": "airline",
-     "title": "항공권부터 현지 교통까지... 트리니티항공, 연말 프로모션",
-     "desc": "[서울경제TV=김지송 인턴기자] 트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 운임 할인과 현지 교통수단 제휴 혜택을 제공한다.트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다. 탑승 가능 기간은 노선별로 상이하며 최대 2027년 2월 28일까지다.연말연초 해외여행 수요는 국제선 항공권 판매에도 영향을 ...",
-     "summary": [
-      "트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 운임 할인과 현지 교통수단 제휴 혜택을 제공한다.",
-      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다.",
-      "탑승 가능 기간은 노선별로 상이하며 최대 2027년 2월 28일까지다."
-     ],
-     "link": "https://www.msn.com/ko-kr/news/other/%ED%95%AD%EA%B3%B5%EA%B6%8C%EB%B6%80%ED%84%B0-%ED%98%84%EC%A7%80-%EA%B5%90%ED%86%B5%EA%B9%8C%EC%A7%80-%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%EC%97%B0%EB%A7%90-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98/ar-AA2iETAX",
-     "source": "서울경제TV SEN on MSN",
-     "date": "2026-12-01T16:32:13.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 운임 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "연말 프로모션",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-02",
       "model": "deepseek-v4-flash"
      }
     }
@@ -6686,102 +7514,6 @@
       "trip": null,
       "pct": null,
       "seoul": true,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://thetravelnews.co.kr/2026/12/jinair-december-domestic-flight-sale/|진에어 국내선 특가, 제주 2만9400원부터… 국제선 부가서비스도 할인",
-     "kind": "airline",
-     "title": "진에어 국내선 특가, 제주 2만9400원부터… 국제선 부가서비스도 할인",
-     "desc": "진에어 국내선 특가가 12월 13일까지 진행된다. 청주발 제주행은 편도 총액 2만9400원부터이며 무료 위탁수하물 15kg이 포함된다. 국내선 10개 노선별 운임과 국제선 수하물·좌석·기내식 등 부가서비스 할인 혜택을 소개한다.",
-     "summary": [
-      "진에어 국내선 특가가 12월 13일까지 진행된다.",
-      "청주발 제주행은 편도 총액 2만9400원부터이며 무료 위탁수하물 15kg이 포함된다.",
-      "국내선 10개 노선별 운임과 국제선 수하물·좌석·기내식 등 부가서비스 할인 혜택을 소개한다."
-     ],
-     "link": "https://thetravelnews.co.kr/2026/12/jinair-december-domestic-flight-sale/",
-     "source": "여행레저신문",
-     "date": "2026-11-30T23:26:00.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": {
-      "amount": 29400,
-      "trip": "oneway"
-     },
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-12-01",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "국내선 특가·부가서비스 할인 중심",
-      "airlines": [
-       "진에어"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "97%B0%EB%A7%90-%ED%8A%B9%EA%B0%80-%EC%A0%9C%EC%A3%BC%ED%96%89-2%EB%A7%8C%EC%9B%90%EB%8C%80%EB%B6%80%ED%84%B0/ar-AA2iBOt9|진에어, 국내선 10개 노선 연말 특가…제주행 2만원대부터",
-     "kind": "airline",
-     "title": "진에어, 국내선 10개 노선 연말 특가…제주행 2만원대부터",
-     "desc": "진에어가 연말 여행 수요를 겨냥해 제주·여수·사천 등 국내선 10개 노선의 항공권을 특가 판매한다. 국제선 이용객에게는 수하물과 사전 좌석, 기내식 등 부가서비스 할인 쿠폰 5종을 제공한다.진에어는 오는 13일까지 ‘12월 제철코어 국내선 특집’ 프로모션을 진행한다. 특정 계절에 즐길 수 있는 음식과 장소, 체험을 찾아 소비하는 트렌드인 제철코어를 반영해 ...",
-     "summary": [
-      "진에어가 연말 여행 수요를 겨냥해 제주·여수·사천 등 국내선 10개 노선의 항공권을 특가 판매한다.",
-      "국제선 이용객에게는 수하물과 사전 좌석, 기내식 등 부가서비스 할인 쿠폰 5종을 제공한다.",
-      "진에어는 오는 13일까지 ‘12월 제철코어 국내선 특집’ 프로모션을 진행한다."
-     ],
-     "link": "https://www.msn.com/ko-kr/news/other/%EC%A7%84%EC%97%90%EC%96%B4-%EA%B5%AD%EB%82%B4%EC%84%A0-10%EA%B0%9C-%EB%85%B8%EC%84%A0-%EC%97%B0%EB%A7%90-%ED%8A%B9%EA%B0%80-%EC%A0%9C%EC%A3%BC%ED%96%89-2%EB%A7%8C%EC%9B%90%EB%8C%80%EB%B6%80%ED%84%B0/ar-AA2iBOt9",
-     "source": "M투데이 on MSN",
-     "date": "2026-11-30T23:55:00.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": {
-      "amount": 20000,
-      "trip": "oneway?"
-     },
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-12-01",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "국내선 특가, 국제선은 쿠폰만",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "12월 제철코어 국내선 특집",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
       "at": "2026-12-01",
       "model": "deepseek-v4-flash"
      }
@@ -18288,348 +19020,6 @@
    "lastFound": "2026-12-01"
   },
   {
-   "id": "https://www.viva100.com/article/20261124501128|진에어 , 2006~2008년생 대상 항공권 할인 … 스페셜 쿠폰팩 제공",
-   "kind": "airline",
-   "title": "진에어 , 2006~2008년생 대상 항공권 할인 … 스페셜 쿠폰팩 제공",
-   "desc": "진에어 가 대학수학능력시험을 마친 수험생을 비롯한 2006~2008년생을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다. 수능 응시 여부와 관계없이 해당 연령대의 신규 회원이라면 누구나 이용할 수 있다....",
-   "summary": [
-    "진에어 가 대학수학능력시험을 마친 수험생을 비롯한 2006~2008년생을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다.",
-    "수능 응시 여부와 관계없이 해당 연령대의 신규 회원이라면 누구나 이용할 수 있다."
-   ],
-   "link": "https://www.viva100.com/article/20261124501128",
-   "source": "네이버 뉴스",
-   "date": "2026-11-24T07:06:00.000Z",
-   "found": "2026-11-24",
-   "cards": [],
-   "airlines": [
-    "LJ",
-    "ZE",
-    "TW"
-   ],
-   "countries": [
-    "일본",
-    "중국",
-    "홍콩",
-    "마카오"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 86900,
-    "trip": "oneway"
-   },
-   "query": "진에어 {특가말}",
-   "bodyAt": "2026-11-24",
-   "body": [
-    "진에어가 대학수학능력시험을 마친 수험생을 비롯한 2006~2008년생을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다.",
-    "진에어는 다음 달 31일까지 2006~2008년생 신규 가입 회원에게 ‘스페셜 쿠폰팩’을 지급한다고 24일 밝혔다.",
-    "쿠폰팩에는 국내선 항공권 2만원 이상 결제 시 1만원, 국제선 30만원 이상 결제 시 3만원을 할인받을 수 있는 쿠폰이 포함됐다.",
-    "사전 좌석 지정과 위탁 수하물 5kg 추가 서비스를 묶은 ‘수하물팩’도 1000원에 이용할 수 있다.",
-    "발급된 쿠폰은 내년 2월 28일까지 운항하는 항공편 예약에 사용할 수 있다.",
-    "기존 무료 위탁 수하물 허용량인 15kg도 그대로 제공되며, 괌 노선은 23kg 수하물 2개까지 무료로 맡길 수 있다."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "진에어 항공권 할인 쿠폰 제공",
-    "airlines": [
-     "진에어"
-    ],
-    "name": "스페셜 쿠폰팩",
-    "book": {
-     "from": null,
-     "to": "2026-12-31"
-    },
-    "board": {
-     "from": null,
-     "to": "2027-02-28"
-    },
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-11-24",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-30T11:35:00.000Z",
-   "lastFound": "2026-12-01",
-   "more": [
-    {
-     "id": "SNUdJTVphSVpYNVVHSU5XN0lKc1YwQ19oWWJqdHEtUjlYODhaOXBINGpDTm9uT19fOHVJdGliZk4xcXJhNFczNUNSWXU1LXdqejV5X2VzQTl6Z2FMX2ZfRm8|진에어, 2006~2008년생 신규 회원에 항공권 할인",
-     "kind": "airline",
-     "title": "진에어, 2006~2008년생 신규 회원에 항공권 할인",
-     "desc": "진에어, 2006~2008년생 신규 회원에 항공권 할인 인사이트코리아",
-     "summary": [
-      "진에어, 2006~2008년생 신규 회원에 항공권 할인 인사이트코리아…"
-     ],
-     "link": "https://www.insightkorea.co.kr/news/articleViewAmp.html?idxno=259593",
-     "source": "인사이트코리아",
-     "date": "2026-11-24T01:10:53.000Z",
-     "found": "2026-11-24",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-11-24",
-     "body": [
-      "[인사이트코리아 = 김호진 기자] 진에어가 2006년부터 2008년 사이 출생한 신규 회원을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다.",
-      "진에어는 오는 12월 31일까지 2006~2008년생 신규 가입 회원에게 ‘스페셜 쿠폰팩’을 제공한다고 24일 밝혔다.",
-      "국내선은 2만원 이상 결제하면 1만원을 할인한다.",
-      "국제선은 30만원 이상 구매할 경우 3만원을 낮춰준다.",
-      "사전 좌석 지정과 위탁수하물 5kg 추가 혜택을 묶은 ‘수하물팩’을 전 노선에서 1000원에 이용할 수 있는 쿠폰이 지급된다.",
-      "발급받은 쿠폰은 2027년 2월 28일까지 운항하는 항공편을 예약할 때 사용할 수 있다.",
-      "겨울방학과 봄철 여행을 준비하는 고객까지 이용할 수 있도록 사용 기간을 설정했다.",
-      "일반 노선은 위탁수하물 15kg을 무료로 제공하며 괌 노선은 23kg 수하물 2개까지 이용할 수 있다.",
-      "진에어 관계자는 “수능을 마친 수험생뿐 아니라 새로운 시작을 준비하는 청년층을 응원하기 위해 행사를 마련했다”며 “여행 비용 부담을 줄이고 편하게 여행을 준비할 수 있도록 혜택을 구성했다”고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "신규 회원 항공권 할인 쿠폰",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "스페셜 쿠폰팩",
-      "book": {
-       "from": null,
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-24",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.jnilbo.com/news/articleView.html|진에어 \"수험표 없이 간편하게 하늘길 할인 받으세요\"",
-     "kind": "airline",
-     "title": "진에어 \"수험표 없이 간편하게 하늘길 할인 받으세요\"",
-     "desc": "월간 할인 혜택은 별도 이벤트 페이지를 통해 안내한다. 프로모션 혜택과 별개로 탑승객에게 기본 제공되는 무료 위탁 수하물 15㎏(괌 노선 2개·각 23㎏) 기준은 그대로 유지된다. 자세한 사항은 진에어 홈페이지에서...",
-     "summary": [
-      "월간 할인 혜택은 별도 이벤트 페이지를 통해 안내한다.",
-      "프로모션 혜택과 별개로 탑승객에게 기본 제공되는 무료 위탁 수하물 15㎏(괌 노선 2개·각 23㎏) 기준은 그대로 유지된다.",
-      "자세한 사항은 진에어 홈페이지에서…"
-     ],
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000085911",
-     "source": "네이버 뉴스",
-     "date": "2026-11-24T00:20:00.000Z",
-     "found": "2026-11-24",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-11-24",
-     "body": [
-      "발급된 쿠폰은 내년 2월28일까지 운항하는 항공편 예매 시 사용할 수 있다.",
-      "프로모션 혜택과 별개로 탑승객에게 기본 제공되는 무료 위탁 수하물 15㎏(괌 노선 2개·각 23㎏) 기준은 그대로 유지된다.",
-      "진에어 관계자는 “수학능력시험 준비로 고생한 수험생들은 물론 각자의 자리에서 노력해 온 청춘들을 응원한다”며 “홀가분한 마음으로 여행을 즐기시길 바란다”고 말했다.",
-      "진에어 \"수험표 없이 간편하게 하늘길 할인 받으세요\"",
-      "젠슨 황 돌아오자 나스닥 6.5% 급등…코스피 하락 막고 K반도체에 훈풍 불까",
-      "'자금난' 홈플러스, 26일부터 온라인 배송 중단…재개 시점 '미정'",
-      "가짜 AI 사이트서 신종 악성코드 유포…보안 프로그램 무력화",
-      "엔비디아 하루 만에 31.5% 급등…美증시 AI 투자 열기 부활"
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 항공권 할인 프로모션",
-      "airlines": [
-       "진에어"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-24",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "rticles/CBMiUEFVX3lxTFAzWG1TaXZya2NHZ0ZydWgxeWM4c01rcHRTLUd5V2drOHFXVnZpV3N3aXpLa05PS1d5OWpMMW9sWTAzMXBZTjdQd1FIRWNjc0oz|진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자”",
-     "kind": "airline",
-     "title": "진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자”",
-     "desc": "진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자” 문화일보",
-     "summary": [
-      "진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자” 문화일보…"
-     ],
-     "link": "https://www.munhwa.com/article/11633764",
-     "source": "문화일보",
-     "date": "2026-11-24T08:25:39.000Z",
-     "found": "2026-11-24",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-11-24",
-     "body": [
-      "진에어는 2027학년도 대학수학능력 시험을 마친 수험생을 포함해 만 18~20세(2006년~2008년생) 청년들을 위해 항공 운임과 부가서비스 할인 등의 혜택을 담은 ‘스페셜 쿠폰팩’을 제공한다고 24일 밝혔다.",
-      "진에어는 수험표나 원서 접수증 등의 확인 절차를 생략해 편의성을 높였다고 설명했다.",
-      "쿠폰은 국내선 2만 원 이상 결제 시 1만 원, 국제선 30만 원 이상 결제 시 3만 원의 할인이 적용된다.",
-      "부가서비스를 1000원에 누릴 수 있는 혜택도 포함된다.",
-      "진에어는 사전 좌석 지정과 위탁 수하물 5㎏ 추가 혜택을 묶은 ‘수하물팩’을 전 노선 균일가 1000원에 이용할 수 있는 쿠폰도 증정한다.",
-      "발급 쿠폰은 내년 2월 28일까지 운항하는 항공편 예매 시 자유롭게 사용할 수 있다.",
-      "진에어 관계자는 “수학능력시험 준비로 고생한 수험생들은 물론, 각자의 자리에서 노력해 온 청춘들을 응원한다”며 “홀가분한 마음으로 여행의 설렘을 만끽하시길 바란다”고 전했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공운임 할인 쿠폰팩 제공",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "스페셜 쿠폰팩",
-      "book": null,
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-24",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.edaily.co.kr/News/Read|연말 수요 잡아라… 항공 업계, 노선 확대· 할인 공세로 특수 공략",
-     "kind": "airline",
-     "title": "연말 수요 잡아라… 항공 업계, 노선 확대· 할인 공세로 특수 공략",
-     "desc": "노선 특가 를 내놨다. 편도 총액 기준 부산발 일본 8만6900원, 중국 11만1900원, 동남아 15만7900원부터다. 진에어는 부산발 국제선 최대 15% 할인 에 2006~2008년생 대상 쿠폰팩을 더했고, 제주 항공 과 이스타항공 은 수험생...",
-     "summary": [
-      "노선 특가 를 내놨다.",
-      "편도 총액 기준 부산발 일본 8만6900원, 중국 11만1900원, 동남아 15만7900원부터다.",
-      "진에어는 부산발 국제선 최대 15% 할인 에 2006~2008년생 대상 쿠폰팩을 더했고, 제주 항공 과 이스타항공 은 수험생…"
-     ],
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03070086645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "source": "네이버 뉴스",
-     "date": "2026-11-30T06:56:00.000Z",
-     "found": "2026-11-30",
-     "cards": [],
-     "airlines": [
-      "LJ",
-      "ZE"
-     ],
-     "countries": [
-      "일본",
-      "중국",
-      "홍콩"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": {
-      "amount": 86900,
-      "trip": "oneway"
-     },
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-30",
-     "body": [
-      "에어프레미아는 다음 달 6일 첫 중국 정기노선인 인천~닝보에 주 3회 취항한다.",
-      "취항 기념 최대 20% 할인을 적용해 왕복 총액 기준 이코노미 최저 35만8760원부터 판매 중이다.",
-      "에어부산은 국제선 28개 노선 특가를 내놨다.",
-      "편도 총액 기준 부산발 일본 8만6900원, 중국 11만1900원, 동남아 15만7900원부터다.",
-      "진에어는 부산발 국제선 최대 15% 할인에 2006~2008년생 대상 쿠폰팩을 더했고, 제주항공과 이스타항공은 수험생 할인에 나섰다.",
-      "파라타항공은 내년 5월 1일 인천~로스앤젤레스(LA) 노선에 A330-200(260석)을 투입해 매일 운항한다.",
-      "이를 기념해 30일까지 왕복 총액 기준 이코노미 99만6800원, 비즈니스 509만6800원부터 특가 운임을 판매하고, 마이리얼트립 투어·액티비티 최대 12% 할인과 이심(eSIM) 혜택도 붙였다.",
-      "에어서울은 다음 달 개막하는 ‘코리아그랜드세일’에 맞춰 해외발 인천행 전 노선을 최대 97% 할인하고 한복 대여 제휴 혜택을 내걸었다.",
-      "이스타항공도 부산~홍콩 취항을 기념해 환대 행사를 열었다.",
-      "항공업계 관계자는 “관건은 성수기 수요를 실적 개선으로 연결할 수 있느냐다”라면서 “노선 확대와 할인 경쟁이 동시에 격화하는 만큼, 신규 노선이 안착하고 운임 방어까지 이어질지가 연말 특수 효과를 가를 전망”이라고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 노선 특가·할인 소식",
-      "airlines": [
-       "에어프레미아",
-       "에어부산",
-       "진에어",
-       "제주항공",
-       "이스타항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": 86900,
-      "trip": "편도",
-      "pct": 20,
-      "seoul": true,
-      "at": "2026-11-30",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://kpenews.com/View.aspx|[플라이H!] 연말 여객 모으는 LCC..진에어 특가·트리니티 마카오 취",
-     "kind": "airline",
-     "title": "[플라이H!] 연말 여객 모으는 LCC..진에어 특가·트리니티 마카오 취항",
-     "desc": "국내외 여러 항공사의 각종 할인, 이벤트, 노선 정보를 제공한다. 이를 통해 여행이나 출장 계획을 손쉽고 합리적으로 할 수 있도록 돕는다. [한국정경신문=정아람 기자] 저비용항공사(LCC)들이 연말 여행 성수기인 12월을 맞아 운임 할인과 신규 취항을 앞세워 국내외 여객 수요 확보에 주력하고 있다. 1일 항공업계에 따르면 진에어와 트리니티항공은 이날부터 연 ...",
-     "summary": [
-      "국내외 여러 항공사의 각종 할인, 이벤트, 노선 정보를 제공한다.",
-      "[한국정경신문=정아람 기자] 저비용항공사(LCC)들이 연말 여행 성수기인 12월을 맞아 운임 할인과 신규 취항을 앞세워 국내외 여객 수요 확보에 주력하고 있다.",
-      "1일 항공업계에 따르면 진에어와 트리니티항공은 이날부터 연…"
-     ],
-     "link": "https://kpenews.com/View.aspx?No=4337152",
-     "source": "한국정경신문",
-     "date": "2026-11-30T11:35:00.000Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ",
-      "TW"
-     ],
-     "countries": [
-      "마카오"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-01",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "LCC 운임 할인·특가 소식",
-      "airlines": [
-       "진에어",
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
    "id": "c:https://cafe.naver.com/marverlove/377965|트리니티항공 , 日 나고야공항과 공동 프로모션 있어요",
    "kind": "airline",
    "community": true,
@@ -18922,87 +19312,6 @@
    },
    "lastDate": "2026-11-30T07:16:00.000Z",
    "lastFound": "2026-11-30"
-  },
-  {
-   "id": "c:https://cafe.naver.com/djmomschools/287|✈️ [여행·핫딜] 에어아시아 25주년 전 노선·전 좌석 기본 운임 25",
-   "kind": "airline",
-   "community": true,
-   "title": "✈️ [여행·핫딜] 에어아시아 25주년 전 노선·전 좌석 기본 운임 25% 할인! (~....",
-   "desc": "좌석 특가 소식을 가져왔어요.",
-   "link": "https://cafe.naver.com/djmomschools/287",
-   "source": "네이버 카페 · 동작맘스쿨",
-   "date": "2026-11-30T05:00:45.216Z",
-   "found": "2026-11-30",
-   "cards": [],
-   "airlines": [
-    "AK",
-    "TR"
-   ],
-   "countries": [],
-   "allRoutes": true,
-   "routes": [],
-   "price": null,
-   "query": "베트남 항공권 특가",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "에어아시아 전 노선 운임 할인",
-    "airlines": [
-     "에어아시아"
-    ],
-    "name": "25주년 전 노선·전 좌석 기본 운임 25% 할인",
-    "book": null,
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": 25,
-    "seoul": null,
-    "at": "2026-11-30",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-30T05:00:45.216Z",
-   "lastFound": "2026-11-30",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/nextravel/278|카카오페이 제휴 혜택과 에어아시아 및 스쿠트 항공 등 외항사 프로모션을 ",
-     "kind": "airline",
-     "community": true,
-     "title": "카카오페이 제휴 혜택과 에어아시아 및 스쿠트 항공 등 외항사 프로모션을 ....",
-     "desc": "",
-     "link": "https://cafe.naver.com/nextravel/278",
-     "source": "네이버 카페 · 넥스트여행 미국 유럽 일본 중국 동남아 호텔 리조트 배낭 여행",
-     "date": "2026-11-26T21:00:43.519Z",
-     "found": "2026-11-27",
-     "cards": [],
-     "airlines": [
-      "AK",
-      "TR"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "스쿠트 세일",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "외항사 항공권 프로모션 소식",
-      "airlines": [
-       "에어아시아",
-       "스쿠트"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-27",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
   },
   {
    "id": "c:https://cafe.naver.com/tybwondergirl5/120371|베트남 항공 18주년 기념 이벤트~",
@@ -30187,6 +30496,301 @@
    ]
   },
   {
+   "id": "SNUdJTVphSVpYNVVHSU5XN0lKc1YwQ19oWWJqdHEtUjlYODhaOXBINGpDTm9uT19fOHVJdGliZk4xcXJhNFczNUNSWXU1LXdqejV5X2VzQTl6Z2FMX2ZfRm8|진에어, 2006~2008년생 신규 회원에 항공권 할인",
+   "kind": "airline",
+   "title": "진에어, 2006~2008년생 신규 회원에 항공권 할인",
+   "desc": "진에어, 2006~2008년생 신규 회원에 항공권 할인 인사이트코리아",
+   "summary": [
+    "진에어, 2006~2008년생 신규 회원에 항공권 할인 인사이트코리아…"
+   ],
+   "link": "https://www.insightkorea.co.kr/news/articleViewAmp.html?idxno=259593",
+   "source": "인사이트코리아",
+   "date": "2026-11-24T01:10:53.000Z",
+   "found": "2026-11-24",
+   "cards": [],
+   "airlines": [
+    "LJ"
+   ],
+   "countries": [],
+   "allRoutes": true,
+   "routes": [],
+   "price": null,
+   "query": "진에어 {특가말}",
+   "bodyAt": "2026-11-24",
+   "body": [
+    "[인사이트코리아 = 김호진 기자] 진에어가 2006년부터 2008년 사이 출생한 신규 회원을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다.",
+    "진에어는 오는 12월 31일까지 2006~2008년생 신규 가입 회원에게 ‘스페셜 쿠폰팩’을 제공한다고 24일 밝혔다.",
+    "국내선은 2만원 이상 결제하면 1만원을 할인한다.",
+    "국제선은 30만원 이상 구매할 경우 3만원을 낮춰준다.",
+    "사전 좌석 지정과 위탁수하물 5kg 추가 혜택을 묶은 ‘수하물팩’을 전 노선에서 1000원에 이용할 수 있는 쿠폰이 지급된다.",
+    "발급받은 쿠폰은 2027년 2월 28일까지 운항하는 항공편을 예약할 때 사용할 수 있다.",
+    "겨울방학과 봄철 여행을 준비하는 고객까지 이용할 수 있도록 사용 기간을 설정했다.",
+    "일반 노선은 위탁수하물 15kg을 무료로 제공하며 괌 노선은 23kg 수하물 2개까지 이용할 수 있다.",
+    "진에어 관계자는 “수능을 마친 수험생뿐 아니라 새로운 시작을 준비하는 청년층을 응원하기 위해 행사를 마련했다”며 “여행 비용 부담을 줄이고 편하게 여행을 준비할 수 있도록 혜택을 구성했다”고 말했다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "신규 회원 항공권 할인 쿠폰",
+    "airlines": [
+     "진에어"
+    ],
+    "name": "스페셜 쿠폰팩",
+    "book": {
+     "from": null,
+     "to": "2026-12-31"
+    },
+    "board": {
+     "from": null,
+     "to": "2027-02-28"
+    },
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-11-24",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-11-24T08:25:39.000Z",
+   "lastFound": "2026-11-24",
+   "more": [
+    {
+     "id": "https://www.jnilbo.com/news/articleView.html|진에어 \"수험표 없이 간편하게 하늘길 할인 받으세요\"",
+     "kind": "airline",
+     "title": "진에어 \"수험표 없이 간편하게 하늘길 할인 받으세요\"",
+     "desc": "월간 할인 혜택은 별도 이벤트 페이지를 통해 안내한다. 프로모션 혜택과 별개로 탑승객에게 기본 제공되는 무료 위탁 수하물 15㎏(괌 노선 2개·각 23㎏) 기준은 그대로 유지된다. 자세한 사항은 진에어 홈페이지에서...",
+     "summary": [
+      "월간 할인 혜택은 별도 이벤트 페이지를 통해 안내한다.",
+      "프로모션 혜택과 별개로 탑승객에게 기본 제공되는 무료 위탁 수하물 15㎏(괌 노선 2개·각 23㎏) 기준은 그대로 유지된다.",
+      "자세한 사항은 진에어 홈페이지에서…"
+     ],
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000085911",
+     "source": "네이버 뉴스",
+     "date": "2026-11-24T00:20:00.000Z",
+     "found": "2026-11-24",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-11-24",
+     "body": [
+      "발급된 쿠폰은 내년 2월28일까지 운항하는 항공편 예매 시 사용할 수 있다.",
+      "프로모션 혜택과 별개로 탑승객에게 기본 제공되는 무료 위탁 수하물 15㎏(괌 노선 2개·각 23㎏) 기준은 그대로 유지된다.",
+      "진에어 관계자는 “수학능력시험 준비로 고생한 수험생들은 물론 각자의 자리에서 노력해 온 청춘들을 응원한다”며 “홀가분한 마음으로 여행을 즐기시길 바란다”고 말했다.",
+      "진에어 \"수험표 없이 간편하게 하늘길 할인 받으세요\"",
+      "젠슨 황 돌아오자 나스닥 6.5% 급등…코스피 하락 막고 K반도체에 훈풍 불까",
+      "'자금난' 홈플러스, 26일부터 온라인 배송 중단…재개 시점 '미정'",
+      "가짜 AI 사이트서 신종 악성코드 유포…보안 프로그램 무력화",
+      "엔비디아 하루 만에 31.5% 급등…美증시 AI 투자 열기 부활"
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 항공권 할인 프로모션",
+      "airlines": [
+       "진에어"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-24",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "rticles/CBMiUEFVX3lxTFAzWG1TaXZya2NHZ0ZydWgxeWM4c01rcHRTLUd5V2drOHFXVnZpV3N3aXpLa05PS1d5OWpMMW9sWTAzMXBZTjdQd1FIRWNjc0oz|진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자”",
+     "kind": "airline",
+     "title": "진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자”",
+     "desc": "진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자” 문화일보",
+     "summary": [
+      "진에어, 06~08년생에 ‘스페셜 쿠폰팩’…“수능 끝, 여행가자” 문화일보…"
+     ],
+     "link": "https://www.munhwa.com/article/11633764",
+     "source": "문화일보",
+     "date": "2026-11-24T08:25:39.000Z",
+     "found": "2026-11-24",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-11-24",
+     "body": [
+      "진에어는 2027학년도 대학수학능력 시험을 마친 수험생을 포함해 만 18~20세(2006년~2008년생) 청년들을 위해 항공 운임과 부가서비스 할인 등의 혜택을 담은 ‘스페셜 쿠폰팩’을 제공한다고 24일 밝혔다.",
+      "진에어는 수험표나 원서 접수증 등의 확인 절차를 생략해 편의성을 높였다고 설명했다.",
+      "쿠폰은 국내선 2만 원 이상 결제 시 1만 원, 국제선 30만 원 이상 결제 시 3만 원의 할인이 적용된다.",
+      "부가서비스를 1000원에 누릴 수 있는 혜택도 포함된다.",
+      "진에어는 사전 좌석 지정과 위탁 수하물 5㎏ 추가 혜택을 묶은 ‘수하물팩’을 전 노선 균일가 1000원에 이용할 수 있는 쿠폰도 증정한다.",
+      "발급 쿠폰은 내년 2월 28일까지 운항하는 항공편 예매 시 자유롭게 사용할 수 있다.",
+      "진에어 관계자는 “수학능력시험 준비로 고생한 수험생들은 물론, 각자의 자리에서 노력해 온 청춘들을 응원한다”며 “홀가분한 마음으로 여행의 설렘을 만끽하시길 바란다”고 전했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공운임 할인 쿠폰팩 제공",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "스페셜 쿠폰팩",
+      "book": null,
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-24",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wTUxJVlRIYlRIWjcyR1lwSF9CdjdTRTRuMVc0RXNFMXc5bnNGN2FscklFeTdWSUNfUnZSUzAtT3BPdEFmLXlkV0VfNDNzZlVwRFJ3ZExLMWdkbERMU0pSbVQ|진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공",
+   "kind": "airline",
+   "title": "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공",
+   "desc": "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공 데일리안",
+   "summary": [
+    "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공 데일리안…"
+   ],
+   "link": "https://www.dailian.co.kr/news/view/1718770/%EC%A7%84%EC%97%90%EC%96%B4-20062008%EB%85%84%EC%83%9D-%EB%8C%80%EC%83%81-%ED%95%AD%EA%B3%B5-2026",
+   "source": "데일리안",
+   "date": "2026-11-24T00:00:00.000Z",
+   "found": "2026-11-24",
+   "cards": [],
+   "airlines": [
+    "LJ",
+    "ZE",
+    "TW"
+   ],
+   "countries": [
+    "일본",
+    "중국",
+    "홍콩",
+    "마카오"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 10000,
+    "trip": "oneway?"
+   },
+   "query": "진에어 {특가말}",
+   "bodyAt": "2026-11-24",
+   "body": [
+    "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공",
+    "입력 2026.11.24 09:00",
+    "수정 2026.11.24 09:00",
+    "내달 31일까지 신규 회원 가입자 대상",
+    "국내선 2만원 이상 1만원, 국제선 30만원 이상 예매 시 3만원 할인",
+    "사전 좌석 지정·수하물 5kg '수하물팩'도 1000원에 이용 가능"
+   ],
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "항공권 할인 쿠폰팩 제공",
+    "airlines": [
+     "진에어"
+    ],
+    "name": null,
+    "book": {
+     "from": null,
+     "to": "2026-12-31"
+    },
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-11-24",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-11-24T07:06:00.000Z",
+   "lastFound": "2026-11-24",
+   "more": [
+    {
+     "id": "https://www.viva100.com/article/20261124501128|진에어 , 2006~2008년생 대상 항공권 할인 … 스페셜 쿠폰팩 제공",
+     "kind": "airline",
+     "title": "진에어 , 2006~2008년생 대상 항공권 할인 … 스페셜 쿠폰팩 제공",
+     "desc": "진에어 가 대학수학능력시험을 마친 수험생을 비롯한 2006~2008년생을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다. 수능 응시 여부와 관계없이 해당 연령대의 신규 회원이라면 누구나 이용할 수 있다....",
+     "summary": [
+      "진에어 가 대학수학능력시험을 마친 수험생을 비롯한 2006~2008년생을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다.",
+      "수능 응시 여부와 관계없이 해당 연령대의 신규 회원이라면 누구나 이용할 수 있다."
+     ],
+     "link": "https://www.viva100.com/article/20261124501128",
+     "source": "네이버 뉴스",
+     "date": "2026-11-24T07:06:00.000Z",
+     "found": "2026-11-24",
+     "cards": [],
+     "airlines": [
+      "LJ",
+      "ZE",
+      "TW"
+     ],
+     "countries": [
+      "일본",
+      "중국",
+      "홍콩",
+      "마카오"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 86900,
+      "trip": "oneway"
+     },
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-11-24",
+     "body": [
+      "진에어가 대학수학능력시험을 마친 수험생을 비롯한 2006~2008년생을 대상으로 항공권과 부가서비스 할인 혜택을 제공한다.",
+      "진에어는 다음 달 31일까지 2006~2008년생 신규 가입 회원에게 ‘스페셜 쿠폰팩’을 지급한다고 24일 밝혔다.",
+      "쿠폰팩에는 국내선 항공권 2만원 이상 결제 시 1만원, 국제선 30만원 이상 결제 시 3만원을 할인받을 수 있는 쿠폰이 포함됐다.",
+      "사전 좌석 지정과 위탁 수하물 5kg 추가 서비스를 묶은 ‘수하물팩’도 1000원에 이용할 수 있다.",
+      "발급된 쿠폰은 내년 2월 28일까지 운항하는 항공편 예약에 사용할 수 있다.",
+      "기존 무료 위탁 수하물 허용량인 15kg도 그대로 제공되며, 괌 노선은 23kg 수하물 2개까지 무료로 맡길 수 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 항공권 할인 쿠폰 제공",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "스페셜 쿠폰팩",
+      "book": {
+       "from": null,
+       "to": "2026-12-31"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-24",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
    "id": "https://www.catchnews.kr/news/articleView.html|\" 할인 ·포인트적립에 생활· 해외 결제 혜택까지\" 신한카드 , 아디다스",
    "kind": "card",
    "title": "\" 할인 ·포인트적립에 생활· 해외 결제 혜택까지\" 신한카드 , 아디다스 첫...",
@@ -30636,69 +31240,6 @@
     "model": "deepseek-v4-flash"
    },
    "lastDate": "2026-11-24T00:25:47.544Z",
-   "lastFound": "2026-11-24"
-  },
-  {
-   "id": "wTUxJVlRIYlRIWjcyR1lwSF9CdjdTRTRuMVc0RXNFMXc5bnNGN2FscklFeTdWSUNfUnZSUzAtT3BPdEFmLXlkV0VfNDNzZlVwRFJ3ZExLMWdkbERMU0pSbVQ|진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공",
-   "kind": "airline",
-   "title": "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공",
-   "desc": "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공 데일리안",
-   "summary": [
-    "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공 데일리안…"
-   ],
-   "link": "https://www.dailian.co.kr/news/view/1718770/%EC%A7%84%EC%97%90%EC%96%B4-20062008%EB%85%84%EC%83%9D-%EB%8C%80%EC%83%81-%ED%95%AD%EA%B3%B5-2026",
-   "source": "데일리안",
-   "date": "2026-11-24T00:00:00.000Z",
-   "found": "2026-11-24",
-   "cards": [],
-   "airlines": [
-    "LJ",
-    "ZE",
-    "TW"
-   ],
-   "countries": [
-    "일본",
-    "중국",
-    "홍콩",
-    "마카오"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 10000,
-    "trip": "oneway?"
-   },
-   "query": "진에어 {특가말}",
-   "bodyAt": "2026-11-24",
-   "body": [
-    "진에어, 2006~2008년생 대상 항공권 할인 쿠폰팩 제공",
-    "입력 2026.11.24 09:00",
-    "수정 2026.11.24 09:00",
-    "내달 31일까지 신규 회원 가입자 대상",
-    "국내선 2만원 이상 1만원, 국제선 30만원 이상 예매 시 3만원 할인",
-    "사전 좌석 지정·수하물 5kg '수하물팩'도 1000원에 이용 가능"
-   ],
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "항공권 할인 쿠폰팩 제공",
-    "airlines": [
-     "진에어"
-    ],
-    "name": null,
-    "book": {
-     "from": null,
-     "to": "2026-12-31"
-    },
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-11-24",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-24T00:00:00.000Z",
    "lastFound": "2026-11-24"
   },
   {
@@ -51044,834 +51585,26 @@
      }
     }
    ]
-  },
-  {
-   "id": "https://www.dnews.co.kr/uhtml/view.jsp|[유통딜리버리] 신세계百ㆍ롯데百ㆍ이마트ㆍGS리테일ㆍCUㆍ롯데마트ㆍG...",
-   "kind": "card",
-   "title": "[유통딜리버리] 신세계百ㆍ롯데百ㆍ이마트ㆍGS리테일ㆍCUㆍ롯데마트ㆍG...",
-   "desc": "설치하는 해외여행 용 eSIM을 판매한다. 대상국은 일본ㆍ베트남ㆍ태국ㆍ중국ㆍ필리핀ㆍ대만ㆍ미국... NH농협 카드 ㆍ 우리카드 ㆍ네이버페이ㆍ엘페이로 결제하면 30%를 추가로 할인 한다. 세븐일레븐에 따르면 올해 1월...",
-   "summary": [
-    "설치하는 해외여행 용 eSIM을 판매한다.",
-    "NH농협 카드 ㆍ 우리카드 ㆍ네이버페이ㆍ엘페이로 결제하면 30%를 추가로 할인 한다.",
-    "세븐일레븐에 따르면 올해 1월…"
-   ],
-   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611120911195010704",
-   "source": "네이버 뉴스",
-   "date": "2026-11-12T00:40:00.000Z",
-   "found": "2026-11-12",
-   "cards": [
-    "우리카드"
-   ],
-   "airlines": [],
-   "countries": [
-    "베트남",
-    "태국",
-    "필리핀",
-    "일본",
-    "대만",
-    "중국",
-    "미국"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "우리카드 해외여행 할인",
-   "bodyAt": "2026-11-12",
-   "body": [
-    "CU가 해외 데이터 로밍 업체 유심사와 손잡고 16일부터 전국 점포에서 영수증에 인쇄된 QR코드를 스캔해 설치하는 해외여행용 eSIM을 판매한다.",
-    "국가별로 3일권부터 30일권까지 7개 기간을 마련해 49개 권종을 운영한다.",
-    "CU는 유심사 홈페이지 판매가보다 30% 이상 싸다고 밝혔다.",
-    "방한 외국인 관광객과 국내 거주 외국인용 국내 eSIM도 함께 판매한다.",
-    "출시를 기념해 16일부터 구매 고객 선착순 500명에게 CU 모바일상품권 5000원권을 준다.",
-    "영실업과 협업한 시크릿쥬쥬 데일리 캐리어 세트, 미미월드와 만든 미미월드 미미홈세트로, 전국 토이저러스 매장과 롯데마트몰에서 판매한다.",
-    "G마켓 빅스마일데이, 매출 상위 100개 중 47%가 디지털기기",
-    "G마켓 빅스마일데이에서 노트북ㆍPC 등 디지털기기 판매가 두드러졌다.",
-    "G마켓에 따르면 행사 10일차인 11일 오후 6시 기준 누적 매출 상위 100개 상품 가운데 47%가 PCㆍ노트북ㆍ태블릿이었고, 이들 상품의 누적 판매액은 220억원을 넘었다.",
-    "판매액 1위는 LG그램 AI 노트북으로 행사 열흘간 33억원어치가 팔렸다.",
-    "이마트24가 초판본 전문 출판 브랜드 더스토리와 협업해 고전 문학 초판본 표지를 패키지에 입힌 상품 7종을 13일부터 차례로 출시한다.",
-    "이달 말까지 현대카드ㆍ토스페이 등 지정 결제수단으로 사면 신상품을 30% 할인한다.",
-    "무신사, 오사카 팝업 17일간 8만 명 방문…참여 브랜드 거래액 268% 증가",
-    "무신사가 지난달 23일부터 이달 8일까지 일본 오사카 우메다에서 연 팝업스토어에 약 8만 명이 다녀갔다.",
-    "2023년 일본에서 처음 팝업을 연 이후 최대 규모로, 방문객의 70% 이상이 18~29세였다.",
-    "무신사에 따르면 팝업과 연계한 글로벌 스토어 일본 지역 기획전 기간 신규 회원 수는 전월 동기보다 101%, 첫 구매 고객은 65% 늘었다.",
-    "참여 브랜드 71곳의 거래액은 268% 증가했다.",
-    "지난 9월 선보인 시경 pick 제철 비빔밥 시리즈에 이은 협업 상품이다.",
-    "껍질째 든 바지락 원물과 오징어ㆍ새우ㆍ홍고추ㆍ대파를 섞은 동결건조 블록을 넣었고, 면은 일반 유탕면보다 전분 함량을 5%p가량 높였다.",
-    "이달 말까지 구매 고객에게 더미식백미밥을 증정하고, NH농협카드ㆍ우리카드ㆍ네이버페이ㆍ엘페이로 결제하면 30%를 추가로 할인한다.",
-    "세븐일레븐에 따르면 올해 1월 1일부터 11월 11일까지 차별화 라면 매출은 전년 동기보다 109% 늘었다.",
-    "SSG닷컴, 18일까지 쓱 장보기 페스타…생굴 30%ㆍ과메기 20% 할인",
-    "SSG닷컴이 12일부터 18일까지 일주일간 쓱 장보기 페스타를 열고 겨울 제철 식품과 수능 간식을 할인 판매한다.",
-    "생굴은 30%, 과메기는 20% 할인하고 감귤과 사과는 각각 5000원, 3000원 깎아준다.",
-    "수능 간식으로 많이 찾는 초콜릿은 페레로로쉐 콜렉션 T9, 킷캣 녹차, 스니커즈 미니스, 트윅스 미니스 등을 1+1로 판매한다.",
-    "행사 기간 전원 당첨 이벤트로 최대 6000원 쿠폰이나 장보기 지원금을 준다.",
-    "최근 3개월간 주간ㆍ새벽배송 구매 이력이 없는 고객에게는 4만원 이상 구매 시 쓸 수 있는 1만원 장바구니 쿠폰을 지급한다."
-   ],
-   "ai": {
-    "v": 2,
-    "cv": 3,
-    "card": {
-     "ok": false,
-     "why": "유통 소식 모음, eSIM·식품 할인",
-     "cards": [],
-     "use": null,
-     "airlines": [],
-     "countries": [],
-     "amount": null,
-     "pct": null,
-     "min": null,
-     "period": null
-    },
-    "at": "2026-11-13",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-12T00:40:00.000Z",
-   "lastFound": "2026-11-12"
-  },
-  {
-   "id": "https://www.thebilliards.kr/news/articleView.html|비엣젯항공, 11월 11일 더블데이 ' 항공권 특가 프로모션 ' 진행",
-   "kind": "airline",
-   "title": "비엣젯항공, 11월 11일 더블데이 ' 항공권 특가 프로모션 ' 진행",
-   "desc": "비엣젯항공이 11월 11일 더블데이를 맞아 항공권 특가 프로모션 을 진행한다. 이번 프로모션 은 2026년 11월... 베트남 국내선도 특가 로 예약할 수 있다. 디럭스 운임 할인 은 프로모션 코드를 입력하면 적용된다. 국제선...",
-   "summary": [
-    "비엣젯항공이 11월 11일 더블데이를 맞아 항공권 특가 프로모션 을 진행한다.",
-    "이번 프로모션 은 2026년 11월...",
-    "베트남 국내선도 특가 로 예약할 수 있다."
-   ],
-   "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32429",
-   "source": "네이버 뉴스",
-   "date": "2026-11-11T23:56:00.000Z",
-   "found": "2026-11-12",
-   "cards": [],
-   "airlines": [
-    "VJ",
-    "UO"
-   ],
-   "countries": [
-    "베트남",
-    "필리핀",
-    "싱가포르",
-    "일본",
-    "홍콩"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 129000,
-    "trip": "oneway"
-   },
-   "query": "베트남 항공권 {특가말}",
-   "bodyAt": "2026-11-12",
-   "body": [
-    "[빌리어즈앤스포츠=김태연 기자] 비엣젯항공이 11월 11일 더블데이를 맞아 항공권 특가 프로모션을 진행한다.",
-    "이번 프로모션은 2026년 11월 13일 오전 1시까지 비엣젯항공 공식 홈페이지와 모바일 앱에서 진행된다.",
-    "에코(Eco) 클래스 항공권은 세금과 수수료를 포함해 편도 12만9000원부터 판매하며, 전 노선의 디럭스(Deluxe) 운임은 최대 25% 할인한다.",
-    "탑승 기간은 2026년 12월 1일부터 2027년 5월 31일까지이며, 일부 기간은 제외된다.",
-    "베트남 국내선도 특가로 예약할 수 있다.",
-    "디럭스 운임 할인은 프로모션 코드를 입력하면 적용된다.",
-    "국제선 예약 시 'VJINT11' 코드를 입력하면 2027년 4월 1일부터 12월 31일까지 탑승하는 항공편을 최대 25% 할인된 가격에 이용할 수 있다.",
-    "베트남 국내선은 'VJDOM11' 코드를 입력하면 2027년 3월 1일부터 12월 31일까지 탑승하는 항공편에 같은 할인 혜택이 적용된다.",
-    "두 프로모션 모두 일부 기간은 할인 대상에서 제외된다.",
-    "한편, 비엣젯항공은 최근 호찌민-세부, 하노이-세부, 호찌민-클라크 등 베트남과 필리핀을 잇는 3개 신규 노선에 취항했다.",
-    "비엣젯항공은 올해 말부터 2027년 초까지 글로벌 노선망도 확대할 계획이다."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "비엣젯 항공권 특가 프로모션",
-    "airlines": [
-     "비엣젯항공"
-    ],
-    "name": "11월 11일 더블데이 특가 프로모션",
-    "book": {
-     "from": null,
-     "to": "2026-11-13"
-    },
-    "board": {
-     "from": "2026-12-01",
-     "to": "2027-12-31"
-    },
-    "price": 129000,
-    "trip": "편도",
-    "pct": 25,
-    "seoul": null,
-    "at": "2026-11-12",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-11T23:56:00.000Z",
-   "lastFound": "2026-11-12"
-  },
-  {
-   "id": "http://www.4th.kr/news/articleView.html|[유통소식] \"김장준비 한 번에\"…이마트, 김장 올인원 행사",
-   "kind": "card",
-   "title": "[유통소식] \"김장준비 한 번에\"…이마트, 김장 올인원 행사",
-   "desc": "11월 한 달간 현대카드 , 토스페이머니&계좌, 페이코포인트로 결제하면 신상품을 30% 할인 받을 수 있다.... 국제선 항공권 을 발권한 고객을 대상으로 한다. 해당 고객이 프로모션 전용 예약 홈페이지에서 호텔신라가...",
-   "summary": [
-    "11월 한 달간 현대카드 , 토스페이머니&계좌, 페이코포인트로 결제하면 신상품을 30% 할인 받을 수 있다.",
-    "국제선 항공권 을 발권한 고객을 대상으로 한다.",
-    "해당 고객이 프로모션 전용 예약 홈페이지에서 호텔신라가…"
-   ],
-   "link": "http://www.4th.kr/news/articleView.html?idxno=2121652",
-   "source": "네이버 뉴스",
-   "date": "2026-11-11T21:02:00.000Z",
-   "found": "2026-11-12",
-   "cards": [
-    "현대카드"
-   ],
-   "airlines": [],
-   "countries": [],
-   "allRoutes": true,
-   "routes": [],
-   "price": null,
-   "query": "현대카드 항공권 할인",
-   "bodyAt": "2026-11-12",
-   "body": [
-    "11월 한 달간 현대카드, 토스페이머니&계좌, 페이코포인트로 결제하면 신상품을 30% 할인받을 수 있다.",
-    "SSG닷컴, ‘쓱 장보기 페스타’…18일까지",
-    "SSG닷컴은 18일까지 '쓱 장보기 페스타'를 열고 겨울 제철 먹거리와 수능 간식 등을 최대 50% 할인 판매한다고 12일 밝혔다.",
-    "행사에서는 제철 생굴을 30%, 과메기를 20% 할인해 선보인다.",
-    "감귤과 사과는 각각 5000원, 3000원 저렴하게 판매한다.",
-    "수능 간식으로는 '페레로로쉐 콜렉션 T9', '킷캣 녹차(17g×7개입)', '스니커즈 미니스(760g)', '트윅스 미니스(760g)' 등을 1+1 구성으로 판매한다.",
-    "행사 기간 100% 당첨 이벤트를 통해 최대 6000원 상당의 쿠폰 또는 장보기 지원금을 지급한다.",
-    "최근 3개월간 주간배송과 새벽배송 구매 이력이 없는 고객에게는 4만원 이상 구매 시 사용할 수 있는 1만원 장바구니 쿠폰을 제공한다.",
-    "이번 행사는 빅스마일데이에서 고사양 디지털기기가 높은 판매 실적을 기록한 가운데 마련됐다.",
-    "G마켓에 따르면 11일 오후 6시 기준 빅스마일데이 누적 매출 순위를 분석한 결과, 상위 100개 상품 중 47%가 PC, 노트북, 태블릿 등 디지털기기로 집계됐다.",
-    "이들 상품의 누적 판매액은 총 220억원을 넘어섰다.",
-    "판매액 1위는 열흘간 33억원 이상의 매출을 기록한 'LG그램 AI 노트북'이 차지했다.",
-    "300만원대 '삼성 갤럭시북6 프로', 'ASUS TUF 게이밍 노트북'을 비롯해 고성능 그래픽카드를 탑재한 조립 PC와 게이밍 데스크톱도 상위권에 올랐다.",
-    "이달 5일부터 8일까지 스타필드 수원에서 운영한 빅스마일데이 MSI 팝업스토어에는 약 1만 5000명이 참여했다.",
-    "11번가는 20일까지 'T 멤버십 쇼핑 페스타'를 열고 브랜드 상품과 겨울철 인기 품목을 할인 판매한다고 12일 밝혔다.",
-    "이번 행사는 1일부터 11일까지 진행한 '그랜드십일절'에 이어 마련한 쇼핑 행사다.",
-    "12일부터 14일까지 행텐틴즈, 꼼파뇨, 김정문알로에를 시작으로 △15일부터 17일까지 카카오프렌즈, 동국제약, 제너럴아이디어 △18일부터 20일까지 피죤, 에스쁘아, 불스원이 순차적으로 참여한다.",
-    "행사 상품에는 T 멤버십 11% 할인 혜택을 적용하며 최대 할인액은 7000원이다.",
-    "대표 상품은 '동국제약 마데카크림 에이징포커스 50ml 2개'(최대 혜택 적용 시 1만 4000원대), '꼼파뇨 캣 스티치 스냅 플리스 아노락'(4만 2000원대), '불스원샷 더 뉴 플래티넘 5in1 500ml+바세린 립밤'(2만 1000원대) 등이다.",
-    "이와 함께 초겨울 상품, 제철 먹거리, 생활필수품 등 1700여 개 상품에는 T 멤버십 최대 50% 할인 혜택을 제공한다.",
-    "구매 건당 최대 5000원까지 할인되며 구매 횟수 제한 없이 적용할 수 있고 무료배송 혜택도 제공한다.",
-    "겨울용 상품으로는 '더플레오 구스 거위털 차렵이불'(SS·2만 9900원), '듀라텍스 탄소 전기매트'(싱글·3만 8900원), '오조크 코듀로이 배색 경량 다운 점퍼'(4만 9800원) 등을 준비했다.",
-    "제철 먹거리로는 '포항구룡포 완전 손질 햇과메기 10미 해초 세트'(2만원), '당일조업 통영 햇 생굴'(2kg·2만 1500원), '대천항 손질 물메기'(1마리·1만 2700원), '제주 햇 황금향'(2kg·1만 3830원) 등을 판매한다."
-   ],
-   "ai": {
-    "v": 2,
-    "cv": 3,
-    "card": {
-     "ok": false,
-     "why": "유통·쇼핑 할인 소식 모음",
-     "cards": [],
-     "use": null,
-     "airlines": [],
-     "countries": [],
-     "amount": null,
-     "pct": null,
-     "min": null,
-     "period": null
-    },
-    "at": "2026-11-13",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-11T21:02:00.000Z",
-   "lastFound": "2026-11-12"
-  },
-  {
-   "id": "https://www.newsis.com/view/NISX20261111_0003864376|\"겨울옷부터 여행 선물까지\"…百·免연말 할인 전 총출동",
-   "kind": "card",
-   "title": "\"겨울옷부터 여행 선물까지\"…百·免연말 할인 전 총출동",
-   "desc": "롯데·신라면세점은 30일까지 블랙프라이데이 특가를 선보이고 항공권 과 호텔 숙박권을 경품으로... 따라 할인 한다. 같은 기간 신세계 신한카드 베스트핏으로 200만원 이상 결제하면 최대 24개월 무이자 할부를 이용할...",
-   "summary": [
-    "롯데·신라면세점은 30일까지 블랙프라이데이 특가를 선보이고 항공권 과 호텔 숙박권을 경품으로...",
-    "같은 기간 신세계 신한카드 베스트핏으로 200만원 이상 결제하면 최대 24개월 무이자 할부를 이용할…"
-   ],
-   "link": "https://www.newsis.com/view/NISX20261111_0003864376",
-   "source": "네이버 뉴스",
-   "date": "2026-11-11T21:00:00.000Z",
-   "found": "2026-11-12",
-   "cards": [
-    "신한카드"
-   ],
-   "airlines": [],
-   "countries": [],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "신한카드 항공권 할인",
-   "bodyAt": "2026-11-12",
-   "body": [
-    "롯데·신라면세점은 30일까지 블랙프라이데이 특가를 선보이고 항공권과 호텔 숙박권을 경품으로 내걸었다.",
-    "세 곳 모두 29일까지 행사를 이어간다.",
-    "신세계백화점의 '엔드 오브 시즌'에는 패션·스포츠·아동·잡화·리빙 등 370여개 브랜드가 참여해 최대 50% 할인한다.",
-    "델라라나와 일라일은 12~15일 구매 금액대별 할인과 함께 SI 포인트 10%를 추가 적립한다.",
-    "타임·마인·시스템·타미힐피거는 같은 기간 브랜드별 할인과 마일리지 혜택을 제공하고, 구호와 르베이지는 13~15일 구매 금액에 따라 할인한다.",
-    "같은 기간 신세계 신한카드 베스트핏으로 200만원 이상 결제하면 최대 24개월 무이자 할부를 이용할 수 있다.",
-    "신세계백화점 앱에서는 제휴카드로 패션 행사 참여 브랜드에서 당일 30만원 이상 결제 시 1만5000원 할인 쿠폰을, 식음료 매장에서 1만원 이상 결제 시 사용할 수 있는 5000원 할인 쿠폰을 제공한다.",
-    "강남점은 19일까지 노스페이스 키즈 팝업을, 센텀시티몰은 다음달 31일까지 코웨이 비렉스와 까사미아가 참여하는 홈 스타일링 행사를 운영한다.",
-    "[서울=뉴시스] 롯데백화점 정기세일 (사진=롯데백화점 제공) 2026.11.12. [email protected] *재판매 및 DB 금지",
-    "한파 대비 아웃도어와 가을·겨울 인기 상품 등을 최대 50% 할인한다.",
-    "창립 47주년을 맞아 13~15일 현대·KB국민·NH농협카드로 단일 브랜드에서 당일 20만원 또는 40만원 이상 구매하면 구매 금액의 5%를 롯데모바일상품권으로 돌려준다.",
-    "12~15일 패션위크 기간에는 롯데카드로 단일 브랜드 상품을 구매한 고객에게 구매 금액의 10%에 해당하는 롯데상품권을 증정한다.",
-    "19일부터 본점 앞 4미터 높이의 헤이예티 조형물 인근 QR코드를 스캔하면 선착순 1만명이 카카오톡 이모티콘 16종을 내려받아 30일간 쓸 수 있다.",
-    "다음달 4일부터는 본점·잠실점·인천점·동탄점·부산본점에서 당일 15만원 이상 구매한 고객에게 헤이예티 3D 인형 키링을 선착순으로 증정한다.",
-    "[서울=뉴시스] 현대백화점 정기세일 (사진=현대백화점 제공) 2026.11.12. [email protected] *재판매 및 DB 금지",
-    "패션·리빙·스포츠 등 200여개 브랜드가 가을·겨울 신상품을 최초 판매가 대비 최대 60% 할인한다.",
-    "13~15일 무역센터점에서는 장갑·목도리·코트 등을 최대 50% 할인하는 '캐시미어 대전'을, 판교점에서는 안다르·노매뉴얼·레이브 등을 최대 60% 할인하는 '영패션 위켄드'를 진행한다.",
-    "판교점은 15일까지 튜더 팝업에서 F1 주행 시뮬레이터를 운영한다.",
-    "더현대 서울 6층 알트원에서는 21일부터 내년 3월1일까지 이탈리아 화가 조르조 모란디의 초기작과 말년 작품을 아우르는 특별전이 열린다.",
-    "[서울=뉴시스] 롯데면세점 블랙프라이데이 (사진=롯데면세점 제공) 2026.11.12. [email protected] *재판매 및 DB 금지",
-    "롯데면세점은 30일까지 온라인 '면세일, 블랙프라이데이'에서 매주 30개 상품을 특가에 내놓는다.",
-    "1차 행사 할인율은 최대 65%다.",
-    "행사 기간 롯데면세점에서 1달러 이상 결제하고 다음달 31일까지 대한항공으로 출국하는 고객 중 1명에게는 괌 노선 프레스티지 왕복 항공권 2매를 준다."
-   ],
-   "ai": {
-    "v": 2,
-    "cv": 3,
-    "card": {
-     "ok": false,
-     "why": "면세점·백화점 연말 할인 소식",
-     "cards": [],
-     "use": null,
-     "airlines": [],
-     "countries": [],
-     "amount": null,
-     "pct": null,
-     "min": null,
-     "period": null
-    },
-    "at": "2026-11-13",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-11T21:00:00.000Z",
-   "lastFound": "2026-11-12"
-  },
-  {
-   "id": "%8A%B8-%EB%8C%80%EA%B5%AC%EA%B3%BC%ED%95%99%EA%B4%80-%EB%AC%B4%EB%A3%8C%EC%9E%85%EC%9E%A5-%ED%98%9C%ED%83%9D/ar-AA2hfOTK|트리니티항공, 수능 수험생 이벤트…대구과학관, 무료입장 혜택",
-   "kind": "airline",
-   "title": "트리니티항공, 수능 수험생 이벤트…대구과학관, 무료입장 혜택",
-   "desc": "트리니티항공과 국립대구과학관이 2027학년도 수학능력시험을 치르는 수험생을 위해 다양한 이벤트를 마련했다. 트리니티항공은 내년 1월31일까지 공식 홈페이지 및 앱에서 수험생을 위한 항공권 할인 프로모션을 진행한다고 12일 밝혔다. 대상은 한국 국적의 국내 대학 진학 예정인 수험생 본인과 동반인 1인이다. 노선별 할인율은 국내선 25%, 미주·동남아 20%, ...",
-   "summary": [
-    "트리니티항공과 국립대구과학관이 2027학년도 수학능력시험을 치르는 수험생을 위해 다양한 이벤트를 마련했다.",
-    "트리니티항공은 내년 1월31일까지 공식 홈페이지 및 앱에서 수험생을 위한 항공권 할인 프로모션을 진행한다고 12일 밝혔다.",
-    "노선별 할인율은 국내선 25%, 미주·동남아 20%,…"
-   ],
-   "link": "https://www.msn.com/ko-kr/news/other/%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%EC%88%98%EB%8A%A5-%EC%88%98%ED%97%98%EC%83%9D-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%8C%80%EA%B5%AC%EA%B3%BC%ED%95%99%EA%B4%80-%EB%AC%B4%EB%A3%8C%EC%9E%85%EC%9E%A5-%ED%98%9C%ED%83%9D/ar-AA2hfOTK",
-   "source": "뉴시스 on MSN",
-   "date": "2026-11-11T17:33:29.000Z",
-   "found": "2026-11-12",
-   "cards": [],
-   "airlines": [
-    "TW"
-   ],
-   "countries": [],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "트리니티항공 {특가말}",
-   "bodyAt": "2026-11-12",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "수험생 항공권 할인 프로모션",
-    "airlines": [
-     "트리니티항공"
-    ],
-    "name": "수능 수험생 이벤트",
-    "book": null,
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": 25,
-    "seoul": null,
-    "at": "2026-11-12",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-11T17:33:29.000Z",
-   "lastFound": "2026-11-12"
-  },
-  {
-   "id": "s.google.com/rss/articles/CBMiQkFVX3lxTE5wUGhxSnRlczlNXzM3ajkwcGhpQ2hFRjA3SzZkeEpWTmlkV3dHMjVMb0V0UnlJUU56d294cm45dzN0UQ|에어서울, 겨울 시즌 제주 항공권 및 렌터카 프로모션",
-   "kind": "airline",
-   "title": "에어서울, 겨울 시즌 제주 항공권 및 렌터카 프로모션",
-   "desc": "에어서울, 겨울 시즌 제주 항공권 및 렌터카 프로모션 브레이크뉴스",
-   "summary": [
-    "에어서울, 겨울 시즌 제주 항공권 및 렌터카 프로모션 브레이크뉴스…"
-   ],
-   "link": "http://breaknews.com/1249727",
-   "source": "브레이크뉴스",
-   "date": "2026-11-10T00:30:00.000Z",
-   "found": "2026-11-10",
-   "cards": [],
-   "airlines": [
-    "RS"
-   ],
-   "countries": [],
-   "allRoutes": false,
-   "routes": [],
-   "price": {
-    "amount": 20000,
-    "trip": "round"
-   },
-   "query": "에어서울 {특가말}",
-   "bodyAt": "2026-11-10",
-   "body": [
-    "에어서울, 겨울 시즌 제주 항공권 및 렌터카 프로모션",
-    "에어서울은 제주관광공사와 협력해 겨울철 제주 여행객을 위한 운임 할인과 렌터카 제휴 프로모션을 진행한다고 10일 밝혔다.",
-    "에어서울은 30일까지 공식 홈페이지와 모바일 앱에서 김포~제주 노선 프로모션을 진행한다.",
-    "기간 중 전용 할인 코드를 적용하면 왕복 최대 2만원의 운임 할인을 받을 수 있으며, 탑승 기간은 5일부터 2027년 1월 31일까지다.",
-    "에어서울 회원에게는 제주엔젤카 최대 60%, 카모아 최대 2만원, 제주패스 렌터카 10% 등 제휴 렌터카 업체별 할인 혜택도 제공한다.",
-    "캠페인에 참여해 순수 전기차(EV) 렌터카를 2박 이상 대여하고 제주 디지털 관광증 '나우제주'를 인증하면 선착순 1700명에게 공사 면세점 2만원 상품권을 준다.",
-    "에어서울 관계자는 \"앞으로도 고객들이 체감할 수 있는 여행 혜택을 확대해 지속 가능한 제주 여행 문화 확산에 동참하고, 지역 관광 활성화에도 기여하겠다\"고 말했다.",
-    "Air Seoul is holding a promotion for the Gimpo-Jeju route on its official website and mobile app until the 30th. Customers who apply the dedicated discount code during the period can receive a fare discount of up to 20…",
-    "Air Seoul members are also offered discounts from partner rental car companies, including up to 60% at Jeju Angel Car, up to 20,000 won at Carmore, and 10% at Jeju Pass Rent-a-Car."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "에어서울 제주 항공권 운임 할인 프로모션",
-    "airlines": [
-     "에어서울"
-    ],
-    "name": "겨울 시즌 제주 항공권 프로모션",
-    "book": {
-     "from": null,
-     "to": "2026-11-30"
-    },
-    "board": {
-     "from": "2026-11-05",
-     "to": "2027-01-31"
-    },
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": true,
-    "at": "2026-11-12",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-11T13:40:00.000Z",
-   "lastFound": "2026-11-12",
-   "more": [
-    {
-     "id": "https://www.slist.kr/news/articleView.html|에어서울 , 제주관광공사와 겨울시즌 제주 프로모션",
-     "kind": "airline",
-     "title": "에어서울 , 제주관광공사와 겨울시즌 제주 프로모션",
-     "desc": "프로모션 기간 동안 전용 할인 코드를 적용하면 왕복 최대 2만 원의 운임 할인 혜택을 받을 수 있으며 탑승 기간은 2027년 1월 31일까지다. 에어서울 은 항공권 할인 과 함께 제주 현지에서 이용할 수 있는 렌터카 혜택도...",
-     "summary": [
-      "프로모션 기간 동안 전용 할인 코드를 적용하면 왕복 최대 2만 원의 운임 할인 혜택을 받을 수 있으며 탑승 기간은 2027년 1월 31일까지다.",
-      "에어서울 은 항공권 할인 과 함께 제주 현지에서 이용할 수 있는 렌터카 혜택도…"
-     ],
-     "link": "https://www.slist.kr/news/articleView.html?idxno=780384",
-     "source": "네이버 뉴스",
-     "date": "2026-11-10T00:40:00.000Z",
-     "found": "2026-11-10",
-     "cards": [],
-     "airlines": [
-      "RS"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 20000,
-      "trip": "round"
-     },
-     "query": "에어서울 {특가말}",
-     "bodyAt": "2026-11-10",
-     "body": [
-      "에어서울은 오는 30일까지 공식 홈페이지와 모바일 앱에서 김포~제주 노선 프로모션을 진행한다.",
-      "프로모션 기간 동안 전용 할인 코드를 적용하면 왕복 최대 2만 원의 운임 할인 혜택을 받을 수 있으며 탑승 기간은 2027년 1월 31일까지다.",
-      "에어서울은 항공권 할인과 함께 제주 현지에서 이용할 수 있는 렌터카 혜택도 마련했다.",
-      "에어서울 회원을 대상으로 제주엔젤카 최대 60%, 카모아 최대 2만 원, 제주패스 렌터카 10% 등 제휴 렌터카 업체별 할인 혜택을 제공해 여행객의 현지 교통비 부담을 덜어준다.",
-      "해당 캠페인에 참여해 순수 전기차(EV) 렌터카를 2박 이상 대여하고 제주 디지털 관광증 ‘나우제주’를 인증하면 선착순 1700명에게 제주관광공사 면세점 2만원 상품권이 제공된다."
-     ],
-     "notified": "2026-11-10",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어서울 김포~제주 운임 할인 코드",
-      "airlines": [
-       "에어서울"
-      ],
-      "name": "겨울시즌 제주 프로모션",
-      "book": {
-       "from": "2026-11-10",
-       "to": "2026-11-30"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-01-31"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "9EaFZDckc2V1IxbmE2bmh1dFl3WTVtMG95RjBUcUtkNFJiYzJzcDdzQ1diemRKRGgzMzY0algzd1dtS3U3WlhOWlJIYnByZGtYTVVIYzlrVDhpMU9BUkJCRg|에어서울, 겨울 제주여행 교통비 확 낮춘다…항공권·렌터카 할인",
-     "kind": "airline",
-     "title": "에어서울, 겨울 제주여행 교통비 확 낮춘다…항공권·렌터카 할인",
-     "desc": "에어서울, 겨울 제주여행 교통비 확 낮춘다…항공권·렌터카 할인 ER 이코노믹리뷰",
-     "summary": [
-      "에어서울, 겨울 제주여행 교통비 확 낮춘다…항공권·렌터카 할인 ER 이코노믹리뷰…"
-     ],
-     "link": "https://www.econovill.com/news/articleView.html?idxno=756603",
-     "source": "ER 이코노믹리뷰",
-     "date": "2026-11-10T00:23:52.000Z",
-     "found": "2026-11-10",
-     "cards": [],
-     "airlines": [
-      "RS"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 {특가말}",
-     "bodyAt": "2026-11-10",
-     "body": [
-      "에어서울, 겨울 제주여행 교통비 확 낮춘다…항공권·렌터카 할인",
-      "에어서울이 겨울철 제주 여행객을 대상으로 항공권 할인과 렌터카 제휴 혜택을 제공한다.",
-      "김포-제주 노선 왕복 항공권을 최대 2만원 할인하고 제주 현지 렌터카 이용료도 제휴 업체에 따라 할인해 여행 경비 부담을 낮춘다.",
-      "에어서울은 여행객들의 교통비 절감과 친환경 관광을 통한 지속 가능한 제주 여행 문화 확산을 추진한다는 방침이다.",
-      "에어서울은 제주관광공사와 함께 겨울철 제주 여행객을 위한 항공권 할인 및 렌터카 제휴 프로모션을 실시한다고 10일 밝혔다.",
-      "항공권 할인은 오는 11월 30일까지 에어서울 공식 홈페이지와 모바일 앱에서 진행된다.",
-      "김포-제주 노선 예약 시 전용 할인 코드를 입력하면 왕복 기준 최대 2만원의 운임 할인 혜택을 받을 수 있다.",
-      "탑승 기간은 2026년 11월 5일부터 2027년 1월 31일까지다.",
-      "에어서울 회원은 제휴 업체를 통해 제주엔젤카 최대 60%, 카모아 최대 2만원, 제주패스 렌터카 10% 등의 할인 혜택을 받을 수 있다.",
-      "참여 조건을 충족한 선착순 1700명에게 제주관광공사 면세점에서 사용할 수 있는 2만원 상품권을 증정한다.",
-      "에어서울 관계자는 “앞으로도 고객들이 체감할 수 있는 여행 혜택을 확대해 지속 가능한 제주 여행 문화 확산에 동참하고 지역 관광 활성화에도 기여할 수 있도록 노력하겠다”고 말했다."
-     ],
-     "notified": "2026-11-10",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어서울 김포-제주 항공권 할인 코드",
-      "airlines": [
-       "에어서울"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-11-30"
-      },
-      "board": {
-       "from": "2026-11-05",
-       "to": "2027-01-31"
-      },
-      "price": null,
-      "trip": "왕복",
-      "pct": null,
-      "seoul": true,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "4QTg5d0hyVDRUMk80aEtyYUtGMVRRNjdyV2NyQmZLQUJrS2dXSGJEa3RPeGNrMUN0eUY3SWpjSWRYOXFuUElxR0pueDdEb2phVW5lSU1fWFlnRVVMMnREaG8|“제주 왕복 최대 2만원 할인”…에어서울, 겨울 여행 프로모션",
-     "kind": "airline",
-     "title": "“제주 왕복 최대 2만원 할인”…에어서울, 겨울 여행 프로모션",
-     "desc": "“제주 왕복 최대 2만원 할인”…에어서울, 겨울 여행 프로모션 서울경제TV",
-     "summary": [
-      "“제주 왕복 최대 2만원 할인”…에어서울, 겨울 여행 프로모션 서울경제TV…"
-     ],
-     "link": "https://www.sentv.co.kr/article/view/sentv202611100057",
-     "source": "서울경제TV",
-     "date": "2026-11-10T01:24:18.000Z",
-     "found": "2026-11-10",
-     "cards": [],
-     "airlines": [
-      "RS"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 {특가말}",
-     "bodyAt": "2026-11-10",
-     "body": [
-      "“제주 왕복 최대 2만원 할인”…에어서울, 겨울 여행 프로모션",
-      "김포~제주 왕복 운임 최대 2만원 할인",
-      "제휴 렌터카 최대 60% 할인 혜택 제공",
-      "[서울경제TV=김지송 인턴기자] 에어서울이 제주관광공사와 함께 겨울철 제주 여행객을 대상으로 항공권과 렌터카 할인 혜택을 제공한다.",
-      "김포~제주 노선 왕복 운임을 최대 2만 원 할인하고 전기차 렌터카 이용객에게는 상품권도 증정한다.",
-      "에어서울은 오는 30일까지 공식 홈페이지와 모바일 앱에서 제주 노선 할인 프로모션을 진행한다고 10일 밝혔다.",
-      "전용 할인 코드를 적용하면 왕복 최대 2만 원을 할인받을 수 있으며, 탑승 기간은 지난 5일부터 2027년 1월 31일까지다.",
-      "에어서울 회원은 제주엔젤카에서 최대 60%, 카모아에서 최대 2만 원, 제주패스 렌터카에서 10% 할인 혜택을 받을 수 있다.",
-      "에어서울과 제주관광공사는 앞서 지난해 3월에도 제주 관광 활성화를 위한 공동 프로모션을 진행했다.",
-      "특가 항공권과 제주관광공사 면세점 1만 원 할인 쿠폰도 마련한 바 있다.",
-      "제주관광공사의 ‘전기차로 Green Drive’에 참여해 순수 전기차를 2박 이상 빌리고 제주 디지털 관광증 ‘나우제주’를 인증하면 선착순 1700명에게 면세점 2만 원 상품권을 제공한다.",
-      "에어서울 관계자는 “고객들이 체감할 수 있는 여행 혜택을 확대해 지속 가능한 제주 여행 문화 확산에 동참하고 지역 관광 활성화에도 기여하겠다”고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어서울 제주 노선 운임 할인 프로모션",
-      "airlines": [
-       "에어서울"
-      ],
-      "name": "겨울 여행 프로모션",
-      "book": {
-       "from": null,
-       "to": "2026-11-30"
-      },
-      "board": {
-       "from": "2026-11-05",
-       "to": "2027-01-31"
-      },
-      "price": null,
-      "trip": "왕복",
-      "pct": null,
-      "seoul": true,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "xTE5hME5EMDVCM2U4ckRUcUpKaDNkOTgyMG5iVWRXdW5FODQxRDhraGF5alVqN0VLRnBsMHBFendUOGxjbXdLOXlwTXo2cXhEX3hNOUNVbjVMUFJNcGhmTHc|에어서울, 겨울철 ‘제주 왕복 항공권’ 할인",
-     "kind": "airline",
-     "title": "에어서울, 겨울철 ‘제주 왕복 항공권’ 할인",
-     "desc": "에어서울, 겨울철 ‘제주 왕복 항공권’ 할인 뉴스투데이",
-     "summary": [
-      "에어서울, 겨울철 ‘제주 왕복 항공권’ 할인 뉴스투데이…"
-     ],
-     "link": "https://www.news2day.co.kr/article/20261110500206",
-     "source": "뉴스투데이",
-     "date": "2026-11-10T05:06:00.000Z",
-     "found": "2026-11-10",
-     "cards": [],
-     "airlines": [
-      "RS"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 {특가말}",
-     "bodyAt": "2026-11-10",
-     "body": [
-      "에어서울, 겨울철 ‘제주 왕복 항공권’ 할인",
-      "입력 : 2026.11.10 14:06",
-      "ㅣ 수정 : 2026.11.10 14:06",
-      "이달 30일까지 할인 행사",
-      "제휴 렌터카 최대 60% 할인",
-      "[뉴스투데이=박혜성 기자] 에어서울이 겨울철 제주 여행객을 대상으로 왕복 항공권 최대 2만원 할인과 렌터카 제휴 혜택을 제공한다.",
-      "에어서울은 10일 제주관광공사와 함께 겨울철 제주 여행객의 교통비 부담을 줄이기 위한 항공권·렌터카 프로모션을 실시한다고 밝혔다.",
-      "에어서울은 오는 30일까지 공식 홈페이지와 모바일 앱에서 김포~제주 노선 전용 할인 코드를 제공한다.",
-      "할인 코드를 적용하면 왕복 항공권 운임을 최대 2만원 할인받을 수 있다.",
-      "탑승 기간은 2026년 11월 5일부터 2027년 1월 31일까지다.",
-      "에어서울 회원에게는 △제주엔젤카 최대 60% 할인 △카모아 최대 2만원 할인 △제주패스 렌터카 10% 할인 등 제휴 업체별 혜택이 제공된다.",
-      "해당 캠페인에 참여해 순수 전기차 렌터카를 2박 이상 대여하고 제주 디지털 관광증 '나우제주'를 인증하면 선착순 1700명에게 제주관광공사 면세점 2만원 상품권을 제공한다.",
-      "에어서울은 이번 프로모션을 통해 겨울철 제주 관광 수요를 확대하는 동시에 친환경 여행 문화 확산에도 기여한다는 방침이다.",
-      "에어서울 관계자는 \"앞으로도 고객들이 체감할 수 있는 여행 혜택을 확대해 지속 가능한 제주 여행 문화 확산에 동참하고, 지역 관광 활성화에도 기여할 수 있도록 노력하겠다\"고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어서울 제주 왕복 항공권 할인코드",
-      "airlines": [
-       "에어서울"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-11-30"
-      },
-      "board": {
-       "from": "2026-11-05",
-       "to": "2027-01-31"
-      },
-      "price": null,
-      "trip": "왕복",
-      "pct": null,
-      "seoul": true,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://senior.chosun.com/site/data/html_dir/2026/11/12/2026111280074.html|에어서울, 올겨울 국내외 여행을 더더욱 즐겁게 할 프로모션 진행",
-     "kind": "airline",
-     "title": "에어서울, 올겨울 국내외 여행을 더더욱 즐겁게 할 프로모션 진행",
-     "desc": "에어서울 관계자는 “겨울 휴양 수요에 맞춰 국내외 탑승객의 항공비 할인과 현지 체류 편의와 여행 만족도를 높이는 데 집중했다”라며 “앞으로도 주요 노선별 맞춤형 제휴를 확대해 에어서울만의 차별화된 여행 경험을 제공하겠다”라고 했다.",
-     "summary": [
-      "에어서울 관계자는 “겨울 휴양 수요에 맞춰 국내외 탑승객의 항공비 할인과 현지 체류 편의와 여행 만족도를 높이는 데 집중했다”라며 “앞으로도 주요 노선별 맞춤형 제휴를 확대해 에어서울만의 차별화된 여행 경험을 제공하겠다”라고 했다."
-     ],
-     "link": "https://senior.chosun.com/site/data/html_dir/2026/11/12/2026111280074.html",
-     "source": "시니어조선",
-     "date": "2026-11-11T13:40:00.000Z",
-     "found": "2026-11-12",
-     "cards": [],
-     "airlines": [
-      "RS"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 {특가말}",
-     "bodyAt": "2026-11-12",
-     "body": [
-      "에어서울 관계자는 “겨울 휴양 수요에 맞춰 국내외 탑승객의 항공비 할인과 현지 체류 편의와 여행 만족도를 높이는 데 집중했다”라며 “앞으로도 주요 노선별 맞춤형 제휴를 확대해 에어서울만의 차별화된 여행 경험을 제공하겠다”라고 했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어서울 항공비 할인 프로모션",
-      "airlines": [
-       "에어서울"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
-   "id": "https://www.vegannews.co.kr/news/article.html|비엣젯항공, 한국-베트남 전 노선 더블데이 특가 진행",
-   "kind": "airline",
-   "title": "비엣젯항공, 한국-베트남 전 노선 더블데이 특가 진행",
-   "desc": "비엣젯항공이 한국-베트남 전 노선을 대상으로 한국시간 기준 오는 13일 오전 1시까지 ‘11월 11일 더블데이’ 항공권 프로모션을 진행한다. 회사 측이 안내한 에코 클래스(Eco-class) 항공권은 세금과 수수료를 포함해 편도 12만9000원부터다. 공식 홈페이지와 모바일 앱에서 판매하며, 탑승 기간은 12월 1일부터 2027년 5월 31일까지다. 일부 ...",
-   "summary": [
-    "비엣젯항공이 한국-베트남 전 노선을 대상으로 한국시간 기준 오는 13일 오전 1시까지 ‘11월 11일 더블데이’ 항공권 프로모션을 진행한다.",
-    "회사 측이 안내한 에코 클래스(Eco-class) 항공권은 세금과 수수료를 포함해 편도 12만9000원부터다.",
-    "공식 홈페이지와 모바일 앱에서 판매하며, 탑승 기간은 12월 1일부터 2027년 5월 31일까지다."
-   ],
-   "link": "https://www.vegannews.co.kr/news/article.html?no=403951",
-   "source": "vegannews",
-   "date": "2026-11-11T13:12:00.000Z",
-   "found": "2026-11-12",
-   "cards": [],
-   "airlines": [
-    "VJ"
-   ],
-   "countries": [
-    "베트남",
-    "필리핀"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 129000,
-    "trip": "oneway"
-   },
-   "query": "베트남 항공권 {특가말}",
-   "bodyAt": "2026-11-12",
-   "body": [
-    "비엣젯항공이 한국-베트남 전 노선을 대상으로 한국시간 기준 오는 13일 오전 1시까지 ‘11월 11일 더블데이’ 항공권 프로모션을 진행한다.",
-    "회사 측이 안내한 에코 클래스(Eco-class) 항공권은 세금과 수수료를 포함해 편도 12만9000원부터다.",
-    "공식 홈페이지와 모바일 앱에서 판매하며, 탑승 기간은 12월 1일부터 2027년 5월 31일까지다.",
-    "일부 기간은 제외되며 베트남 국내선도 행사 대상에 포함된다.",
-    "디럭스(Deluxe) 항공권은 세금과 수수료를 제외한 기본 운임을 최대 25% 할인한다.",
-    "적용 탑승 기간은 국제선의 경우 2027년 4월 1일부터 12월 31일까지, 베트남 국내선은 2027년 3월 1일부터 12월 31일까지다.",
-    "공휴일과 성수기 등 일부 기간은 제외되며, 체코·카자흐스탄 노선은 2027년 10월 31일까지의 탑승편에 적용된다.",
-    "한편 비엣젯항공은 지난 10일 호찌민-세부, 하노이-세부, 호찌민-클라크 등 베트남과 필리핀을 잇는 3개 신규 노선에 취항했다.",
-    "회사는 올해 말부터 2027년 초까지 국제선 노선망을 추가로 확대할 계획이다.",
-    "호주 웨스턴시드니 국제공항(WSI)을 이용하는 호찌민-시드니 노선은 2027년 1월 9일 운항을 시작할 예정이다."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "비엣젯 항공권 특가 프로모션",
-    "airlines": [
-     "비엣젯"
-    ],
-    "name": "11월 11일 더블데이",
-    "book": {
-     "from": null,
-     "to": "2026-11-13"
-    },
-    "board": {
-     "from": "2026-12-01",
-     "to": "2027-05-31"
-    },
-    "price": 129000,
-    "trip": "편도",
-    "pct": 25,
-    "seoul": null,
-    "at": "2026-11-12",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-11T13:12:00.000Z",
-   "lastFound": "2026-11-12",
-   "more": [
-    {
-     "id": "LdkhrMHRscG9GLThhOGRFSVNUQkxuVVRLQ2F6MmE0cGN4UHBJcE9BT3dHdFU5SnhIUXlZRzBsYkpxSENoeEU2NGhWQVJHSHdCbmJXTFQ5X2NUTWw1TXJPa00|비엣젯항공, 더블데이 맞아 항공권 특가 프로모션 돌입",
-     "kind": "airline",
-     "title": "비엣젯항공, 더블데이 맞아 항공권 특가 프로모션 돌입",
-     "desc": "비엣젯항공, 더블데이 맞아 항공권 특가 프로모션 돌입 스페셜타임스",
-     "summary": [
-      "비엣젯항공, 더블데이 맞아 항공권 특가 프로모션 돌입 스페셜타임스…"
-     ],
-     "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=484555",
-     "source": "스페셜타임스",
-     "date": "2026-11-11T11:53:00.000Z",
-     "found": "2026-11-11",
-     "cards": [],
-     "airlines": [
-      "VJ"
-     ],
-     "countries": [
-      "베트남",
-      "필리핀"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "베트남 항공권 {특가말}",
-     "bodyAt": "2026-11-11",
-     "body": [
-      "비엣젯항공, 더블데이 맞아 항공권 특가 프로모션 돌입",
-      "베트남 민간항공사 비엣젯항공이 11월 11일 더블데이를 맞아 3일간 항공권 특가 행사를 진행한다고 11일 밝혔다.",
-      "이번 행사에서는 에코 클래스 항공권을 포함해 한국과 베트남을 잇는 전 노선 운임이 대상에 포함되며, 디럭스 운임은 최대 25% 할인된다.",
-      "탑승 기간은 오는 12월 1일부터 2027년 5월 31일까지 적용된다.",
-      "비엣젯항공은 최근 베트남과 필리핀을 연결하는 호찌민-세부, 하노이-세부, 호찌민-클라크 등 신규 직항 노선 3개에 취항했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "비엣젯 더블데이 항공권 특가",
-      "airlines": [
-       "비엣젯"
-      ],
-      "name": "더블데이 특가",
-      "book": null,
-      "board": {
-       "from": "2026-12-01",
-       "to": "2027-05-31"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 25,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
   }
  ],
- "updated": "2026-12-02T01:00:43.606Z",
- "runs": 371,
+ "updated": "2026-12-02T03:00:44.191Z",
+ "runs": 372,
  "checked": {
-  "베트남": "2026-12-02T01:00:43.606Z",
-  "태국": "2026-12-02T01:00:43.606Z",
-  "필리핀": "2026-12-02T01:00:43.606Z",
-  "인도네시아": "2026-12-02T01:00:43.606Z",
-  "말레이시아": "2026-12-02T01:00:43.606Z",
-  "싱가포르": "2026-12-02T01:00:43.606Z",
-  "일본": "2026-12-02T01:00:43.606Z",
-  "대만": "2026-12-02T01:00:43.606Z",
-  "홍콩": "2026-12-02T01:00:43.606Z",
-  "마카오": "2026-12-02T01:00:43.606Z",
-  "중국": "2026-12-02T01:00:43.606Z",
-  "미국령": "2026-12-02T01:00:43.606Z",
-  "미국": "2026-12-02T01:00:43.606Z"
+  "베트남": "2026-12-02T03:00:44.191Z",
+  "태국": "2026-12-02T03:00:44.191Z",
+  "필리핀": "2026-12-02T03:00:44.191Z",
+  "인도네시아": "2026-12-02T03:00:44.191Z",
+  "말레이시아": "2026-12-02T03:00:44.191Z",
+  "싱가포르": "2026-12-02T03:00:44.191Z",
+  "일본": "2026-12-02T03:00:44.191Z",
+  "대만": "2026-12-02T03:00:44.191Z",
+  "홍콩": "2026-12-02T03:00:44.191Z",
+  "마카오": "2026-12-02T03:00:44.191Z",
+  "중국": "2026-12-02T03:00:44.191Z",
+  "미국령": "2026-12-02T03:00:44.191Z",
+  "미국": "2026-12-02T03:00:44.191Z"
  },
- "auto": "2026-12-02T01:00:43.606Z",
+ "auto": "2026-12-02T03:00:44.191Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -52084,211 +51817,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "welfaredatacenter/5071",
-   "dsfruitho/4524",
-   "mindy7857/5552469",
-   "mindy7857/5552355",
-   "tourngoodmans/198448",
-   "sosianti01/131489",
-   "tourngoodmans/198451",
-   "worrytodream/1084708",
-   "mindy7857/5552532",
-   "mindy7857/5552527",
-   "mindy7857/5552525",
-   "mindy7857/5552522",
-   "mindy7857/5552521",
-   "mindy7857/5552520",
-   "mindy7857/5552518",
-   "mindy7857/5552517",
-   "mindy7857/5552516",
-   "worrytodream/1085377",
-   "happyibook/6367999",
-   "warcraftgamemap/3544754",
-   "warcraftgamemap/3544752",
-   "warcraftgamemap/3544751",
-   "mindy7857/5552483",
-   "vinpearl/575741",
-   "possmartorder/102",
-   "mindy7857/5552470",
-   "mindy7857/5552460",
-   "warcraftgamemap/3544729",
-   "happyibook/6367987",
-   "worrytodream/1085184",
-   "happyibook/6367968",
-   "vinpearl/575732",
-   "airplanetiket/1501",
-   "warcraftgamemap/3487489",
-   "warcraftgamemap/3486980",
-   "allkindfruit/55618",
-   "minecraftpe/4023852",
-   "tourngoodmans/198450",
-   "mindy7857/5552373",
-   "bebettergirls/2104281",
-   "hawaiiphoto/1620131",
-   "gbcointrader/32652",
-   "hexenyang/76450",
-   "dseconomy/47700",
-   "dgmoms/293945",
-   "sparkle24on/60535",
-   "whiskycognac/970653",
-   "detectivetoto/4572",
-   "pilote/53482",
-   "pilote/53481",
-   "loyaltylife/372293",
-   "dfither/21828592",
-   "chohotdeal2/602",
-   "010freebaram/267577",
-   "cafebeautyup/173688",
-   "blooddot/2687",
-   "nyblog/2182043",
-   "joonggonara/1138765820",
-   "costco12/803170",
-   "lifemarket235/715",
-   "gimhaezumma/2834930",
-   "littlepiggystudio/793354",
-   "worldtravelcafe/1170389",
-   "stockradarlab/161",
-   "8282home/875150",
-   "leander/5235",
-   "aooniworldse/11433",
-   "leander/5226",
-   "nobleinvesment/533484",
-   "leander/5218",
-   "skybluelnccx/2862",
-   "skybluelnccx/2878",
-   "gbcointrader/32696",
-   "20daelee/954568",
-   "cafebeautyup/173789",
-   "worrytodream/1086214",
-   "worldtravelcafe/1170444",
-   "aooniworldse/11498",
-   "worldtravelcafe/1170440",
-   "nyctourdesign/1208044",
-   "dfan/33344",
-   "worldtravelcafe/1170437",
-   "worrytodream/1085765",
-   "worrytodream/1085764",
-   "gotovn/8951",
-   "worrytodream/1085557",
-   "warcraftgamemap/3544841",
-   "mindy7857/5552684",
-   "mindy7857/5552617",
-   "mindy7857/5552594",
-   "mindy7857/5552585",
-   "yegsgolf/74",
-   "mindy7857/5552567",
-   "happyibook/6368021",
-   "warcraftgamemap/3544770",
-   "happyibook/6350115",
-   "mindy7857/5552548",
-   "mindy7857/5552547",
-   "tobaab/643663",
-   "msiu100/687718",
-   "010freebaram/267601",
-   "applecart152/431276",
-   "codud8134/728261",
-   "010freebaram/267639",
-   "joonggonara/1138771150",
-   "010freebaram/267631",
-   "joonggonara/1138768980",
-   "codud8134/728214",
-   "sm2022sf/1333591",
-   "mindy7857/5552566",
-   "fobn/168152",
-   "uouv96/119478",
-   "jejudoonemonth/19360",
-   "jejudoonemonth/19359",
-   "cyberowners/374",
-   "cafebeautyup/173695",
-   "drawhangil/26602",
-   "jpnstory/4455845",
-   "jejusch/159559",
-   "anyousports/97919",
-   "happyibook/6368061",
-   "jejusch/159556",
-   "jpnstory/4455806",
-   "jpnstory/4455803",
-   "mindy7857/5552595",
-   "dailytour1/4917",
-   "jpnstory/4455893",
-   "worldtravelcafe/1170422",
-   "wooseongapt/552214",
-   "okinawago/618082",
-   "loveloveloveovelove/1045346",
-   "mindy7857/5552765",
-   "mindy7857/5552764",
-   "mindy7857/5552763",
-   "mindy7857/5552762",
-   "mindy7857/5552761",
-   "mindy7857/5552760",
-   "mindy7857/5552758",
-   "mindy7857/5552757",
-   "mindy7857/5552756",
-   "mindy7857/5552755",
-   "mindy7857/5552730",
-   "happyibook/6368146",
-   "ysm5828/9654638",
-   "mindy7857/5552716",
-   "mindy7857/5552713",
-   "mindy7857/5552668",
-   "happyibook/6368096",
-   "vinpearl/575795",
-   "happyibook/6368078",
-   "mindy7857/5552556",
-   "mindy7857/5552549",
-   "wphonew/596282",
-   "gctripholic/26222",
-   "warcraftgamemap/3544792",
-   "mindy7857/5552574",
-   "vinpearl/575809",
-   "hassrd/31035",
-   "hexenyang/76456",
-   "bebettergirls/2104291",
-   "bluegrayrlp26/252",
-   "mindy7857/5552702",
-   "mindy7857/5552637",
-   "mindy7857/5552622",
-   "bebettergirls/2104286",
-   "mindy7857/5552514",
-   "itguro/14805",
-   "joonggonara/1138770792",
-   "spicateam/32664",
-   "newyorkgirlz/1322988",
-   "worrytodream/1086385",
-   "hotto/255425",
-   "sreports/31183",
-   "culturebloom/3449003",
-   "worrytodream/1085539",
-   "happyibook/6368001",
-   "loyaltylife/372303",
-   "joonggonara/1138766971",
-   "cebu100x/1783565",
-   "yamipapa/6510",
-   "directwedding/9610669",
-   "travelwing/2389",
-   "remonterrace/35190810",
-   "mindy7857/5552754",
-   "laeasusan/10154",
-   "tgpia/1050779",
-   "rjyloveapt/605782",
-   "overseer/1817009",
-   "culturebloom/3449124",
-   "sp2c/274",
-   "goldenegg00/7264",
-   "imsanbu/80625377",
-   "dgmom365/7452019",
-   "bbbx/890039",
-   "imsanbu/80625134",
-   "feko/11361037",
-   "stockradarlab/158",
-   "wejk/202054",
-   "noonebungee/137358",
-   "noonebungee/137354",
-   "noonebungee/137353",
-   "noonebungee/137350",
-   "noonebungee/137342",
-   "noonebungee/137332",
-   "noonebungee/137327",
    "noonebungee/137325",
    "noonebungee/137323",
    "noonebungee/137322",
@@ -58083,7 +57611,212 @@
    "intojosun/82022",
    "cafebeautyup/182868",
    "bbgolf/67299",
-   "beautycool/517870"
+   "beautycool/517870",
+   "worldtravelcafe/1171866",
+   "worldtravelcafe/1171863",
+   "nyctourdesign/1208615",
+   "cafebeautyup/184374",
+   "worldtravelcafe/1171859",
+   "cafebeautyup/184340",
+   "bluefild/37308",
+   "worldtravelcafe/1171855",
+   "wphonew/629706",
+   "worldtravelcafe/1171851",
+   "cafebeautyup/183772",
+   "loyaltylife/373707",
+   "happyibook/6373050",
+   "mindy7857/5561025",
+   "mindy7857/5561017",
+   "airplanetiket/1552",
+   "mindy7857/5560925",
+   "mindy7857/5560910",
+   "mindy7857/5560857",
+   "mindy7857/5560853",
+   "mindy7857/5560850",
+   "mindy7857/5561014",
+   "mindy7857/5560837",
+   "wphonew/629823",
+   "wphonew/628961",
+   "wphonew/630027",
+   "wphonew/629902",
+   "wphonew/629663",
+   "zzop/4368973",
+   "wphonew/628596",
+   "golmarket/13209225",
+   "worldtravelcafe/1171869",
+   "wphonew/630005",
+   "wphonew/629438",
+   "wphonew/628818",
+   "wphonew/628746",
+   "wphonew/628619",
+   "fmms02/510094",
+   "sn6987/457105",
+   "010freebaram/270238",
+   "010freebaram/270230",
+   "codud8134/729286",
+   "dbskwkd/152621",
+   "sportsjobalio/275104",
+   "nfsclub12/2471920",
+   "dronplay/855521",
+   "redekpvg/1224",
+   "cafebeautyup/184316",
+   "airplanetiket/1553",
+   "mindy7857/5560854",
+   "whiskycognac/973148",
+   "wphonew/629968",
+   "wphonew/629702",
+   "yangyangbeach/15",
+   "wphonew/628704",
+   "wphonew/628688",
+   "wphonew/628577",
+   "wphonew/628539",
+   "mindy7857/5561067",
+   "dailytour1/4996",
+   "busanjungonara/6170085",
+   "wphonew/629268",
+   "campinggoreasaha/8735",
+   "ungsangjang/889843",
+   "whiskycognac/973092",
+   "wphonew/630025",
+   "multiroader/838437",
+   "wphonew/630144",
+   "wphonew/629826",
+   "zzop/4368953",
+   "loveloveloveovelove/1046621",
+   "wphonew/628531",
+   "mindy7857/5561090",
+   "mindy7857/5561086",
+   "mindy7857/5561084",
+   "mindy7857/5561083",
+   "mindy7857/5561079",
+   "mindy7857/5561076",
+   "mindy7857/5561075",
+   "mindy7857/5561074",
+   "mindy7857/5561073",
+   "happyibook/6373048",
+   "vinpearl/578313",
+   "happyibook/6373026",
+   "withwriter/7019",
+   "happyibook/6373016",
+   "ysm5828/9656699",
+   "malaysiaschools/63603",
+   "warcraftgamemap/3549106",
+   "mindy7857/5561072",
+   "ysm5828/9656692",
+   "happyibook/6372988",
+   "happyibook/6372959",
+   "vinpearl/578252",
+   "happyibook/6372816",
+   "wphonew/629110",
+   "mindy7857/5560835",
+   "mega3839/387",
+   "happyibook/6373015",
+   "warcraftgamemap/3549101",
+   "warcraftgamemap/3549097",
+   "guitarnsong/300703",
+   "nctownnet11/219547",
+   "vinpearl/578269",
+   "minecraftpe/4026826",
+   "20daelee/955121",
+   "20daelee/955120",
+   "wphonew/628496",
+   "gobaesong/30236",
+   "fobn/129274",
+   "thaiinfo/682394",
+   "guitarnsong/297457",
+   "rfskorea/33138",
+   "grayn51vm/28561",
+   "westoutback/41",
+   "vinpearl/549891",
+   "aviationphoto/56331",
+   "minecraftpe/4003602",
+   "rfskorea/33084",
+   "freestudytrip/25342",
+   "go2thai/158",
+   "mindy7857/5561056",
+   "freecondo/32036",
+   "okinawago/618436",
+   "okinawago/618429",
+   "wphonew/628476",
+   "intojosun/82490",
+   "sumonnerdeokoo/124639",
+   "mindy7857/5560902",
+   "wphonew/630022",
+   "firenze/9005672",
+   "wphonew/629878",
+   "beautycool/521154",
+   "postmore/111877",
+   "momsolleh/934566",
+   "wphonew/629446",
+   "wphonew/629284",
+   "wphonew/629005",
+   "whiskycognac/973141",
+   "whiskycognac/973139",
+   "whiskycognac/973127",
+   "insoworld0122/35251",
+   "joonggonara/1139012710",
+   "cheepboracay/865882",
+   "insoworld0122/35252",
+   "loveloveloveovelove/1046611",
+   "antiphilippines/652816",
+   "fictionclub/183901",
+   "dlxogns01/453386",
+   "malaysiaschools/63602",
+   "bikecity/3098959",
+   "jungamironware/21841",
+   "loyaltylife/372264",
+   "bluefild/35857",
+   "nextravel/278",
+   "hotelmembership4989/1021",
+   "loyaltylife/269928",
+   "bebettergirls/2077957",
+   "smarttar/21145",
+   "hongsam09/7348274",
+   "graycb6iv/78",
+   "laeasusan/10161",
+   "cafebeautyup/183855",
+   "beautycool/519643",
+   "newsbrief/6901",
+   "intojosun/82837",
+   "wphonew/629976",
+   "intojosun/82792",
+   "beautycool/521354",
+   "nyctourdesign/1208614",
+   "intojosun/82732",
+   "beautycool/521098",
+   "hobbbystore/1297",
+   "brown47bid/183",
+   "cafebeautyup/183820",
+   "wphonew/628940",
+   "wphonew/628714",
+   "wphonew/628533",
+   "taisca/553166",
+   "yunsik860201/10497",
+   "tybwondergirl5/120839",
+   "musicstar2/37161734",
+   "imsanbu/80660165",
+   "loveloveloveovelove/1046628",
+   "foodballmanager/1808788",
+   "mindy7857/5560816",
+   "2choi/15",
+   "loyaltylife/370911",
+   "noonebungee/137455",
+   "noonebungee/137454",
+   "macauhandal/2051",
+   "bundangsuji22/2899",
+   "engmstudy/3172498",
+   "mnmfreaks/41078",
+   "adelaider/1931",
+   "cafebeautyup/183887",
+   "intojosun/82277",
+   "beautycool/519073",
+   "bluegrayrlp26/301",
+   "wphonew/628799",
+   "wphonew/628749",
+   "intojosun/82640",
+   "intojosun/82548",
+   "hotellife/1974922",
+   "samuel1004/3636"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"

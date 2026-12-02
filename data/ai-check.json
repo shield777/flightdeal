@@ -1,6 +1,354 @@
 [
  {
   "at": "2026-12-02",
+  "title": "트리니티 항공 해외 노선 최대 12% 할인 , 13일까지 쿠폰 중복 확인하세요",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 운임 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 12,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 12,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-13"
+  ]
+ },
+ {
+  "at": "2026-12-02",
+  "title": "패키지여행사추천 싱가포르 항공 프로모션 코드 비교하다가 고른 이유",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "패키지여행 중심 비교 글",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-02",
+  "title": "AIR ASIA 에어아시아 BIRTH DAY SALE Up to 25% (~12/8)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어아시아 생일 세일 항공권 할인",
+   "airlines": [
+    "에어아시아"
+   ],
+   "name": "BIRTH DAY SALE",
+   "book": {
+    "from": null,
+    "to": "2026-12-08"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 25,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-08"
+   },
+   "board": null,
+   "pct": 25,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-02",
+  "title": "VIETNAM AIRLINE 베트남항공 BIRTH DAY 세일",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 생일 세일 소식",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": "BIRTH DAY 세일",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-02",
+  "title": "2026년 여행의 시작을 싱가포르항공 얼리버드 특가와 함께하세요",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "싱가포르항공 얼리버드 특가",
+   "airlines": [
+    "싱가포르항공"
+   ],
+   "name": "얼리버드 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-02",
+  "title": "싱가포르항공 얼리버드 특가(9월 15일까지 발권 / 2026년 4월 30일까지 탑승)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "싱가포르항공 얼리버드 특가",
+   "airlines": [
+    "싱가포르항공"
+   ],
+   "name": "얼리버드 특가",
+   "book": {
+    "from": null,
+    "to": "2026-09-15"
+   },
+   "board": {
+    "from": null,
+    "to": "2026-04-30"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-09-15"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 2027-09-15 / AI 2026-09-15"
+  ]
+ },
+ {
+  "at": "2026-12-02",
+  "title": "콴타스 overseas return sale from adelaide",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "콴타스 해외 왕복 특가 세일",
+   "airlines": [
+    "콴타스"
+   ],
+   "name": "overseas return sale",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": "왕복",
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-02",
+  "title": "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 할인코드 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "연말연초 해외여행객 대상 할인 프로모션",
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 12,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "pct": 12,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-02",
+  "title": "[항공 Pick] 진에어, 스타링크 와이파이 도입…트리니티, 국제선 프로모션",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "트리니티항공 국제선 운임 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 12,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "pct": 12,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-02",
+  "title": "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 할인코드 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 12,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "pct": 12,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-02",
   "title": "에어마카오 위대한 특가 오늘부터 시작합니다! (왕복 15만원대부터)",
   "community": true,
   "ai": {
@@ -10042,385 +10390,5 @@
   "diff": [
    "예약 마감 규칙 2026-12-03 / AI -"
   ]
- },
- {
-  "at": "2026-11-24",
-  "title": "비엣젯 블랙프라이데이! 편도 총액 129,000원~ (11/25~27)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 블프 항공권 특가",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "블랙프라이데이",
-   "book": {
-    "from": "2026-11-25",
-    "to": "2026-11-27"
-   },
-   "board": null,
-   "price": 129000,
-   "trip": "편도",
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 129000
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-11-27"
-  ]
- },
- {
-  "at": "2026-11-24",
-  "title": "“수능 안 봐도 할인”…진에어, 2006~2008년생 여행 혜택",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 항공권 할인 쿠폰 제공",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "스페셜 쿠폰팩",
-   "book": {
-    "from": null,
-    "to": "2026-12-31"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 15,
-   "seoul": null,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-31"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "pct": 15,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-24",
-  "title": "트리니티항공 , 인천~나고야 신규 취항 앞두고 프로모션 펼쳐",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 항공권 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "인천~나고야 신규 취항 프로모션",
-   "book": {
-    "from": "2026-11-23",
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2026-12-18",
-    "to": "2027-03-27"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-23",
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2026-12-18",
-    "to": "2027-03-27"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-24",
-  "title": "트리니티항공, 인천~나고야 신규 취항 기념…항공권 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 기념 항공권 할인",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "인천~나고야 신규 취항 기념 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2026-12-18",
-    "to": "2027-03-27"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 8,
-   "seoul": true,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2026-12-18",
-    "to": "2027-03-27"
-   },
-   "pct": 8,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-24",
-  "title": "트리니티항공 1만원 할인 쿠폰 (15만원 이상 결제 시)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 결제 할인 쿠폰",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-24",
-  "title": "수능 안 봐도 할인… 진에어, 2006~2008년생 여행 혜택",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 항공권 할인 쿠폰",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "스페셜 쿠폰팩",
-   "book": {
-    "from": null,
-    "to": "2026-12-31"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-31"
-   },
-   "board": null,
-   "pct": null,
-   "price": 30000
-  },
-  "diff": [
-   "가격 규칙 30000 / AI -"
-  ]
- },
- {
-  "at": "2026-11-24",
-  "title": "온천·미식의 도시로 떠나는 겨울…트리니티항공, 나고야행 항공권 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 기념 항공권 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "인천-나고야 노선 취항 기념 프로모션",
-   "book": {
-    "from": "2026-11-23",
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2026-12-18",
-    "to": "2027-03-27"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 8,
-   "seoul": true,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-23",
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2026-12-18",
-    "to": "2027-03-27"
-   },
-   "pct": 8,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-24",
-  "title": "♥️♥️ 제주항공 J 멤버스 더-드림 이벤트♥️♥️",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 할인 이벤트 소식",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "J 멤버스 더-드림",
-   "book": {
-    "from": "2026-11-23",
-    "to": "2026-12-06"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-06"
-  ]
- },
- {
-  "at": "2026-11-24",
-  "title": "진에어, 2006~2008년생 대상 항공권 할인 ‘스페셜 쿠폰팩’ 제공",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 항공권 할인 쿠폰팩",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "스페셜 쿠폰팩",
-   "book": {
-    "from": null,
-    "to": "2026-12-31"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 15,
-   "seoul": null,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-31"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "pct": 15,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-24",
-  "title": "트리니티항공, 나고야 주부 국제공항과 공동 프로모션 실시",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규취항 할인코드 8% 항공권 특가",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "나고야 주부 국제공항 공동 프로모션",
-   "book": {
-    "from": "2026-11-23",
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2026-12-18",
-    "to": "2027-03-27"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 8,
-   "seoul": true,
-   "at": "2026-11-24",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-23",
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2026-12-18",
-    "to": "2027-03-27"
-   },
-   "pct": 8,
-   "price": null
-  },
-  "diff": []
  }
 ]
