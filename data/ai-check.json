@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-02",
+  "title": "트리니티항공 , 해외 노선 항공 권 할인 ...문화·제휴 할인 '활짝'",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 해외노선 운임 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-02",
   "title": "트리니티항공, 13일까지 해외 노선 항공권 할인 프로모션… 최대 12% 혜택",
   "community": false,
   "ai": {
@@ -10279,47 +10308,6 @@
    "book": null,
    "board": null,
    "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "트리니티항공, 인천~나고야 취항 앞두고 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "취항 앞두고 운임 할인코드 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": null,
-   "book": {
-    "from": "2026-11-23",
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2026-12-18",
-    "to": "2027-03-27"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 8,
-   "seoul": true,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-23",
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2026-12-18",
-    "to": "2027-03-27"
-   },
-   "pct": 8,
    "price": null
   },
   "diff": []
