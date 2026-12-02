@@ -1,6 +1,41 @@
 [
  {
   "at": "2026-12-03",
+  "title": "진에어 , 연말 항공권·서비스 할인 혜택 선보인다",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "진에어 연말 항공권 할인 행사",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "연말 할인 행사",
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-03",
   "title": "트리니티항공 특가 항공 권 12월 프로모션(마이리얼트립)",
   "community": true,
   "ai": {
@@ -10260,44 +10295,6 @@
    },
    "board": null,
    "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "에어서울, 일본 쇼핑 혜택 확대…해외발 항공권 최대 97% 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "해외발 인천행 항공권 할인 판매",
-   "airlines": [
-    "에어서울"
-   ],
-   "name": "코리아그랜드세일",
-   "book": {
-    "from": null,
-    "to": "2027-02-13"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 97,
-   "seoul": true,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2027-02-13"
-   },
-   "board": {
-    "from": "2026-12-01",
-    "to": "2027-02-28"
-   },
-   "pct": 97,
    "price": null
   },
   "diff": []
