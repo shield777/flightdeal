@@ -1,6 +1,122 @@
 [
  {
   "at": "2026-12-03",
+  "title": "☃️ 에어프레미아 취항기념! 12월 초성수기 삿포로 마감 특가 ! 단, 1회!!!♨️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어프레미아 삿포로 취항 특가",
+   "airlines": [
+    "에어프레미아"
+   ],
+   "name": "취항기념 삿포로 마감 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-03",
+  "title": "여기어때, 마카오 여행 부담 낮춘다…최대 19만원 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "숙소·패키지 중심, 항공권은 곁가지",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-03",
+  "title": "하나투어, '랜드팩' 기획전 진행→여행이지, 일본·중국 테마여행 출시",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "여행 패키지 상품 기획전",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-03",
+  "title": "여기어때 \" 마카오 여행, 최대 19만원 할인 해드려요\"",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "숙소·투어 중심 여행 프로모션",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-03",
   "title": "진에어 매진특가(12/3~12/13)",
   "community": true,
   "ai": {
@@ -10116,146 +10232,6 @@
    },
    "pct": null,
    "price": 86900
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "에어부산, 겨울맞이 국제선 특가… 일본 편도 8만6900원부터",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어부산 국제선 특가 프로모션",
-   "airlines": [
-    "에어부산"
-   ],
-   "name": "겨울맞이 국제선 특가",
-   "book": {
-    "from": "2026-11-26",
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": "2026-11-26",
-    "to": "2027-03-27"
-   },
-   "price": 86900,
-   "trip": "편도",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-26",
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": "2026-11-26",
-    "to": "2027-03-27"
-   },
-   "pct": null,
-   "price": 86900
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "진에어 & 여기어때 라이브 특가 오늘입니다아~✨️",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 라이브 특가 소식",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "여기어때 라이브 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "트리니티항공 , 팔로워 1만명 늘면 국제선 10만원 할인쿠폰 발급한다",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "국제선 할인쿠폰 발급 이벤트",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "에어프레미아, 인천~닝보 신규 취항 기념 항공권 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 기념 항공권 할인",
-   "airlines": [
-    "에어프레미아"
-   ],
-   "name": "인천~닝보 신규 취항 기념 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-12-01"
-   },
-   "board": {
-    "from": "2026-12-06",
-    "to": "2027-03-28"
-   },
-   "price": 358760,
-   "trip": "왕복",
-   "pct": 20,
-   "seoul": true,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-01"
-   },
-   "board": {
-    "from": "2026-12-06",
-    "to": "2027-03-28"
-   },
-   "pct": 20,
-   "price": 358760
   },
   "diff": []
  }
