@@ -1,6 +1,36 @@
 [
  {
   "at": "2026-12-03",
+  "title": "한투운용, 美 대표지수 ACE ETF 4종 매수 이벤트…대한항공 기프트카드 제공",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "ETF 이벤트, 항공권은 경품",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 62,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "할인율 규칙 62 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-03",
   "title": "대한 항공 설연휴 김포-하네다 54만원 특가 중입니다.",
   "community": true,
   "ai": {
@@ -10172,47 +10202,6 @@
    "book": null,
    "board": null,
    "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "비엣젯항공, 블랙프라이데이 맞아 베트남 노선 할인 프로모션 실시",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 블랙프라이데이 항공권 할인",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "블랙프라이데이 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-11-28"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-05-31"
-   },
-   "price": null,
-   "trip": "편도",
-   "pct": 20,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-28"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-05-31"
-   },
-   "pct": 20,
    "price": null
   },
   "diff": []
