@@ -1,6 +1,111 @@
 [
  {
   "at": "2026-12-03",
+  "title": "진에어 매진특가(12/3~12/13)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "진에어 매진특가 프로모션 안내",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "매진특가",
+   "book": {
+    "from": "2026-12-03",
+    "to": "2026-12-13"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-03",
+    "to": "2026-12-13"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-03",
+  "title": "여기어때, 마카오 정부관광청과 공동 프로모션 …숙소·항공 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "숙소·투어 중심 복합 프로모션",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-03",
+  "title": "썬푸꾸옥항공, 내년 1월 인천~다낭 신규 취항…항공권 기본 운임 20% 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "신규 취항 기념 운임 20% 할인",
+   "airlines": [
+    "썬푸꾸옥항공"
+   ],
+   "name": "신규 취항 기념 할인",
+   "book": {
+    "from": "2026-11-21",
+    "to": "2026-12-21"
+   },
+   "board": {
+    "from": "2027-01-15",
+    "to": "2027-03-27"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 20,
+   "seoul": true,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-11-21",
+    "to": "2026-12-21"
+   },
+   "board": {
+    "from": "2027-01-15",
+    "to": "2027-03-27"
+   },
+   "pct": 20,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-03",
   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 3일[목] ▶ 푸꾸옥 편....",
   "community": true,
   "ai": {
@@ -10153,120 +10258,5 @@
    "price": 358760
   },
   "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "에어프레미아, 첫 중국행은 닝보… 항공권 최대 20% 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 기념 항공권 할인 프로모션",
-   "airlines": [
-    "에어프레미아"
-   ],
-   "name": "닝보 취항 기념 프로모션",
-   "book": {
-    "from": "2026-11-25",
-    "to": "2026-12-01"
-   },
-   "board": {
-    "from": "2026-12-06",
-    "to": "2027-03-28"
-   },
-   "price": 358760,
-   "trip": "왕복",
-   "pct": 20,
-   "seoul": true,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-25",
-    "to": "2026-12-01"
-   },
-   "board": {
-    "from": "2026-12-06",
-    "to": "2027-03-28"
-   },
-   "pct": 20,
-   "price": 358760
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "트리니티항공, 팔로우 쿠폰 제공→에어프레미아, 닝보 취항 최대 20% 할...",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 기념 항공운임 할인코드",
-   "airlines": [
-    "에어프레미아"
-   ],
-   "name": "인천~닝보 신규 취항 기념",
-   "book": {
-    "from": "2026-11-25",
-    "to": "2026-12-01"
-   },
-   "board": {
-    "from": "2026-12-06",
-    "to": "2027-03-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 20,
-   "seoul": true,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 20,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-01"
-  ]
- },
- {
-  "at": "2026-11-25",
-  "title": "트리니티항공, 고객 참여형 국제선 할인 이벤트 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "국제선 항공권 할인 쿠폰 이벤트",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "인스타그램 팔로우 이벤트",
-   "book": {
-    "from": null,
-    "to": "2026-11-29"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-29"
-   },
-   "board": null,
-   "pct": null,
-   "price": 100000
-  },
-  "diff": [
-   "가격 규칙 100000 / AI -"
-  ]
  }
 ]
