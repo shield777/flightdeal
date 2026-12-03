@@ -1,6 +1,327 @@
 [
  {
   "at": "2026-12-03",
+  "title": "진에어 국제선 할인 쿠폰, 항공권 예약하셨다면 확인하세요",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "진에어 항공권 할인 쿠폰 소식",
+   "airlines": [
+    "진에어"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-03",
+  "title": "진에어 겨울옷 보관 서비스(코트룸) 20% 할인 , 인천공항 2터미널에 맡기고 출....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "옷보관 서비스 할인, 항공권 운임 아님",
+   "airlines": [
+    "진에어"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 20,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "할인율 규칙 20 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-03",
+  "title": "여기어때, 마카오정부관광청과 맞손···숙소·항공 등 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "숙소·투어 중심 프로모션, 항공권은 곁가지",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-03",
+  "title": "하나투어, 항공권 없이 현지 일정 이용하는 '랜드팩' 기획전 선봬",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "랜드팩 상품 기획전, 항공권 미포함",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-03",
+  "title": "대한항공 스카이샵 11% 모바일 할인 권!!",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "기내면세점 할인권, 항공권 아님",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 11,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "할인율 규칙 11 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-03",
+  "title": "트리니티항공 12월 ‘이달의 결제 할인 혜택’ 살펴보니",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 결제 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "이달의 결제 할인 혜택",
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-01-31"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-01-31"
+   },
+   "pct": 20,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 20 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-03",
+  "title": "트리니티항공 12월 '이달의 결제 할인 혜택' 살펴보니",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 결제 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "이달의 결제 할인 혜택",
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-01-31"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-01-31"
+   },
+   "pct": 20,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 20 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-03",
+  "title": "트리니티항공 , 항공 권에 사전 좌석 할인 더했다…겨울 여행객 수요 공략",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "카드 결제 항공권 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "이달의 결제 할인 혜택",
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-01-31"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-01-31"
+   },
+   "pct": 20,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 20 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-03",
+  "title": "트리니티항공, 12월 결제 할인 프로모션…국제선 최대 8만원 혜택",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 결제 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "이달의 결제 할인 혜택",
+   "book": {
+    "from": "2026-12-03",
+    "to": "2026-12-31"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-01-31"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-03",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-03",
+    "to": "2026-12-31"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-01-31"
+   },
+   "pct": 20,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 20 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-03",
   "title": "✈️ 진에어 12월 매진특가 오픈! 내년 3월까지 탑승, 최대 15% 할인",
   "community": true,
   "ai": {
@@ -9923,303 +10244,5 @@
    "price": 129000
   },
   "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "트리니티항공, 국제선 항공권 할인 쿠폰 단계별 오픈 이벤트",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "국제선 항공권 할인 쿠폰 이벤트",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "국제선 항공권 할인 쿠폰 단계별 오픈 이벤트",
-   "book": {
-    "from": null,
-    "to": "2026-11-29"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-29"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "비엣젯 블랙프라이데이! 편도 총액 129,000원부터",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 블프 특가 운임 소식",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "블랙프라이데이 특가",
-   "book": null,
-   "board": null,
-   "price": 129000,
-   "trip": "편도",
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 129000
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "✈️ 비엣젯 블랙프라이데이 특가 ! 베트남 편도 12만 9천원~",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 블랙프라이데이 항공권 특가",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "블랙프라이데이 특가",
-   "book": null,
-   "board": null,
-   "price": 129000,
-   "trip": "편도",
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 129000
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "제주 항공 11~12월 출발 항공권 최대 80%할인 특가 프로모션 (~11/27)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 특가 프로모션",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "11~12월 출발 항공권 최대 80%할인 특가",
-   "book": {
-    "from": "2026-11-25",
-    "to": "2026-11-27"
-   },
-   "board": {
-    "from": "2026-11-25",
-    "to": "2026-12-31"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 80,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-27"
-   },
-   "board": null,
-   "pct": 80,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "비엣젯 기내식 주문 저렴하게 미리 할인 받고 구매하세여",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "기내식 구매 안내",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-11-25",
-  "title": "제주항공 , 11~12월 출발 항공 권 특가 (~11/27)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 11~12월 특가 판매",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": null,
-   "book": {
-    "from": null,
-    "to": "2026-11-27"
-   },
-   "board": {
-    "from": "2026-11-01",
-    "to": "2026-12-31"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-11-27"
-  ]
- },
- {
-  "at": "2026-11-25",
-  "title": "트리니티항공 , 인스타그램 팔로워 참여형 국제선 할인 이벤트 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "국제선 할인 쿠폰 이벤트",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "인스타그램 팔로워 참여형 국제선 할인 이벤트",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "에어부산 , 겨울맞이 국제선 특가 프로모션 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어부산 국제선 특가 프로모션",
-   "airlines": [
-    "에어부산"
-   ],
-   "name": "겨울맞이 국제선 특가 프로모션",
-   "book": {
-    "from": "2026-11-26",
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": "2026-11-26",
-    "to": "2027-03-27"
-   },
-   "price": 86900,
-   "trip": "편도",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-26",
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": "2026-11-26",
-    "to": "2027-03-27"
-   },
-   "pct": null,
-   "price": 86900
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "“팔로워 1만명 늘면 10만원 쿠폰”… 트리니티항공 SNS 이벤트",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "SNS 팔로워 이벤트, 운임 할인 아님",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
