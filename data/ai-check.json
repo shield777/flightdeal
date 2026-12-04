@@ -1,6 +1,216 @@
 [
  {
   "at": "2026-12-04",
+  "title": "(정보)❤️❤️ 베트남 항공 18주년 축하 이벤트❤️❤️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 18주년 할인 이벤트",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": "18주년 축하 이벤트",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-04",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-04",
+  "title": "(정보)♥️♥️ 에어프레미아 할인 이벤트♥️♥️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어프레미아 전 노선 할인 이벤트",
+   "airlines": [
+    "에어프레미아"
+   ],
+   "name": "마지막 할인 이벤트",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-04",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-04",
+  "title": "에어프레미아, 미주·아시아 전 노선 할인코드 운영… 이코노미 25%·와이드 프리미엄 20%",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어프레미아 할인코드 프로모션",
+   "airlines": [
+    "에어프레미아"
+   ],
+   "name": "크리스마스 시즌 할인코드 프로모션",
+   "book": {
+    "from": "2026-12-07",
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2026-12-07",
+    "to": "2027-10-30"
+   },
+   "price": 274400,
+   "trip": "왕복",
+   "pct": 25,
+   "seoul": true,
+   "at": "2026-12-04",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-07",
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2026-12-07",
+    "to": "2027-10-30"
+   },
+   "pct": 25,
+   "price": 274400
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-04",
+  "title": "에어프레미아, 전 노선 크리스마스 할인…이코노미 최대 25%",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어프레미아 전 노선 할인코드 프로모션",
+   "airlines": [
+    "에어프레미아"
+   ],
+   "name": "크리스마스 할인",
+   "book": {
+    "from": "2026-12-07",
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2026-12-07",
+    "to": null
+   },
+   "price": 274400,
+   "trip": "왕복",
+   "pct": 25,
+   "seoul": true,
+   "at": "2026-12-04",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-07",
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2026-12-07",
+    "to": "2026-12-07"
+   },
+   "pct": 25,
+   "price": 274400
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-04",
+  "title": "에어프레미아, 크리스마스 맞이 미주·아시아 전 노선 할인 … 최대 25% 혜택",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어프레미아 전 노선 할인코드 프로모션",
+   "airlines": [
+    "에어프레미아"
+   ],
+   "name": "크리스마스 시즌 할인 프로모션",
+   "book": {
+    "from": "2026-12-07",
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2026-12-07",
+    "to": "2027-10-30"
+   },
+   "price": 274400,
+   "trip": "편도",
+   "pct": 25,
+   "seoul": true,
+   "at": "2026-12-04",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-07",
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2026-12-07",
+    "to": "2027-10-30"
+   },
+   "pct": 25,
+   "price": 274400
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-04",
+  "title": "트리니티항공, 12월 KB국민카드 국제선 결제 할인 프로모션 전개",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "카드 결제 시 항공권 즉시 할인",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "KB국민카드 국제선 결제 할인 프로모션",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-04",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-04",
   "title": "베트남 항공 이 프로모션을 하던데요",
   "community": true,
   "ai": {
@@ -9957,241 +10167,5 @@
   "diff": [
    "AI: 특가 아님"
   ]
- },
- {
-  "at": "2026-11-25",
-  "title": "비엣젯항공, 블랙프라이데이 특가로 한국·베트남 여행 선택지 넓혀",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 블랙프라이데이 항공권 특가",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "블랙프라이데이 특가",
-   "book": {
-    "from": null,
-    "to": "2026-11-28"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-05-31"
-   },
-   "price": 129000,
-   "trip": "편도",
-   "pct": 20,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-28"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-05-31"
-   },
-   "pct": 20,
-   "price": 129000
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "에어마카오 (NX) 탑승시 보딩패스 프로모션 정보와 SIN 신규 취항 정보",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "보딩패스 프로모션·신규취항 정보",
-   "airlines": [
-    "에어마카오"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-11-25",
-  "title": "비엣젯항공, 블랙프라이데이 맞아 항공권 특가 … 최대 20% 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 블프 항공권 특가·할인",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "블랙프라이데이 특가",
-   "book": {
-    "from": null,
-    "to": "2026-11-28"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-05-31"
-   },
-   "price": 129000,
-   "trip": "편도",
-   "pct": 20,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-28"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-05-31"
-   },
-   "pct": 20,
-   "price": 129000
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "비엣젯항공, 블랙프라이데이 기념 한국~ 베트남 노선 특가 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 블랙프라이데이 항공권 특가",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "블랙프라이데이 특가",
-   "book": {
-    "from": null,
-    "to": "2026-11-28"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-05-31"
-   },
-   "price": 129000,
-   "trip": "편도",
-   "pct": 10,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-28"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-05-31"
-   },
-   "pct": 10,
-   "price": 129000
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "비엣젯항공, 블랙프라이데이 맞아 한국 여행객 대상 특가 항공권 선보여",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 블랙프라이데이 항공권 특가",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "블랙프라이데이 특가",
-   "book": {
-    "from": null,
-    "to": "2026-11-28"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-05-31"
-   },
-   "price": 129000,
-   "trip": "편도",
-   "pct": 20,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-28"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-05-31"
-   },
-   "pct": 20,
-   "price": 129000
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "비엣젯항공, 블랙프라이데이 맞아 한국-베트남 노선 특가 판매",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 블랙프라이데이 항공권 특가",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "블랙프라이데이 특가",
-   "book": {
-    "from": "2026-11-25",
-    "to": "2026-11-28"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-05-31"
-   },
-   "price": 129000,
-   "trip": "편도",
-   "pct": 10,
-   "seoul": true,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-25",
-    "to": "2026-11-28"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-05-31"
-   },
-   "pct": 10,
-   "price": 129000
-  },
-  "diff": []
  }
 ]
