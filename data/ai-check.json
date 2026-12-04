@@ -1,6 +1,82 @@
 [
  {
   "at": "2026-12-05",
+  "title": "[퍼스 항공 권 체크] 2월 출발 87만 원대 · 싱가포르 항공 이 저비용 항공 사보....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "개인 가격 조사 공유",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-05",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-05",
+  "title": "[하늘길] 12월 2주, 크리스마스·연말 여행 특가 …에어프레미아 외 3가지...",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 운임 할인 프로모션",
+   "airlines": [
+    "에어프레미아",
+    "트리니티항공",
+    "진에어"
+   ],
+   "name": "크리스마스·연말 여행 특가",
+   "book": {
+    "from": "2026-12-07",
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-10-30"
+   },
+   "price": 274400,
+   "trip": "왕복",
+   "pct": 25,
+   "seoul": true,
+   "at": "2026-12-05",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 2026-12-13 / AI 2026-12-20",
+   "할인율 규칙 - / AI 25",
+   "가격 규칙 - / AI 274400"
+  ]
+ },
+ {
+  "at": "2026-12-05",
   "title": "에어부산 특가 떳다!",
   "community": true,
   "ai": {
@@ -10038,72 +10114,6 @@
     "비엣젯"
    ],
    "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "팔로워 늘면 항공권 할인도 커진다…트리니티항공, SNS 이벤트",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "SNS 팔로워 이벤트 항공권 할인쿠폰",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "SNS 팔로우 이벤트",
-   "book": {
-    "from": null,
-    "to": "2026-11-29"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-29"
-   },
-   "board": null,
-   "pct": null,
-   "price": 5000000
-  },
-  "diff": [
-   "가격 규칙 5000000 / AI -"
-  ]
- },
- {
-  "at": "2026-11-25",
-  "title": "트리니티항공 팔로우 쿠폰",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 팔로우 쿠폰 증정 이벤트",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "팔로우 쿠폰",
    "book": null,
    "board": null,
    "price": null,
