@@ -1,6 +1,73 @@
 [
  {
   "at": "2026-12-04",
+  "title": "피치 못해서 타는 피치항공 프로모션",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "피치항공 프로모션 소식",
+   "airlines": [
+    "피치항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-04",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-04",
+  "title": "“제주 2만원, 하와이 80만원대”…크리스마스 앞두고 항공권 할인 ‘빅...",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 특가·할인코드 프로모션",
+   "airlines": [
+    "진에어",
+    "제주항공",
+    "이스타항공",
+    "에어프레미아",
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": 85900,
+   "trip": "편도",
+   "pct": 25,
+   "seoul": true,
+   "at": "2026-12-04",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "pct": 25,
+   "price": null
+  },
+  "diff": [
+   "가격 규칙 - / AI 85900"
+  ]
+ },
+ {
+  "at": "2026-12-04",
   "title": "(정보)❤️❤️ 베트남 항공 18주년 축하 이벤트❤️❤️",
   "community": true,
   "ai": {
@@ -10097,75 +10164,5 @@
    "price": 129000
   },
   "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "비엣젯항공, ‘블랙프라이데이’ 특가항공권 프로모션…27일까지",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 블랙프라이데이 항공권 특가",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "블랙프라이데이 특가항공권 프로모션",
-   "book": {
-    "from": "2026-11-25",
-    "to": "2026-11-27"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-05-31"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 20,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-25",
-    "to": "2026-11-27"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-05-31"
-   },
-   "pct": 20,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-25",
-  "title": "[2월신규, 이벤트 ] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다이....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공기 모형 판매 글",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-25",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
