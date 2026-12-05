@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-05",
+  "title": "홍콩직항 홍콩 항공 권 특가 고민이라면 마카오 이것부터 보세요",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "광고성 여행 후기 글",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-05",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-05",
   "title": "진에어 특가 항공권 12월 마이리얼트립 프로모션",
   "community": true,
   "ai": {
@@ -10031,47 +10060,6 @@
     "에어부산"
    ],
    "name": "겨울맞이 국제선 특가",
-   "book": {
-    "from": "2026-11-26",
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": "2026-11-26",
-    "to": "2027-03-27"
-   },
-   "price": 86900,
-   "trip": "편도",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-11-26",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-26",
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": "2026-11-26",
-    "to": "2027-03-27"
-   },
-   "pct": null,
-   "price": 86900
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-26",
-  "title": "에어부산, 국제선 특가 행사... “시즌 여행 준비하는 고객 위해 마련”",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어부산 국제선 특가 운임 판매",
-   "airlines": [
-    "에어부산"
-   ],
-   "name": "국제선 특가 행사",
    "book": {
     "from": "2026-11-26",
     "to": "2026-11-30"
