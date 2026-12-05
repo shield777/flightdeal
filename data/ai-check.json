@@ -1,6 +1,47 @@
 [
  {
   "at": "2026-12-05",
+  "title": "에어프레미아, ‘크리스마스 맞이 미주발 한국행 항공권 할인’",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "미주발 한국행 항공권 할인코드 프로모션",
+   "airlines": [
+    "에어프레미아"
+   ],
+   "name": "크리스마스 맞이 미주발 한국행 항공권 할인",
+   "book": {
+    "from": "2026-12-07",
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2026-12-07",
+    "to": "2027-10-30"
+   },
+   "price": null,
+   "trip": "왕복",
+   "pct": 25,
+   "seoul": null,
+   "at": "2026-12-05",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-07",
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2026-12-07",
+    "to": "2027-10-30"
+   },
+   "pct": 25,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-05",
   "title": "진에어 유니온페이 20만 이상 8만 할인",
   "community": true,
   "ai": {
@@ -10064,43 +10105,6 @@
    "예약 마감 규칙 2026-11-29 / AI -",
    "할인율 규칙 10 / AI -",
    "가격 규칙 100000 / AI -"
-  ]
- },
- {
-  "at": "2026-11-26",
-  "title": "필리핀 항공, 27일부터 '블랙프라이데이 플래시 세일' 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 블랙프라이데이 항공권 할인",
-   "airlines": [
-    "필리핀항공"
-   ],
-   "name": "블랙프라이데이 플래시 세일",
-   "book": {
-    "from": "2026-11-27",
-    "to": null
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-26",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-27",
-    "to": "2026-11-27"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 2026-11-27 / AI -"
   ]
  }
 ]
