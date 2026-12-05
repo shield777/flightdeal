@@ -1,6 +1,72 @@
 [
  {
   "at": "2026-12-05",
+  "title": "진에어 유니온페이 20만 이상 8만 할인",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "진에어 결제수단 할인 프로모션",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "유니온페이 할인",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 50,
+   "seoul": null,
+   "at": "2026-12-05",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 - / AI 50"
+  ]
+ },
+ {
+  "at": "2026-12-05",
+  "title": "에어프레미아, 크리스마스 앞두고 미주·아시아 노선 할인 …장거리 수요...",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어프레미아 항공권 할인 프로모션",
+   "airlines": [
+    "에어프레미아"
+   ],
+   "name": null,
+   "book": {
+    "from": "2026-12-07",
+    "to": "2026-12-20"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-05",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-07",
+    "to": "2026-12-20"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-05",
   "title": "에어프레미아 최대 25% 연말 특가 ✈️ (호치민만 있네요~~)",
   "community": true,
   "ai": {
@@ -10036,75 +10102,5 @@
   "diff": [
    "예약 마감 규칙 2026-11-27 / AI -"
   ]
- },
- {
-  "at": "2026-11-26",
-  "title": "에어프레미아, '닝보 신규 취항 기념 할인 ' 돌입…아시아 노선 전격 확대",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 기념 항공권 할인 프로모션",
-   "airlines": [
-    "에어프레미아"
-   ],
-   "name": "닝보 신규 취항 기념 할인",
-   "book": {
-    "from": "2026-11-25",
-    "to": "2026-12-01"
-   },
-   "board": {
-    "from": "2026-12-06",
-    "to": "2027-03-28"
-   },
-   "price": 358760,
-   "trip": "왕복",
-   "pct": 20,
-   "seoul": true,
-   "at": "2026-11-26",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-25",
-    "to": "2026-12-01"
-   },
-   "board": {
-    "from": "2026-12-06",
-    "to": "2027-03-28"
-   },
-   "pct": 20,
-   "price": 358760
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-26",
-  "title": "보홀 특가 항공 권, 지금 제주항공 에 떴네요! (12월달 항공 권)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 보홀 특가 항공권 소식",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-26",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
