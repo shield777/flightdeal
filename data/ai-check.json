@@ -1,6 +1,74 @@
 [
  {
   "at": "2026-12-06",
+  "title": "✈️ 베트남 항공 예약하실 분들‼️ 할인코드 잊지 마세유‼️12월 마지막....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 할인코드 안내",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-06",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-06",
+  "title": "에어프레미아, 크리스마스 맞이 미주발 한국행 항공권 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "미주발 한국행 항공권 할인코드 프로모션",
+   "airlines": [
+    "에어프레미아"
+   ],
+   "name": "크리스마스 맞이 미주발 한국행 항공권 할인",
+   "book": {
+    "from": "2026-12-07",
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2026-12-07",
+    "to": "2027-10-30"
+   },
+   "price": null,
+   "trip": "왕복",
+   "pct": 25,
+   "seoul": null,
+   "at": "2026-12-06",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-07",
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2026-12-07",
+    "to": "2027-10-30"
+   },
+   "pct": 25,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-06",
   "title": "편하게 놀고 먹는 12월을 원한다면?🎄 🍽️ #트리니티항공 #공차 #컬리 #신세계몰 [이 주의 할인 행사]",
   "community": false,
   "ai": {
@@ -9987,68 +10055,6 @@
    "board": null,
    "pct": null,
    "price": 86900
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-26",
-  "title": "에어부산 국제선특가 오늘11시",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어부산 국제선 특가 프로모션",
-   "airlines": [
-    "에어부산"
-   ],
-   "name": "겨울맞이 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-26",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-26",
-  "title": "노랑풍선, 연말∙내년 여행 수요 공략…패키지∙자유여행 통합 기획전",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "여행사 항공권 할인 포함 기획전",
-   "airlines": [],
-   "name": "2026 굿BUY 혜택 페스타",
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 10,
-   "seoul": null,
-   "at": "2026-11-26",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": null,
-   "pct": 10,
-   "price": null
   },
   "diff": []
  }
