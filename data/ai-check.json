@@ -1,6 +1,95 @@
 [
  {
   "at": "2026-12-06",
+  "title": "내년 상반기 베트남 항공권 알아보시는 분들! 베트남 항공 18주년 할인 소식....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 18주년 항공권 할인",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": "18주년 기념 할인",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 15,
+   "seoul": null,
+   "at": "2026-12-06",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 - / AI 15"
+  ]
+ },
+ {
+  "at": "2026-12-06",
+  "title": "[특가정보✈️] 베트남 항공 웹사이트 18주년 기념! 항공권 최대 15% 할인 + 좌....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 18주년 항공권 할인",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": "18주년 기념",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 15,
+   "seoul": null,
+   "at": "2026-12-06",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 15,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-06",
+  "title": "아시아나항공 직항 튀르키예 패키지 129만 원대 코스별 이동 동선 파악",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "패키지 상품, 항공권은 구성요소",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-06",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-06",
   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 6일[일] ▶ 나트랑 편....",
   "community": true,
   "ai": {
@@ -9971,110 +10060,5 @@
    "할인율 규칙 10 / AI -",
    "가격 규칙 1000000 / AI -"
   ]
- },
- {
-  "at": "2026-11-26",
-  "title": "이스타항공 동남아 특가",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "이스타항공 동남아 특가 소식",
-   "airlines": [
-    "이스타항공"
-   ],
-   "name": "동남아 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-26",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-26",
-  "title": "에어프레미아, 닝보 취항 할인...“중국 노선 경쟁력 키워 나갈 것”",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 기념 항공권 할인 프로모션",
-   "airlines": [
-    "에어프레미아"
-   ],
-   "name": "닝보 취항 할인 프로모션",
-   "book": {
-    "from": "2026-11-25",
-    "to": "2026-12-01"
-   },
-   "board": {
-    "from": "2026-12-06",
-    "to": "2027-03-28"
-   },
-   "price": 358760,
-   "trip": "왕복",
-   "pct": 20,
-   "seoul": true,
-   "at": "2026-11-26",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-25",
-    "to": "2026-12-01"
-   },
-   "board": {
-    "from": "2026-12-06",
-    "to": "2027-03-28"
-   },
-   "pct": 20,
-   "price": 358760
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-26",
-  "title": "에어프레미아, 닝보 취항 할인 ...\"중국 노선 경쟁력 키워 나갈 것\"",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 기념 항공권 할인",
-   "airlines": [
-    "에어프레미아"
-   ],
-   "name": "닝보 취항 기념 프로모션",
-   "book": null,
-   "board": {
-    "from": "2026-12-06",
-    "to": "2027-03-28"
-   },
-   "price": 358760,
-   "trip": "왕복",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-11-26",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": {
-    "from": "2026-12-06",
-    "to": "2027-03-28"
-   },
-   "pct": null,
-   "price": 358760
-  },
-  "diff": []
  }
 ]
