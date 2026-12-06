@@ -1,6 +1,93 @@
 [
  {
   "at": "2026-12-07",
+  "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 7일[월] ▶ 다낭 왕복 ....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남 항공권 특가 공유",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-07",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-07",
+  "title": "트리니티 항공 태국(방콕,치앙마이) 프로모션",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 프로모션 소식",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-07",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-07",
+  "title": "에어프레미아 최대 25% 할인",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어프레미아 운임 할인 소식",
+   "airlines": [
+    "에어프레미아"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 25,
+   "seoul": null,
+   "at": "2026-12-07",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 25,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-07",
   "title": "✈️에어 프레미아 하와이 할인코드 떴어요...그리고 마지막 비행을 앞둔 ....",
   "community": true,
   "ai": {
@@ -9944,121 +10031,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-11-26",
-  "title": "괌정부관광청·대한항공, 겨울 성수기 맞아 국내 주요 여행사 10곳과 공동 프로모션 전개",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "여행사 특가 항공권 공급 프로모션",
-   "airlines": [
-    "대한항공"
-   ],
-   "name": "괌 겨울 공동 프로모션",
-   "book": {
-    "from": "2026-11-10",
-    "to": "2027-01-10"
-   },
-   "board": {
-    "from": "2026-11-10",
-    "to": "2027-03-31"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-11-26",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-10",
-    "to": "2027-01-10"
-   },
-   "board": {
-    "from": "2026-11-10",
-    "to": "2027-03-31"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-26",
-  "title": "연말·겨울방학 휴양객 잡는다…괌정부관광청, 대한항공·여행사 10곳과 공동 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "대한항공 괌 노선 특가 항공권 프로모션",
-   "airlines": [
-    "대한항공"
-   ],
-   "name": "괌 겨울 공동 프로모션",
-   "book": {
-    "from": "2026-11-10",
-    "to": "2027-01-10"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-03-31"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-11-26",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-10",
-    "to": "2027-01-10"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-03-31"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-26",
-  "title": "✈️ [여행·핫딜] ~11/30 겨울·봄방학 특가 ! 여기어때 × 이스타항공 해외 전 ....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "이스타항공 겨울·봄방학 특가",
-   "airlines": [
-    "이스타항공"
-   ],
-   "name": "겨울·봄방학 특가",
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-26",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-11-30"
-  ]
  }
 ]
