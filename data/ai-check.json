@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-06",
+  "title": "[보라카이 항공 권] 트리니티항공 (12월) 결제 할인 혜택",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "트리니티항공 결제 할인 혜택",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "12월 결제 할인",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-06",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-06",
   "title": "2026 제주 항공 삿포로·하코다테 항공권 특가｜12월 7일 마감·편도 11만원대·....",
   "community": true,
   "ai": {
@@ -10033,34 +10062,5 @@
   "diff": [
    "가격 규칙 - / AI 86900"
   ]
- },
- {
-  "at": "2026-11-26",
-  "title": "에어부산 특가 합니다",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어부산 특가 진행 소식",
-   "airlines": [
-    "에어부산"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-26",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
