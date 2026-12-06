@@ -1,6 +1,55 @@
 {
  "items": [
   {
+   "id": "c:https://cafe.naver.com/redekpvg/1244|2026 제주 항공 삿포로·하코다테 항공권 특가｜12월 7일 마감·편도 ",
+   "kind": "airline",
+   "community": true,
+   "title": "2026 제주 항공 삿포로·하코다테 항공권 특가｜12월 7일 마감·편도 11만원대·....",
+   "desc": "무료 위탁수하물 추가 수하물 구매 비용 좌석 지정 비용 항공권 변경 및 취소 수수료 6. 제주 항공 할인코드 는 어떻게 사용하나요?",
+   "summary": [
+    "무료 위탁수하물 추가 수하물 구매 비용 좌석 지정 비용 항공권 변경 및 취소 수수료 6.",
+    "제주 항공 할인코드 는 어떻게 사용하나요?…"
+   ],
+   "link": "https://cafe.naver.com/redekpvg/1244",
+   "source": "네이버 카페 · 여행일까",
+   "date": "2026-12-06T11:00:41.124Z",
+   "found": "2026-12-06",
+   "cards": [],
+   "airlines": [],
+   "countries": [
+    "일본"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": {
+    "amount": 110000,
+    "trip": "oneway"
+   },
+   "query": "항공권 할인코드",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "제주항공 삿포로 특가 안내",
+    "airlines": [
+     "제주항공"
+    ],
+    "name": null,
+    "book": {
+     "from": null,
+     "to": "2026-12-07"
+    },
+    "board": null,
+    "price": 110000,
+    "trip": "편도",
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-06",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-06T11:00:41.124Z",
+   "lastFound": "2026-12-06"
+  },
+  {
    "id": "c:https://cafe.naver.com/mindy7857/5567923|✈️ 베트남 항공 예약하실 분들‼️ 할인코드 잊지 마세유‼️12월 마지막",
    "kind": "airline",
    "community": true,
@@ -54757,160 +54806,26 @@
    },
    "lastDate": "2026-11-13T07:11:00.000Z",
    "lastFound": "2026-11-13"
-  },
-  {
-   "id": "c:https://cafe.naver.com/loyaltylife/365070|홍익( 홍콩익스프레스 ) 13주년 기념 편도 113,000원 부터 (실제",
-   "kind": "airline",
-   "community": true,
-   "title": "홍익( 홍콩익스프레스 ) 13주년 기념 편도 113,000원 부터 (실제는 가는 것 15만 ....",
-   "desc": "사계절 내내 떠날 수 있는 출발 일정으로, 지금이야말로 홍콩 여행을 계획하기 좋은 때입니다.",
-   "summary": [
-    "사계절 내내 떠날 수 있는 출발 일정으로, 지금이야말로 홍콩 여행을 계획하기 좋은 때입니다."
-   ],
-   "link": "https://cafe.naver.com/loyaltylife/365070",
-   "source": "네이버 카페 · [뉴스사사] 뉴스사사 스마트 컨슈머들의 호텔/항공 여행이야기",
-   "date": "2026-11-09T11:00:48.524Z",
-   "found": "2026-11-09",
-   "cards": [],
-   "airlines": [
-    "UO"
-   ],
-   "countries": [
-    "홍콩"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": {
-    "amount": 113000,
-    "trip": "oneway"
-   },
-   "query": "홍콩익스프레스 프로모션",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "항공사 13주년 특가 운임",
-    "airlines": [
-     "홍콩익스프레스"
-    ],
-    "name": "13주년 기념 특가",
-    "book": null,
-    "board": null,
-    "price": 113000,
-    "trip": "편도",
-    "pct": null,
-    "seoul": null,
-    "at": "2026-11-12",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-13T07:00:42.872Z",
-   "lastFound": "2026-11-13",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/loyaltylife/368934|홍콩익스프레스 단 4일간 플래시 세일",
-     "kind": "airline",
-     "community": true,
-     "title": "홍콩익스프레스 단 4일간 플래시 세일",
-     "desc": "홍콩익스프레스 에서 오늘부터 11월15일까지 4일간 성수동에서... 플래시 세일 도 진행중이에요.",
-     "summary": [
-      "홍콩익스프레스 에서 오늘부터 11월15일까지 4일간 성수동에서...",
-      "플래시 세일 도 진행중이에요."
-     ],
-     "link": "https://cafe.naver.com/loyaltylife/368934",
-     "source": "네이버 카페 · [뉴스사사] 뉴스사사 스마트 컨슈머들의 호텔/항공 여행이야기",
-     "date": "2026-11-12T09:00:45.369Z",
-     "found": "2026-11-12",
-     "cards": [],
-     "airlines": [
-      "UO"
-     ],
-     "countries": [
-      "홍콩"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "홍콩익스프레스 세일",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 플래시 세일 소식",
-      "airlines": [
-       "홍콩익스프레스"
-      ],
-      "name": "플래시 세일",
-      "book": {
-       "from": "2026-11-12",
-       "to": "2026-11-15"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1334|홍콩익스프레스 플래시 세일",
-     "kind": "airline",
-     "community": true,
-     "title": "홍콩익스프레스 플래시 세일",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1334",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-13T07:00:42.872Z",
-     "found": "2026-11-13",
-     "cards": [],
-     "airlines": [
-      "UO"
-     ],
-     "countries": [
-      "홍콩"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "홍콩익스프레스 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 플래시 세일 특가",
-      "airlines": [
-       "홍콩익스프레스"
-      ],
-      "name": "플래시 세일",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-13",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
   }
  ],
- "updated": "2026-12-06T09:00:42.100Z",
- "runs": 417,
+ "updated": "2026-12-06T11:00:41.124Z",
+ "runs": 418,
  "checked": {
-  "베트남": "2026-12-06T09:00:42.100Z",
-  "태국": "2026-12-06T09:00:42.100Z",
-  "필리핀": "2026-12-06T09:00:42.100Z",
-  "인도네시아": "2026-12-06T09:00:42.100Z",
-  "말레이시아": "2026-12-06T09:00:42.100Z",
-  "싱가포르": "2026-12-06T09:00:42.100Z",
-  "일본": "2026-12-06T09:00:42.100Z",
-  "대만": "2026-12-06T09:00:42.100Z",
-  "홍콩": "2026-12-06T09:00:42.100Z",
-  "마카오": "2026-12-06T09:00:42.100Z",
-  "중국": "2026-12-06T09:00:42.100Z",
-  "미국령": "2026-12-06T09:00:42.100Z",
-  "미국": "2026-12-06T09:00:42.100Z"
+  "베트남": "2026-12-06T11:00:41.124Z",
+  "태국": "2026-12-06T11:00:41.124Z",
+  "필리핀": "2026-12-06T11:00:41.124Z",
+  "인도네시아": "2026-12-06T11:00:41.124Z",
+  "말레이시아": "2026-12-06T11:00:41.124Z",
+  "싱가포르": "2026-12-06T11:00:41.124Z",
+  "일본": "2026-12-06T11:00:41.124Z",
+  "대만": "2026-12-06T11:00:41.124Z",
+  "홍콩": "2026-12-06T11:00:41.124Z",
+  "마카오": "2026-12-06T11:00:41.124Z",
+  "중국": "2026-12-06T11:00:41.124Z",
+  "미국령": "2026-12-06T11:00:41.124Z",
+  "미국": "2026-12-06T11:00:41.124Z"
  },
- "auto": "2026-12-06T09:00:42.100Z",
+ "auto": "2026-12-06T11:00:41.124Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -55123,48 +55038,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "cheepboracay/865590",
-   "loveloveloveovelove/1046008",
-   "cheepboracay/865586",
-   "cheepboracay/865587",
-   "cheepboracay/865585",
-   "loyaltylife/373082",
-   "ulsan333/248289",
-   "worrytodream/1110295",
-   "masanmam/7573633",
-   "010freebaram/269128",
-   "allkindfruit/55632",
-   "beautycool/491830",
-   "worrytodream/1110281",
-   "cafebeautyup/175500",
-   "seocheonmom/105343",
-   "worrytodream/1110112",
-   "gumi2sclass/79983",
-   "arabichon/756219",
-   "itchu/92",
-   "dnjscl/404103",
-   "phmomstory/5212621",
-   "worrytodream/1110247",
-   "imsanbu/80643331",
-   "imsanbu/80643260",
-   "imsanbu/80643228",
-   "worrytodream/1109728",
-   "clickg/292482",
-   "gajeonlab/57",
-   "toptrader7/550392",
-   "taesarang/897486",
-   "govern1004/11359",
-   "worldtravelcafe/1171180",
-   "worldtravelcafe/1171175",
-   "dondondondon/348230",
-   "nyctourdesign/1208302",
-   "worldtravelcafe/1171165",
-   "bawool/33110",
-   "worldtravelcafe/1171156",
-   "worldtravelcafe/1171154",
-   "worldtravelcafe/1171152",
-   "loyaltylife/373100",
-   "vinpearl/577169",
    "mindy7857/5557235",
    "mindy7857/5557221",
    "bluegrayrlp26/281",
@@ -61122,7 +60995,49 @@
    "loyaltylife/368934",
    "wlalsguswns/9737",
    "wegovy1/47125",
-   "jungamironware/21270"
+   "jungamironware/21270",
+   "zmzm6506/91570",
+   "messebaby/101813",
+   "worldtravelcafe/1173070",
+   "redekpvg/1244",
+   "worldtravelcafe/1173068",
+   "worldtravelcafe/1173065",
+   "messebaby/101555",
+   "worldtravelcafe/1173063",
+   "worldtravelcafe/1173061",
+   "mp3downtowns/185856",
+   "mindy7857/5568189",
+   "mindy7857/5568195",
+   "guitarnsong/301314",
+   "vinpearl/580441",
+   "loyaltylife/374598",
+   "vinpearl/580415",
+   "goodinfo53/2836",
+   "010freebaram/272602",
+   "joonggonara/1139235992",
+   "joonggonara/1139235033",
+   "010freebaram/272565",
+   "joonggonara/1139232464",
+   "joonggonara/1139232391",
+   "joonggonara/1139236343",
+   "ulsanzine/1255",
+   "jmsong0829/77684",
+   "mybalinesia/26494",
+   "joonggonara/1139236208",
+   "jpnstory/4464938",
+   "happyibook/6376796",
+   "lafesv/3532",
+   "suwonmooryo/102749",
+   "rotitour/46551",
+   "hawaiiphoto/1622159",
+   "hexenyang/76947",
+   "joonggonara/1139236399",
+   "010freebaram/272562",
+   "ilovecat/8342907",
+   "messebaby/101766",
+   "messebaby/101449",
+   "ishawaddo/18758",
+   "loyaltylife/374597"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"

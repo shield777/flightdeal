@@ -1,6 +1,40 @@
 [
  {
   "at": "2026-12-06",
+  "title": "2026 제주 항공 삿포로·하코다테 항공권 특가｜12월 7일 마감·편도 11만원대·....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 삿포로 특가 안내",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": null,
+   "book": {
+    "from": null,
+    "to": "2026-12-07"
+   },
+   "board": null,
+   "price": 110000,
+   "trip": "편도",
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-06",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 110000
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-07"
+  ]
+ },
+ {
+  "at": "2026-12-06",
   "title": "✈️ 베트남 항공 예약하실 분들‼️ 할인코드 잊지 마세유‼️12월 마지막....",
   "community": true,
   "ai": {
@@ -10026,35 +10060,6 @@
    "board": null,
    "pct": null,
    "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-26",
-  "title": "에어부산 , 국제선 28개 노선 특가 프로모션…일본 편도 8만6900원부터",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어부산 국제선 특가 프로모션",
-   "airlines": [
-    "에어부산"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": 86900,
-   "trip": "편도",
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-26",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 86900
   },
   "diff": []
  }
