@@ -1,5 +1,75 @@
 [
  {
+  "at": "2026-12-08",
+  "title": "홍콩익스프레스 플래시 세일",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 플래시 세일 소식",
+   "airlines": [
+    "홍콩익스프레스"
+   ],
+   "name": "플래시 세일",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-08",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-08",
+  "title": "파라타항공 , 양양~상하이 항공 권 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "신규 취항 항공권 할인 행사",
+   "airlines": [
+    "파라타항공"
+   ],
+   "name": null,
+   "book": {
+    "from": "2026-12-08",
+    "to": "2026-12-18"
+   },
+   "board": {
+    "from": "2026-12-21",
+    "to": "2027-02-08"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-08",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-08",
+    "to": "2026-12-18"
+   },
+   "board": {
+    "from": "2026-12-21",
+    "to": "2027-02-08"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
   "at": "2026-12-07",
   "title": "✈️제주 항공 : 1~2월 동남아 앵콜특가(최대 78% 할인) 정보",
   "community": true,
@@ -10065,64 +10135,6 @@
     "from": "2026-11-10",
     "to": "2027-03-31"
    },
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-11-27",
-  "title": "아시아나 항공 이벤트 추억",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "과거 이벤트 당첨 추억글",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-27",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-11-27",
-  "title": "세부 퍼시픽 항공 프로모션",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "포인트 적립 프로모션",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-27",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
    "pct": null,
    "price": null
   },
