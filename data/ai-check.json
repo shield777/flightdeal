@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-07",
+  "title": "걷기15일차! 하나투어× 제주항공 라이브 특가 !",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 라이브 특가 소식",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "하나투어×제주항공 라이브 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-07",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-07",
   "title": "✈️ 나트랑 특가 프로모션 : 제주항공",
   "community": true,
   "ai": {
@@ -10080,39 +10109,6 @@
    "v": 2,
    "promo": false,
    "why": "박물관 관람료 이벤트",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-27",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-24",
-    "to": "2026-12-25"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2026-12-25 / AI -"
-  ]
- },
- {
-  "at": "2026-11-27",
-  "title": "제주항공 우주박물관 크리스마스 이벤트 열려",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "박물관 관람료 할인 행사",
    "airlines": [],
    "name": null,
    "book": null,
