@@ -1,6 +1,196 @@
 [
  {
   "at": "2026-12-07",
+  "title": "♥️♥️ 제주항공 특가 . 이벤트♥️♥️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 특가 프로모션 안내",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": null,
+   "book": {
+    "from": "2026-12-07",
+    "to": "2026-12-09"
+   },
+   "board": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 78,
+   "seoul": null,
+   "at": "2026-12-07",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-09",
+   "할인율 규칙 - / AI 78"
+  ]
+ },
+ {
+  "at": "2026-12-07",
+  "title": "파라타항공, 강원도와 양양~상하이 신규 취항 프로모션",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "신규 취항 특가 프로모션",
+   "airlines": [
+    "파라타항공"
+   ],
+   "name": "양양~상하이 신규 취항 프로모션",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-07",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-07",
+  "title": "파라타항공, 양양~상하이 신규 취항 기념 항공권 5만원 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "신규 취항 기념 항공권 할인 코드",
+   "airlines": [
+    "파라타항공"
+   ],
+   "name": "양양~상하이 신규 취항 기념 프로모션",
+   "book": {
+    "from": "2026-12-08",
+    "to": "2026-12-18"
+   },
+   "board": {
+    "from": "2026-12-21",
+    "to": "2027-02-08"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-07",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-08",
+    "to": "2026-12-18"
+   },
+   "board": {
+    "from": "2026-12-21",
+    "to": "2027-02-08"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-07",
+  "title": "파라타항공, 강원도와 양양공항 국제선 수요 확보…상하이 노선 5만원 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "신규 취항 기념 항공권 할인 코드",
+   "airlines": [
+    "파라타항공"
+   ],
+   "name": "양양~상하이 신규 취항 기념 프로모션",
+   "book": {
+    "from": "2026-12-08",
+    "to": "2026-12-18"
+   },
+   "board": {
+    "from": "2026-12-21",
+    "to": "2027-02-08"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-07",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-08",
+    "to": "2026-12-18"
+   },
+   "board": {
+    "from": "2026-12-21",
+    "to": "2027-02-08"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-07",
+  "title": "캐세이퍼시픽항공, 블랙 프라이데이 ‘Fly Like It’s Friday’ 프로모션 실시",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 블프 운임 할인 프로모션",
+   "airlines": [
+    "캐세이퍼시픽항공"
+   ],
+   "name": "Fly Like It's Friday",
+   "book": {
+    "from": null,
+    "to": "2026-11-30"
+   },
+   "board": {
+    "from": "2027-01-07",
+    "to": "2027-07-15"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 7,
+   "seoul": null,
+   "at": "2026-12-07",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-11-30"
+   },
+   "board": {
+    "from": "2027-01-07",
+    "to": "2027-07-15"
+   },
+   "pct": 7,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-07",
   "title": "✈️ 제주 항공 다낭·나트랑·푸꾸옥 특가 안내 (12월 7일부터 9일까지)",
   "community": true,
   "ai": {
@@ -9916,177 +10106,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-11-27",
-  "title": "✈️ [여행·핫딜] ~11/30 겨울·봄방학 특가! 에어부산 국제선 28개 노선(인천....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어부산 국제선 특가 프로모션",
-   "airlines": [
-    "에어부산"
-   ],
-   "name": "겨울·봄방학 특가",
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-11-27",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-11-30"
-  ]
- },
- {
-  "at": "2026-11-27",
-  "title": "[게임형 경품] 타자 치면 응모권 5장 — 대한항공 100만원부터 커피 1만원권....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "게임형 경품 이벤트, 항공권은 경품",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-27",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-11-27",
-  "title": "필리핀 항공 필리핀 행 블랙프라이데이 특가 (11월 27일-12월 2일 까지)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "필리핀항공 블랙프라이데이 특가",
-   "airlines": [
-    "필리핀항공"
-   ],
-   "name": "블랙프라이데이 특가",
-   "book": {
-    "from": "2026-11-27",
-    "to": "2026-12-02"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-27",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-27",
-    "to": "2026-12-02"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-27",
-  "title": "트리니티항공, 방한 외국인 대상 프로모션…쿠폰 제공까지",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "방한 외국인 대상 쿠폰·결제 제휴 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-27",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-11-27",
-  "title": "괌정부관광청·대한항공, 겨울 괌 프로모션…항공권 혜택 펑펑",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "여행사 대상 인센티브 프로모션",
-   "airlines": [
-    "대한항공"
-   ],
-   "name": "겨울 괌 프로모션",
-   "book": {
-    "from": "2026-11-10",
-    "to": "2027-01-10"
-   },
-   "board": {
-    "from": "2026-11-10",
-    "to": "2027-03-31"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-27",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-10",
-    "to": "2027-01-10"
-   },
-   "board": {
-    "from": "2026-11-10",
-    "to": "2027-03-31"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
