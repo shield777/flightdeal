@@ -1,5 +1,46 @@
 [
  {
+  "at": "2026-12-09",
+  "title": "제주항공 부산~마닐라 할인 9일 마감…50%는 세금 뺀 운임 기준",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 부산~마닐라 할인 프로모션",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "PH 마지막특가",
+   "book": {
+    "from": "2026-11-27",
+    "to": "2026-12-09"
+   },
+   "board": {
+    "from": "2026-11-27",
+    "to": "2027-03-27"
+   },
+   "price": 135400,
+   "trip": "편도",
+   "pct": 50,
+   "seoul": false,
+   "at": "2026-12-09",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-11-27",
+    "to": "2026-12-09"
+   },
+   "board": {
+    "from": "2026-11-27",
+    "to": "2027-03-27"
+   },
+   "pct": 50,
+   "price": 135400
+  },
+  "diff": []
+ },
+ {
   "at": "2026-12-08",
   "title": "✈️이스타 항공 : 12월 베트남 항공권 선착순 특가 정보",
   "community": true,
@@ -10047,47 +10088,6 @@
    "book": null,
    "board": null,
    "pct": 70,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-30",
-  "title": "에어아시아, 운항 25주년 맞아 전 노선·전 좌석 기본 운임 25% 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "전 노선 기본 운임 25% 할인 프로모션",
-   "airlines": [
-    "에어아시아"
-   ],
-   "name": "서프라이즈 타임 세일",
-   "book": {
-    "from": null,
-    "to": "2026-12-08"
-   },
-   "board": {
-    "from": "2027-01-11",
-    "to": "2027-10-23"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 35,
-   "seoul": true,
-   "at": "2026-11-30",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-08"
-   },
-   "board": {
-    "from": "2027-01-11",
-    "to": "2027-10-23"
-   },
-   "pct": 35,
    "price": null
   },
   "diff": []
