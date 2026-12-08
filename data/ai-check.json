@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-08",
+  "title": "이스타 항공 베트남 항공 료 특가 이벤트",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 베트남 특가 이벤트",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-08",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-08",
   "title": "(정보) 이스타 항공 12월 베트남·제주 노선 할인 쿠폰 & 특가 프로모션 ✈️",
   "community": true,
   "ai": {
@@ -10078,36 +10107,5 @@
    "price": 790000
   },
   "diff": []
- },
- {
-  "at": "2026-11-28",
-  "title": "파라타항공 반값 세일 비빔밥 기내식 맛있어요!",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "파라타항공 반값 세일 소식",
-   "airlines": [
-    "파라타항공"
-   ],
-   "name": "반값 세일",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 50,
-   "seoul": null,
-   "at": "2026-11-28",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "할인율 규칙 - / AI 50"
-  ]
  }
 ]
