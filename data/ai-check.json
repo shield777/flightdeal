@@ -1,6 +1,93 @@
 [
  {
   "at": "2026-12-08",
+  "title": "✈️이스타 항공 : 12월 베트남 항공권 선착순 특가 정보",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 베트남 항공권 특가",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": "12월 베트남 항공권 선착순 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-08",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-08",
+  "title": "✈️ 에어서울 : 다카마쓰 크리스마스 프로모션 특가 정보",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어서울 특가 프로모션 소식",
+   "airlines": [
+    "에어서울"
+   ],
+   "name": "다카마쓰 크리스마스 프로모션",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-08",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-08",
+  "title": "에어부산 다카마쓰 특가",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 다카마쓰 특가 소식",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "다카마쓰 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-08",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-08",
   "title": "이스타 항공 특가 있어요~",
   "community": true,
   "ai": {
@@ -9976,105 +10063,6 @@
     "에어아시아"
    ],
    "name": "서프라이즈 타임 세일",
-   "book": {
-    "from": null,
-    "to": "2026-12-08"
-   },
-   "board": {
-    "from": "2027-01-11",
-    "to": "2027-10-23"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 35,
-   "seoul": true,
-   "at": "2026-11-30",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-08"
-   },
-   "board": {
-    "from": "2027-01-11",
-    "to": "2027-10-23"
-   },
-   "pct": 35,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-30",
-  "title": "베트남 항공 18주년 기념 이벤트~",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 예약 할인코드 이벤트",
-   "airlines": [
-    "베트남항공"
-   ],
-   "name": "18주년 기념 이벤트",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-11-30",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-30",
-  "title": "내년 설·추석도 할인 대상…에어아시아, 기본 운임 25% 내려",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어아시아 기본 운임 할인 프로모션",
-   "airlines": [
-    "에어아시아"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 35,
-   "seoul": true,
-   "at": "2026-11-30",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 35,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-11-30",
-  "title": "에어아시아, 운항 25주년 기념 25% 할인 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 운임 25~35% 할인 프로모션",
-   "airlines": [
-    "에어아시아"
-   ],
-   "name": "운항 25주년 기념 프로모션",
    "book": {
     "from": null,
     "to": "2026-12-08"
