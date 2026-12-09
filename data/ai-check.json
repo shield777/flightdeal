@@ -1,6 +1,96 @@
 [
  {
   "at": "2026-12-09",
+  "title": "에어서울 특가 항공권 12월 마이리얼트립 프로모션",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어서울 항공권 특가 프로모션 소식",
+   "airlines": [
+    "에어서울"
+   ],
+   "name": "마이리얼트립 12월 프로모션",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-09",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-09",
+  "title": "진 에어 , A321neo 첫 운항 개시... 에어서울 , '인천~다카마쓰' 프로모션",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어서울 인천~다카마쓰 특가 운임",
+   "airlines": [
+    "에어서울"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": 89200,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-09",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 89200
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-09",
+  "title": "진에어, A321neo 첫 운항 개시...에어서울, ‘인천~다카마쓰’ 프로모션",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어서울 인천~다카마쓰 특가 프로모션",
+   "airlines": [
+    "에어서울"
+   ],
+   "name": "인천~다카마쓰 특별 프로모션",
+   "book": null,
+   "board": null,
+   "price": 89200,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-09",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 16,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 16 / AI -",
+   "가격 규칙 - / AI 89200"
+  ]
+ },
+ {
+  "at": "2026-12-09",
   "title": "또다시 찾아온 진에어 좌석팩 1만원 할 인쿠폰 이벤트",
   "community": true,
   "ai": {
@@ -9987,114 +10077,6 @@
   "diff": [
    "AI: 특가 아님",
    "예약 마감 규칙 - / AI 2026-12-13"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "연말 여행객 공략 나선 진에어…국내선 2만원대 특가",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "국내선 특가·부가서비스 할인 중심",
-   "airlines": [
-    "진에어"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-27"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2026-11-27 / AI -"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "진에어, 국내선 10개 노선 특가·국제선 부가서비스 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "국내선 특가·국제선 부가서비스 할인",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "12월 제철코어 국내선 특집",
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": "2026-12-01",
-    "to": "2026-12-23"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": "2026-12-01",
-    "to": "2026-12-23"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "제주항공, 12월 한달간 인천·김해공항서 '코트룸' 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "코트룸 서비스 할인, 항공권 운임 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 10,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "할인율 규칙 10 / AI -"
   ]
  }
 ]
