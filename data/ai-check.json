@@ -1,6 +1,133 @@
 [
  {
   "at": "2026-12-09",
+  "title": "2026 제주 항공 12월 앵콜특가 오늘 마감｜2027년 1~2월 일본 항공권 8만원대·할....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 항공권 앵콜특가",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "12월 앵콜특가",
+   "book": {
+    "from": "2026-12-07",
+    "to": "2026-12-09"
+   },
+   "board": null,
+   "price": 80000,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-09",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 80000
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-09"
+  ]
+ },
+ {
+  "at": "2026-12-09",
+  "title": "이스타항공 지바고 특가",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 특가 소식",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": "지바고 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-09",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-09",
+  "title": "에어서울, 日 다카마쓰 항공권 8만9200원부터…연말 프로모션",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어서울 다카마쓰 특가 운임",
+   "airlines": [
+    "에어서울"
+   ],
+   "name": "연말 프로모션",
+   "book": {
+    "from": null,
+    "to": "2026-12-25"
+   },
+   "board": null,
+   "price": 89200,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-09",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-25"
+   },
+   "board": null,
+   "pct": null,
+   "price": 89200
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-09",
+  "title": "에어서울 \"크리스마스엔 다카마쓰로\"..편도 항공권 8만9200원부터",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어서울 인천~다카마쓰 특가 운임",
+   "airlines": [
+    "에어서울"
+   ],
+   "name": "크리스마스 다카마쓰 특가",
+   "book": null,
+   "board": null,
+   "price": 89200,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-09",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 89200
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-09",
   "title": "✈️ [여행·핫딜] 에어프레미아 전 노선 최대 25% OFF! 나리타 27만·하와이 83....",
   "community": true,
   "ai": {
@@ -9967,134 +10094,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-01",
-  "title": "이스타 항공 임박 특가 (12/1~12/7)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "이스타항공 임박 특가 소식",
-   "airlines": [
-    "이스타항공"
-   ],
-   "name": "임박 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-01",
-    "to": "2026-12-07"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 2026-12-07 / AI -"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "제주항공 삿포로 하코다테 특가",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 삿포로 특가 소식",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-01",
-  "title": "[261201 긴급모객/땡처리 여행정보] [방콕 진에어 얼리버드 최저가 499 특가 !]",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 방콕 얼리버드 특가",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "얼리버드 특가",
-   "book": null,
-   "board": {
-    "from": "2027-02-13",
-    "to": "2027-02-14"
-   },
-   "price": 499900,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "가격 규칙 - / AI 499900"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "제주항공, 코트룸 서비스 10% 할인…겨울 여행객 짐 부담 덜어",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "외투 보관 서비스 할인",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 10,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "할인율 규칙 10 / AI -"
-  ]
  }
 ]
