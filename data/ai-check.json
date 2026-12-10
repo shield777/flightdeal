@@ -1,6 +1,37 @@
 [
  {
   "at": "2026-12-10",
+  "title": "홍콩익스프레스 한국 이용객 백만 돌파, 프로모션 항공권 조건부터 확인할 ....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "백만 돌파 기념 기사, 운임할인 중심 아님",
+   "airlines": [
+    "홍콩익스프레스"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-10",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-10",
   "title": "27년 1월 : 부산↔️나트랑 왕복티켓은 트리니티 항공 에서 20만원대로",
   "community": true,
   "ai": {
@@ -9996,35 +10027,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-01",
-  "title": "제주항공 \"두꺼운 외투 보관해드려요\" 코트룸 서비스 10% 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "외투 보관 서비스 할인",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 10,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "할인율 규칙 10 / AI -"
-  ]
  }
 ]

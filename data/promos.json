@@ -1,6 +1,92 @@
 {
  "items": [
   {
+   "id": "c:https://cafe.naver.com/airplanetiket/1334|홍콩익스프레스 플래시 세일",
+   "kind": "airline",
+   "community": true,
+   "title": "홍콩익스프레스 플래시 세일",
+   "desc": "",
+   "link": "https://cafe.naver.com/airplanetiket/1334",
+   "source": "네이버 카페 · 항공특가정보",
+   "date": "2026-12-07T21:00:56.694Z",
+   "found": "2026-12-08",
+   "cards": [],
+   "airlines": [
+    "UO"
+   ],
+   "countries": [
+    "홍콩"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "홍콩익스프레스 세일",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "항공사 플래시 세일 소식",
+    "airlines": [
+     "홍콩익스프레스"
+    ],
+    "name": "플래시 세일",
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-08",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-10T11:00:48.845Z",
+   "lastFound": "2026-12-10",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/bluefild/36594|홍콩익스프레스 한국 이용객 백만 돌파, 프로모션 항공권 조건부터 확인할 ",
+     "kind": "airline",
+     "community": true,
+     "title": "홍콩익스프레스 한국 이용객 백만 돌파, 프로모션 항공권 조건부터 확인할 ....",
+     "desc": "■ 무슨 일인가 홍콩익스프레스 가 한국 노선 운항을 시작한 이후... ■ 여행자에게 어떤 의미인가 LCC 특유의 합리적인 운임을 활용해 홍콩 여행 비용을 절감할 수 있는 기회가 늘어납니다.",
+     "summary": [
+      "■ 무슨 일인가 홍콩익스프레스 가 한국 노선 운항을 시작한 이후...",
+      "■ 여행자에게 어떤 의미인가 LCC 특유의 합리적인 운임을 활용해 홍콩 여행 비용을 절감할 수 있는 기회가 늘어납니다."
+     ],
+     "link": "https://cafe.naver.com/bluefild/36594",
+     "source": "네이버 카페 · 괌플레이(Guamplay) - 괌 자유여행의 모든 것",
+     "date": "2026-12-10T11:00:48.845Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "UO"
+     ],
+     "countries": [
+      "홍콩"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "홍콩익스프레스 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "백만 돌파 기념 기사, 운임할인 중심 아님",
+      "airlines": [
+       "홍콩익스프레스"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
    "id": "c:https://cafe.naver.com/mindy7857/5575360|27년 1월 : 부산↔️나트랑 왕복티켓은 트리니티 항공 에서 20만원대로",
    "kind": "airline",
    "community": true,
@@ -22438,47 +22524,6 @@
     "model": "deepseek-v4-flash"
    },
    "lastDate": "2026-12-08T01:00:00.000Z",
-   "lastFound": "2026-12-08"
-  },
-  {
-   "id": "c:https://cafe.naver.com/airplanetiket/1334|홍콩익스프레스 플래시 세일",
-   "kind": "airline",
-   "community": true,
-   "title": "홍콩익스프레스 플래시 세일",
-   "desc": "",
-   "link": "https://cafe.naver.com/airplanetiket/1334",
-   "source": "네이버 카페 · 항공특가정보",
-   "date": "2026-12-07T21:00:56.694Z",
-   "found": "2026-12-08",
-   "cards": [],
-   "airlines": [
-    "UO"
-   ],
-   "countries": [
-    "홍콩"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "홍콩익스프레스 세일",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "항공사 플래시 세일 소식",
-    "airlines": [
-     "홍콩익스프레스"
-    ],
-    "name": "플래시 세일",
-    "book": null,
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-12-08",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-07T21:00:56.694Z",
    "lastFound": "2026-12-08"
   },
   {
@@ -58427,24 +58472,24 @@
    "lastFound": "2026-11-17"
   }
  ],
- "updated": "2026-12-10T10:52:29.197Z",
- "runs": 461,
+ "updated": "2026-12-10T11:00:48.845Z",
+ "runs": 462,
  "checked": {
-  "베트남": "2026-12-10T10:52:29.197Z",
-  "태국": "2026-12-10T10:52:29.197Z",
-  "필리핀": "2026-12-10T10:52:29.197Z",
-  "인도네시아": "2026-12-10T10:52:29.197Z",
-  "말레이시아": "2026-12-10T10:52:29.197Z",
-  "싱가포르": "2026-12-10T10:52:29.197Z",
-  "일본": "2026-12-10T10:52:29.197Z",
-  "대만": "2026-12-10T10:52:29.197Z",
-  "홍콩": "2026-12-10T10:52:29.197Z",
-  "마카오": "2026-12-10T10:52:29.197Z",
-  "중국": "2026-12-10T10:52:29.197Z",
-  "미국령": "2026-12-10T10:52:29.197Z",
-  "미국": "2026-12-10T10:52:29.197Z"
+  "베트남": "2026-12-10T11:00:48.845Z",
+  "태국": "2026-12-10T11:00:48.845Z",
+  "필리핀": "2026-12-10T11:00:48.845Z",
+  "인도네시아": "2026-12-10T11:00:48.845Z",
+  "말레이시아": "2026-12-10T11:00:48.845Z",
+  "싱가포르": "2026-12-10T11:00:48.845Z",
+  "일본": "2026-12-10T11:00:48.845Z",
+  "대만": "2026-12-10T11:00:48.845Z",
+  "홍콩": "2026-12-10T11:00:48.845Z",
+  "마카오": "2026-12-10T11:00:48.845Z",
+  "중국": "2026-12-10T11:00:48.845Z",
+  "미국령": "2026-12-10T11:00:48.845Z",
+  "미국": "2026-12-10T11:00:48.845Z"
  },
- "auto": "2026-12-10T10:52:29.197Z",
+ "auto": "2026-12-10T11:00:48.845Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -58657,20 +58702,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "sn6987/457105",
-   "010freebaram/270238",
-   "010freebaram/270230",
-   "codud8134/729286",
-   "dbskwkd/152621",
-   "sportsjobalio/275104",
-   "nfsclub12/2471920",
-   "dronplay/855521",
-   "redekpvg/1224",
-   "cafebeautyup/184316",
-   "airplanetiket/1553",
-   "mindy7857/5560854",
-   "whiskycognac/973148",
-   "wphonew/629968",
    "wphonew/629702",
    "yangyangbeach/15",
    "wphonew/628704",
@@ -64656,7 +64687,21 @@
    "directwedding/9654621",
    "macaotravel/102103",
    "ipfc/65279",
-   "taesarang/898400"
+   "taesarang/898400",
+   "ipfc/66736",
+   "ipfc/66700",
+   "ssamter/260670",
+   "010freebaram/274641",
+   "fmms02/510094",
+   "notj2/28225",
+   "bluefild/36594",
+   "maplestorytbd/12254",
+   "playtomato/1197102",
+   "hotellife/1366156",
+   "slotmania/3649",
+   "foreverhk/1274722",
+   "foreverhk/1208109",
+   "philhelp/2507"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"
