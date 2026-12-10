@@ -1,6 +1,110 @@
 [
  {
   "at": "2026-12-10",
+  "title": "여기어때, 베이징 겨울여행 프로모션",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "숙박 중심 프로모션, 항공권은 곁가지",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-10",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-01-03"
+   },
+   "board": null,
+   "pct": 12,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "예약 마감 규칙 2027-01-03 / AI -",
+   "할인율 규칙 12 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-10",
+  "title": "노랑풍선, 태국관광청과 여행 기획전",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 결제 할인 쿠폰 제공",
+   "airlines": [
+    "대한항공",
+    "진에어",
+    "이스타항공",
+    "제주항공",
+    "트리니티항공"
+   ],
+   "name": "태국관광청 여행 기획전",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-10",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 100000
+  },
+  "diff": [
+   "가격 규칙 100000 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-10",
+  "title": "노랑풍선·태국관광청 '이달의 옐로Pick, 태국' 기획전…동행자별 맞춤...",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 할인 쿠폰 제공 기획전",
+   "airlines": [
+    "대한항공",
+    "진에어",
+    "이스타항공",
+    "제주항공",
+    "트리니티항공"
+   ],
+   "name": "이달의 옐로Pick, 태국",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-10",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 100000
+  },
+  "diff": [
+   "가격 규칙 100000 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-10",
   "title": "❤️❤️제주 항공 동남아 연말특가 이벤트❤️❤️",
   "community": true,
   "ai": {
@@ -9931,113 +10035,6 @@
   "diff": [
    "AI: 특가 아님",
    "예약 마감 규칙 2026-12-27 / AI -"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "진에어, 국내선 10개 노선 연말 특가⋯제주행 2만원대부터",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "국내선 항공권 특가 프로모션",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "12월 제철코어 국내선 특집",
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": "2026-12-01",
-    "to": "2026-12-23"
-   },
-   "price": null,
-   "trip": "편도",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": "2026-12-01",
-    "to": "2026-12-23"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-01",
-  "title": "진에어, 겨울 여행 수요 겨냥…국내선 운임·국제선 부가서비스 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 국내선 특가 운임",
-   "airlines": [
-    "진에어"
-   ],
-   "name": null,
-   "book": null,
-   "board": {
-    "from": "2026-12-01",
-    "to": "2026-12-23"
-   },
-   "price": null,
-   "trip": "편도",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": {
-    "from": "2026-12-01",
-    "to": "2026-12-23"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-01",
-  "title": "진에어, 겨울 국내선 수요 공략…국내 여행 특가·국제선 서비스 혜택 확대",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "국내선 특가 중심, 국제선은 부가서비스 할인",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "제철코어",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
   ]
  }
 ]
