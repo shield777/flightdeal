@@ -49,7 +49,7 @@
     "at": "2026-12-01",
     "model": "deepseek-v4-flash"
    },
-   "lastDate": "2026-12-10T05:00:47.044Z",
+   "lastDate": "2026-12-10T07:00:44.298Z",
    "lastFound": "2026-12-10",
    "more": [
     {
@@ -235,6 +235,45 @@
        "대한항공"
       ],
       "name": "필리핀광광진흥청 공동 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/sdrscuba/1361|3월 베르데 투어! 대한항공 할인 행사(마닐라)",
+     "kind": "airline",
+     "community": true,
+     "title": "3월 베르데 투어! 대한항공 할인 행사(마닐라)",
+     "desc": "",
+     "link": "https://cafe.naver.com/sdrscuba/1361",
+     "source": "네이버 카페 · 신도림 스킨스쿠버 스쿠버다이빙스킨스쿠버교육투어",
+     "date": "2026-12-10T07:00:44.298Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 마닐라 할인 행사",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "3월 베르데 투어 대한항공 할인 행사",
       "book": null,
       "board": null,
       "price": null,
@@ -541,6 +580,973 @@
       "why": "항공권 운임 할인 아닌 기프트카드 응모 이벤트",
       "airlines": [],
       "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/ipfc/61219|대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유",
+     "desc": "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유 ※ 제휴 링크가 들어간 광고 글이에요.",
+     "summary": [
+      "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유 ※ 제휴 링크가 들어간 광고 글이에요."
+     ],
+     "link": "https://cafe.naver.com/ipfc/61219",
+     "source": "네이버 카페 · 불법사채,불법추심,일수,대출중계수수료 피해해결 컨설팅 전문",
+     "date": "2026-12-10T07:00:44.298Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "여행사 패키지 광고 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c:https://cafe.naver.com/grownman/1198993|✈️ 제주 항공 다낭·나트랑·푸꾸옥 특가 안내 (12월 7일부터 9일까지",
+   "kind": "airline",
+   "community": true,
+   "title": "✈️ 제주 항공 다낭·나트랑·푸꾸옥 특가 안내 (12월 7일부터 9일까지)",
+   "desc": "국제선 앱 할인 코드 제주 항공 앱에서 국제선 코드 ‘앵콜특가국제2612’를 입력하면 최대 10% 할인으로... 수하물을 추가할 예정이라면 항공권 과 함께 확인해 보세요.",
+   "summary": [
+    "국제선 앱 할인 코드 제주 항공 앱에서 국제선 코드 ‘앵콜특가국제2612’를 입력하면 최대 10% 할인으로...",
+    "수하물을 추가할 예정이라면 항공권 과 함께 확인해 보세요."
+   ],
+   "link": "https://cafe.naver.com/grownman/1198993",
+   "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+   "date": "2026-12-07T05:00:44.904Z",
+   "found": "2026-12-07",
+   "cards": [],
+   "airlines": [],
+   "countries": [
+    "베트남",
+    "일본"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 80000,
+    "trip": "oneway?"
+   },
+   "query": "항공권 프로모션 코드",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "제주항공 국제선 특가·할인코드",
+    "airlines": [
+     "제주항공"
+    ],
+    "name": "앵콜특가국제2612",
+    "book": {
+     "from": "2026-12-07",
+     "to": "2026-12-09"
+    },
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": 10,
+    "seoul": null,
+    "at": "2026-12-07",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-10T07:00:44.298Z",
+   "lastFound": "2026-12-10",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/minecraftpe/4029454|제주 항공 푸꾸옥 노선 특가 안내 (12월 7일부터 9일까지, 1·2월 ",
+     "kind": "airline",
+     "community": true,
+     "title": "제주 항공 푸꾸옥 노선 특가 안내 (12월 7일부터 9일까지, 1·2월 탑승)",
+     "desc": "푸꾸옥 여행 준비 중이신 분들 참고하시라고 항공권 행사 소식 공유해요.",
+     "summary": [
+      "푸꾸옥 여행 준비 중이신 분들 참고하시라고 항공권 행사 소식 공유해요."
+     ],
+     "link": "https://cafe.naver.com/minecraftpe/4029454",
+     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
+     "date": "2026-12-07T05:00:44.904Z",
+     "found": "2026-12-07",
+     "cards": [],
+     "airlines": [],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 프로모션 코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 푸꾸옥 노선 특가 안내",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": {
+       "from": "2026-12-07",
+       "to": "2026-12-09"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-07",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/redekpvg/1259|2026 제주 항공 12월 앵콜특가 오늘 마감｜2027년 1~2월 일본 ",
+     "kind": "airline",
+     "community": true,
+     "title": "2026 제주 항공 12월 앵콜특가 오늘 마감｜2027년 1~2월 일본 항공권 8만원대·할....",
+     "desc": "제주 항공 이 12월 7일부터 진행한 항공권 할인 행사가 오늘인 12월 9일 종료됩니다.",
+     "summary": [
+      "제주 항공 이 12월 7일부터 진행한 항공권 할인 행사가 오늘인 12월 9일 종료됩니다."
+     ],
+     "link": "https://cafe.naver.com/redekpvg/1259",
+     "source": "네이버 카페 · 여행일까",
+     "date": "2026-12-09T09:00:42.328Z",
+     "found": "2026-12-09",
+     "cards": [],
+     "airlines": [],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 80000,
+      "trip": "oneway?"
+     },
+     "query": "항공권 프로모션 코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 항공권 앵콜특가",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "12월 앵콜특가",
+      "book": {
+       "from": "2026-12-07",
+       "to": "2026-12-09"
+      },
+      "board": null,
+      "price": 80000,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-09",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/warcraftgamemap/3548690|✈️ 대한 항공 다낭 노선 10% 할인 (12월 한 달 예약)",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 대한 항공 다낭 노선 10% 할인 (12월 한 달 예약)",
+     "desc": "대한 항공 에서 전 세계 주요 노선 할인 프로모션 을 진행 중인데, 다낭 노선은 최대 할인율인 10%가 적용돼 공유드려요.",
+     "summary": [
+      "대한 항공 에서 전 세계 주요 노선 할인 프로모션 을 진행 중인데, 다낭 노선은 최대 할인율인 10%가 적용돼 공유드려요."
+     ],
+     "link": "https://cafe.naver.com/warcraftgamemap/3548690",
+     "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
+     "date": "2026-12-01T13:00:51.282Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남항공 프로모션",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 다낭 노선 10% 할인 프로모션",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 10,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/vinpearl/580756|✈️ (정보) 제주 항공 3일 앵콜특가｜1~2월 베트남 항공권 ·할인",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ (정보) 제주 항공 3일 앵콜특가｜1~2월 베트남 항공권 ·할인",
+     "desc": "국제선 할인 코드 도 확인하세요 국제선은 제주 항공 앱에서 프로모션 코드 ‘앵콜특가국제2612’ 입력 시... 항공권 대상 노선과 수하물 쿠폰 대상 노선은 다르니 구분해서 확인해 주세요.",
+     "summary": [
+      "국제선 할인 코드 도 확인하세요 국제선은 제주 항공 앱에서 프로모션 코드 ‘앵콜특가국제2612’ 입력 시...",
+      "항공권 대상 노선과 수하물 쿠폰 대상 노선은 다르니 구분해서 확인해 주세요."
+     ],
+     "link": "https://cafe.naver.com/vinpearl/580756",
+     "source": "네이버 카페 · 베트남 피크타임 푸꾸옥 나트랑 다낭 호치민 무이네 하노이 여행",
+     "date": "2026-12-07T05:00:44.904Z",
+     "found": "2026-12-07",
+     "cards": [],
+     "airlines": [],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "항공권 프로모션 코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 앵콜특가 항공권 할인",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "3일 앵콜특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-07",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-07"
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1199169|✈️제주 항공 : 1~2월 동남아 앵콜특가(최대 78% 할인) 정보",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️제주 항공 : 1~2월 동남아 앵콜특가(최대 78% 할인) 정보",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1199169",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-07T12:12:14.583Z",
+     "found": "2026-12-07",
+     "cards": [],
+     "airlines": [],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 프로모션 코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 동남아 앵콜특가 할인",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "동남아 앵콜특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 78,
+      "seoul": null,
+      "at": "2026-12-07",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-07"
+    },
+    {
+     "id": "c:https://cafe.naver.com/vinpearl/581951|[이스타 항공 ] 추운 겨울엔 베트남 ! 다낭·나트랑·푸꾸옥 항공권 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "[이스타 항공 ] 추운 겨울엔 베트남 ! 다낭·나트랑·푸꾸옥 항공권 특가 + 최대....",
+     "desc": "이스타 항공 에서 베트남 항공권 할인 이벤트가 시작돼서... ✈️ 동남아 항공권 선착순 특가 (편도 총액) ️ 인천 → 다낭: 156... eventNo=2712 추운 겨울, 따뜻한 베트남 으로 떠나보세요~ 즐거운 여행 되세요!",
+     "summary": [
+      "이스타 항공 에서 베트남 항공권 할인 이벤트가 시작돼서...",
+      "✈️ 동남아 항공권 선착순 특가 (편도 총액) ️ 인천 → 다낭: 156...",
+      "eventNo=2712 추운 겨울, 따뜻한 베트남 으로 떠나보세요~ 즐거운 여행 되세요!…"
+     ],
+     "link": "https://cafe.naver.com/vinpearl/581951",
+     "source": "네이버 카페 · 베트남 피크타임 푸꾸옥 나트랑 다낭 호치민 무이네 하노이 여행",
+     "date": "2026-12-09T07:00:48.001Z",
+     "found": "2026-12-09",
+     "cards": [],
+     "airlines": [],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남 항공권 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 베트남 항공권 특가",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": 156000,
+      "trip": "편도",
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-09",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/promocode/44|대한 항공 특가 항공권 12월 마이리얼트립 프로모션",
+     "kind": "airline",
+     "community": true,
+     "title": "대한 항공 특가 항공권 12월 마이리얼트립 프로모션",
+     "desc": "대한 항공 특가 항공권 12월 마이리얼트립 프로모션 (12/5 Updated) 감사합니다!",
+     "summary": [
+      "대한 항공 특가 항공권 12월 마이리얼트립 프로모션 (12/5 Updated) 감사합니다!…"
+     ],
+     "link": "https://cafe.naver.com/promocode/44",
+     "source": "네이버 카페 · 코드의날",
+     "date": "2026-12-04T17:28:42.191Z",
+     "found": "2026-12-05",
+     "cards": [],
+     "airlines": [],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 할인코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 특가 항공권 프로모션 소식",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "12월 마이리얼트립 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-05",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1200446|❤️❤️제주 항공 동남아 연말특가 이벤트❤️❤️",
+     "kind": "airline",
+     "community": true,
+     "title": "❤️❤️제주 항공 동남아 연말특가 이벤트❤️❤️",
+     "desc": "제주 항공 에서.",
+     "link": "https://cafe.naver.com/grownman/1200446",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-10T07:00:44.298Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 할인코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 동남아 연말특가 이벤트",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "동남아 연말특가 이벤트",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c:https://cafe.naver.com/airportshopping/1239|에어서울 , 日 다카마쓰 항공권 8만9200원부터..",
+   "kind": "airline",
+   "community": true,
+   "title": "에어서울 , 日 다카마쓰 항공권 8만9200원부터..",
+   "desc": "인천~다카마쓰 편도 항공권은 총액 기준 8만9200원부터 판매하며, 특가 항공권에도 위탁 수하물 15㎏을 무료로 제공한다. 탑승 기간은 2027년 3월 16일까지이며, 12월 25일까지 에어서울 홈페이지와 앱에서 구매할 수 있다.",
+   "summary": [
+    "인천~다카마쓰 편도 항공권은 총액 기준 8만9200원부터 판매하며, 특가 항공권에도 위탁 수하물 15㎏을 무료로 제공한다.",
+    "탑승 기간은 2027년 3월 16일까지이며, 12월 25일까지 에어서울 홈페이지와 앱에서 구매할 수 있다."
+   ],
+   "link": "https://cafe.naver.com/airportshopping/1239",
+   "source": "네이버 카페 · 인천공항의 모든 것",
+   "date": "2026-12-10T07:00:44.298Z",
+   "found": "2026-12-10",
+   "cards": [],
+   "airlines": [
+    "RS"
+   ],
+   "countries": [
+    "일본"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": {
+    "amount": 89200,
+    "trip": "oneway"
+   },
+   "query": "에어서울 특가",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "에어서울 특가 항공권 판매",
+    "airlines": [
+     "에어서울"
+    ],
+    "name": null,
+    "book": {
+     "from": null,
+     "to": "2026-12-25"
+    },
+    "board": {
+     "from": null,
+     "to": "2027-03-16"
+    },
+    "price": 89200,
+    "trip": "편도",
+    "pct": null,
+    "seoul": true,
+    "at": "2026-12-10",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-10T07:00:44.298Z",
+   "lastFound": "2026-12-10",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/grownman/1199589|✈️ 에어서울 : 다카마쓰 크리스마스 프로모션 특가 정보",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 에어서울 : 다카마쓰 크리스마스 프로모션 특가 정보",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1199589",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-08T11:00:45.384Z",
+     "found": "2026-12-08",
+     "cards": [],
+     "airlines": [
+      "RS"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어서울 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어서울 특가 프로모션 소식",
+      "airlines": [
+       "에어서울"
+      ],
+      "name": "다카마쓰 크리스마스 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-08",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/promocode/52|에어서울 특가 항공권 12월 마이리얼트립 프로모션",
+     "kind": "airline",
+     "community": true,
+     "title": "에어서울 특가 항공권 12월 마이리얼트립 프로모션",
+     "desc": "왕복 항공 편을 찾고 계신가요? 마이골든티켓 12월 행사에는 일본... 숙소나 렌터카 할인 은 후속 혜택이므로 항공권 결제 금액에서 바로... 에어서울 특가 항공권 예약하기 (클릭!) 즐거운 여행 되세요!",
+     "summary": [
+      "왕복 항공 편을 찾고 계신가요? 마이골든티켓 12월 행사에는 일본...",
+      "숙소나 렌터카 할인 은 후속 혜택이므로 항공권 결제 금액에서 바로...",
+      "에어서울 특가 항공권 예약하기 (클릭!) 즐거운 여행 되세요!…"
+     ],
+     "link": "https://cafe.naver.com/promocode/52",
+     "source": "네이버 카페 · 코드의날",
+     "date": "2026-12-09T13:00:45.601Z",
+     "found": "2026-12-09",
+     "cards": [],
+     "airlines": [
+      "RS"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 할인코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어서울 항공권 특가 프로모션 소식",
+      "airlines": [
+       "에어서울"
+      ],
+      "name": "마이리얼트립 12월 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-09",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c:https://cafe.naver.com/happyibook/6380131|이스타 항공 특가 있어요~",
+   "kind": "airline",
+   "community": true,
+   "title": "이스타 항공 특가 있어요~",
+   "desc": "12월8일(화) 10시 부터~ 12월 14일 (월) 까지 진행합니다. 1월보다는 2월달에 특가 남아았네요~~ 확인 해보시고 특가 잡으세요~~ 2월 방학기간 ...인당 40만원대로 잡을수있네요~.",
+   "summary": [
+    "12월8일(화) 10시 부터~ 12월 14일 (월) 까지 진행합니다.",
+    "1월보다는 2월달에 특가 남아았네요~~ 확인 해보시고 특가 잡으세요~~ 2월 방학기간 ...인당 40만원대로 잡을수있네요~."
+   ],
+   "link": "https://cafe.naver.com/happyibook/6380131",
+   "source": "네이버 카페 · 다낭 도깨비 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
+   "date": "2026-12-08T09:00:44.257Z",
+   "found": "2026-12-08",
+   "cards": [],
+   "airlines": [],
+   "countries": [
+    "베트남"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": {
+    "amount": 400000,
+    "trip": "oneway?"
+   },
+   "query": "이스타항공 특가",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "이스타항공 특가 진행 안내",
+    "airlines": [
+     "이스타항공"
+    ],
+    "name": null,
+    "book": {
+     "from": "2026-12-08",
+     "to": "2026-12-14"
+    },
+    "board": null,
+    "price": 400000,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-08",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-10T07:00:44.298Z",
+   "lastFound": "2026-12-10",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/warcraftgamemap/3554172|이스타 항공 특가 ~~",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타 항공 특가 ~~",
+     "desc": "이스타 항공 특가 있네요~~ 12월 8일 (화) 오전 10시~ 12월14일(월) 까지 2월 아직 남아있어요~~ 방학중에 가실분 빠른 예매~~ 성인기준 38만원대 입니다.",
+     "summary": [
+      "이스타 항공 특가 있네요~~ 12월 8일 (화) 오전 10시~ 12월14일(월) 까지 2월 아직 남아있어요~~ 방학중에 가실분 빠른 예매~~ 성인기준 38만원대 입니다."
+     ],
+     "link": "https://cafe.naver.com/warcraftgamemap/3554172",
+     "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
+     "date": "2026-12-08T09:00:44.257Z",
+     "found": "2026-12-08",
+     "cards": [],
+     "airlines": [],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 380000,
+      "trip": "oneway?"
+     },
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 특가 예매 안내",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": null,
+      "book": {
+       "from": "2026-12-08",
+       "to": "2026-12-14"
+      },
+      "board": null,
+      "price": 380000,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-08",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/happyibook/6382228|이스타 항공 (1/04~1/09) 결제 완료 했습니다 (이스타 특가 &우",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타 항공 (1/04~1/09) 결제 완료 했습니다 (이스타 특가 &우리비자 트립닷컴 ....",
+     "desc": "대한 항공 , 베트남 항공 , 파라타 고민하다 생각지도 않았던 이스타로... 이스타 특가 로 3인, 우리비자 트릿닷컴 15% 할인 받아 3인 나눠서 결제했더니 인당 38만 원 정도 나오네요.",
+     "summary": [
+      "대한 항공 , 베트남 항공 , 파라타 고민하다 생각지도 않았던 이스타로...",
+      "이스타 특가 로 3인, 우리비자 트릿닷컴 15% 할인 받아 3인 나눠서 결제했더니 인당 38만 원 정도 나오네요."
+     ],
+     "link": "https://cafe.naver.com/happyibook/6382228",
+     "source": "네이버 카페 · 다낭 도깨비 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
+     "date": "2026-12-10T07:00:44.298Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 380000,
+      "trip": "oneway?"
+     },
+     "query": "베트남 항공권 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "개인 발권 후기·가격 공유",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "http://www.iminju.net/news/articleView.html|[금융계 동향] NH농협 카드 ·롯데 카드 · 신한카드",
+   "kind": "card",
+   "title": "[금융계 동향] NH농협 카드 ·롯데 카드 · 신한카드",
+   "desc": "롯데 카드 는 연말 해외여행 성수기를 맞아 일본 여행 객을 대상으로 현지 가맹점에서 즉시 할인 받을 수 있는... 카드 는 앞으로 동남아와 미주 등 해외 국가 및 현지 가맹점과의 제휴를 지속적으로 확대할 계획이다. 신한 카...",
+   "summary": [
+    "롯데 카드 는 연말 해외여행 성수기를 맞아 일본 여행 객을 대상으로 현지 가맹점에서 즉시 할인 받을 수 있는...",
+    "카드 는 앞으로 동남아와 미주 등 해외 국가 및 현지 가맹점과의 제휴를 지속적으로 확대할 계획이다."
+   ],
+   "link": "http://www.iminju.net/news/articleView.html?idxno=173896",
+   "source": "네이버 뉴스",
+   "date": "2026-12-10T02:58:00.000Z",
+   "found": "2026-12-10",
+   "cards": [
+    "신한카드"
+   ],
+   "airlines": [],
+   "countries": [
+    "일본"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "신한카드 해외여행 할인",
+   "bodyAt": "2026-12-10",
+   "body": [
+    "코스모스 최대 9%",
+    "코쿠민 최대 8%",
+    "돈키호테·빅카메라 최대 7%",
+    "오다큐 백화점 신주쿠점 6%",
+    "이온·나리타 공항 면세점 5% 등이다.",
+    "고객은 롯데카드 앱에서 쿠폰을 신청한 뒤 현지 가맹점에서 바코드를 제시하고 롯데 개인 신용·체크카드로 결제하면 할인받을 수 있다.",
+    "신한카드는 10일부터 오는 22일까지 전국 14개 전통시장을 방문해 소비 촉진을 위한 오프라인 캠페인을 진행한다.",
+    "지난 7일부터 오는 31일까지 진행되는 이벤트는 전통시장 내 온누리상품권 가맹점에서 신한카드로 3만 원 이상 결제하면 누적 이용금액에 따라 최대 1만 마이신한포인트를 지급한다."
+   ],
+   "ai": {
+    "v": 2,
+    "cv": 3,
+    "card": {
+     "ok": true,
+     "why": "일본 현지 가맹점 결제 할인",
+     "cards": [
+      "롯데카드"
+     ],
+     "use": "해외결제",
+     "airlines": [],
+     "countries": [
+      "일본"
+     ],
+     "amount": null,
+     "pct": 9,
+     "min": null,
+     "period": null
+    },
+    "at": "2026-12-10",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-10T06:50:00.000Z",
+   "lastFound": "2026-12-10",
+   "more": [
+    {
+     "id": "https://www.niceeconomy.co.kr/news/articleView.html|[금융 브리핑] 신한카드 ·삼성 카드 ·롯데 카드",
+     "kind": "card",
+     "title": "[금융 브리핑] 신한카드 ·삼성 카드 ·롯데 카드",
+     "desc": "◇ 신한카드 , 전통시장 소비 촉진 캠페인 전개 신한카드 는 정부의 민생경제 활성화 정책에 발맞춰 진행... [사진 = 롯데 카드 제공] ◇ 롯데 카드 , 해외여행 객 대상 할인 혜택 확대 롯데 카드 가 해외여행 고객을 대상으로...",
+     "summary": [
+      "◇ 신한카드 , 전통시장 소비 촉진 캠페인 전개 신한카드 는 정부의 민생경제 활성화 정책에 발맞춰 진행...",
+      "[사진 = 롯데 카드 제공] ◇ 롯데 카드 , 해외여행 객 대상 할인 혜택 확대 롯데 카드 가 해외여행 고객을 대상으로…"
+     ],
+     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92246",
+     "source": "네이버 뉴스",
+     "date": "2026-12-10T05:54:00.000Z",
+     "found": "2026-12-10",
+     "cards": [
+      "신한카드"
+     ],
+     "airlines": [],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "신한카드 해외여행 할인",
+     "bodyAt": "2026-12-10",
+     "body": [
+      "신한카드는 정부의 민생경제 활성화 정책에 발맞춰 진행 중인 ‘전통시장 포인트 더드림 축제’ 현장 홍보를 위해 임직원들이 오늘부터 22일까지 전국 14개 전통시장을 방문한다고 10일 밝혔다.",
+      "지난 7일 시작한 ‘전통시장 포인트 더드림 축제’는 31일까지 진행되며, 이벤트 응모 후 전통시장 내 위치한 온누리상품권 가맹점에서 본인 명의 신한카드를 이용하면 쉽게 참여할 수 있다.",
+      "신한카드는 전통시장에서 3만원 이상을 이용하면 누적 이용금액에 따라 최대 1만 마이신한포인트를 지급할 예정이다.",
+      "먼저 오는 26일까지 트레이더스 의정부점에서 삼성카드로 10만원 이상 결제한 고객에게 '폴더블쿨러백'을 선착순으로 증정한다.",
+      "트레이더스 제휴 삼성카드로 10만원 이상 결제한 고객은 폴더블쿨러백 증정 혜택과 함께 '추억의 뽑기 이벤트'에도 응모할 수 있다.",
+      "추억의 뽑기 이벤트는 이달 20일까지 진행되며, 추첨을 통해 △음식물 처리기 △차렵이불 △올리브오일 △미용티슈를 증정한다.",
+      "주요 혜택은 코스모스 최대 9%, 코쿠민 최대 8%, 선드럭·돈키호테·빅카메라 최대 7%, 에디온 7% 할인 등이다.",
+      "오다큐 백화점 신주쿠점은 6%, 다이마루·마쓰자카야 백화점과 이온, 나리타 공항 면세점은 5% 할인 혜택을 제공한다.",
+      "롯데카드 앱에서 '일본 여행 쿠폰북'을 검색해 원하는 쿠폰을 신청한 뒤, 현지 가맹점에서 바코드를 제시하고 롯데 개인 신용·체크카드로 결제하면 혜택을 받을 수 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "cv": 3,
+      "card": {
+       "ok": true,
+       "why": "일본 여행 현지 결제 할인",
+       "cards": [
+        "롯데카드"
+       ],
+       "use": "해외결제",
+       "airlines": [],
+       "countries": [
+        "일본"
+       ],
+       "amount": null,
+       "pct": 9,
+       "min": null,
+       "period": null
+      },
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.lcnews.co.kr/news/articleView.html|[ 카드 Pick] 카드 사, 연말 쇼핑· 해외여행 수요에 맞춰 제휴 행",
+     "kind": "card",
+     "title": "[ 카드 Pick] 카드 사, 연말 쇼핑· 해외여행 수요에 맞춰 제휴 행사",
+     "desc": "해외 가맹점 결제와 여행 관련 서비스에도 할인 조건을 마련했다. 신한카드 는 이달 중 일정 금액 이상 결제한 고객에게 업종별 무이자할부 및 부분 무이자할부 서비스를 제공한다. 해외 패키지 여행 상품 할인 행사도...",
+     "summary": [
+      "해외 가맹점 결제와 여행 관련 서비스에도 할인 조건을 마련했다.",
+      "신한카드 는 이달 중 일정 금액 이상 결제한 고객에게 업종별 무이자할부 및 부분 무이자할부 서비스를 제공한다.",
+      "해외 패키지 여행 상품 할인 행사도…"
+     ],
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212895",
+     "source": "네이버 뉴스",
+     "date": "2026-12-10T06:50:00.000Z",
+     "found": "2026-12-10",
+     "cards": [
+      "신한카드"
+     ],
+     "airlines": [],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "신한카드 해외여행 할인",
+     "bodyAt": "2026-12-10",
+     "body": [
+      "12월 들어 카드사들은 연말 소비 수요를 반영한 행사를 운영하고 있다.",
+      "KB국민카드는 이달 말까지 네이버플러스 스토어와 무신사 등 온라인 쇼핑몰에서 할인 행사를 진행한다.",
+      "신한카드는 이달 중 일정 금액 이상 결제한 고객에게 업종별 무이자할부 및 부분 무이자할부 서비스를 제공한다.",
+      "해외 패키지여행 상품 할인 행사도 연말까지 진행한다."
+     ],
+     "ai": {
+      "v": 2,
+      "cv": 3,
+      "card": {
+       "ok": true,
+       "why": "해외 패키지여행 상품 할인 포함",
+       "cards": [
+        "신한카드"
+       ],
+       "use": "여행예약",
+       "airlines": [],
+       "countries": [],
+       "amount": null,
+       "pct": null,
+       "min": null,
+       "period": {
+        "from": null,
+        "to": "2026-12-31"
+       }
+      },
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://www.thedailypost.kr/news/articleView.html|노랑풍선·태국관광청, 3대 권역 맞춤 태국 기획전 진행…최대 7% 할인 ",
+   "kind": "airline",
+   "title": "노랑풍선·태국관광청, 3대 권역 맞춤 태국 기획전 진행…최대 7% 할인 ...",
+   "desc": "이번 프로모션 은 '소중한 사람과 함께라면 더 특별한 태국'을 테마로, 맑은 바다와 이색 풍경부터 다채로운... 원 할인 쿠폰을 지급한다. 참여 항공 사는 대한 항공 , 진에어, 이스타 항공 , 제주 항공 , 트리니티항공 이며, 태국...",
+   "summary": [
+    "이번 프로모션 은 '소중한 사람과 함께라면 더 특별한 태국'을 테마로, 맑은 바다와 이색 풍경부터 다채로운...",
+    "원 할인 쿠폰을 지급한다.",
+    "참여 항공 사는 대한 항공 , 진에어, 이스타 항공 , 제주 항공 , 트리니티항공 이며, 태국…"
+   ],
+   "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117827",
+   "source": "네이버 뉴스",
+   "date": "2026-12-10T06:50:00.000Z",
+   "found": "2026-12-10",
+   "cards": [],
+   "airlines": [
+    "LJ",
+    "TW"
+   ],
+   "countries": [
+    "태국"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": null,
+   "query": "트리니티항공 {특가말}",
+   "bodyAt": "2026-12-10",
+   "body": [
+    "ㅣ데일리포스트=곽민구 기자ㅣ노랑풍선이 태국관광청과 협력해 맞춤형 태국 여행 기획전 ‘이달의 옐로Pick, 태국’을 열며 고객 유치에 나섰다.",
+    "노랑풍선은 태국관광청(TAT)과 공동으로 태국의 폭넓은 여행 매력을 알리는 ‘이달의 옐로Pick, 태국’ 기획전을 10일 개최했다.",
+    "이번 프로모션은 ‘소중한 사람과 함께라면 더 특별한 태국’을 테마로, 맑은 바다와 이색 풍경부터 다채로운 음식과 문화 체험까지 태국의 여러 면모를 전하기 위해 기획됐다.",
+    "패키지 상품은 태국 옐로Pick 전용 쿠폰으로 최대 7% 할인을 적용하며, 2027년 3월 출발 일정까지 허용된다.",
+    "개별 여행객에게는 태국 전 노선 항공권 10만 원 이상 결제 시 쓸 수 있는 5천 원 할인 쿠폰을 지급한다.",
+    "참여 항공사는 대한항공, 진에어, 이스타항공, 제주항공, 트리니티항공이며, 태국 현지 호텔 결제 시 최대 10만 원까지 감면되는 10% 쿠폰도 함께 증정한다.",
+    "노랑풍선 관계자는 “태국은 아름다운 자연과 다양한 액티비티, 풍부한 문화와 미식까지 여행객의 취향에 따라 다채로운 경험이 가능한 매력적인 여행지”라며 “이번 기획전을 통해 익숙한 태국의 새로운 매력을 발견하고, 소중한 사람과 특별한 추억을 만들 수 있기를 바란다”고 전했다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": false,
+    "why": "패키지 중심 기획전, 항공권은 쿠폰 곁가지",
+    "airlines": [],
+    "name": null,
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-10",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-10T06:50:00.000Z",
+   "lastFound": "2026-12-10",
+   "more": [
+    {
+     "id": "https://www.mt.co.kr/culture/2026/12/10/2026121009281978393|노랑풍선, 태국관광청과 '이달의 옐로Pick, 태국' 기획전 오픈",
+     "kind": "airline",
+     "title": "노랑풍선, 태국관광청과 '이달의 옐로Pick, 태국' 기획전 오픈",
+     "desc": "자유여행객에게는 대한 항공 ·진에어·이스타 항공 ·제주 항공 · 트리니티항공 등 대상 항공 사의 태국 전 노선 항공 권 10만원 이상 결제 시 5000원 할인 쿠폰과 태국 호텔 예약 시 최대 10만원까지 할인 되는 10% 쿠폰을...",
+     "summary": [
+      "자유여행객에게는 대한 항공 ·진에어·이스타 항공 ·제주 항공 · 트리니티항공 등 대상 항공 사의 태국 전 노선 항공 권 10만원 이상 결제 시 5000원 할인 쿠폰과 태국 호텔 예약 시 최대 10만원까지 할인 되는 10% 쿠폰을…"
+     ],
+     "link": "https://www.mt.co.kr/culture/2026/12/10/2026121009281978393",
+     "source": "네이버 뉴스",
+     "date": "2026-12-10T00:31:00.000Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "LJ",
+      "TW"
+     ],
+     "countries": [
+      "태국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-10",
+     "body": [
+      "할인 혜택으로는 2027년 3월 출발 패키지 상품 대상 최대 7% 전용 쿠폰을 마련했다.",
+      "자유여행객에게는 대한항공·진에어·이스타항공·제주항공·트리니티항공 등 대상 항공사의 태국 전 노선 항공권 10만원 이상 결제 시 5000원 할인 쿠폰과 태국 호텔 예약 시 최대 10만원까지 할인되는 10% 쿠폰을 제공한다.",
+      "한편 노랑풍선은 패키지 및 자유여행 상품 기획·판매와 항공·호텔 예약 서비스를 제공하는 여행기업이다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "태국 항공권 할인 쿠폰 제공",
+      "airlines": [],
+      "name": "이달의 옐로Pick, 태국",
       "book": null,
       "board": null,
       "price": null,
@@ -3908,66 +4914,6 @@
    ]
   },
   {
-   "id": "http://www.iminju.net/news/articleView.html|[금융계 동향] NH농협 카드 ·롯데 카드 · 신한카드",
-   "kind": "card",
-   "title": "[금융계 동향] NH농협 카드 ·롯데 카드 · 신한카드",
-   "desc": "롯데 카드 는 연말 해외여행 성수기를 맞아 일본 여행 객을 대상으로 현지 가맹점에서 즉시 할인 받을 수 있는... 카드 는 앞으로 동남아와 미주 등 해외 국가 및 현지 가맹점과의 제휴를 지속적으로 확대할 계획이다. 신한 카...",
-   "summary": [
-    "롯데 카드 는 연말 해외여행 성수기를 맞아 일본 여행 객을 대상으로 현지 가맹점에서 즉시 할인 받을 수 있는...",
-    "카드 는 앞으로 동남아와 미주 등 해외 국가 및 현지 가맹점과의 제휴를 지속적으로 확대할 계획이다."
-   ],
-   "link": "http://www.iminju.net/news/articleView.html?idxno=173896",
-   "source": "네이버 뉴스",
-   "date": "2026-12-10T02:58:00.000Z",
-   "found": "2026-12-10",
-   "cards": [
-    "신한카드"
-   ],
-   "airlines": [],
-   "countries": [
-    "일본"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "신한카드 해외여행 할인",
-   "bodyAt": "2026-12-10",
-   "body": [
-    "코스모스 최대 9%",
-    "코쿠민 최대 8%",
-    "돈키호테·빅카메라 최대 7%",
-    "오다큐 백화점 신주쿠점 6%",
-    "이온·나리타 공항 면세점 5% 등이다.",
-    "고객은 롯데카드 앱에서 쿠폰을 신청한 뒤 현지 가맹점에서 바코드를 제시하고 롯데 개인 신용·체크카드로 결제하면 할인받을 수 있다.",
-    "신한카드는 10일부터 오는 22일까지 전국 14개 전통시장을 방문해 소비 촉진을 위한 오프라인 캠페인을 진행한다.",
-    "지난 7일부터 오는 31일까지 진행되는 이벤트는 전통시장 내 온누리상품권 가맹점에서 신한카드로 3만 원 이상 결제하면 누적 이용금액에 따라 최대 1만 마이신한포인트를 지급한다."
-   ],
-   "ai": {
-    "v": 2,
-    "cv": 3,
-    "card": {
-     "ok": true,
-     "why": "일본 현지 가맹점 결제 할인",
-     "cards": [
-      "롯데카드"
-     ],
-     "use": "해외결제",
-     "airlines": [],
-     "countries": [
-      "일본"
-     ],
-     "amount": null,
-     "pct": 9,
-     "min": null,
-     "period": null
-    },
-    "at": "2026-12-10",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-10T02:58:00.000Z",
-   "lastFound": "2026-12-10"
-  },
-  {
    "id": "https://www.segye.com/newsView/20261107501686|신라호텔 최대 28%·조선호텔 최대 77% 할인 …호텔가 연말 특가 경쟁",
    "kind": "card",
    "title": "신라호텔 최대 28%·조선호텔 최대 77% 할인 …호텔가 연말 특가 경쟁",
@@ -5470,16 +6416,17 @@
    "lastFound": "2026-12-10"
   },
   {
-   "id": "2dl95MDdqeWZ4TTFVaEEyQk9INEwtS1ZtOUVSc3BXV2J0ZW9jX1JHN2NPejQ2ejFJRURNNXZoNlRUdnNYWktQb2Y3T1dSc0xtQUR5SHJCdnR6ZjU1aHdxRVE|필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027",
+   "id": "https://thetravelnews.co.kr/2026/12/philippine-airlines-tag-and-go-manila-2027/|필리핀항공, 마닐라 왕복 항공권 4매 증정…1월 10일까지 친구 태그 이",
    "kind": "airline",
-   "title": "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해",
-   "desc": "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해 스페셜타임스",
+   "title": "필리핀항공, 마닐라 왕복 항공권 4매 증정…1월 10일까지 친구 태그 이벤트",
+   "desc": "필리핀항공이 2027년 1월 10일까지 마닐라 왕복 항공권 증정 이벤트를 진행한다. 인천·부산 출발 각 2매씩 총 4매를 제공하며, 인스타그램 친구 태그와 카카오톡 채널 추가, 응모 절차 및 당첨자 발표 일정을 안내한다.",
    "summary": [
-    "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해 스페셜타임스…"
+    "필리핀항공이 2027년 1월 10일까지 마닐라 왕복 항공권 증정 이벤트를 진행한다.",
+    "인천·부산 출발 각 2매씩 총 4매를 제공하며, 인스타그램 친구 태그와 카카오톡 채널 추가, 응모 절차 및 당첨자 발표 일정을 안내한다."
    ],
-   "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496513",
-   "source": "스페셜타임스",
-   "date": "2026-12-10T00:18:54.000Z",
+   "link": "https://thetravelnews.co.kr/2026/12/philippine-airlines-tag-and-go-manila-2027/",
+   "source": "여행레저신문",
+   "date": "2026-12-09T16:00:00.000Z",
    "found": "2026-12-10",
    "cards": [],
    "airlines": [
@@ -5494,19 +6441,21 @@
    "query": "필리핀 항공권 {특가말}",
    "bodyAt": "2026-12-10",
    "body": [
-    "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해",
-    "필리핀항공이 2027년 새해를 맞아 한국 고객을 대상으로 무료 왕복 항공권을 증정하는 ‘Tag & Go to the Philippines’ 인스타그램 이벤트를 진행한다.",
-    "필리핀항공이 한국 고객을 대상으로 무료 왕복 항공권을 증정하는 ‘Tag & Go’ 인스타그램 이벤트를 진행한다",
-    "이벤트는 오는 2027년 1월 10일까지 진행되며, 당첨자는 1월 15일 발표될 예정이다.",
-    "1941년 설립된 필리핀항공은 필리핀 국적의 풀서비스 항공사(FSC)로, 인천과 부산에서 필리핀을 연결하는 직항 노선을 운영하고 있다.",
-    "· 배포 : 2026년 12월 10일 오전 9시 00분"
+    "필리핀항공이 2027년 새해 여행을 앞두고 한국 고객을 대상으로 마닐라 왕복 항공권 증정 이벤트를 진행한다.",
+    "접수는 1월 10일까지이며 당첨자는 1월 15일 발표한다.",
+    "필리핀항공은 10일 한국 고객을 대상으로 ‘Tag & Go to the Philippines’ 이벤트를 진행한다고 밝혔다.",
+    "지난 12월 4일 시작된 이번 행사는 2027년 1월 10일까지 이어진다.",
+    "댓글만으로는 응모 완료되지 않아…참여 인증까지 필요",
+    "이어 필리핀항공 카카오톡 채널을 친구 추가한다."
    ],
    "ai": {
     "v": 2,
     "promo": false,
-    "why": "항공권 추첨 증정 이벤트",
-    "airlines": [],
-    "name": null,
+    "why": "항공권 증정 이벤트, 운임 할인 아님",
+    "airlines": [
+     "필리핀항공"
+    ],
+    "name": "Tag & Go to the Philippines",
     "book": null,
     "board": null,
     "price": null,
@@ -5519,6 +6468,54 @@
    "lastDate": "2026-12-10T01:11:11.000Z",
    "lastFound": "2026-12-10",
    "more": [
+    {
+     "id": "2dl95MDdqeWZ4TTFVaEEyQk9INEwtS1ZtOUVSc3BXV2J0ZW9jX1JHN2NPejQ2ejFJRURNNXZoNlRUdnNYWktQb2Y3T1dSc0xtQUR5SHJCdnR6ZjU1aHdxRVE|필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027",
+     "kind": "airline",
+     "title": "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해",
+     "desc": "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해 스페셜타임스",
+     "summary": [
+      "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해 스페셜타임스…"
+     ],
+     "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496513",
+     "source": "스페셜타임스",
+     "date": "2026-12-10T00:18:54.000Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "PR"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "필리핀 항공권 {특가말}",
+     "bodyAt": "2026-12-10",
+     "body": [
+      "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해",
+      "필리핀항공이 2027년 새해를 맞아 한국 고객을 대상으로 무료 왕복 항공권을 증정하는 ‘Tag & Go to the Philippines’ 인스타그램 이벤트를 진행한다.",
+      "필리핀항공이 한국 고객을 대상으로 무료 왕복 항공권을 증정하는 ‘Tag & Go’ 인스타그램 이벤트를 진행한다",
+      "이벤트는 오는 2027년 1월 10일까지 진행되며, 당첨자는 1월 15일 발표될 예정이다.",
+      "1941년 설립된 필리핀항공은 필리핀 국적의 풀서비스 항공사(FSC)로, 인천과 부산에서 필리핀을 연결하는 직항 노선을 운영하고 있다.",
+      "· 배포 : 2026년 12월 10일 오전 9시 00분"
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권 추첨 증정 이벤트",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
     {
      "id": "A0QWxzMVhJRE95NVdIQVVxVHcwaG5KUkZRa0NpVm0wUlNoVk1uZW9DZ2NjUXg2aDYtT1BwbS1BM3dkejAxU3EyREV0TFVyaUt1NndKWGJsWElVYmVYaDBpUQ|필리핀항공, 무료 항공권 증정 이벤트…인천·부산~마닐라 왕복 총 4매",
      "kind": "airline",
@@ -7622,54 +8619,6 @@
    ]
   },
   {
-   "id": "https://www.mt.co.kr/culture/2026/12/10/2026121009281978393|노랑풍선, 태국관광청과 '이달의 옐로Pick, 태국' 기획전 오픈",
-   "kind": "airline",
-   "title": "노랑풍선, 태국관광청과 '이달의 옐로Pick, 태국' 기획전 오픈",
-   "desc": "자유여행객에게는 대한 항공 ·진에어·이스타 항공 ·제주 항공 · 트리니티항공 등 대상 항공 사의 태국 전 노선 항공 권 10만원 이상 결제 시 5000원 할인 쿠폰과 태국 호텔 예약 시 최대 10만원까지 할인 되는 10% 쿠폰을...",
-   "summary": [
-    "자유여행객에게는 대한 항공 ·진에어·이스타 항공 ·제주 항공 · 트리니티항공 등 대상 항공 사의 태국 전 노선 항공 권 10만원 이상 결제 시 5000원 할인 쿠폰과 태국 호텔 예약 시 최대 10만원까지 할인 되는 10% 쿠폰을…"
-   ],
-   "link": "https://www.mt.co.kr/culture/2026/12/10/2026121009281978393",
-   "source": "네이버 뉴스",
-   "date": "2026-12-10T00:31:00.000Z",
-   "found": "2026-12-10",
-   "cards": [],
-   "airlines": [
-    "LJ",
-    "TW"
-   ],
-   "countries": [
-    "태국"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": null,
-   "query": "트리니티항공 {특가말}",
-   "bodyAt": "2026-12-10",
-   "body": [
-    "할인 혜택으로는 2027년 3월 출발 패키지 상품 대상 최대 7% 전용 쿠폰을 마련했다.",
-    "자유여행객에게는 대한항공·진에어·이스타항공·제주항공·트리니티항공 등 대상 항공사의 태국 전 노선 항공권 10만원 이상 결제 시 5000원 할인 쿠폰과 태국 호텔 예약 시 최대 10만원까지 할인되는 10% 쿠폰을 제공한다.",
-    "한편 노랑풍선은 패키지 및 자유여행 상품 기획·판매와 항공·호텔 예약 서비스를 제공하는 여행기업이다."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "태국 항공권 할인 쿠폰 제공",
-    "airlines": [],
-    "name": "이달의 옐로Pick, 태국",
-    "book": null,
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-12-10",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-10T00:31:00.000Z",
-   "lastFound": "2026-12-10"
-  },
-  {
    "id": "http://www.ftoday.co.kr/news/articleView.html|여기어때, 베이징 겨울 여행 할인 프로모션 진행",
    "kind": "airline",
    "title": "여기어때, 베이징 겨울 여행 할인 프로모션 진행",
@@ -8039,104 +8988,18 @@
    "lastFound": "2026-12-10"
   },
   {
-   "id": "c:https://cafe.naver.com/grownman/1199589|✈️ 에어서울 : 다카마쓰 크리스마스 프로모션 특가 정보",
+   "id": "https://www.slist.kr/news/articleView.html|진 에어 , A321neo 첫 운항 개시... 에어서울 , '인천~다카마",
    "kind": "airline",
-   "community": true,
-   "title": "✈️ 에어서울 : 다카마쓰 크리스마스 프로모션 특가 정보",
-   "desc": "",
-   "link": "https://cafe.naver.com/grownman/1199589",
-   "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-   "date": "2026-12-08T11:00:45.384Z",
-   "found": "2026-12-08",
-   "cards": [],
-   "airlines": [
-    "RS"
-   ],
-   "countries": [
-    "일본"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "에어서울 특가",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "에어서울 특가 프로모션 소식",
-    "airlines": [
-     "에어서울"
-    ],
-    "name": "다카마쓰 크리스마스 프로모션",
-    "book": null,
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-12-08",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-09T13:00:45.601Z",
-   "lastFound": "2026-12-09",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/promocode/52|에어서울 특가 항공권 12월 마이리얼트립 프로모션",
-     "kind": "airline",
-     "community": true,
-     "title": "에어서울 특가 항공권 12월 마이리얼트립 프로모션",
-     "desc": "왕복 항공 편을 찾고 계신가요? 마이골든티켓 12월 행사에는 일본... 숙소나 렌터카 할인 은 후속 혜택이므로 항공권 결제 금액에서 바로... 에어서울 특가 항공권 예약하기 (클릭!) 즐거운 여행 되세요!",
-     "summary": [
-      "왕복 항공 편을 찾고 계신가요? 마이골든티켓 12월 행사에는 일본...",
-      "숙소나 렌터카 할인 은 후속 혜택이므로 항공권 결제 금액에서 바로...",
-      "에어서울 특가 항공권 예약하기 (클릭!) 즐거운 여행 되세요!…"
-     ],
-     "link": "https://cafe.naver.com/promocode/52",
-     "source": "네이버 카페 · 코드의날",
-     "date": "2026-12-09T13:00:45.601Z",
-     "found": "2026-12-09",
-     "cards": [],
-     "airlines": [
-      "RS"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 할인코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어서울 항공권 특가 프로모션 소식",
-      "airlines": [
-       "에어서울"
-      ],
-      "name": "마이리얼트립 12월 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-09",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
-   "id": "xTFBnT2lJWTZOTWEtLVpCV2hrS2hoZnNudVRGUnFiR3VrWVN4UWNfc0N6VHRKLW1ONnVHRkhzN0ZDNEdSbHdhLUNEV1N0T2RtM3BhcU95YVZTY0hDZGZhQXc|에어서울, 괌 가족 여행 프로모션…3박 요금으로 4박",
-   "kind": "airline",
-   "title": "에어서울, 괌 가족 여행 프로모션…3박 요금으로 4박",
-   "desc": "에어서울, 괌 가족 여행 프로모션…3박 요금으로 4박 뉴스투데이",
+   "title": "진 에어 , A321neo 첫 운항 개시... 에어서울 , '인천~다카마쓰' 프로모션",
+   "desc": "먼저 에어서울 은 이번 프로모션 에서 인천~다카마쓰 편도 항공권을 총액 8만 9,200원부터 판매한다. 통상 수하물 혜택이 제외되는 특가 운임임에도 무료 위탁 수하물 15kg을 기본으로 담아, 두꺼운 겨울 외투는 물론 소중한...",
    "summary": [
-    "에어서울, 괌 가족 여행 프로모션…3박 요금으로 4박 뉴스투데이…"
+    "먼저 에어서울 은 이번 프로모션 에서 인천~다카마쓰 편도 항공권을 총액 8만 9,200원부터 판매한다.",
+    "통상 수하물 혜택이 제외되는 특가 운임임에도 무료 위탁 수하물 15kg을 기본으로 담아, 두꺼운 겨울 외투는 물론 소중한…"
    ],
-   "link": "https://www.news2day.co.kr/article/20261204500304",
-   "source": "뉴스투데이",
-   "date": "2026-12-04T08:35:00.000Z",
-   "found": "2026-12-04",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=788510",
+   "source": "네이버 뉴스",
+   "date": "2026-12-09T11:30:00.000Z",
+   "found": "2026-12-09",
    "cards": [],
    "airlines": [
     "RS",
@@ -8151,95 +9014,31 @@
    "routes": [],
    "price": null,
    "query": "에어서울 {특가말}",
-   "bodyAt": "2026-12-04",
+   "bodyAt": "2026-12-09",
    "body": [
-    "에어서울, 괌 가족 여행 프로모션…3박 요금으로 4박",
-    "입력 : 2026.12.04 17:35",
-    "ㅣ 수정 : 2026.12.04 17:35",
-    "웨스틴 리조트 객실 최대 30% 할인",
-    "[뉴스투데이=박혜성 기자] 에어서울이 겨울철 괌 가족 여행객을 위한 프로모션을 진행한다.",
-    "에어서울은 괌정부관광청, 웨스틴 리조트 괌과 함께 괌 노선 이용객 대상 공동 프로모션을 실시한다고 4일 밝혔다.",
-    "에어서울 괌 노선 예매 고객은 웨스틴 리조트 괌 클럽 객실을 최대 30% 할인된 가격에 이용할 수 있다.",
-    "영유아 동반 여행객에게는 투숙 기간 프리미엄 브랜드 '부가부' 유모차를 무상 대여한다.",
-    "프로모션 참여 탑승객에게는 여행용 '닥터피엘 오리지널 샤워기'와 '에어서울 선물꾸러미'를 선착순 증정한다.",
-    "프로모션 기간은 이달 31일까지이며 탑승 기간은 내년 3월 16일까지다.",
-    "에어서울 공식 홈페이지와 모바일 앱에서 항공권을 직접 예매한 뒤 결제 완료 화면에 표시되는 전용 배너를 통해 할인 혜택을 받을 수 있다.",
-    "리조트 체크인 시에는 에어서울 탑승권을 제시해야 한다.",
-    "에어서울 관계자는 \"새벽 도착 일정과 가족 여행객 비중이 높은 괌 노선 특성에 맞춰 실질적인 현지 혜택을 준비했다\"며 \"이번 프로모션을 통해 보다 편안한 괌 여행을 즐기길 바란다\"고 말했다."
+    "먼저 에어서울은 이번 프로모션에서 인천~다카마쓰 편도 항공권을 총액 8만 9,200원부터 판매한다.",
+    "에어서울 홈페이지·모바일 앱으로 인천발 다카마쓰 항공권을 예매한 프로모션 대상자 중, 인천공항 에어서울 카운터를 찾은 선착순 300명에게 다카마쓰 포켓지도, 여행 다이어리, 에어서울 지비츠, 닥터피엘 샤워필터 등 에어서울 굿즈 1종을 증정한다."
    ],
    "ai": {
     "v": 2,
-    "promo": false,
-    "why": "호텔 할인 중심 프로모션",
+    "promo": true,
+    "why": "에어서울 인천~다카마쓰 특가 운임",
     "airlines": [
      "에어서울"
     ],
-    "name": "괌 가족 여행 프로모션",
-    "book": {
-     "from": null,
-     "to": "2026-12-31"
-    },
-    "board": {
-     "from": null,
-     "to": "2027-03-16"
-    },
-    "price": null,
-    "trip": null,
+    "name": null,
+    "book": null,
+    "board": null,
+    "price": 89200,
+    "trip": "편도",
     "pct": null,
-    "seoul": null,
-    "at": "2026-12-04",
+    "seoul": true,
+    "at": "2026-12-09",
     "model": "deepseek-v4-flash"
    },
    "lastDate": "2026-12-09T11:30:00.000Z",
    "lastFound": "2026-12-09",
    "more": [
-    {
-     "id": "https://www.slist.kr/news/articleView.html|진 에어 , A321neo 첫 운항 개시... 에어서울 , '인천~다카마",
-     "kind": "airline",
-     "title": "진 에어 , A321neo 첫 운항 개시... 에어서울 , '인천~다카마쓰' 프로모션",
-     "desc": "먼저 에어서울 은 이번 프로모션 에서 인천~다카마쓰 편도 항공권을 총액 8만 9,200원부터 판매한다. 통상 수하물 혜택이 제외되는 특가 운임임에도 무료 위탁 수하물 15kg을 기본으로 담아, 두꺼운 겨울 외투는 물론 소중한...",
-     "summary": [
-      "먼저 에어서울 은 이번 프로모션 에서 인천~다카마쓰 편도 항공권을 총액 8만 9,200원부터 판매한다.",
-      "통상 수하물 혜택이 제외되는 특가 운임임에도 무료 위탁 수하물 15kg을 기본으로 담아, 두꺼운 겨울 외투는 물론 소중한…"
-     ],
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788510",
-     "source": "네이버 뉴스",
-     "date": "2026-12-09T11:30:00.000Z",
-     "found": "2026-12-09",
-     "cards": [],
-     "airlines": [
-      "RS"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 {특가말}",
-     "bodyAt": "2026-12-09",
-     "body": [
-      "먼저 에어서울은 이번 프로모션에서 인천~다카마쓰 편도 항공권을 총액 8만 9,200원부터 판매한다.",
-      "에어서울 홈페이지·모바일 앱으로 인천발 다카마쓰 항공권을 예매한 프로모션 대상자 중, 인천공항 에어서울 카운터를 찾은 선착순 300명에게 다카마쓰 포켓지도, 여행 다이어리, 에어서울 지비츠, 닥터피엘 샤워필터 등 에어서울 굿즈 1종을 증정한다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어서울 인천~다카마쓰 특가 운임",
-      "airlines": [
-       "에어서울"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": 89200,
-      "trip": "편도",
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-09",
-      "model": "deepseek-v4-flash"
-     }
-    },
     {
      "id": "https://www.slist.kr/news/articleView.html|진에어, A321neo 첫 운항 개시...에어서울, ‘인천~다카마쓰’ 프",
      "kind": "airline",
@@ -9180,358 +9979,19 @@
    ]
   },
   {
-   "id": "c:https://cafe.naver.com/grownman/1198993|✈️ 제주 항공 다낭·나트랑·푸꾸옥 특가 안내 (12월 7일부터 9일까지",
+   "id": "https://www.fnnews.com/news/202612091612032767|에어서울, 日 다카마쓰 항공권 8만9200원부터…연말 프로모션",
    "kind": "airline",
-   "community": true,
-   "title": "✈️ 제주 항공 다낭·나트랑·푸꾸옥 특가 안내 (12월 7일부터 9일까지)",
-   "desc": "국제선 앱 할인 코드 제주 항공 앱에서 국제선 코드 ‘앵콜특가국제2612’를 입력하면 최대 10% 할인으로... 수하물을 추가할 예정이라면 항공권 과 함께 확인해 보세요.",
+   "title": "에어서울, 日 다카마쓰 항공권 8만9200원부터…연말 프로모션",
+   "desc": "(서울=뉴스1) 박기범 기자 = 에어서울은 연말연시를 맞아 일본 다카마쓰 노선 특별 프로모션을 진행한다고 9일 밝혔다. 이번 프로모션을 통해 인천~다카마쓰 편도 항공권은 총액 8만 9200원부터 판매된다. 특가 운임에도 무료 위탁 수하물 15㎏을 기본 제공한다.",
    "summary": [
-    "국제선 앱 할인 코드 제주 항공 앱에서 국제선 코드 ‘앵콜특가국제2612’를 입력하면 최대 10% 할인으로...",
-    "수하물을 추가할 예정이라면 항공권 과 함께 확인해 보세요."
+    "박기범 기자 = 에어서울은 연말연시를 맞아 일본 다카마쓰 노선 특별 프로모션을 진행한다고 9일 밝혔다.",
+    "이번 프로모션을 통해 인천~다카마쓰 편도 항공권은 총액 8만 9200원부터 판매된다.",
+    "특가 운임에도 무료 위탁 수하물 15㎏을 기본 제공한다."
    ],
-   "link": "https://cafe.naver.com/grownman/1198993",
-   "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-   "date": "2026-12-07T05:00:44.904Z",
-   "found": "2026-12-07",
-   "cards": [],
-   "airlines": [],
-   "countries": [
-    "베트남",
-    "일본"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 80000,
-    "trip": "oneway?"
-   },
-   "query": "항공권 프로모션 코드",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "제주항공 국제선 특가·할인코드",
-    "airlines": [
-     "제주항공"
-    ],
-    "name": "앵콜특가국제2612",
-    "book": {
-     "from": "2026-12-07",
-     "to": "2026-12-09"
-    },
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": 10,
-    "seoul": null,
-    "at": "2026-12-07",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-09T09:00:42.328Z",
-   "lastFound": "2026-12-09",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/minecraftpe/4029454|제주 항공 푸꾸옥 노선 특가 안내 (12월 7일부터 9일까지, 1·2월 ",
-     "kind": "airline",
-     "community": true,
-     "title": "제주 항공 푸꾸옥 노선 특가 안내 (12월 7일부터 9일까지, 1·2월 탑승)",
-     "desc": "푸꾸옥 여행 준비 중이신 분들 참고하시라고 항공권 행사 소식 공유해요.",
-     "summary": [
-      "푸꾸옥 여행 준비 중이신 분들 참고하시라고 항공권 행사 소식 공유해요."
-     ],
-     "link": "https://cafe.naver.com/minecraftpe/4029454",
-     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
-     "date": "2026-12-07T05:00:44.904Z",
-     "found": "2026-12-07",
-     "cards": [],
-     "airlines": [],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 프로모션 코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 푸꾸옥 노선 특가 안내",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": {
-       "from": "2026-12-07",
-       "to": "2026-12-09"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-07",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/redekpvg/1259|2026 제주 항공 12월 앵콜특가 오늘 마감｜2027년 1~2월 일본 ",
-     "kind": "airline",
-     "community": true,
-     "title": "2026 제주 항공 12월 앵콜특가 오늘 마감｜2027년 1~2월 일본 항공권 8만원대·할....",
-     "desc": "제주 항공 이 12월 7일부터 진행한 항공권 할인 행사가 오늘인 12월 9일 종료됩니다.",
-     "summary": [
-      "제주 항공 이 12월 7일부터 진행한 항공권 할인 행사가 오늘인 12월 9일 종료됩니다."
-     ],
-     "link": "https://cafe.naver.com/redekpvg/1259",
-     "source": "네이버 카페 · 여행일까",
-     "date": "2026-12-09T09:00:42.328Z",
-     "found": "2026-12-09",
-     "cards": [],
-     "airlines": [],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 80000,
-      "trip": "oneway?"
-     },
-     "query": "항공권 프로모션 코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 항공권 앵콜특가",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "12월 앵콜특가",
-      "book": {
-       "from": "2026-12-07",
-       "to": "2026-12-09"
-      },
-      "board": null,
-      "price": 80000,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-09",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/warcraftgamemap/3548690|✈️ 대한 항공 다낭 노선 10% 할인 (12월 한 달 예약)",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 대한 항공 다낭 노선 10% 할인 (12월 한 달 예약)",
-     "desc": "대한 항공 에서 전 세계 주요 노선 할인 프로모션 을 진행 중인데, 다낭 노선은 최대 할인율인 10%가 적용돼 공유드려요.",
-     "summary": [
-      "대한 항공 에서 전 세계 주요 노선 할인 프로모션 을 진행 중인데, 다낭 노선은 최대 할인율인 10%가 적용돼 공유드려요."
-     ],
-     "link": "https://cafe.naver.com/warcraftgamemap/3548690",
-     "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
-     "date": "2026-12-01T13:00:51.282Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "베트남항공 프로모션",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 다낭 노선 10% 할인 프로모션",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 10,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/vinpearl/580756|✈️ (정보) 제주 항공 3일 앵콜특가｜1~2월 베트남 항공권 ·할인",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ (정보) 제주 항공 3일 앵콜특가｜1~2월 베트남 항공권 ·할인",
-     "desc": "국제선 할인 코드 도 확인하세요 국제선은 제주 항공 앱에서 프로모션 코드 ‘앵콜특가국제2612’ 입력 시... 항공권 대상 노선과 수하물 쿠폰 대상 노선은 다르니 구분해서 확인해 주세요.",
-     "summary": [
-      "국제선 할인 코드 도 확인하세요 국제선은 제주 항공 앱에서 프로모션 코드 ‘앵콜특가국제2612’ 입력 시...",
-      "항공권 대상 노선과 수하물 쿠폰 대상 노선은 다르니 구분해서 확인해 주세요."
-     ],
-     "link": "https://cafe.naver.com/vinpearl/580756",
-     "source": "네이버 카페 · 베트남 피크타임 푸꾸옥 나트랑 다낭 호치민 무이네 하노이 여행",
-     "date": "2026-12-07T05:00:44.904Z",
-     "found": "2026-12-07",
-     "cards": [],
-     "airlines": [],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "항공권 프로모션 코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 앵콜특가 항공권 할인",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "3일 앵콜특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-07",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-07"
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1199169|✈️제주 항공 : 1~2월 동남아 앵콜특가(최대 78% 할인) 정보",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️제주 항공 : 1~2월 동남아 앵콜특가(최대 78% 할인) 정보",
-     "desc": "",
-     "link": "https://cafe.naver.com/grownman/1199169",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-07T12:12:14.583Z",
-     "found": "2026-12-07",
-     "cards": [],
-     "airlines": [],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 프로모션 코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 동남아 앵콜특가 할인",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "동남아 앵콜특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 78,
-      "seoul": null,
-      "at": "2026-12-07",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-07"
-    },
-    {
-     "id": "c:https://cafe.naver.com/vinpearl/581951|[이스타 항공 ] 추운 겨울엔 베트남 ! 다낭·나트랑·푸꾸옥 항공권 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "[이스타 항공 ] 추운 겨울엔 베트남 ! 다낭·나트랑·푸꾸옥 항공권 특가 + 최대....",
-     "desc": "이스타 항공 에서 베트남 항공권 할인 이벤트가 시작돼서... ✈️ 동남아 항공권 선착순 특가 (편도 총액) ️ 인천 → 다낭: 156... eventNo=2712 추운 겨울, 따뜻한 베트남 으로 떠나보세요~ 즐거운 여행 되세요!",
-     "summary": [
-      "이스타 항공 에서 베트남 항공권 할인 이벤트가 시작돼서...",
-      "✈️ 동남아 항공권 선착순 특가 (편도 총액) ️ 인천 → 다낭: 156...",
-      "eventNo=2712 추운 겨울, 따뜻한 베트남 으로 떠나보세요~ 즐거운 여행 되세요!…"
-     ],
-     "link": "https://cafe.naver.com/vinpearl/581951",
-     "source": "네이버 카페 · 베트남 피크타임 푸꾸옥 나트랑 다낭 호치민 무이네 하노이 여행",
-     "date": "2026-12-09T07:00:48.001Z",
-     "found": "2026-12-09",
-     "cards": [],
-     "airlines": [],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "베트남 항공권 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 베트남 항공권 특가",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": 156000,
-      "trip": "편도",
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-09",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/promocode/44|대한 항공 특가 항공권 12월 마이리얼트립 프로모션",
-     "kind": "airline",
-     "community": true,
-     "title": "대한 항공 특가 항공권 12월 마이리얼트립 프로모션",
-     "desc": "대한 항공 특가 항공권 12월 마이리얼트립 프로모션 (12/5 Updated) 감사합니다!",
-     "summary": [
-      "대한 항공 특가 항공권 12월 마이리얼트립 프로모션 (12/5 Updated) 감사합니다!…"
-     ],
-     "link": "https://cafe.naver.com/promocode/44",
-     "source": "네이버 카페 · 코드의날",
-     "date": "2026-12-04T17:28:42.191Z",
-     "found": "2026-12-05",
-     "cards": [],
-     "airlines": [],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 할인코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 특가 항공권 프로모션 소식",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "12월 마이리얼트립 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-05",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
-   "id": "https://thetravelnews.co.kr/2026/12/air-seoul-takamatsu-christmas-promotion-2026/|에어서울, 다카마쓰 편도 8만9200원부터…특가에도 수하물 15kg 무료",
-   "kind": "airline",
-   "title": "에어서울, 다카마쓰 편도 8만9200원부터…특가에도 수하물 15kg 무료",
-   "desc": "에어서울이 인천~다카마쓰 항공권을 편도 총액 8만9200원부터 판매한다. 특가 운임에도 위탁 수하물 15kg을 무료 제공하며 현지 크리스마스 마켓에서는 머그컵과 음료를 증정한다. 판매 기간은 12월 25일까지, 탑승은 내년 3월 16일까지다.",
-   "summary": [
-    "에어서울이 인천~다카마쓰 항공권을 편도 총액 8만9200원부터 판매한다.",
-    "특가 운임에도 위탁 수하물 15kg을 무료 제공하며 현지 크리스마스 마켓에서는 머그컵과 음료를 증정한다.",
-    "판매 기간은 12월 25일까지, 탑승은 내년 3월 16일까지다."
-   ],
-   "link": "https://thetravelnews.co.kr/2026/12/air-seoul-takamatsu-christmas-promotion-2026/",
-   "source": "여행레저신문",
-   "date": "2026-12-09T08:57:00.000Z",
-   "found": "2026-12-10",
+   "link": "https://www.fnnews.com/news/202612091612032767",
+   "source": "파이낸셜뉴스",
+   "date": "2026-12-08T18:12:00.000Z",
+   "found": "2026-12-09",
    "cards": [],
    "airlines": [
     "RS",
@@ -9549,97 +10009,100 @@
     "trip": "oneway"
    },
    "query": "에어서울 {특가말}",
-   "bodyAt": "2026-12-10",
+   "bodyAt": "2026-12-09",
    "body": [
-    "에어서울은 인천~다카마쓰 노선의 편도 항공권을 총액 8만9200원부터 판매한다고 9일 밝혔다.",
-    "판매 기간은 12월 8일부터 25일까지이며 탑승 기간은 2027년 3월 16일까지다.",
-    "이번 프로모션은 크리스마스 여행뿐 아니라 겨울방학과 이른 봄 일본 여행을 준비하는 수요까지 겨냥했다.",
-    "편도 8만9200원, 위탁 수하물까지 포함",
-    "에어서울은 이번 다카마쓰 프로모션에 무료 위탁 수하물 15kg을 기본으로 제공한다.",
-    "혜택을 받으려면 12월 25일까지 다카마쓰공항 1층 인포메이션 센터의 전용 단말기에 휴대전화를 태그해 디지털 쿠폰을 발급받으면 된다."
+    "(서울=뉴스1) 박기범 기자 = 에어서울은 연말연시를 맞아 일본 다카마쓰 노선 특별 프로모션을 진행한다고 9일 밝혔다.",
+    "이번 프로모션을 통해 인천~다카마쓰 편도 항공권은 총액 8만 9200원부터 판매된다.",
+    "또한 에어서울 홈페이지와 모바일 앱으로 인천발 다카마쓰 항공권을 예매한 프로모션 대상자 중 인천공항 에어서울 카운터를 찾은 선착순 300명에게 다카마쓰 포켓지도, 여행 다이어리, 에어서울 지비츠, 닥터피엘 샤워필터 등 굿즈 1종을 증정한다.",
+    "오는 25일까지 다카마쓰 공항 1층 인포메이션 센터 전용 단말기에 휴대폰을 태그하면 디지털 쿠폰이 발급된다.",
+    "마켓은 매일 오후 3시부터 9시까지 운영되며, 머그컵은 선착순 7000명 한정이다.",
+    "이번 프로모션은 오는 25일까지 진행되며, 자세한 내용은 에어서울 홈페이지와 모바일 앱에서 확인할 수 있다.",
+    "한편 에어서울은 진에어·에어부산과 통합한다."
    ],
    "ai": {
     "v": 2,
     "promo": true,
-    "why": "에어서울 다카마쓰 특가 운임 판매",
+    "why": "에어서울 다카마쓰 특가 운임",
     "airlines": [
      "에어서울"
     ],
-    "name": "다카마쓰 특가",
+    "name": "연말 프로모션",
     "book": {
-     "from": "2026-12-08",
+     "from": null,
      "to": "2026-12-25"
     },
-    "board": {
-     "from": null,
-     "to": "2027-03-16"
-    },
+    "board": null,
     "price": 89200,
     "trip": "편도",
     "pct": null,
     "seoul": true,
-    "at": "2026-12-10",
+    "at": "2026-12-09",
     "model": "deepseek-v4-flash"
    },
    "lastDate": "2026-12-09T08:57:00.000Z",
    "lastFound": "2026-12-10",
    "more": [
     {
-     "id": "https://www.fnnews.com/news/202612091612032767|에어서울, 日 다카마쓰 항공권 8만9200원부터…연말 프로모션",
+     "id": "https://thetravelnews.co.kr/2026/12/air-seoul-takamatsu-christmas-promotion-2026/|에어서울, 다카마쓰 편도 8만9200원부터…특가에도 수하물 15kg 무료",
      "kind": "airline",
-     "title": "에어서울, 日 다카마쓰 항공권 8만9200원부터…연말 프로모션",
-     "desc": "(서울=뉴스1) 박기범 기자 = 에어서울은 연말연시를 맞아 일본 다카마쓰 노선 특별 프로모션을 진행한다고 9일 밝혔다. 이번 프로모션을 통해 인천~다카마쓰 편도 항공권은 총액 8만 9200원부터 판매된다. 특가 운임에도 무료 위탁 수하물 15㎏을 기본 제공한다.",
+     "title": "에어서울, 다카마쓰 편도 8만9200원부터…특가에도 수하물 15kg 무료",
+     "desc": "에어서울이 인천~다카마쓰 항공권을 편도 총액 8만9200원부터 판매한다. 특가 운임에도 위탁 수하물 15kg을 무료 제공하며 현지 크리스마스 마켓에서는 머그컵과 음료를 증정한다. 판매 기간은 12월 25일까지, 탑승은 내년 3월 16일까지다.",
      "summary": [
-      "박기범 기자 = 에어서울은 연말연시를 맞아 일본 다카마쓰 노선 특별 프로모션을 진행한다고 9일 밝혔다.",
-      "이번 프로모션을 통해 인천~다카마쓰 편도 항공권은 총액 8만 9200원부터 판매된다.",
-      "특가 운임에도 무료 위탁 수하물 15㎏을 기본 제공한다."
+      "에어서울이 인천~다카마쓰 항공권을 편도 총액 8만9200원부터 판매한다.",
+      "특가 운임에도 위탁 수하물 15kg을 무료 제공하며 현지 크리스마스 마켓에서는 머그컵과 음료를 증정한다.",
+      "판매 기간은 12월 25일까지, 탑승은 내년 3월 16일까지다."
      ],
-     "link": "https://www.fnnews.com/news/202612091612032767",
-     "source": "파이낸셜뉴스",
-     "date": "2026-12-08T18:12:00.000Z",
-     "found": "2026-12-09",
+     "link": "https://thetravelnews.co.kr/2026/12/air-seoul-takamatsu-christmas-promotion-2026/",
+     "source": "여행레저신문",
+     "date": "2026-12-09T08:57:00.000Z",
+     "found": "2026-12-10",
      "cards": [],
      "airlines": [
-      "RS"
+      "RS",
+      "LJ",
+      "TW"
      ],
      "countries": [
-      "일본"
+      "일본",
+      "태국"
      ],
-     "allRoutes": false,
+     "allRoutes": true,
      "routes": [],
      "price": {
       "amount": 89200,
       "trip": "oneway"
      },
      "query": "에어서울 {특가말}",
-     "bodyAt": "2026-12-09",
+     "bodyAt": "2026-12-10",
      "body": [
-      "(서울=뉴스1) 박기범 기자 = 에어서울은 연말연시를 맞아 일본 다카마쓰 노선 특별 프로모션을 진행한다고 9일 밝혔다.",
-      "이번 프로모션을 통해 인천~다카마쓰 편도 항공권은 총액 8만 9200원부터 판매된다.",
-      "또한 에어서울 홈페이지와 모바일 앱으로 인천발 다카마쓰 항공권을 예매한 프로모션 대상자 중 인천공항 에어서울 카운터를 찾은 선착순 300명에게 다카마쓰 포켓지도, 여행 다이어리, 에어서울 지비츠, 닥터피엘 샤워필터 등 굿즈 1종을 증정한다.",
-      "오는 25일까지 다카마쓰 공항 1층 인포메이션 센터 전용 단말기에 휴대폰을 태그하면 디지털 쿠폰이 발급된다.",
-      "마켓은 매일 오후 3시부터 9시까지 운영되며, 머그컵은 선착순 7000명 한정이다.",
-      "이번 프로모션은 오는 25일까지 진행되며, 자세한 내용은 에어서울 홈페이지와 모바일 앱에서 확인할 수 있다.",
-      "한편 에어서울은 진에어·에어부산과 통합한다."
+      "에어서울은 인천~다카마쓰 노선의 편도 항공권을 총액 8만9200원부터 판매한다고 9일 밝혔다.",
+      "판매 기간은 12월 8일부터 25일까지이며 탑승 기간은 2027년 3월 16일까지다.",
+      "이번 프로모션은 크리스마스 여행뿐 아니라 겨울방학과 이른 봄 일본 여행을 준비하는 수요까지 겨냥했다.",
+      "편도 8만9200원, 위탁 수하물까지 포함",
+      "에어서울은 이번 다카마쓰 프로모션에 무료 위탁 수하물 15kg을 기본으로 제공한다.",
+      "혜택을 받으려면 12월 25일까지 다카마쓰공항 1층 인포메이션 센터의 전용 단말기에 휴대전화를 태그해 디지털 쿠폰을 발급받으면 된다."
      ],
      "ai": {
       "v": 2,
       "promo": true,
-      "why": "에어서울 다카마쓰 특가 운임",
+      "why": "에어서울 다카마쓰 특가 운임 판매",
       "airlines": [
        "에어서울"
       ],
-      "name": "연말 프로모션",
+      "name": "다카마쓰 특가",
       "book": {
-       "from": null,
+       "from": "2026-12-08",
        "to": "2026-12-25"
       },
-      "board": null,
+      "board": {
+       "from": null,
+       "to": "2027-03-16"
+      },
       "price": 89200,
       "trip": "편도",
       "pct": null,
       "seoul": true,
-      "at": "2026-12-09",
+      "at": "2026-12-10",
       "model": "deepseek-v4-flash"
      }
     },
@@ -20082,101 +20545,6 @@
    ]
   },
   {
-   "id": "c:https://cafe.naver.com/happyibook/6380131|이스타 항공 특가 있어요~",
-   "kind": "airline",
-   "community": true,
-   "title": "이스타 항공 특가 있어요~",
-   "desc": "12월8일(화) 10시 부터~ 12월 14일 (월) 까지 진행합니다. 1월보다는 2월달에 특가 남아았네요~~ 확인 해보시고 특가 잡으세요~~ 2월 방학기간 ...인당 40만원대로 잡을수있네요~.",
-   "summary": [
-    "12월8일(화) 10시 부터~ 12월 14일 (월) 까지 진행합니다.",
-    "1월보다는 2월달에 특가 남아았네요~~ 확인 해보시고 특가 잡으세요~~ 2월 방학기간 ...인당 40만원대로 잡을수있네요~."
-   ],
-   "link": "https://cafe.naver.com/happyibook/6380131",
-   "source": "네이버 카페 · 다낭 도깨비 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
-   "date": "2026-12-08T09:00:44.257Z",
-   "found": "2026-12-08",
-   "cards": [],
-   "airlines": [],
-   "countries": [
-    "베트남"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": {
-    "amount": 400000,
-    "trip": "oneway?"
-   },
-   "query": "이스타항공 특가",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "이스타항공 특가 진행 안내",
-    "airlines": [
-     "이스타항공"
-    ],
-    "name": null,
-    "book": {
-     "from": "2026-12-08",
-     "to": "2026-12-14"
-    },
-    "board": null,
-    "price": 400000,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-12-08",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-08T09:00:44.257Z",
-   "lastFound": "2026-12-08",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/warcraftgamemap/3554172|이스타 항공 특가 ~~",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타 항공 특가 ~~",
-     "desc": "이스타 항공 특가 있네요~~ 12월 8일 (화) 오전 10시~ 12월14일(월) 까지 2월 아직 남아있어요~~ 방학중에 가실분 빠른 예매~~ 성인기준 38만원대 입니다.",
-     "summary": [
-      "이스타 항공 특가 있네요~~ 12월 8일 (화) 오전 10시~ 12월14일(월) 까지 2월 아직 남아있어요~~ 방학중에 가실분 빠른 예매~~ 성인기준 38만원대 입니다."
-     ],
-     "link": "https://cafe.naver.com/warcraftgamemap/3554172",
-     "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
-     "date": "2026-12-08T09:00:44.257Z",
-     "found": "2026-12-08",
-     "cards": [],
-     "airlines": [],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 380000,
-      "trip": "oneway?"
-     },
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 특가 예매 안내",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": null,
-      "book": {
-       "from": "2026-12-08",
-       "to": "2026-12-14"
-      },
-      "board": null,
-      "price": 380000,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-08",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
    "id": "kVk5TU2Q5WnNFZGJ1M2FXcFYwZ2FqVjltaU5MNE9NQzN6M0lPZHJvNEFTeFdlLVUtRHVKb0h3U284aGxsckZXWk1qd1hJQ1V1Y29IVExmeElCYkpsS0EzbUM|연말 항공권을 은행 앱에서 검색해 보세요. 최대 50만 VND까지 할인받",
    "kind": "airline",
    "title": "연말 항공권을 은행 앱에서 검색해 보세요. 최대 50만 VND까지 할인받을 수 있습니다.",
@@ -26661,6 +27029,74 @@
    },
    "lastDate": "2026-12-04T10:06:00.000Z",
    "lastFound": "2026-12-05"
+  },
+  {
+   "id": "xTFBnT2lJWTZOTWEtLVpCV2hrS2hoZnNudVRGUnFiR3VrWVN4UWNfc0N6VHRKLW1ONnVHRkhzN0ZDNEdSbHdhLUNEV1N0T2RtM3BhcU95YVZTY0hDZGZhQXc|에어서울, 괌 가족 여행 프로모션…3박 요금으로 4박",
+   "kind": "airline",
+   "title": "에어서울, 괌 가족 여행 프로모션…3박 요금으로 4박",
+   "desc": "에어서울, 괌 가족 여행 프로모션…3박 요금으로 4박 뉴스투데이",
+   "summary": [
+    "에어서울, 괌 가족 여행 프로모션…3박 요금으로 4박 뉴스투데이…"
+   ],
+   "link": "https://www.news2day.co.kr/article/20261204500304",
+   "source": "뉴스투데이",
+   "date": "2026-12-04T08:35:00.000Z",
+   "found": "2026-12-04",
+   "cards": [],
+   "airlines": [
+    "RS",
+    "LJ",
+    "TW"
+   ],
+   "countries": [
+    "일본",
+    "태국"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": null,
+   "query": "에어서울 {특가말}",
+   "bodyAt": "2026-12-04",
+   "body": [
+    "에어서울, 괌 가족 여행 프로모션…3박 요금으로 4박",
+    "입력 : 2026.12.04 17:35",
+    "ㅣ 수정 : 2026.12.04 17:35",
+    "웨스틴 리조트 객실 최대 30% 할인",
+    "[뉴스투데이=박혜성 기자] 에어서울이 겨울철 괌 가족 여행객을 위한 프로모션을 진행한다.",
+    "에어서울은 괌정부관광청, 웨스틴 리조트 괌과 함께 괌 노선 이용객 대상 공동 프로모션을 실시한다고 4일 밝혔다.",
+    "에어서울 괌 노선 예매 고객은 웨스틴 리조트 괌 클럽 객실을 최대 30% 할인된 가격에 이용할 수 있다.",
+    "영유아 동반 여행객에게는 투숙 기간 프리미엄 브랜드 '부가부' 유모차를 무상 대여한다.",
+    "프로모션 참여 탑승객에게는 여행용 '닥터피엘 오리지널 샤워기'와 '에어서울 선물꾸러미'를 선착순 증정한다.",
+    "프로모션 기간은 이달 31일까지이며 탑승 기간은 내년 3월 16일까지다.",
+    "에어서울 공식 홈페이지와 모바일 앱에서 항공권을 직접 예매한 뒤 결제 완료 화면에 표시되는 전용 배너를 통해 할인 혜택을 받을 수 있다.",
+    "리조트 체크인 시에는 에어서울 탑승권을 제시해야 한다.",
+    "에어서울 관계자는 \"새벽 도착 일정과 가족 여행객 비중이 높은 괌 노선 특성에 맞춰 실질적인 현지 혜택을 준비했다\"며 \"이번 프로모션을 통해 보다 편안한 괌 여행을 즐기길 바란다\"고 말했다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": false,
+    "why": "호텔 할인 중심 프로모션",
+    "airlines": [
+     "에어서울"
+    ],
+    "name": "괌 가족 여행 프로모션",
+    "book": {
+     "from": null,
+     "to": "2026-12-31"
+    },
+    "board": {
+     "from": null,
+     "to": "2027-03-16"
+    },
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-04",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-04T08:35:00.000Z",
+   "lastFound": "2026-12-04"
   },
   {
    "id": "c:https://cafe.naver.com/airplanetiket/1287|피치항공 세일",
@@ -57712,974 +58148,26 @@
    },
    "lastDate": "2026-11-17T07:36:00.000Z",
    "lastFound": "2026-11-17"
-  },
-  {
-   "id": "https://www.etoday.co.kr/news/view/2648468|이스타항공, 수능 수험생에 항공권 할인…국제선 최대 10%",
-   "kind": "airline",
-   "title": "이스타항공, 수능 수험생에 항공권 할인…국제선 최대 10%",
-   "desc": "이스타항공은 19일부터 다음 달 31일까지 수험생 본인과 동반 1인에게 국내선 일반 운임의 25%, 국제선 할인 운임의 최대 10%를 할인해 준다고 16일 밝혔다. 할인 대상은 2027학년도 수능 수험생이며, 탑승 기간은 이달 19일부터 내년 3월 27일까지다.",
-   "summary": [
-    "이스타항공은 19일부터 다음 달 31일까지 수험생 본인과 동반 1인에게 국내선 일반 운임의 25%, 국제선 할인 운임의 최대 10%를 할인해 준다고 16일 밝혔다.",
-    "할인 대상은 2027학년도 수능 수험생이며, 탑승 기간은 이달 19일부터 내년 3월 27일까지다."
-   ],
-   "link": "https://www.etoday.co.kr/news/view/2648468",
-   "source": "이투데이",
-   "date": "2026-11-15T11:19:00.000Z",
-   "found": "2026-11-16",
-   "cards": [],
-   "airlines": [
-    "ZE"
-   ],
-   "countries": [
-    "홍콩",
-    "중국"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": null,
-   "query": "이스타항공 {특가말}",
-   "bodyAt": "2026-11-16",
-   "body": [
-    "이스타항공은 19일부터 다음 달 31일까지 수험생 본인과 동반 1인에게 국내선 일반 운임의 25%, 국제선 할인 운임의 최대 10%를 할인해 준다고 16일 밝혔다.",
-    "이스타항공이 2027학년도 대학수학능력시험을 마친 수험생을 대상으로 국내선과 국제선 항공권 할인 프로모션을 진행한다.",
-    "할인 대상은 2027학년도 수능 수험생이며, 탑승 기간은 이달 19일부터 내년 3월 27일까지다.",
-    "혜택을 받으려면 이스타항공 공식 홈페이지에서 항공권을 예약할 때 신분 할인 선택란에서 '수험생 본인' 또는 '수험생 동반 1인'을 선택하면 된다.",
-    "탑승 당일에는 공항 카운터에서 수험표 등 관련 증빙서류를 제시해야 한다.",
-    "이스타항공 관계자는 \"수험생분들의 노고를 격려하고 새로운 시작을 응원하고자 이번 프로모션을 준비했다\"며 \"시험을 마친 뒤 가족이나 친구와 함께 여행하며 재충전하는 시간이 되길 바란다\"고 말했다.",
-    "이스타항공, 부산 국제선 외국인 승객 171% 증가…노선 확대 효과",
-    "이스타항공, 국무총리·국토부장관 표창⋯항공 안전 역량 인정",
-    "이스타항공, 부산~홍콩 노선 신규 취항…첫 편 탑승률 98%"
-   ],
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "이스타항공 수험생 항공권 할인 프로모션",
-    "airlines": [
-     "이스타항공"
-    ],
-    "name": "수험생 할인 프로모션",
-    "book": {
-     "from": "2026-11-19",
-     "to": "2026-12-31"
-    },
-    "board": {
-     "from": "2026-11-19",
-     "to": "2027-03-27"
-    },
-    "price": null,
-    "trip": null,
-    "pct": 10,
-    "seoul": null,
-    "at": "2026-11-16",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-17T07:10:00.000Z",
-   "lastFound": "2026-11-17",
-   "more": [
-    {
-     "id": "https://www.yna.co.kr/view/AKR20261116037500003|[게시판] 이스타항공, 수능 수험생 대상 항공권 최대 25% 할인",
-     "kind": "airline",
-     "title": "[게시판] 이스타항공, 수능 수험생 대상 항공권 최대 25% 할인",
-     "desc": "▲ 이스타항공은 2027학년도 대학수학능력시험을 마친 학생들을 위해 항공권 할인 프로모션을 진행한다고 16일 밝혔다. 수험생은 다음달 31일까지 이스타항공 홈페이지에서 항공권을 구매하면 본인과 동반 1인까지 국내선 일반 운임 대비 25%, 국제선 할인 운임 대비 최대 10%를 할인받을 수 있다. 탑승 기간은 내년 3월 27일까지다. (서울=연합뉴스) 제보는 ...",
-     "summary": [
-      "▲ 이스타항공은 2027학년도 대학수학능력시험을 마친 학생들을 위해 항공권 할인 프로모션을 진행한다고 16일 밝혔다.",
-      "수험생은 다음달 31일까지 이스타항공 홈페이지에서 항공권을 구매하면 본인과 동반 1인까지 국내선 일반 운임 대비 25%, 국제선 할인 운임 대비 최대 10%를 할인받을 수 있다.",
-      "탑승 기간은 내년 3월 27일까지다."
-     ],
-     "link": "https://www.yna.co.kr/view/AKR20261116037500003",
-     "source": "연합뉴스",
-     "date": "2026-11-15T11:27:00.000Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-16",
-     "body": [
-      "이스타항공은 2027학년도 대학수학능력시험을 마친 학생들을 위해 항공권 할인 프로모션을 진행한다고 16일 밝혔다.",
-      "수험생은 다음달 31일까지 이스타항공 홈페이지에서 항공권을 구매하면 본인과 동반 1인까지 국내선 일반 운임 대비 25%, 국제선 할인 운임 대비 최대 10%를 할인받을 수 있다.",
-      "탑승 기간은 내년 3월 27일까지다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 수험생 항공권 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수능 수험생 항공권 할인",
-      "book": {
-       "from": null,
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-03-27"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 25,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.cstimes.com/news/articleView.html|이스타항공, 수능 수험생 대상 항공권 할인…국내선 최대 25%",
-     "kind": "airline",
-     "title": "이스타항공, 수능 수험생 대상 항공권 할인…국내선 최대 25%",
-     "desc": "컨슈머타임스=이정화 기자 | 이스타항공이 2027학년도 대학수학능력시험을 마친 수험생들의 재충전을 지원한다.이스타항공은 수험생 본인과 동반 1인을 대상으로 국내선과 국제선 항공권 할인 이벤트를 진행한다고 16일 밝혔다.할인 혜택은 이달 19일부터 12월 31일까지 이스타항공 공식 홈페이지에서 항공권을 구매할 때 적용된다. 수험생 본인과 동반 1인까지 국내선 ...",
-     "summary": [
-      "컨슈머타임스=이정화 기자 | 이스타항공이 2027학년도 대학수학능력시험을 마친 수험생들의 재충전을 지원한다.",
-      "이스타항공은 수험생 본인과 동반 1인을 대상으로 국내선과 국제선 항공권 할인 이벤트를 진행한다고 16일 밝혔다.",
-      "할인 혜택은 이달 19일부터 12월 31일까지 이스타항공 공식 홈페이지에서 항공권을 구매할 때 적용된다."
-     ],
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=727989",
-     "source": "컨슈머타임스",
-     "date": "2026-11-15T11:42:00.000Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-16",
-     "body": [
-      "컨슈머타임스=이정화 기자 | 이스타항공이 2027학년도 대학수학능력시험을 마친 수험생들의 재충전을 지원한다.",
-      "이스타항공은 수험생 본인과 동반 1인을 대상으로 국내선과 국제선 항공권 할인 이벤트를 진행한다고 16일 밝혔다.",
-      "할인 혜택은 이달 19일부터 12월 31일까지 이스타항공 공식 홈페이지에서 항공권을 구매할 때 적용된다.",
-      "수험생 본인과 동반 1인까지 국내선은 일반 운임 대비 25%, 국제선은 할인 운임 대비 최대 10%의 할인율을 제공받을 수 있다.",
-      "탑승 유효 기간은 오는 19일부터 내년 3월 27일까지로 겨울방학은 물론 대학 입학 전 봄 시즌 여행까지 폭넓게 활용할 수 있다.",
-      "예매 방법은 홈페이지 내 탑승자 정보 입력 단계에서 신분 할인 항목 중 '수험생 본인' 또는 '수험생 동반 1인'을 선택하면 된다.",
-      "할인을 적용받은 승객은 탑승 당일 공항 카운터에서 수험표 등 관련 증빙 서류를 지참해 제시해야 한다.",
-      "이스타항공 관계자는 \"수험생분들의 노고를 격려하고 새로운 시작을 응원하고자 이번 프로모션을 준비했다\"며 \"시험을 마친 뒤 가족이나 친구와 함께 여행하며 재충전하는 시간이 되길 바란다\"고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 수험생 항공권 할인",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수험생 항공권 할인",
-      "book": {
-       "from": "2026-11-19",
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": "2026-11-19",
-       "to": "2027-03-27"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 10,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.dailycar.co.kr/content/news.html|이스타항공, 2027학년도 수능 수험생 대상 항공권 25% 할인 혜택",
-     "kind": "airline",
-     "title": "이스타항공, 2027학년도 수능 수험생 대상 항공권 25% 할인 혜택",
-     "desc": "이스타항공(대표 조중석)이 2027학년도 대학수학능력시험을 마친 수험생들을 격려하기 위해 본인과 동반인까지 폭넓은 혜택을 제공하는 항공권 특별 할인 프로모션을 진행한다고 16일 밝혔다. 이번 프로모션에 따라 2027학년도 수능 응시자는 오는 11월 19일부터 연말인 12월 31일까지 이스타항공 공식 홈페이지에서 항공권을 예매할 경우 수험생 본인뿐 아니라..",
-     "summary": [
-      "이스타항공(대표 조중석)이 2027학년도 대학수학능력시험을 마친 수험생들을 격려하기 위해 본인과 동반인까지 폭넓은 혜택을 제공하는 항공권 특별 할인 프로모션을 진행한다고 16일 밝혔다.",
-      "이번 프로모션에 따라 2027학년도 수능 응시자는 오는 11월 19일부터 연말인 12월 31일까지 이스타항공 공식 홈페이지에서 항공권을 예매할 경우 수험생 본인뿐 아니라.."
-     ],
-     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63185",
-     "source": "데일리카",
-     "date": "2026-11-15T16:00:00.000Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-16",
-     "body": [
-      "[데일리카 하가연 기자] 이스타항공(대표 조중석)이 2027학년도 대학수학능력시험을 마친 수험생들을 격려하기 위해 본인과 동반인까지 폭넓은 혜택을 제공하는 항공권 특별 할인 프로모션을 진행한다고 16일 밝혔다.",
-      "이번 프로모션에 따라 2027학년도 수능 응시자는 오는 11월 19일부터 연말인 12월 31일까지 이스타항공 공식 홈페이지에서 항공권을 예매할 경우 수험생 본인뿐 아니라 동반 1인까지",
-      "국내선 일반 운임 대비 25%",
-      "국제선 할인 운임 대비 최대 10%의 할인 혜택을 받을 수 있다.",
-      "적용 가능한 탑승 기간은 프로모션 시작일인 11월 19일부터 내년 3월 27일까지로 넉넉하게 구성됐다.",
-      "이스타항공 홈페이지에서 항공권 예매 단계 중 신분 할인 항목에서 ‘수험생 본인’ 또는 ‘수험생 동반 1인’을 선택해 결제한 뒤, 탑승 당일 공항 수속 카운터에서 2027학년도 수능 수험표 등 관련 증빙 서류를 제시하면 된다.",
-      "이스타항공 관계자는 “오랜 기간 학업에 매진해 온 수험생들의 노고를 격려하고 새로운 출발을 응원하기 위해 이번 할인 행사를 마련했다”며 “시험을 마친 수험생들이 가족이나 친구들과 함께 설레는 여행을 떠나 지친 몸과 마음을 재충전하는 뜻깊은 시간을 보내길 바란다”고 전했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "수험생 항공권 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수능 수험생 항공권 할인",
-      "book": {
-       "from": "2026-11-19",
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": "2026-11-19",
-       "to": "2027-03-27"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 10,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "NpckwtNVBrekFFTFZWWEt4SE03N2ZlTnVucTh5VlItTmZ0d3AxVHdSTHczLUJDY0lVWU1kWlVXVEJZemZoeVoxdkw3YjdyVXRta1MxZUs5dTVlZTJra3ROQQ|이스타항공, 수능 수험생 대상 항공권 최대 25% 할인",
-     "kind": "airline",
-     "title": "이스타항공, 수능 수험생 대상 항공권 최대 25% 할인",
-     "desc": "이스타항공, 수능 수험생 대상 항공권 최대 25% 할인 싱글리스트",
-     "summary": [
-      "이스타항공, 수능 수험생 대상 항공권 최대 25% 할인 싱글리스트…"
-     ],
-     "link": "https://www.slist.kr/news/articleView.html?idxno=782099",
-     "source": "싱글리스트",
-     "date": "2026-11-16T00:24:04.000Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-16",
-     "body": [
-      "이스타항공, 수능 수험생 대상 항공권 최대 25% 할인",
-      "이스타항공이 2027학년도 대학수학능력시험을 마친 학생들을 위해 항공권 할인 프로모션을 진행한다.",
-      "2027학년도 수능 수험생은 11월 19일부터 12월 31일까지 이스타항공 홈페이지에서 항공권을 구매하면 본인과 동반 1인까지 국내선 일반 운임 대비 25%, 국제선 할인 운임 대비 최대 10%를 할인받을 수 있다.",
-      "탑승 기간은 11월 19일부터 내년 3월 27일이다.",
-      "할인은 홈페이지 예매 시 신분 할인 선택란에서 ‘수험생 본인’ 또는 ‘수험생 동반 1인’을 선택하면 적용되며 탑승 당일 공항 카운터에서 수험표 등 증빙 서류를 제시하면 된다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "수험생 항공권 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수능 수험생 할인",
-      "book": {
-       "from": "2026-11-19",
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": "2026-11-19",
-       "to": "2027-03-27"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 10,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.mt.co.kr/industry/2026/11/16/2026111609231234054|수능 마치고 여행도 싸게 가자… 이스타항공 , 수험생 할인 이벤트",
-     "kind": "airline",
-     "title": "수능 마치고 여행도 싸게 가자… 이스타항공 , 수험생 할인 이벤트",
-     "desc": "이스타항공 이 2027학년도 대학수학능력시험을 마친 학생들을 위해 항공 권 할인 프로모션 을 진행한다고 16일 밝혔다. 2027학년도 수능 수험생은 오는 19일부터 12월 31일까지 이스타항공 홈페이지에서 항공 권을 구매하면...",
-     "summary": [
-      "이스타항공 이 2027학년도 대학수학능력시험을 마친 학생들을 위해 항공 권 할인 프로모션 을 진행한다고 16일 밝혔다.",
-      "2027학년도 수능 수험생은 오는 19일부터 12월 31일까지 이스타항공 홈페이지에서 항공 권을 구매하면…"
-     ],
-     "link": "https://www.mt.co.kr/industry/2026/11/16/2026111609231234054",
-     "source": "네이버 뉴스",
-     "date": "2026-11-16T00:25:00.000Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-16",
-     "body": [
-      "이스타항공이 2027학년도 대학수학능력시험을 마친 학생들을 위해 항공권 할인 프로모션을 진행한다고 16일 밝혔다.",
-      "2027학년도 수능 수험생은 오는 19일부터 12월 31일까지 이스타항공 홈페이지에서 항공권을 구매하면 본인과 동반 1인까지 국내선 일반 운임 대비 25%, 국제선 할인 운임 대비 최대 10%를 할인받을 수 있다.",
-      "탑승 기간은 내년 3월 27일까지다.",
-      "할인은 홈페이지 예매 시 신분 할인 선택란에서 '수험생 본인' 또는 '수험생 동반 1인'을 선택하면 적용되며 탑승 당일 공항 카운터에서 수험표 등 증빙 서류를 제시하면 된다.",
-      "이스타항공 관계자는 \"수험생분들의 노고를 격려하고 새로운 시작을 응원하고자 이번 프로모션을 준비했다\"며 \"시험을 마친 뒤 가족이나 친구와 함께 여행하며 재충전하는 시간이 되길 바란다\"고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "수험생 항공권 운임 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수험생 할인 이벤트",
-      "book": {
-       "from": "2026-11-19",
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-03-27"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 10,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "VMRk1WdUM5a0cyMUtHVHZMVFZwSEk2Vm5PTUpQcmN5UndXNjBjcUhSaHZRNDFTcWJOMTdfYUhHLWxDZW9jUUVuYWpXcVJGVVQ3RnVJUVNQSENqYjJVR05iRQ|수능 마치고 여행도 싸게 가자…이스타항공, 수험생 할인 이벤트 - 머니투",
-     "kind": "airline",
-     "title": "수능 마치고 여행도 싸게 가자…이스타항공, 수험생 할인 이벤트 - 머니투데이",
-     "desc": "수능 마치고 여행도 싸게 가자…이스타항공, 수험생 할인 이벤트 - 머니투데이 머니투데이",
-     "summary": [
-      "수능 마치고 여행도 싸게 가자…이스타항공, 수험생 할인 이벤트 - 머니투데이 머니투데이…"
-     ],
-     "link": "https://www.mt.co.kr/index.php/industry/2026/11/16/2026111609231234054",
-     "source": "머니투데이",
-     "date": "2026-11-16T00:25:27.000Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-16",
-     "body": [
-      "이스타항공이 2027학년도 대학수학능력시험을 마친 학생들을 위해 항공권 할인 프로모션을 진행한다고 16일 밝혔다.",
-      "2027학년도 수능 수험생은 오는 19일부터 12월 31일까지 이스타항공 홈페이지에서 항공권을 구매하면 본인과 동반 1인까지 국내선 일반 운임 대비 25%, 국제선 할인 운임 대비 최대 10%를 할인받을 수 있다.",
-      "탑승 기간은 내년 3월 27일까지다.",
-      "할인은 홈페이지 예매 시 신분 할인 선택란에서 '수험생 본인' 또는 '수험생 동반 1인'을 선택하면 적용되며 탑승 당일 공항 카운터에서 수험표 등 증빙 서류를 제시하면 된다.",
-      "이스타항공 관계자는 \"수험생분들의 노고를 격려하고 새로운 시작을 응원하고자 이번 프로모션을 준비했다\"며 \"시험을 마친 뒤 가족이나 친구와 함께 여행하며 재충전하는 시간이 되길 바란다\"고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 수험생 항공권 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수험생 할인 이벤트",
-      "book": {
-       "from": "2026-11-19",
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-03-27"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 10,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "JvOXphTk5yaFhGaUd0YmhlV29adlpIWWFpSTZWQ2M1S1YtTFdwN29nNHRvNU52VXBGSG12dExOeThPU2tfaEd2VjgyZnBWX0RDRnBHbEVuMW5CVl9TMG15QQ|수능 끝, 설렘 시작...이스타항공, 수험생에게 할인 쏜다",
-     "kind": "airline",
-     "title": "수능 끝, 설렘 시작...이스타항공, 수험생에게 할인 쏜다",
-     "desc": "수능 끝, 설렘 시작...이스타항공, 수험생에게 할인 쏜다 ER 이코노믹리뷰",
-     "summary": [
-      "수능 끝, 설렘 시작...이스타항공, 수험생에게 할인 쏜다 ER 이코노믹리뷰…"
-     ],
-     "link": "https://www.econovill.com/news/articleView.html?idxno=757341",
-     "source": "ER 이코노믹리뷰",
-     "date": "2026-11-16T00:53:11.000Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-16",
-     "body": [
-      "이스타항공은 수험생들의 새로운 출발을 응원하고 가족, 친구와 함께 여행을 떠날 수 있도록 국내선과 국제선 항공권 할인 프로모션을 진행한다.",
-      "이스타항공은 2027학년도 대학수학능력시험을 마친 수험생을 대상으로 항공권 할인 프로모션을 실시한다고 16일 밝혔다.",
-      "이번 프로모션은 수험생 본인과 동반 1인까지 혜택을 받을 수 있으며 국내선은 일반 운임 대비 25%, 국제선은 할인 운임 대비 최대 10% 할인된다.",
-      "항공권 예매는 11월 19일부터 12월 31일까지 이스타항공 홈페이지에서 가능하며 탑승 기간은 11월 19일부터 내년 3월 27일까지다.",
-      "탑승 당일 공항 카운터에서 수험표 등 관련 증빙 서류를 제시해야 최종 적용된다.",
-      "이스타항공 관계자는 “수험생들의 노고를 격려하고 새로운 시작을 응원하고자 이번 프로모션을 준비했다”며 “시험을 마친 뒤 가족이나 친구와 함께 여행하며 재충전하는 시간이 되길 바란다”고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 수험생 항공권 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수험생 항공권 할인 프로모션",
-      "book": {
-       "from": "2026-11-19",
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": "2026-11-19",
-       "to": "2027-03-27"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 10,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.econovill.com/news/articleView.html|수능 끝, 설렘 시작... 이스타항공 , 수험생 할인 쏜다",
-     "kind": "airline",
-     "title": "수능 끝, 설렘 시작... 이스타항공 , 수험생 할인 쏜다",
-     "desc": "이스타항공 은 수험생들의 새로운 출발을 응원하고 가족, 친구와 함께 여행을 떠날 수 있도록 국내선과 국제선 항공 권 할인 프로모션 을 진행한다. 이스타항공 은 2027학년도 대학수학능력시험을 마친 수험생을 대상으로...",
-     "summary": [
-      "이스타항공 은 수험생들의 새로운 출발을 응원하고 가족, 친구와 함께 여행을 떠날 수 있도록 국내선과 국제선 항공 권 할인 프로모션 을 진행한다.",
-      "이스타항공 은 2027학년도 대학수학능력시험을 마친 수험생을 대상으로…"
-     ],
-     "link": "https://www.econovill.com/news/articleView.html?idxno=757341",
-     "source": "네이버 뉴스",
-     "date": "2026-11-16T00:54:00.000Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-16",
-     "body": [
-      "이스타항공은 수험생들의 새로운 출발을 응원하고 가족, 친구와 함께 여행을 떠날 수 있도록 국내선과 국제선 항공권 할인 프로모션을 진행한다.",
-      "이스타항공은 2027학년도 대학수학능력시험을 마친 수험생을 대상으로 항공권 할인 프로모션을 실시한다고 16일 밝혔다.",
-      "이번 프로모션은 수험생 본인과 동반 1인까지 혜택을 받을 수 있으며 국내선은 일반 운임 대비 25%, 국제선은 할인 운임 대비 최대 10% 할인된다.",
-      "항공권 예매는 11월 19일부터 12월 31일까지 이스타항공 홈페이지에서 가능하며 탑승 기간은 11월 19일부터 내년 3월 27일까지다.",
-      "탑승 당일 공항 카운터에서 수험표 등 관련 증빙 서류를 제시해야 최종 적용된다.",
-      "이스타항공 관계자는 “수험생들의 노고를 격려하고 새로운 시작을 응원하고자 이번 프로모션을 준비했다”며 “시험을 마친 뒤 가족이나 친구와 함께 여행하며 재충전하는 시간이 되길 바란다”고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 수험생 항공권 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수험생 할인 프로모션",
-      "book": {
-       "from": "2026-11-19",
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": "2026-11-19",
-       "to": "2027-03-27"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 10,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "xeWhncDdWSG1nRVNMbEdRcDFpSk55UTBieER1a3lZM0x6ajZ3aU9EQlNhRmo5amJ2czFsZ2FMYUpRemx4d1BxQnpyMHAzay1OY21IeXpLcVVJNXR3WkRyejI|이스타항공, 수능 수험생 항공권 최대 25% 할인",
-     "kind": "airline",
-     "title": "이스타항공, 수능 수험생 항공권 최대 25% 할인",
-     "desc": "이스타항공, 수능 수험생 항공권 최대 25% 할인 Chosunbiz",
-     "summary": [
-      "이스타항공, 수능 수험생 항공권 최대 25% 할인 Chosunbiz…"
-     ],
-     "link": "https://biz.chosun.com/industry/company/2026/11/16/TRXQOXUSHFDDVFDO3ZZX66DXPI/",
-     "source": "Chosunbiz",
-     "date": "2026-11-16T02:18:00.000Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-16",
-     "body": [
-      "이스타항공, 수능 수험생 항공권 최대 25% 할인",
-      "입력 2026.11.16. 11:18",
-      "이스타항공이 2027학년도 대학수학능력시험을 마친 학생들을 위해 항공권 할인 프로모션을 진행한다고 16일 밝혔다.",
-      "2027학년도 수능 수험생은 오는 19일부터 12월 31일까지 이스타항공 홈페이지에서 항공권을 예매할 경우, 본인과 동반 1인까지 국내선 일반 운임 대비 25%, 국제선 할인 운임 대비 최대 10%의 할인 혜택을 받을 수 있다.",
-      "탑승 기간은 오는 19일부터 내년 3월 27일까지다.",
-      "탑승 당일 공항 카운터에서 수험표 등 증빙 서류를 제시하면 된다.",
-      "\"아반떼는 OK, 투싼은…\" 표정 싹 바뀐 현대차 판매원"
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "수험생 항공권 운임 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수능 수험생 항공권 할인",
-      "book": {
-       "from": "2026-11-19",
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": "2026-11-19",
-       "to": "2027-03-27"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 25,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "10aHRobEJndFBLRVJWcW5vZzlxdWN1VDRReGdVd1pZSm9RaC1vZ0JBVE9VLUhQRXB4WWxTQkZIOGV5YmJaUTZjVGpUYjE1V3ZQMDczd29uMFRrbVBPRXJfSQ|이스타항공, 수능 수험생·동반 1인 항공권 최대 25% 할인",
-     "kind": "airline",
-     "title": "이스타항공, 수능 수험생·동반 1인 항공권 최대 25% 할인",
-     "desc": "이스타항공, 수능 수험생·동반 1인 항공권 최대 25% 할인 메트로신문",
-     "summary": [
-      "이스타항공, 수능 수험생·동반 1인 항공권 최대 25% 할인 메트로신문…"
-     ],
-     "link": "https://www.metroseoul.co.kr/article/20261116500244",
-     "source": "메트로신문",
-     "date": "2026-11-16T04:08:21.000Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-16",
-     "body": [
-      "이스타항공, 수능 수험생·동반 1인 항공권 최대 25% 할인",
-      "<input class=\"siteViewTitlteaa\" style=\"display:none\" value=\"ArticleVO(id=20261116500244, title=이스타항공, 수능 수험생·동반 1인 항공권 최대 25% 할인, subTitle=국내선 일반 운임 25%·국제선 할인 운임 최대 10% 할인<BR>19일부터 12월 31일까지 예매…탑승 당일 수험표 등 제시, viewTit…",
-      "<img alt=\"\" src=\"//cdn.emetro.co.kr/data2/content/image/2026/11/16/.cache/512/20261116500245.jpg\" storyid=\"7da9e56e-e177-11f1-9420-db8696fae858\">",
-      "이스타항공 수험생 대상 프로모션 이미지./이스타항공",
-      "<p>이스타항공이 2027학년도 대학수학능력시험 수험생과 동반 1명에게 국내선과 국제선 항공권을 할인한다.",
-      "<p>이스타항공은 오는 19일부터 12월 31일까지 공식 홈페이지에서 수험생 항공권 할인 행사를 진행한다고 16일 밝혔다.",
-      "<p>수험생 본인과 동반 1명은 국내선 일반 운임에서 25%, 국제선 할인 운임에서 최대 10%를 할인받을 수 있다.",
-      "탑승 기간은 오는 19일부터 내년 3월 27일까지다.",
-      "탑승 당일에는 공항 카운터에서 수험표 등 증빙 서류를 제시해야 한다.",
-      "<p>이스타항공 관계자는 \"수험생분들의 노고를 격려하고 새로운 시작을 응원하고자 이번 프로모션을 준비했다\"며, \"시험을 마친 뒤 가족이나 친구와 함께 여행하며 재충전하는 시간이 되길 바란다\"고 말했다.",
-      "</html>, status=4, newsImportant=2, link=/content/html/2026/11/16/20261116500244.html, summary=이스타항공이 2027학년도 대학수학능력시험 수험생과 동반 1명에게 국내선과 국제선 항공권을 할인한다.",
-      "이스타항공은 오는 19일부터 12월 31일까지 공식 홈페이지에서 수험생 항공권 할인 행사를 진행한다고 16일 밝혔다.",
-      "수험생 본인과 동반 1명은 국내선 일반 운임에서 25%, 국제선 할인 운임에서 최대 10%를 할인받을 수 있다.",
-      "이스타항공 관계자는 \"수험생분들의 노고를 격려하고 새로운 시작을 응원하고자 이번 프로모션을 준비했다\"며, \"시험을 마친 뒤 가족이나 친구와 함께 여행하며 재충전하는 시간이 되길 바란다\"고 말했다.",
-      ", series=null, seriesTitle=null, category=[{sectionId=b7208253-4e1f-11ea-8db9-02d4480ea31a, sectionCode=160140, sectionName=물류/항공, sectionPath=산업>물류/항공, organizationalUnit=/00/01/CA/160140, sectionType=CA, sectionLevel…",
-      "국내선 일반 운임 25%·국제선 할인 운임 최대 10% 할인",
-      "19일부터 12월 31일까지 예매…탑승 당일 수험표 등 제시",
-      "이스타항공이 2027학년도 대학수학능력시험 수험생과 동반 1명에게 국내선과 국제선 항공권을 할인한다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 수험생 항공권 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수험생 항공권 할인",
-      "book": {
-       "from": "2026-11-19",
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": "2026-11-19",
-       "to": "2027-03-27"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 25,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "http://www.enewstoday.co.kr/news/articleView.html|수능 마친 '수험생' 여행길 돕는다··· 이스타항공 , 최대 25% 할인",
-     "kind": "airline",
-     "title": "수능 마친 '수험생' 여행길 돕는다··· 이스타항공 , 최대 25% 할인",
-     "desc": "할인 프로모션 을 진행한다고 16일 밝혔다. 할인 적용 대상은 2027학년도 수능 수험생 본인과 동반 1인이다. 이달 19일부터 내달 31일까지 이스타항공 홈페이지에서 항공 권을 구매하면 국내선 일반 운임 대비 25%, 국제선...",
-     "summary": [
-      "할인 프로모션 을 진행한다고 16일 밝혔다.",
-      "할인 적용 대상은 2027학년도 수능 수험생 본인과 동반 1인이다.",
-      "이달 19일부터 내달 31일까지 이스타항공 홈페이지에서 항공 권을 구매하면 국내선 일반 운임 대비 25%, 국제선…"
-     ],
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2493149",
-     "source": "네이버 뉴스",
-     "date": "2026-11-16T08:34:00.000Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-16",
-     "body": [
-      "[이뉴스투데이 김재한 기자] 이스타항공이 국내선과 국제선을 대상으로 2027학년도 대학수학능력시험을 마친 수험생과 동반인의 항공 여행 운임 부담을 낮추는 할인 프로모션을 진행한다고 16일 밝혔다.",
-      "이달 19일부터 내달 31일까지 이스타항공 홈페이지에서 항공권을 구매하면 국내선 일반 운임 대비 25%, 국제선 할인 운임 대비 최대 10%의 할인 혜택이 제공된다.",
-      "탑승 가능 기간은 이달 19일부터 내년 3월 27일까지다.",
-      "예매는 홈페이지 내 신분 할인 선택란에서 ‘수험생 본인’ 또는 ‘수험생 동반 1인’ 항목을 선택해 진행할 수 있으며, 탑승 당일 공항 카운터에서 수험표 등 증빙 서류를 제시해야 한다.",
-      "이스타항공 관계자는 “수험생분들의 노고를 격려하고 새로운 시작을 응원하고자 이번 프로모션을 준비했다”며 “시험을 마친 뒤 가족이나 친구와 함께 여행하며 재충전하는 시간이 되길 바란다”고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 수험생 운임 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수험생 할인 프로모션",
-      "book": {
-       "from": "2026-11-19",
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": "2026-11-19",
-       "to": "2027-03-27"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 25,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "gyTFdtTkJzS2NUdFJQX3JXWGJlVFpYVGpxT1ZPTlZLZHJ0XzI2RTVPdEVGMHA2Z2lrYUxDOEFEa3dGRzMwYktnSzV6N2w4bmtJQUJtUGhfYlpwcHIteFV5dg|수능 마친 ‘수험생’ 여행길 돕는다···이스타항공, 최대 25% 할인",
-     "kind": "airline",
-     "title": "수능 마친 ‘수험생’ 여행길 돕는다···이스타항공, 최대 25% 할인",
-     "desc": "수능 마친 ‘수험생’ 여행길 돕는다···이스타항공, 최대 25% 할인 이뉴스투데이",
-     "summary": [
-      "수능 마친 ‘수험생’ 여행길 돕는다···이스타항공, 최대 25% 할인 이뉴스투데이…"
-     ],
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2493149",
-     "source": "이뉴스투데이",
-     "date": "2026-11-16T08:34:27.000Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-16",
-     "body": [
-      "수능 마친 ‘수험생’ 여행길 돕는다···이스타항공, 최대 25% 할인",
-      "본인과 동반 1인 국내선 25%·국제선 최대 10% 할인",
-      "이달 19일부터 연말까지 홈페이지서 신분 할인 적용",
-      "[이뉴스투데이 김재한 기자] 이스타항공이 국내선과 국제선을 대상으로 2027학년도 대학수학능력시험을 마친 수험생과 동반인의 항공 여행 운임 부담을 낮추는 할인 프로모션을 진행한다고 16일 밝혔다.",
-      "이달 19일부터 내달 31일까지 이스타항공 홈페이지에서 항공권을 구매하면 국내선 일반 운임 대비 25%, 국제선 할인 운임 대비 최대 10%의 할인 혜택이 제공된다.",
-      "탑승 가능 기간은 이달 19일부터 내년 3월 27일까지다.",
-      "예매는 홈페이지 내 신분 할인 선택란에서 ‘수험생 본인’ 또는 ‘수험생 동반 1인’ 항목을 선택해 진행할 수 있으며, 탑승 당일 공항 카운터에서 수험표 등 증빙 서류를 제시해야 한다.",
-      "이스타항공 관계자는 “수험생분들의 노고를 격려하고 새로운 시작을 응원하고자 이번 프로모션을 준비했다”며 “시험을 마친 뒤 가족이나 친구와 함께 여행하며 재충전하는 시간이 되길 바란다”고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 수험생 운임 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수험생 할인 프로모션",
-      "book": {
-       "from": "2026-11-19",
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": "2026-11-19",
-       "to": "2027-03-27"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 25,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "http://www.finomy.com/news/articleView.html|이스타항공 , 수능 수험생 항공 권 최대 25% 할인 이벤트 진행",
-     "kind": "airline",
-     "title": "이스타항공 , 수능 수험생 항공 권 최대 25% 할인 이벤트 진행",
-     "desc": "이스타항공 은 수능을 치른 학생들을 대상으로 '수험생 항공 권 할인 프로모션 '을 진행한다고 17일 밝혔다. 할인 대상은 2027학년도 수능 수험생 본인과 동반 1인이다. 항공 권 구매 기간은 오는 19일부터 12월31일까지이며...",
-     "summary": [
-      "이스타항공 은 수능을 치른 학생들을 대상으로 '수험생 항공 권 할인 프로모션 '을 진행한다고 17일 밝혔다.",
-      "할인 대상은 2027학년도 수능 수험생 본인과 동반 1인이다.",
-      "항공 권 구매 기간은 오는 19일부터 12월31일까지이며…"
-     ],
-     "link": "http://www.finomy.com/news/articleView.html?idxno=266931",
-     "source": "네이버 뉴스",
-     "date": "2026-11-17T07:10:00.000Z",
-     "found": "2026-11-17",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "중국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-17",
-     "body": [
-      "이스타항공은 수능을 치른 학생들을 대상으로 '수험생 항공권 할인 프로모션'을 진행한다고 17일 밝혔다.",
-      "항공권 구매 기간은 오는 19일부터 12월31일까지이며, 탑승 기간은 2027년 3월27일까지다.",
-      "국내선은 일반 운임에서 25%를 할인하며, 국제선은 할인 운임에서 최대 10%를 추가 할인한다.",
-      "혜택을 받으려면 이스타항공 공식 홈페이지에서 항공권을 예약해야 한다.",
-      "탑승 당일에는 공항 카운터에서 수험표 등 증빙 서류를 제시해야 한다.",
-      "한편, 이스타항공은 오는 12월 2일 청주~샤먼 노선에 주 2회, 3일에는 부산~항저우 노선에 주 4회 신규 취항할 예정이다.",
-      "앞서 지난 10월에는 인천~샤먼과 부산~샤먼 노선의 운항을 시작했다.",
-      "이스타항공은 중국 노선 확대와 함께 항공화물 사업도 강화한다.",
-      "이스타항공, 수능 수험생 항공권 최대 25% 할인 이벤트 진행",
-      "파라타항공, 첫 미주 노선 LA 항공권 판매 개시···내년 5월 신규 취항"
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "수험생 항공권 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수험생 항공권 할인 프로모션",
-      "book": {
-       "from": "2026-11-19",
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-03-27"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 25,
-      "seoul": null,
-      "at": "2026-11-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "80%ED%95%AD%EA%B3%B5-%EC%88%98%EB%8A%A5-%EC%88%98%ED%97%98%EC%83%9D-%EC%B5%9C%EB%8C%80-25-%ED%95%A0%EC%9D%B8/ar-AA2huLNo|이스타항공, 수능 수험생 최대 25% 할인",
-     "kind": "airline",
-     "title": "이스타항공, 수능 수험생 최대 25% 할인",
-     "desc": "[파이낸셜뉴스]이스타항공이 2027학년도 대학수학능력시험 수험생을 대상으로 항공권 할인 프로모션을 진행한다. 이스타항공은 수능 수험생과 동반 1인에게 국내선 항공권을 25%, 국제선 항공권을 최대 10% 할인해 주는 프로모션을 실시한다고 16일 밝혔다. 할인 대상은 2027학년도 수능 수험생과 동반 1인이다. 오는 19일부터 12월 31일까지 이스타항공 홈 ...",
-     "summary": [
-      "[파이낸셜뉴스]이스타항공이 2027학년도 대학수학능력시험 수험생을 대상으로 항공권 할인 프로모션을 진행한다.",
-      "이스타항공은 수능 수험생과 동반 1인에게 국내선 항공권을 25%, 국제선 항공권을 최대 10% 할인해 주는 프로모션을 실시한다고 16일 밝혔다.",
-      "할인 대상은 2027학년도 수능 수험생과 동반 1인이다."
-     ],
-     "link": "https://www.msn.com/ko-kr/news/other/%EC%9D%B4%EC%8A%A4%ED%83%80%ED%95%AD%EA%B3%B5-%EC%88%98%EB%8A%A5-%EC%88%98%ED%97%98%EC%83%9D-%EC%B5%9C%EB%8C%80-25-%ED%95%A0%EC%9D%B8/ar-AA2huLNo",
-     "source": "파이낸셜뉴스 on MSN",
-     "date": "2026-11-15T16:33:36.000Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-16",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "수험생 항공권 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수능 수험생 할인",
-      "book": {
-       "from": "2026-11-19",
-       "to": "2026-12-31"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 10,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "MiV0FVX3lxTE5VLXZsbndxVS14emFvTlBCS0FjTVo3Vl9ONDBKVTdpcWU0eng4b0xjd00zbVpDRHZGN2RfYVczNDZvSkRNVjJDcmQ3TWZXS3d0RzBPUW1iRQ|이스타항공, 수능 수험생 항공권 최대 25% 할인…동반 1인도 혜택",
-     "kind": "airline",
-     "title": "이스타항공, 수능 수험생 항공권 최대 25% 할인…동반 1인도 혜택",
-     "desc": "이스타항공, 수능 수험생 항공권 최대 25% 할인…동반 1인도 혜택 데일리안",
-     "summary": [
-      "이스타항공, 수능 수험생 항공권 최대 25% 할인…동반 1인도 혜택 데일리안…"
-     ],
-     "link": "https://www.dailian.co.kr/news/view/1715389/%EC%9D%B4%EC%8A%A4%ED%83%80%ED%95%AD%EA%B3%B5-%EC%88%98%EB%8A%A5-%EC%88%98%ED%97%98%EC%83%9D-%ED%95%AD%EA%B3%B5%EA%B6%8C-%EC%B5%9C%EB%8C%80-2026",
-     "source": "데일리안",
-     "date": "2026-11-16T00:27:00.000Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 {특가말}",
-     "bodyAt": "2026-11-16",
-     "body": [
-      "이스타항공, 수능 수험생 항공권 최대 25% 할인…동반 1인도 혜택",
-      "입력 2026.11.16 09:27",
-      "수정 2026.11.16 09:27",
-      "국내선 25%·국제선 최대 10% 할인",
-      "19일부터 다음달 31일까지 예매 가능"
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 수험생 항공권 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수능 수험생 항공권 할인",
-      "book": {
-       "from": "2026-11-19",
-       "to": "2026-12-31"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 25,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.megaeconomy.co.kr/news/newsview.php|이스타항공, 수능 수험생 항공권 할인 …동반 1인까지 혜택",
-     "kind": "airline",
-     "title": "이스타항공, 수능 수험생 항공권 할인 …동반 1인까지 혜택",
-     "desc": "이스타항공이 2027학년도 대학수학능력시험을 마친 수험생을 대상으로 항공권 할인 프로모션 을 진행한다.... 2024년 6개였던 부산 노선은 2025년 11개로 늘었으며, 올해 알마티· 홍콩 ·샤먼 등에 신규 취항하면서 현재 총...",
-     "summary": [
-      "이스타항공이 2027학년도 대학수학능력시험을 마친 수험생을 대상으로 항공권 할인 프로모션 을 진행한다.",
-      "2024년 6개였던 부산 노선은 2025년 11개로 늘었으며, 올해 알마티· 홍콩 ·샤먼 등에 신규 취항하면서 현재 총…"
-     ],
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065589079379006",
-     "source": "네이버 뉴스",
-     "date": "2026-11-16T05:00:00.000Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "홍콩"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "홍콩 항공권 {특가말}",
-     "bodyAt": "2026-11-16",
-     "body": [
-      "[메가경제=심영범 기자] 이스타항공이 2027학년도 대학수학능력시험을 마친 수험생을 대상으로 항공권 할인 프로모션을 진행한다.",
-      "이스타항공은 수능 수험생을 대상으로 국내선과 국제선 항공권 할인 프로모션을 실시한다고 16일 밝혔다.",
-      "항공권 예매 기간은 11월 19일부터 12월 31일까지이며, 탑승 기간은 11월 19일부터 내년 3월 27일까지다.",
-      "탑승 당일 공항 카운터에서 수험표 등 관련 증빙 서류를 제시해야 할인이 최종 적용된다.",
-      "이스타항공 관계자는 \"수험생들의 노고를 격려하고 새로운 시작을 응원하고자 이번 프로모션을 준비했다\"며 \"시험을 마친 뒤 가족이나 친구와 함께 여행하며 재충전하는 시간이 되길 바란다\"고 말했다.",
-      "한편, 이스타항공은 부산발 국제선 네트워크를 공격적으로 확대하고 있다.",
-      "2024년 6개였던 부산 노선은 2025년 11개로 늘었으며, 올해 알마티·홍콩·샤먼 등에 신규 취항하면서 현재 총 14개 노선을 운항하고 있다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "수험생 항공권 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수능 수험생 항공권 할인 프로모션",
-      "book": {
-       "from": "2026-11-19",
-       "to": "2026-12-31"
-      },
-      "board": {
-       "from": "2026-11-19",
-       "to": "2027-03-27"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
   }
  ],
- "updated": "2026-12-10T05:00:47.044Z",
- "runs": 458,
+ "updated": "2026-12-10T07:00:44.298Z",
+ "runs": 459,
  "checked": {
-  "베트남": "2026-12-10T05:00:47.044Z",
-  "태국": "2026-12-10T05:00:47.044Z",
-  "필리핀": "2026-12-10T05:00:47.044Z",
-  "인도네시아": "2026-12-10T05:00:47.044Z",
-  "말레이시아": "2026-12-10T05:00:47.044Z",
-  "싱가포르": "2026-12-10T05:00:47.044Z",
-  "일본": "2026-12-10T05:00:47.044Z",
-  "대만": "2026-12-10T05:00:47.044Z",
-  "홍콩": "2026-12-10T05:00:47.044Z",
-  "마카오": "2026-12-10T05:00:47.044Z",
-  "중국": "2026-12-10T05:00:47.044Z",
-  "미국령": "2026-12-10T05:00:47.044Z",
-  "미국": "2026-12-10T05:00:47.044Z"
+  "베트남": "2026-12-10T07:00:44.298Z",
+  "태국": "2026-12-10T07:00:44.298Z",
+  "필리핀": "2026-12-10T07:00:44.298Z",
+  "인도네시아": "2026-12-10T07:00:44.298Z",
+  "말레이시아": "2026-12-10T07:00:44.298Z",
+  "싱가포르": "2026-12-10T07:00:44.298Z",
+  "일본": "2026-12-10T07:00:44.298Z",
+  "대만": "2026-12-10T07:00:44.298Z",
+  "홍콩": "2026-12-10T07:00:44.298Z",
+  "마카오": "2026-12-10T07:00:44.298Z",
+  "중국": "2026-12-10T07:00:44.298Z",
+  "미국령": "2026-12-10T07:00:44.298Z",
+  "미국": "2026-12-10T07:00:44.298Z"
  },
- "auto": "2026-12-10T05:00:47.044Z",
+ "auto": "2026-12-10T07:00:44.298Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -58892,107 +58380,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "wphonew/626999",
-   "wphonew/626988",
-   "jejutip/2685194",
-   "wphonew/626514",
-   "drawhangil/26829",
-   "pusanmom/4293575",
-   "joonggonara/1139008493",
-   "joonggonara/1139008474",
-   "jb9111/125",
-   "dealcode/462",
-   "wphonew/627169",
-   "wphonew/626850",
-   "tkdska3/497974",
-   "mindy7857/5560615",
-   "mindy7857/5560614",
-   "mindy7857/5560611",
-   "mindy7857/5560608",
-   "mindy7857/5560607",
-   "mindy7857/5560606",
-   "mindy7857/5560605",
-   "mindy7857/5560604",
-   "mindy7857/5560603",
-   "mindy7857/5560602",
-   "uouv96/120843",
-   "nctownnet11/219528",
-   "saint24/200693",
-   "ysm5828/9656574",
-   "vinpearl/578159",
-   "warcraftgamemap/3548926",
-   "warcraftgamemap/3548924",
-   "wphonew/627235",
-   "wphonew/627046",
-   "newjerseymom/69525",
-   "goodinfo53/2428",
-   "20daelee/948756",
-   "maplestorytbd/7749",
-   "ilovedalat/31682",
-   "wphonew/627089",
-   "wphonew/627007",
-   "wphonew/626897",
-   "joonggonara/1139006872",
-   "drawhangil/26830",
-   "danjeonglee/3981",
-   "mindy7857/5560596",
-   "mindy7857/5560541",
-   "newdemian/1222",
-   "saleson/236",
-   "aiastock/121",
-   "wphonew/626975",
-   "lifemarket001/538",
-   "yamipapa/10254",
-   "yamipapa/10250",
-   "loveloveloveovelove/1046562",
-   "beautycool/517243",
-   "wphonew/627256",
-   "joonggonara/1139008444",
-   "wphonew/627223",
-   "cafebeautyup/182494",
-   "allichicken/46204",
-   "wphonew/627140",
-   "uouv96/120837",
-   "wphonew/626881",
-   "moviewar/1274651",
-   "culturebloom/3454261",
-   "quantumjumpqj/11109",
-   "mjann/3807316",
-   "whiskycognac/970455",
-   "hotdealdaejangtravel/12",
-   "start336655/625",
-   "mindy7857/5131512",
-   "mindy7857/5560586",
-   "cxgun/30387",
-   "8282home/876195",
-   "dtcityhospital/6531",
-   "dtcityhospital/6530",
-   "dtcityhospital/6528",
-   "beautycool/518748",
-   "worldtravelcafe/1171811",
-   "beautycool/518726",
-   "cafebeautyup/183248",
-   "worldtravelcafe/1171806",
-   "cruisetanda/85",
-   "dhsmfdmlcjdrhk/3084",
-   "beautycool/517844",
-   "mindy7857/5560829",
-   "mindy7857/5560789",
-   "mindy7857/5560766",
-   "mindy7857/5560733",
-   "mindy7857/5560718",
-   "mindy7857/5560675",
-   "mindy7857/5560662",
-   "mindy7857/5560634",
-   "mindy7857/5560625",
-   "wphonew/627493",
-   "vinpearl/575600",
-   "cafebeautyup/183265",
-   "cafebeautyup/183189",
-   "sumonnerdeokoo/124496",
-   "sumonnerdeokoo/124369",
-   "wphonew/628335",
-   "wphonew/628297",
    "wphonew/627867",
    "wphonew/627474",
    "wphonew/627334",
@@ -64891,7 +64278,108 @@
    "loyaltylife/375405",
    "gamemeeting/391",
    "notj2/21306",
-   "momsolleh/936138"
+   "momsolleh/936138",
+   "yongchondown/189754",
+   "sumonnerdeokoo/126477",
+   "grownman/1200446",
+   "gold151/134716",
+   "yongchondown/189752",
+   "ipfc/61543",
+   "zmzm6506/93075",
+   "worldtravelcafe/1174385",
+   "tourtoctoc/15",
+   "worldtravelcafe/1174381",
+   "tourtoctoc/11",
+   "ipfc/60856",
+   "ipfc/60775",
+   "ipfc/60673",
+   "worldtravelcafe/1174356",
+   "drawhangil/27184",
+   "jpnstory/4469139",
+   "mindy7857/5575040",
+   "zzop/4382272",
+   "happyibook/6382228",
+   "xpsiw/4",
+   "ysm5828/9660533",
+   "vinpearl/556473",
+   "vinpearl/545976",
+   "dgmom365/7463564",
+   "mbcinfinitychallenge/359396",
+   "dgmom365/7463559",
+   "2dayskr/40815",
+   "airportshopping/1239",
+   "010freebaram/274486",
+   "djmomschools/397",
+   "tlsxh/4305583",
+   "09tellecom/1359069",
+   "010freebaram/274473",
+   "010freebaram/274463",
+   "drawhangil/27178",
+   "jpnstory/4469146",
+   "kys6933/8489",
+   "worldtravelcafe/1174355",
+   "joonggonara/1139414702",
+   "loveloveloveovelove/1048865",
+   "drawhangil/27185",
+   "010freebaram/274460",
+   "drags2/624",
+   "joonggonara/1139416361",
+   "greens9ac3/13799",
+   "saint24/201189",
+   "bluesmwjy/211",
+   "notj2/24035",
+   "zzop/4382182",
+   "remonterrace/35219469",
+   "joonggonara/1139419364",
+   "worldtravelcafe/1174393",
+   "joonggonara/1139419211",
+   "joonggonara/1139418897",
+   "joonggonara/1139416723",
+   "worldtravelcafe/1174364",
+   "ipfc/61219",
+   "ipfc/61843",
+   "sdrscuba/1361",
+   "bagsingood1537/147589",
+   "ipfc/61308",
+   "reslrlng/4742",
+   "tempsvoyageur/63920",
+   "innerbling/8475",
+   "pyeongsan2017/22867",
+   "sparkle24on/61152",
+   "happyibook/6382166",
+   "fintechwarehouse/163930",
+   "golmarket/13218035",
+   "loyaltylife/368189",
+   "yesboracay/73697",
+   "mybalinesia/26499",
+   "loyaltylife/373667",
+   "brown9xhgb/180",
+   "jpnstory/4469099",
+   "010freebaram/274478",
+   "ipfc/62079",
+   "valpoom031/7796",
+   "ipfc/62009",
+   "joonggonara/1139419005",
+   "ipfc/61832",
+   "joonggonara/1139418736",
+   "joonggonara/1139418725",
+   "notj2/24318",
+   "ipfc/61534",
+   "ipfc/61512",
+   "wowlze/151783",
+   "sheiszzz/1236520",
+   "chakhanled/374",
+   "babybowlgimpo/5304",
+   "imsanbu/80718255",
+   "tourconnect/1890",
+   "bluegrayrlp26/386",
+   "hotdealdaejangtravel/11",
+   "pilote/53720",
+   "pilote/53721",
+   "lafesv/3049",
+   "dgmom365/7463577",
+   "8282home/878672",
+   "8282home/878637"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"

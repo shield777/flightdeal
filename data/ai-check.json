@@ -1,6 +1,225 @@
 [
  {
   "at": "2026-12-10",
+  "title": "❤️❤️제주 항공 동남아 연말특가 이벤트❤️❤️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 동남아 연말특가 이벤트",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "동남아 연말특가 이벤트",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-10",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-10",
+  "title": "이스타 항공 (1/04~1/09) 결제 완료 했습니다 (이스타 특가 &우리비자 트립닷컴 ....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "개인 발권 후기·가격 공유",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-10",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-10",
+  "title": "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "여행사 패키지 광고 글",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-10",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-10",
+  "title": "에어서울 , 日 다카마쓰 항공권 8만9200원부터..",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어서울 특가 항공권 판매",
+   "airlines": [
+    "에어서울"
+   ],
+   "name": null,
+   "book": {
+    "from": null,
+    "to": "2026-12-25"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-03-16"
+   },
+   "price": 89200,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-10",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 89200
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-25"
+  ]
+ },
+ {
+  "at": "2026-12-10",
+  "title": "3월 베르데 투어! 대한항공 할인 행사(마닐라)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대한항공 마닐라 할인 행사",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": "3월 베르데 투어 대한항공 할인 행사",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-10",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-10",
+  "title": "필리핀항공, 마닐라 왕복 항공권 4매 증정…1월 10일까지 친구 태그 이벤트",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "항공권 증정 이벤트, 운임 할인 아님",
+   "airlines": [
+    "필리핀항공"
+   ],
+   "name": "Tag & Go to the Philippines",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-10",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-01-10"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "예약 마감 규칙 2027-01-10 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-10",
+  "title": "노랑풍선·태국관광청, 3대 권역 맞춤 태국 기획전 진행…최대 7% 할인 ...",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "패키지 중심 기획전, 항공권은 쿠폰 곁가지",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-10",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 7,
+   "price": 100000
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "할인율 규칙 7 / AI -",
+   "가격 규칙 100000 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-10",
   "title": "에어부산 국내선 특가",
   "community": true,
   "ai": {
@@ -9819,244 +10038,6 @@
   },
   "diff": [
    "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "진에어 국내선 특가, 제주 2만9400원부터… 국제선 부가서비스도 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "국내선 특가·부가서비스 할인 중심",
-   "airlines": [
-    "진에어"
-   ],
-   "name": null,
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "진에어, 국내선 10개 노선 연말 특가…제주행 2만원대부터",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "국내선 특가, 국제선은 쿠폰만",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "12월 제철코어 국내선 특집",
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "제주 도 진에어 연말 특가 행사 진행, 국내선 항공 권과 국제선 쿠폰 확인하....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 연말 특가 행사",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "연말 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-01",
-  "title": "대한항공 | 제트밴더 출시 이벤트",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공사 콜라보 상품 출시 이벤트",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "제주항공, 겨울철 여행객 편의 강화…코트룸 서비스 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "코트룸 서비스 할인, 항공권 운임 아님",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 10,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "할인율 규칙 10 / AI -"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "진에어, 연말 국내선 10개 노선 특가… 국제선 부가서비스 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "국내선 특가·국제선 부가서비스 할인",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "제철코어",
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "pct": null,
-   "price": 29800
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "가격 규칙 29800 / AI -"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "\"겨울 외투, 잠시 맡겨두세요\"… 제주항공 , 보관료 할인 어디서?",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "외투 보관료 할인, 항공권 운임 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 10,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "할인율 규칙 10 / AI -"
   ]
  }
 ]
