@@ -1,6 +1,37 @@
 [
  {
   "at": "2026-12-10",
+  "title": "27년 1월 : 부산↔️나트랑 왕복티켓은 트리니티 항공 에서 20만원대로",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "트리니티항공 부산-나트랑 특가",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": 290000,
+   "trip": "왕복",
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-10",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 200000
+  },
+  "diff": [
+   "가격 규칙 200000 / AI 290000"
+  ]
+ },
+ {
+  "at": "2026-12-10",
   "title": "여기어때, 베이징 겨울여행 프로모션",
   "community": false,
   "ai": {
@@ -9994,47 +10025,6 @@
   "diff": [
    "AI: 특가 아님",
    "할인율 규칙 10 / AI -"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "진에어, 겨울 국내선 수요 공략…국내 여행 특가 ·국제선 서비스 혜택 ...",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "국내선 특가·국제선 부가서비스 할인",
-   "airlines": [
-    "진에어"
-   ],
-   "name": null,
-   "book": null,
-   "board": {
-    "from": "2026-12-01",
-    "to": "2026-12-23"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-01",
-    "to": "2026-12-27"
-   },
-   "board": {
-    "from": "2026-12-01",
-    "to": "2026-12-23"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2026-12-27 / AI -"
   ]
  }
 ]
