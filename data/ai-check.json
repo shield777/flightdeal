@@ -1,6 +1,101 @@
 [
  {
   "at": "2026-12-10",
+  "title": "[핫딜] 제주항공 우주박물관+그림카페 이용권 예약 9,500원 가격 할인 정보, ....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "항공권 아닌 이용권 할인",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-10",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-10",
+  "title": "여기어때 \"베이징 여행, 최대 13만원 할인 쿠폰팩 드려요\"",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "숙소 중심 프로모션, 항공권은 곁가지",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-10",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-01-03"
+   },
+   "board": null,
+   "pct": 12,
+   "price": 30000
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "예약 마감 규칙 2027-01-03 / AI -",
+   "할인율 규칙 12 / AI -",
+   "가격 규칙 30000 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-10",
+  "title": "필리핀항공 '무료 왕복 항공권' 이벤트 진행...\"브랜드 인지도 확대\"",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "항공권 증정 이벤트, 운임 할인 아님",
+   "airlines": [
+    "필리핀항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-10",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-10",
   "title": "홍콩익스프레스 한국 이용객 백만 돌파, 프로모션 항공권 조건부터 확인할 ....",
   "community": true,
   "ai": {
@@ -9909,106 +10004,6 @@
    },
    "price": null,
    "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": "2026-12-01",
-    "to": "2026-12-23"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-01",
-  "title": "✈️ 12월 트리니티 항공 할인 소식! 동남아 최대 12% 할인에 3만원 쿠폰까지",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "트리니티항공 동남아 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "12월 트리니티 항공 할인",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 12,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 12,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-01",
-  "title": "두꺼운 외투는 공항에… 제주항공 , 코트룸 이용료 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "외투 보관료 할인, 항공권 운임 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 10,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "할인율 규칙 10 / AI -"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "진에어, 연말 국내선 특가 항공권 판매..제주 편도 2만원대",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "국내선 특가 항공권 판매",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "12월 제철코어 국내선 특집",
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": "2026-12-01",
-    "to": "2026-12-23"
-   },
-   "price": null,
-   "trip": "편도",
    "pct": null,
    "seoul": true,
    "at": "2026-12-01",
