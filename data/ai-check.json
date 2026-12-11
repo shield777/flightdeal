@@ -1,6 +1,75 @@
 [
  {
   "at": "2026-12-12",
+  "title": "연말 해외여행 떠나볼까... 항공업계, 특가 항공권 경쟁 후끈",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "연말 특가 항공권 경쟁 소식",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-12",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-12",
+  "title": "“연말 해외여행 떠나볼까”…항공업계, 특가 항공권 경쟁 ‘후끈’",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 연말 특가·할인코드 프로모션",
+   "airlines": [
+    "진에어",
+    "트리니티항공",
+    "에어프레미아",
+    "파라타항공"
+   ],
+   "name": "연말 특가 항공권 프로모션",
+   "book": null,
+   "board": null,
+   "price": 274400,
+   "trip": "왕복",
+   "pct": 25,
+   "seoul": true,
+   "at": "2026-12-12",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 2026-12-13 / AI -",
+   "할인율 규칙 - / AI 25",
+   "가격 규칙 - / AI 274400"
+  ]
+ },
+ {
+  "at": "2026-12-12",
   "title": "이스타 항공 특가 항공권 12월 마이리얼트립 프로모션",
   "community": true,
   "ai": {
@@ -9919,69 +9988,5 @@
   "diff": [
    "AI: 특가 아님"
   ]
- },
- {
-  "at": "2026-12-02",
-  "title": "AIR ASIA 에어아시아 BIRTH DAY SALE Up to 25% (~12/8)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어아시아 생일 세일 항공권 할인",
-   "airlines": [
-    "에어아시아"
-   ],
-   "name": "BIRTH DAY SALE",
-   "book": {
-    "from": null,
-    "to": "2026-12-08"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 25,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-08"
-   },
-   "board": null,
-   "pct": 25,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-02",
-  "title": "VIETNAM AIRLINE 베트남항공 BIRTH DAY 세일",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "베트남항공 생일 세일 소식",
-   "airlines": [
-    "베트남항공"
-   ],
-   "name": "BIRTH DAY 세일",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
