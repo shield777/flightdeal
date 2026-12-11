@@ -1,6 +1,148 @@
 [
  {
   "at": "2026-12-11",
+  "title": "제주항공 국내선 최대 77% 연말 특가 (~12/15)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 연말 특가 진행",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "연말 특가",
+   "book": {
+    "from": null,
+    "to": "2026-12-15"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 77,
+   "seoul": null,
+   "at": "2026-12-11",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-15"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 - / AI 77"
+  ]
+ },
+ {
+  "at": "2026-12-11",
+  "title": "서안패키지 대한 항공 항공 권 할인 비교하다가 프리미엄 고른 이유",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "패키지 상품 비교 글",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-11",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-11",
+  "title": "비엣젯항공, 2027년 베트남 여행 겨냥한 ‘12.12 더블데이’ 프로모션 전개",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "비엣젯 항공권 운임 할인 프로모션",
+   "airlines": [
+    "비엣젯"
+   ],
+   "name": "12.12 더블데이",
+   "book": null,
+   "board": {
+    "from": "2027-01-04",
+    "to": "2027-10-31"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-11",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": {
+    "from": "2027-01-04",
+    "to": "2027-10-31"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-11",
+  "title": "비엣젯항공, ‘12.12 더블데이’ 특가···베트남 여행 부담↓",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "비엣젯 12.12 특가 항공권 판매",
+   "airlines": [
+    "비엣젯항공"
+   ],
+   "name": "12.12 더블데이",
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": "2027-01-04",
+    "to": "2027-10-31"
+   },
+   "price": 129000,
+   "trip": "편도",
+   "pct": 25,
+   "seoul": true,
+   "at": "2026-12-11",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": "2027-01-04",
+    "to": "2027-10-31"
+   },
+   "pct": 25,
+   "price": 129000
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-11",
   "title": "✈️ [여행·핫딜] 최대 80% 할인 + 앱 코드 10% 추가! 제주 항공 「알짜 노선 특....",
   "community": true,
   "ai": {
@@ -9854,136 +9996,6 @@
     "to": "2027-02-28"
    },
    "pct": 12,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-02",
-  "title": "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 할인코드 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": null,
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 12,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "pct": 12,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-02",
-  "title": "에어마카오 위대한 특가 오늘부터 시작합니다! (왕복 15만원대부터)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어마카오 특가 시작 소식",
-   "airlines": [
-    "에어마카오"
-   ],
-   "name": "위대한 특가",
-   "book": null,
-   "board": null,
-   "price": 150000,
-   "trip": "왕복",
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 150000
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-02",
-  "title": "에어마카오, 마카오 항공권 연말 특가 행사!!",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어마카오 연말 항공권 특가",
-   "airlines": [
-    "에어마카오"
-   ],
-   "name": "연말 특가 행사",
-   "book": null,
-   "board": null,
-   "price": 87000,
-   "trip": "편도",
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "가격 규칙 - / AI 87000"
-  ]
- },
- {
-  "at": "2026-12-02",
-  "title": "에어마카오1+1 프로모션",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어마카오 1+1 프로모션 진행 정보",
-   "airlines": [
-    "에어마카오"
-   ],
-   "name": "에어마카오 1+1 프로모션",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
    "price": null
   },
   "diff": []
