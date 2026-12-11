@@ -1,6 +1,146 @@
 [
  {
   "at": "2026-12-11",
+  "title": "✈️ [여행·핫딜] 최대 80% 할인 + 앱 코드 10% 추가! 제주 항공 「알짜 노선 특....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 알짜 노선 특가",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "알짜 노선 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 80,
+   "seoul": null,
+   "at": "2026-12-11",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 80,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-11",
+  "title": "트래블로카 베트남 항공 권 1만원 할인 코드 KRVNFL (12월까지)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 할인코드",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-11",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-11",
+  "title": "비엣젯항공, '12.12 더블데이' 특가 ··· 베트남 여행 부담↓",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "비엣젯 12.12 특가 항공권 판매",
+   "airlines": [
+    "비엣젯"
+   ],
+   "name": "12.12 더블데이",
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": "2027-01-04",
+    "to": "2027-10-31"
+   },
+   "price": 129000,
+   "trip": "편도",
+   "pct": 25,
+   "seoul": true,
+   "at": "2026-12-11",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": "2027-01-04",
+    "to": "2027-10-31"
+   },
+   "pct": 25,
+   "price": 129000
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-11",
+  "title": "비엣젯항공, ‘더블데이’ 특가 프로모션 진행",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "비엣젯 더블데이 항공권 특가",
+   "airlines": [
+    "비엣젯"
+   ],
+   "name": "12.12 더블데이 특가",
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": "2027-01-04",
+    "to": "2027-10-31"
+   },
+   "price": 129000,
+   "trip": "편도",
+   "pct": 25,
+   "seoul": null,
+   "at": "2026-12-11",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-13"
+   },
+   "board": {
+    "from": "2027-01-04",
+    "to": "2027-10-31"
+   },
+   "pct": 25,
+   "price": 129000
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-11",
   "title": "✈️✨ 호치민 여행✨ 연말 항공권 할인 4곳, 비엣젯·대한 항공 ·에어프레미....",
   "community": true,
   "ai": {
@@ -9843,134 +9983,6 @@
   "rules": {
    "book": null,
    "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-02",
-  "title": "세부퍼시픽 프로모..",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "세부퍼시픽 프로모션 소식",
-   "airlines": [
-    "세부퍼시픽"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-02",
-  "title": "찾아보니 에어마카오 프로모션이 많아서 공유합니다!",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어마카오 프로모션 공유",
-   "airlines": [
-    "에어마카오"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-02",
-  "title": "트리니티항공 , 항공 권 할인 에 현지 관광 혜택까지…겨울 특가 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 겨울 특가 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "겨울 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-02",
-  "title": "트리니티항공 , 국제선 운임·제휴 연계 연말연초 이용객 대상 기획전 운...",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 운임 할인코드 기획전",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "연말연초 기획전",
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
    "pct": null,
    "price": null
   },
