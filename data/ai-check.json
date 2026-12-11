@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-11",
+  "title": "제주 도 비행기표가 3만원대부터?…에어부산 연말 특가 에 제주 노선 좌석 지....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 연말 특가 소식",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "연말 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-11",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-11",
   "title": "12월 말 나트랑 비엣젯 항공권 , 특가 1인 173,830원에 예약",
   "community": true,
   "ai": {
@@ -9959,34 +9988,5 @@
   "diff": [
    "예약 마감 규칙 2027-09-15 / AI 2026-09-15"
   ]
- },
- {
-  "at": "2026-12-02",
-  "title": "콴타스 overseas return sale from adelaide",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "콴타스 해외 왕복 특가 세일",
-   "airlines": [
-    "콴타스"
-   ],
-   "name": "overseas return sale",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": "왕복",
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
