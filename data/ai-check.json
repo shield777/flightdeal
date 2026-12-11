@@ -1,5 +1,69 @@
 [
  {
+  "at": "2026-12-12",
+  "title": "이스타 항공 특가 항공권 12월 마이리얼트립 프로모션",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 특가 항공권 프로모션",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": "마이리얼트립 프로모션",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": "왕복",
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-12",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-12",
+  "title": "베트남 여행 계획 있다면 내일까지 확인하세요…비엣젯 항공 12만원대 특가....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "비엣젯 항공권 특가 프로모션",
+   "airlines": [
+    "비엣젯"
+   ],
+   "name": null,
+   "book": {
+    "from": null,
+    "to": "2026-12-12"
+   },
+   "board": null,
+   "price": 120000,
+   "trip": null,
+   "pct": 25,
+   "seoul": null,
+   "at": "2026-12-12",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 120000
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-12",
+   "할인율 규칙 - / AI 25"
+  ]
+ },
+ {
   "at": "2026-12-11",
   "title": "제주 도 비행기표가 3만원대부터?…에어부산 연말 특가 에 제주 노선 좌석 지....",
   "community": true,
@@ -9919,74 +9983,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-02",
-  "title": "2026년 여행의 시작을 싱가포르항공 얼리버드 특가와 함께하세요",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "싱가포르항공 얼리버드 특가",
-   "airlines": [
-    "싱가포르항공"
-   ],
-   "name": "얼리버드 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-02",
-  "title": "싱가포르항공 얼리버드 특가(9월 15일까지 발권 / 2026년 4월 30일까지 탑승)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "싱가포르항공 얼리버드 특가",
-   "airlines": [
-    "싱가포르항공"
-   ],
-   "name": "얼리버드 특가",
-   "book": {
-    "from": null,
-    "to": "2026-09-15"
-   },
-   "board": {
-    "from": null,
-    "to": "2026-04-30"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2027-09-15"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 2027-09-15 / AI 2026-09-15"
-  ]
  }
 ]
