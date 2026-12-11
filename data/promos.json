@@ -1,6 +1,2346 @@
 {
  "items": [
   {
+   "id": "c:https://cafe.naver.com/grownman/1186741|(정보)진에어 블랙프라이데이! | JIN(진)짜 혜택이 이륙한다",
+   "kind": "airline",
+   "community": true,
+   "title": "(정보)진에어 블랙프라이데이! | JIN(진)짜 혜택이 이륙한다",
+   "desc": "블랙 항공권 초특가 할인 할인 혜택: 항공 운임 최대 15% 할인 대상 노선: 국제선 54개 노선 프로모션 코드 : 26BLACKLJ 구매 기간: 2026년 11월 13일 ~ 11월 27일 탑승 기간: 2026년 11월 13일 ~ 2027년 3월 27일 2.",
+   "summary": [
+    "블랙 항공권 초특가 할인 할인 혜택: 항공 운임 최대 15% 할인 대상 노선: 국제선 54개 노선 프로모션 코드 : 26BLACKLJ 구매 기간: 2026년 11월 13일 ~ 11월 27일 탑승 기간: 2026년 11월 13일 ~…"
+   ],
+   "link": "https://cafe.naver.com/grownman/1186741",
+   "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+   "date": "2026-11-13T05:00:40.211Z",
+   "found": "2026-11-13",
+   "cards": [],
+   "airlines": [
+    "LJ"
+   ],
+   "countries": [
+    "일본",
+    "베트남",
+    "마카오"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 30000,
+    "trip": "oneway?"
+   },
+   "query": "항공권 할인코드",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "진에어 블프 항공권 특가",
+    "airlines": [
+     "진에어"
+    ],
+    "name": "블랙프라이데이 특가",
+    "book": {
+     "from": "2026-11-13",
+     "to": "2026-11-27"
+    },
+    "board": {
+     "from": "2026-11-13",
+     "to": "2027-03-27"
+    },
+    "price": null,
+    "trip": null,
+    "pct": 15,
+    "seoul": null,
+    "at": "2026-11-13",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-11T01:00:45.442Z",
+   "lastFound": "2026-12-11",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/20daelee/952968|진에어, 일본 노선 최대 15% 할인! 블랙프라이데이 (~11/27)",
+     "kind": "airline",
+     "community": true,
+     "title": "진에어, 일본 노선 최대 15% 할인! 블랙프라이데이 (~11/27)",
+     "desc": "",
+     "link": "https://cafe.naver.com/20daelee/952968",
+     "source": "네이버 카페 · 체크인데이#일본여행,도쿄여행,후쿠오카여행,오사카,교토,삿포로",
+     "date": "2026-11-13T05:00:40.211Z",
+     "found": "2026-11-13",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 프로모션 코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 일본 노선 할인 프로모션",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "블랙프라이데이",
+      "book": {
+       "from": null,
+       "to": "2026-11-27"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 15,
+      "seoul": null,
+      "at": "2026-11-13",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1087|[ 진에어 ] 단 10일간 열리는 역대급 찬스!! 11월 매진 특가 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 진에어 ] 단 10일간 열리는 역대급 찬스!! 11월 매진 특가 !",
+     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1087",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-06T05:00:45.112Z",
+     "found": "2026-11-06",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 11월 매진 특가 프로모션",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "11월 매진 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1103|[진에어] 지금이 바로, 제주 여행의 제철! 제주 도 항공 권 할인 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[진에어] 지금이 바로, 제주 여행의 제철! 제주 도 항공 권 할인 !",
+     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1103",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-10T05:00:46.618Z",
+     "found": "2026-11-10",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 제주 항공권 할인 프로모션",
+      "airlines": [
+       "진에어"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1104|[ 진에어 ] 진에어 항공권 카카오페이 결제 시 즉시 할인 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 진에어 ] 진에어 항공권 카카오페이 결제 시 즉시 할인 !",
+     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1104",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-10T05:00:46.618Z",
+     "found": "2026-11-10",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 카카오페이 결제 즉시 할인",
+      "airlines": [
+       "진에어"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/stereovinylcruiser/326350|호치민 노랑풍선 패키지 진에어 신규출항이라 특가 떠서..",
+     "kind": "airline",
+     "community": true,
+     "title": "호치민 노랑풍선 패키지 진에어 신규출항이라 특가 떠서..",
+     "desc": "",
+     "link": "https://cafe.naver.com/stereovinylcruiser/326350",
+     "source": "네이버 카페 · 호치민 도깨비 - 베트남 호치민 자유여행,호텔,맛집,항공권",
+     "date": "2026-11-12T05:00:45.234Z",
+     "found": "2026-11-12",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남 항공권 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 신규취항 특가 소식",
+      "airlines": [
+       "진에어"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1186853|✈️진에어 항공 : 11월에도 함께하는 국제선 타임세일 정보",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️진에어 항공 : 11월에도 함께하는 국제선 타임세일 정보",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1186853",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-11-13T07:00:42.872Z",
+     "found": "2026-11-13",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "항공 타임세일",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 국제선 타임세일 특가",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "국제선 타임세일",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-13",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/guamsaipanstory/76156|진에어 블프 세일",
+     "kind": "airline",
+     "community": true,
+     "title": "진에어 블프 세일",
+     "desc": "카카오페이 결재최대3만원까지.",
+     "link": "https://cafe.naver.com/guamsaipanstory/76156",
+     "source": "네이버 카페 · 괌사이판스토리",
+     "date": "2026-11-13T09:00:44.576Z",
+     "found": "2026-11-13",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 30000,
+      "trip": "oneway?"
+     },
+     "query": "진에어 세일",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 블프 항공권 세일",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "블프 세일",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-13",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1187016|진에어 세일",
+     "kind": "airline",
+     "community": true,
+     "title": "진에어 세일",
+     "desc": "https://www.jinair.com/promotion/eventView?evntSeq=15698&cid=SharedLink_copyurl_etc_15698_na_na_2026-11-13_na 기간 맞으신분보세요.",
+     "summary": [
+      "https://www.jinair.com/promotion/eventView?evntSeq=15698&cid=SharedLink_copyurl_etc_15698_na_na_2026-11-13_na 기간 맞으신분보세요."
+     ],
+     "link": "https://cafe.naver.com/grownman/1187016",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-11-13T13:00:43.217Z",
+     "found": "2026-11-13",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 세일 프로모션 공유",
+      "airlines": [
+       "진에어"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-13",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/promocode/26|진에어 특가 항공권 11월 연말 노선 마이리얼트립 프로모션",
+     "kind": "airline",
+     "community": true,
+     "title": "진에어 특가 항공권 11월 연말 노선 마이리얼트립 프로모션",
+     "desc": "진에어 항공권 특가 11월 연말 노선 프로모션 (마이리얼트립) (11/15... 공항까지의 이동 시간과 비용, 실제 항공 편 시간까지 함께... 코드 의날 카페가 신규로 개설되었습니다.",
+     "summary": [
+      "진에어 항공권 특가 11월 연말 노선 프로모션 (마이리얼트립) (11/15...",
+      "공항까지의 이동 시간과 비용, 실제 항공 편 시간까지 함께...",
+      "코드 의날 카페가 신규로 개설되었습니다."
+     ],
+     "link": "https://cafe.naver.com/promocode/26",
+     "source": "네이버 카페 · 코드의날",
+     "date": "2026-11-15T09:00:41.562Z",
+     "found": "2026-11-15",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 프로모션 코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 항공권 특가 프로모션 소식",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "진에어 11월 연말 노선 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-15",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/thaiinfo/681143|진에어 , 블프 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "진에어 , 블프 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/thaiinfo/681143",
+     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
+     "date": "2026-11-16T05:00:45.646Z",
+     "found": "2026-11-16",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 블프 항공권 특가",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "블프 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/minecraftpe/4017568|[블프 특가 ] 진에어 BLACK FLY-DAY",
+     "kind": "airline",
+     "community": true,
+     "title": "[블프 특가 ] 진에어 BLACK FLY-DAY",
+     "desc": "진에어가 1년에 한 번 하는 블랙프라이데이 특가 를 진행중이네요.",
+     "summary": [
+      "진에어가 1년에 한 번 하는 블랙프라이데이 특가 를 진행중이네요."
+     ],
+     "link": "https://cafe.naver.com/minecraftpe/4017568",
+     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
+     "date": "2026-11-16T13:00:56.201Z",
+     "found": "2026-11-16",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남 항공권 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 블프 항공권 특가 진행",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "BLACK FLY-DAY",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/jpnstory/4446068|진에어 블프",
+     "kind": "airline",
+     "community": true,
+     "title": "진에어 블프",
+     "desc": "진에어 블프 괜찮긴한데.. 3월운행까지라ㅠ 1월에 가다보니 거지인 저는 포기하구 맙니당..",
+     "summary": [
+      "진에어 블프 괜찮긴한데..",
+      "3월운행까지라ㅠ 1월에 가다보니 거지인 저는 포기하구 맙니당.."
+     ],
+     "link": "https://cafe.naver.com/jpnstory/4446068",
+     "source": "네이버 카페 · 네일동 : 일본여행카페",
+     "date": "2026-11-16T13:00:56.201Z",
+     "found": "2026-11-16",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 블프 특가 언급",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "블프",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/minecraftpe/4017955|✈️ 푸꾸옥 특가 프로모션 : 진에어",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 푸꾸옥 특가 프로모션 : 진에어",
+     "desc": "인천 푸꾸옥 노선이 포함된 진에어 프로모션입니다! https://www.jinair.com/promotion/eventView?evntSeq=15703&cid=SharedLink_copyurl_etc_15703_na_na_2026-11-13_na.",
+     "summary": [
+      "인천 푸꾸옥 노선이 포함된 진에어 프로모션입니다! https://www.jinair.com/promotion/eventView?evntSeq=15703&cid=SharedLink_copyurl_etc_15703_na_na_2026…"
+     ],
+     "link": "https://cafe.naver.com/minecraftpe/4017955",
+     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
+     "date": "2026-11-17T03:00:47.274Z",
+     "found": "2026-11-17",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남 항공권 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 푸꾸옥 특가 프로모션",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "푸꾸옥 특가 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-11-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/warcraftgamemap/3537090|✈️ 다낭 특가 프로모션 : 진에어",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 다낭 특가 프로모션 : 진에어",
+     "desc": "인천 다낭 부산 다낭 노선이 포함된 진에어 프로모션입니다! https://www.jinair.com/promotion/eventView?evntSeq=15703&cid=SharedLink_copyurl_etc_15703_na_na_2026-11-13_na.",
+     "summary": [
+      "인천 다낭 부산 다낭 노선이 포함된 진에어 프로모션입니다! https://www.jinair.com/promotion/eventView?evntSeq=15703&cid=SharedLink_copyurl_etc_15703_na_na…"
+     ],
+     "link": "https://cafe.naver.com/warcraftgamemap/3537090",
+     "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
+     "date": "2026-11-17T03:00:47.274Z",
+     "found": "2026-11-17",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남 항공권 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 다낭 노선 특가 프로모션",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "다낭 특가 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-11-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/tybwondergirl5/117954|✈️ 트립닷컴 × 진에어 국제선 빅세일! 베트남 호찌민도 포함됐어요",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 트립닷컴 × 진에어 국제선 빅세일! 베트남 호찌민도 포함됐어요",
+     "desc": "전에는 출발 공항, 수하물 포함 여부, 취소·변경 조건까지 꼭 확인~~!!! 항공권은 타이밍이라는데… 우리에게도 착한 가격의 티켓이 찾아오길 바래봅니다. ✈️ # 진에어 # 진에어특가 #트립닷컴 #호찌민여행 #베트남항공권.",
+     "summary": [
+      "전에는 출발 공항, 수하물 포함 여부, 취소·변경 조건까지 꼭 확인~~!!! 항공권은 타이밍이라는데… 우리에게도 착한 가격의 티켓이 찾아오길 바래봅니다.",
+      "✈️ # 진에어 # 진에어특가 #트립닷컴 #호찌민여행 #베트남항공권."
+     ],
+     "link": "https://cafe.naver.com/tybwondergirl5/117954",
+     "source": "네이버 카페 · 베트남 디고-다낭나트랑자유여행,맛집,호텔,리조트,마사지,골프",
+     "date": "2026-11-17T03:00:47.274Z",
+     "found": "2026-11-17",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "진에어 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 국제선 항공권 세일 소식",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "트립닷컴 × 진에어 국제선 빅세일",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/moneyinsights/12544|[삼성카드] 중복 할인 을 곁들인 진에어 최대 3만원 할인 외 2건",
+     "kind": "airline",
+     "community": true,
+     "title": "[삼성카드] 중복 할인 을 곁들인 진에어 최대 3만원 할인 외 2건",
+     "desc": "",
+     "link": "https://cafe.naver.com/moneyinsights/12544",
+     "source": "네이버 카페 · 돈이되는모든정보(주식,코인,이벤트)",
+     "date": "2026-11-18T01:00:43.319Z",
+     "found": "2026-11-18",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 항공권 결제 할인 소식",
+      "airlines": [
+       "진에어"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-18",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1191381|(정보)♥️♥️ 진에어 . 수험생들. 할인 이벤트♥️♥️",
+     "kind": "airline",
+     "community": true,
+     "title": "(정보)♥️♥️ 진에어 . 수험생들. 할인 이벤트♥️♥️",
+     "desc": "진에어 서 수험생들 할인 을 해주네용~~ 금액은 소소하지만 이런 혜택들도 수험표 받으러 수능보는 친구들 있잖아요~~ 여행가는 아이들 있을텐데 작지만.",
+     "summary": [
+      "진에어 서 수험생들 할인 을 해주네용~~ 금액은 소소하지만 이런 혜택들도 수험표 받으러 수능보는 친구들 있잖아요~~ 여행가는 아이들 있을텐데 작지만."
+     ],
+     "link": "https://cafe.naver.com/grownman/1191381",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-11-21T03:00:43.776Z",
+     "found": "2026-11-21",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 수험생 할인 이벤트",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "수험생 할인 이벤트",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-21",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1191523|✈️ 진에어 × 여기어때 LIVE 단독 특가 소식!",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 진에어 × 여기어때 LIVE 단독 특가 소식!",
+     "desc": "✈️ 진에어 × 여기어때 LIVE 단독 특가 소식! 진에어 와 여기어때가 함께하는 국제선·국내선 라이브 특가 가 진행된다고 해요!",
+     "summary": [
+      "✈️ 진에어 × 여기어때 LIVE 단독 특가 소식! 진에어 와 여기어때가 함께하는 국제선·국내선 라이브 특가 가 진행된다고 해요!…"
+     ],
+     "link": "https://cafe.naver.com/grownman/1191523",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-11-21T09:00:40.165Z",
+     "found": "2026-11-21",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "진에어 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어·여기어때 항공권 특가",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "여기어때 LIVE 단독 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-21",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1193136|진에어 & 여기어때 라이브 특가 오늘입니다아~✨️",
+     "kind": "airline",
+     "community": true,
+     "title": "진에어 & 여기어때 라이브 특가 오늘입니다아~✨️",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1193136",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-11-25T01:00:46.437Z",
+     "found": "2026-11-25",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 라이브 특가 소식",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "여기어때 라이브 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-25",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1194019|✈️진에어 항공 : 부산에서 출발하는 15가지 겨울 설렘 여행지 할인 정",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️진에어 항공 : 부산에서 출발하는 15가지 겨울 설렘 여행지 할인 정보",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1194019",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-11-26T21:00:43.519Z",
+     "found": "2026-11-27",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 프로모션 코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 겨울 여행지 항공권 할인",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "겨울 설렘 여행지 할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": false,
+      "at": "2026-11-27",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1196192|✈️ 진에어 항공: 진돌 산타의 선물배송 대작전 할인 정보",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 진에어 항공: 진돌 산타의 선물배송 대작전 할인 정보",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1196192",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-01T05:00:43.949Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 할인 프로모션 소식",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "진돌 산타의 선물배송 대작전",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/bluefild/37262|제주 도 진에어 연말 특가 행사 진행, 국내선 항공 권과 국제선 쿠폰 확",
+     "kind": "airline",
+     "community": true,
+     "title": "제주 도 진에어 연말 특가 행사 진행, 국내선 항공 권과 국제선 쿠폰 확인하....",
+     "desc": "",
+     "link": "https://cafe.naver.com/bluefild/37262",
+     "source": "네이버 카페 · 괌플레이(Guamplay) - 괌 자유여행의 모든 것",
+     "date": "2026-12-01T07:00:42.978Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 연말 특가 행사",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "연말 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/jpnstory/4461469|진에어 유니온페이 할인 되요!",
+     "kind": "airline",
+     "community": true,
+     "title": "진에어 유니온페이 할인 되요!",
+     "desc": "진에어 에서 진에어 페이에 유니온페이카드 등록하시면 20만원 이상 결제하실때 6만원 할인 됩니다!!! 표 아직 구매 안하신분들 꼭 진에어 페-유니온페이카드로 결제하세용! ㅎㅎ.",
+     "summary": [
+      "진에어 에서 진에어 페이에 유니온페이카드 등록하시면 20만원 이상 결제하실때 6만원 할인 됩니다!!! 표 아직 구매 안하신분들 꼭 진에어 페-유니온페이카드로 결제하세용! ㅎㅎ."
+     ],
+     "link": "https://cafe.naver.com/jpnstory/4461469",
+     "source": "네이버 카페 · 네일동 : 일본여행카페",
+     "date": "2026-12-03T01:00:45.546Z",
+     "found": "2026-12-03",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 200000,
+      "trip": "oneway?"
+     },
+     "query": "진에어 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 결제수단 할인 프로모션",
+      "airlines": [
+       "진에어"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-03",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1197287|✈️ 진에어 항공: 12월 매진 특가 정보",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 진에어 항공: 12월 매진 특가 정보",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1197287",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-03T07:00:45.139Z",
+     "found": "2026-12-03",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 12월 매진 특가 소식",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "12월 매진 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-03",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/everydaywiki/189|진에어 국제선 할인 쿠폰, 항공권 예약하셨다면 확인하세요",
+     "kind": "airline",
+     "community": true,
+     "title": "진에어 국제선 할인 쿠폰, 항공권 예약하셨다면 확인하세요",
+     "desc": "수하물팩이 할인 금액은 더 크지만, 개별 수하물 구매가 오히려 저렴한 경우도 있습니다. 쿠폰 적용 후 결제 금액과 부가서비스별 구매 마감시간을 비교해 보세요. 진에어 할인 쿠폰 적용 후 비용 비교 및 이용 조건.",
+     "summary": [
+      "수하물팩이 할인 금액은 더 크지만, 개별 수하물 구매가 오히려 저렴한 경우도 있습니다.",
+      "쿠폰 적용 후 결제 금액과 부가서비스별 구매 마감시간을 비교해 보세요.",
+      "진에어 할인 쿠폰 적용 후 비용 비교 및 이용 조건."
+     ],
+     "link": "https://cafe.naver.com/everydaywiki/189",
+     "source": "네이버 카페 · 알아두면 쓸모있는 신비한 일상사전",
+     "date": "2026-12-03T09:00:44.304Z",
+     "found": "2026-12-03",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "진에어 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 항공권 할인 쿠폰 소식",
+      "airlines": [
+       "진에어"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-03",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/gun9987/91343|진에어 겨울옷 보관 서비스(코트룸) 20% 할인 , 인천공항 2터미널에 ",
+     "kind": "airline",
+     "community": true,
+     "title": "진에어 겨울옷 보관 서비스(코트룸) 20% 할인 , 인천공항 2터미널에 맡기고 출....",
+     "desc": "(유료) 인천공항 2터미널 진에어 옷보관 서브시 관련내용 올려드립니다. 진에어 코트룸(외투보관) 서비스... 참고로 진에어 에서 제공 받은건 1도 없습니다.",
+     "summary": [
+      "(유료) 인천공항 2터미널 진에어 옷보관 서브시 관련내용 올려드립니다.",
+      "진에어 코트룸(외투보관) 서비스...",
+      "참고로 진에어 에서 제공 받은건 1도 없습니다."
+     ],
+     "link": "https://cafe.naver.com/gun9987/91343",
+     "source": "네이버 카페 · 플러스괌 - 괌 자유여행 렌트카 괌여행 픽업 투어 맛집 호텔",
+     "date": "2026-12-03T09:00:44.304Z",
+     "found": "2026-12-03",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "옷보관 서비스 할인, 항공권 운임 아님",
+      "airlines": [
+       "진에어"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-03",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/wjdrkrjqn/227411|진에어 유니온페이 결제 할인 (최대 8만원)",
+     "kind": "airline",
+     "community": true,
+     "title": "진에어 유니온페이 결제 할인 (최대 8만원)",
+     "desc": "",
+     "link": "https://cafe.naver.com/wjdrkrjqn/227411",
+     "source": "네이버 카페 · 정가를 거부하는 사람들 (알뜰폰, 절약, 재테크)",
+     "date": "2026-12-04T11:00:49.700Z",
+     "found": "2026-12-04",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 80000,
+      "trip": "oneway?"
+     },
+     "query": "진에어 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 결제수단 할인 프로모션",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "유니온페이 결제 할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-04",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/promocode/45|진에어 특가 항공권 12월 마이리얼트립 프로모션",
+     "kind": "airline",
+     "community": true,
+     "title": "진에어 특가 항공권 12월 마이리얼트립 프로모션",
+     "desc": "진에어 항공권 특가로 예약하기 (클릭!) 즐거운 여행 준비에 도움이 되었길 바랍니다. 감사합니다! 코드 의날 카페가 신규로 개설되었습니다.",
+     "summary": [
+      "진에어 항공권 특가로 예약하기 (클릭!) 즐거운 여행 준비에 도움이 되었길 바랍니다.",
+      "감사합니다! 코드 의날 카페가 신규로 개설되었습니다."
+     ],
+     "link": "https://cafe.naver.com/promocode/45",
+     "source": "네이버 카페 · 코드의날",
+     "date": "2026-12-05T11:00:49.296Z",
+     "found": "2026-12-05",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 프로모션 코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 항공권 특가 프로모션 소식",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "12월 마이리얼트립 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-05",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/thaiinfo/682775|진에어 , 12월 매진 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "진에어 , 12월 매진 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/thaiinfo/682775",
+     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
+     "date": "2026-12-07T01:00:48.482Z",
+     "found": "2026-12-07",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 12월 매진 특가 소식",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "12월 매진 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-07",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/minecraftpe/4029484|정보) 진에어 매진 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "정보) 진에어 매진 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/minecraftpe/4029484",
+     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
+     "date": "2026-12-07T05:00:44.904Z",
+     "found": "2026-12-07",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 매진 특가 정보",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "매진 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-07",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1200272|(정보)✈️ 진에어 얼리버드 특가 ! NOL 라이브 오늘 오전 11시",
+     "kind": "airline",
+     "community": true,
+     "title": "(정보)✈️ 진에어 얼리버드 특가 ! NOL 라이브 오늘 오전 11시",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1200272",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-10T01:00:51.821Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 특가 오픈",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 얼리버드 특가 소식",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1200730|✈️ 여기어때 라이브 × 진에어 국내선·국제선 단독 특가 예고!",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 여기어때 라이브 × 진에어 국내선·국제선 단독 특가 예고!",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1200730",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-11T01:00:45.442Z",
+     "found": "2026-12-11",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "진에어 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "진에어 단독 특가 예고",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "여기어때 라이브 단독 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-11",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/jpnstory/4432919|진에어 좌석팩 1만원 할인 쿠폰 이벤트해요",
+     "kind": "airline",
+     "community": true,
+     "title": "진에어 좌석팩 1만원 할인 쿠폰 이벤트해요",
+     "desc": "모든좌석가능+빠른짐찾기해서 19000원인데 쿠폰하면 9000원이에요^^ 맨 앞자리도 추가금없이 가능해요.",
+     "summary": [
+      "모든좌석가능+빠른짐찾기해서 19000원인데 쿠폰하면 9000원이에요^^ 맨 앞자리도 추가금없이 가능해요."
+     ],
+     "link": "https://cafe.naver.com/jpnstory/4432919",
+     "source": "네이버 카페 · 네일동 : 일본여행카페",
+     "date": "2026-11-04T13:00:41.766Z",
+     "found": "2026-11-04",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "좌석팩 할인 쿠폰, 운임 아님",
+      "airlines": [
+       "진에어"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/macauhandal/2051|갤럭시 마카오 진에어 보딩패스 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "갤럭시 마카오 진에어 보딩패스 할인",
+     "desc": "",
+     "link": "https://cafe.naver.com/macauhandal/2051",
+     "source": "네이버 카페 · 마카오&다낭 한달살기",
+     "date": "2026-11-09T11:00:48.524Z",
+     "found": "2026-11-09",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [
+      "마카오"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "Air Macau 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "보딩패스 제시 할인, 운임 특가 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/mindy7857/5526144|진에어 온라인 좌석 구매 할인 요금 공유해요",
+     "kind": "airline",
+     "community": true,
+     "title": "진에어 온라인 좌석 구매 할인 요금 공유해요",
+     "desc": "",
+     "link": "https://cafe.naver.com/mindy7857/5526144",
+     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
+     "date": "2026-11-10T07:00:45.317Z",
+     "found": "2026-11-10",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남 항공권 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "좌석 구매 할인, 운임 특가 아님",
+      "airlines": [
+       "진에어"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1137|[ 진에어 ] 사전주문 기내식 할인 혜택!",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 진에어 ] 사전주문 기내식 할인 혜택!",
+     "desc": "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1137",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-17T05:00:43.473Z",
+     "found": "2026-11-17",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "기내식 할인, 운임 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/jpnstory/4468400|또다시 찾아온 진에어 좌석팩 1만원 할 인쿠폰 이벤트",
+     "kind": "airline",
+     "community": true,
+     "title": "또다시 찾아온 진에어 좌석팩 1만원 할 인쿠폰 이벤트",
+     "desc": "11월에 했던 이벤트 인데 12월에 또 하네요^^ 모든좌석가능+빠른짐찾기해서 19000원인데 쿠폰하면 9000 원이에요. 맨 앞자리도 추가금없이 가능해요. 계정당 쿠폰 1장 가능해요.",
+     "summary": [
+      "11월에 했던 이벤트 인데 12월에 또 하네요^^ 모든좌석가능+빠른짐찾기해서 19000원인데 쿠폰하면 9000 원이에요.",
+      "맨 앞자리도 추가금없이 가능해요.",
+      "계정당 쿠폰 1장 가능해요."
+     ],
+     "link": "https://cafe.naver.com/jpnstory/4468400",
+     "source": "네이버 카페 · 네일동 : 일본여행카페",
+     "date": "2026-12-09T11:00:49.647Z",
+     "found": "2026-12-09",
+     "cards": [],
+     "airlines": [
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "진에어 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "좌석팩 부가서비스 할인쿠폰",
+      "airlines": [
+       "진에어"
+      ],
+      "name": "좌석팩 1만원 할인쿠폰 이벤트",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-09",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c:https://cafe.naver.com/tybwondergirl5/122107|비엣젯 12.12 더블데이 특가 소식~",
+   "kind": "airline",
+   "community": true,
+   "title": "비엣젯 12.12 더블데이 특가 소식~",
+   "desc": "12월 12일 더블데이 특가 비엣젯 과 함께 슈퍼 세일! 편도 총액 129,000원부터 (2026년 12월 10일~2026년 12월 12일) 1.",
+   "summary": [
+    "12월 12일 더블데이 특가 비엣젯 과 함께 슈퍼 세일! 편도 총액 129,000원부터 (2026년 12월 10일~2026년 12월 12일) 1."
+   ],
+   "link": "https://cafe.naver.com/tybwondergirl5/122107",
+   "source": "네이버 카페 · 베트남 디고-다낭나트랑자유여행,맛집,호텔,리조트,마사지,골프",
+   "date": "2026-12-09T05:00:42.200Z",
+   "found": "2026-12-09",
+   "cards": [],
+   "airlines": [
+    "VJ"
+   ],
+   "countries": [
+    "베트남"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": {
+    "amount": 129000,
+    "trip": "oneway"
+   },
+   "query": "비엣젯 특가",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "비엣젯 12.12 특가 운임 소식",
+    "airlines": [
+     "비엣젯"
+    ],
+    "name": "12.12 더블데이 특가",
+    "book": {
+     "from": "2026-12-10",
+     "to": "2026-12-12"
+    },
+    "board": null,
+    "price": 129000,
+    "trip": "편도",
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-09",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-11T01:00:45.442Z",
+   "lastFound": "2026-12-11",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/warcraftgamemap/3556075|✈️비엣젯 더블데이 특가 ~12/12",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️비엣젯 더블데이 특가 ~12/12",
+     "desc": "",
+     "link": "https://cafe.naver.com/warcraftgamemap/3556075",
+     "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
+     "date": "2026-12-11T01:00:45.442Z",
+     "found": "2026-12-11",
+     "cards": [],
+     "airlines": [
+      "VJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남 항공권 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "비엣젯 더블데이 항공권 특가",
+      "airlines": [
+       "비엣젯"
+      ],
+      "name": "더블데이 특가",
+      "book": {
+       "from": null,
+       "to": "2026-12-12"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-11",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/minecraftpe/4031609|️ 놓치기 아까운 비엣젯 12.12 세일! 베트남 편도 12만 9천원부터",
+     "kind": "airline",
+     "community": true,
+     "title": "️ 놓치기 아까운 비엣젯 12.12 세일! 베트남 편도 12만 9천원부터",
+     "desc": "2027년 베트남 여행 항공권 , 더블데이 특가 로 미리 준비해 보세요! 비엣젯 한국- 베트남 노선 Eco 클래스 편도 총액이 129,000원부터입니다.",
+     "summary": [
+      "2027년 베트남 여행 항공권 , 더블데이 특가 로 미리 준비해 보세요! 비엣젯 한국- 베트남 노선 Eco 클래스 편도 총액이 129,000원부터입니다."
+     ],
+     "link": "https://cafe.naver.com/minecraftpe/4031609",
+     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
+     "date": "2026-12-11T01:00:45.442Z",
+     "found": "2026-12-11",
+     "cards": [],
+     "airlines": [
+      "VJ"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 129000,
+      "trip": "oneway"
+     },
+     "query": "베트남 항공권 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "비엣젯 12.12 특가 운임 소식",
+      "airlines": [
+       "비엣젯"
+      ],
+      "name": "12.12 세일",
+      "book": null,
+      "board": null,
+      "price": 129000,
+      "trip": "편도",
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-11",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/vinpearl/582642|2027 베트남 여행 준비! 비엣젯 12.12 더블데이 특가 , 편도 1",
+     "kind": "airline",
+     "community": true,
+     "title": "2027 베트남 여행 준비! 비엣젯 12.12 더블데이 특가 , 편도 129,000원부터",
+     "desc": "",
+     "link": "https://cafe.naver.com/vinpearl/582642",
+     "source": "네이버 카페 · 베트남 피크타임 푸꾸옥 나트랑 다낭 호치민 무이네 하노이 여행",
+     "date": "2026-12-11T01:00:45.442Z",
+     "found": "2026-12-11",
+     "cards": [],
+     "airlines": [
+      "VJ"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 129000,
+      "trip": "oneway"
+     },
+     "query": "베트남 항공권 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "비엣젯 12.12 특가 운임 소식",
+      "airlines": [
+       "비엣젯"
+      ],
+      "name": "12.12 더블데이 특가",
+      "book": null,
+      "board": null,
+      "price": 129000,
+      "trip": "편도",
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-11",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/warcraftgamemap/3554677|비엣젯 특가 !!! 잡아가세요!!",
+     "kind": "airline",
+     "community": true,
+     "title": "비엣젯 특가 !!! 잡아가세요!!",
+     "desc": "❤️ 비엣젯 항공 에서 크리스마스를 맞아 12.12 항공권 특가 프로모션을 진행합니다.",
+     "summary": [
+      "❤️ 비엣젯 항공 에서 크리스마스를 맞아 12.12 항공권 특가 프로모션을 진행합니다."
+     ],
+     "link": "https://cafe.naver.com/warcraftgamemap/3554677",
+     "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
+     "date": "2026-12-09T05:00:42.200Z",
+     "found": "2026-12-09",
+     "cards": [],
+     "airlines": [
+      "VJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남 항공권 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "비엣젯 항공권 특가 프로모션",
+      "airlines": [
+       "비엣젯"
+      ],
+      "name": "12.12 항공권 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-09",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "http://www.4th.kr/news/articleView.html|[경제소식] KB금융, 음악으로 고객과 소통…별방 수면회 개최",
+   "kind": "card",
+   "title": "[경제소식] KB금융, 음악으로 고객과 소통…별방 수면회 개최",
+   "desc": "디자인과 항공권 을 모티브로 한 디자인을 우선 출시한다. 세계 주요 도시를 표시한 목적지 보드 디자인은 내년 1월 중 공개할 예정이다. 신규 카드 출시를 기념한 고객 이벤트 는 내년 2월 28일까지 운영한다. 우리카드...",
+   "summary": [
+    "디자인과 항공권 을 모티브로 한 디자인을 우선 출시한다.",
+    "세계 주요 도시를 표시한 목적지 보드 디자인은 내년 1월 중 공개할 예정이다.",
+    "신규 카드 출시를 기념한 고객 이벤트 는 내년 2월 28일까지 운영한다."
+   ],
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2123565",
+   "source": "네이버 뉴스",
+   "date": "2026-12-07T01:36:00.000Z",
+   "found": "2026-12-07",
+   "cards": [
+    "우리카드"
+   ],
+   "airlines": [
+    "KE"
+   ],
+   "countries": [
+    "미국"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "베트남 항공권 {특가말}",
+   "bodyAt": "2026-12-07",
+   "body": [
+    "항공기에 탑승한 춘식이 등 카카오프렌즈 캐릭터 디자인과 항공권을 모티브로 한 디자인을 우선 출시한다.",
+    "세계 주요 도시를 표시한 목적지 보드 디자인은 내년 1월 중 공개할 예정이다.",
+    "신규 카드 출시를 기념한 고객 이벤트는 내년 2월 28일까지 운영한다.",
+    "현대해상은 SK와 공동으로 추진하는 미래인재 양성사업의 일환인 ‘트레일마크 프론티어’ 1기 참가자를 13일까지 모집한다고 7일 밝혔다.",
+    "참가자 선발은 2027년 1월 이뤄지며 모집 인원은 총 60명이다.",
+    "선발된 청년들은 2월부터 4주간 합숙 교육을 받은 후 춘천·옥천·제천·곡성·청송 등 5개 지역에서 8개월간 활동하게 된다.",
+    "전체 교육과 활동 기간은 9개월이다.",
+    "개인별 활동 지원금은 1000만원이며 프로그램 수료자가 현대해상 입사 전형에 지원할 경우 채용 우대 혜택도 제공한다.",
+    "정경선 현대해상 최고지속가능책임자(CSO)는 “트레일마크가 또 하나의 스펙이 되기보다는, 청년이 자신만의 서사를 갖도록 돕고 싶다”며 “이번 프로젝트가 경험 제공에 그치지 않고, 교육과 평가, 채용 연계까지 이어질 수 있도록 기업이 함께하겠다”고 강조했다.",
+    "기부된 물품은 우리금융그룹 굿윌스토어를 통해 판매될 예정이다.",
+    "우리카드 관계자는 “최근 태블릿 PC의 사용 가능기간이 증가하고 있어 지속 사용이 가능한 기기를 전량 폐기하기 보다는 필요한 곳에 공급해 ESG를 실천할 수 있는 기회로 활용할 수 있기를 기대한다”고 말했다.",
+    "미래에셋자산운용은 'TIGER 머니마켓액티브 ETF(0043B0)'의 순자산이 이달 4일 기준 4조1524억원으로 집계됐다고 7일 밝혔다.",
+    "올해 8월 3조원을 돌파한 이후 약 4개월 만에 1조원 이상 증가한 규모다.",
+    "한국은행은 올해 기준금리를 세 차례 인상해 연 2.50%에서 3.25%로 높였다.",
+    "한국거래소 자료를 인용한 미래에셋자산운용 발표에 따르면 이달 4일 종가 기준 TIGER 머니마켓액티브 ETF의 최근 6개월 연환산 수익률은 3.7%다.",
+    "상품의 연간 총보수는 0.04%로 동종 ETF 가운데 최저 수준이다.",
+    "미래에셋자산운용 관계자는 \"투자 대기기간이 길어질수록 작은 수익률 차이도 쌓이는 만큼 머니마켓 ETF를 선택할 때는 기간별 운용성과와 보수를 함께 살펴볼 필요가 있다\"고 말했다.",
+    "삼성자산운용, 퇴직연금 30% 운용에 ETF 5종 제시",
+    "삼성자산운용은 확정기여형(DC) 퇴직연금과 개인형퇴직연금(IRP)이 주식형 펀드와 ETF 등 위험자산에 적립금의 최대 70%까지 투자할 수 있다고 7일 밝혔다.",
+    "나머지 30%는 위험자산 투자한도 적용을 받지 않는 상품으로 운용해야 한다.",
+    "삼성자산운용은 이 같은 운용 규정에 맞춰 퇴직연금 계좌에서 적립금의 100%까지 투자할 수 있는 KODEX ETF 5종을 추천했다.",
+    "KODEX 삼성전자SK하이닉스채권혼합50은 삼성전자와 SK하이닉스를 각각 약 25% 편입한다.",
+    "11월 10일 상장한 KODEX 미국나스닥100미국채혼합50은 미국 나스닥100 지수와 만기 1~3개월의 미국 국채에 각각 약 50%를 투자한다.",
+    "한국투자증권, ISA 신규 가입 고객에 최대 104만원 혜택",
+    "한국투자증권이 연말 개인종합자산관리계좌(ISA) 신규 가입 고객을 대상으로 최대 104만원 상당의 혜택을 제공한다."
+   ],
+   "ai": {
+    "v": 2,
+    "cv": 3,
+    "card": {
+     "ok": false,
+     "why": "카드 신상품 출시·이벤트 소식",
+     "cards": [],
+     "use": null,
+     "airlines": [],
+     "countries": [],
+     "amount": null,
+     "pct": null,
+     "min": null,
+     "period": null
+    },
+    "at": "2026-12-07",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-11T00:12:00.000Z",
+   "lastFound": "2026-12-11",
+   "more": [
+    {
+     "id": "https://www.raonnews.com/news/article.html|수수료 없는 삼성페이 연간 결제 금액 100조 돌파",
+     "kind": "card",
+     "title": "수수료 없는 삼성페이 연간 결제 금액 100조 돌파",
+     "desc": "현재 삼성 월렛에는 디지털 신분증부터 멤버십, 항공권 , 디지털 키 등 일상에 필요한 기능이 담겨 있다.... 삼성 카드 , 우리카드 , BC 카드 , 롯데 카드 등 주요 파트너사와 함께 온오프라인 할인 이벤트를 진행한다. 사진...",
+     "summary": [
+      "현재 삼성 월렛에는 디지털 신분증부터 멤버십, 항공권 , 디지털 키 등 일상에 필요한 기능이 담겨 있다.",
+      "삼성 카드 , 우리카드 , BC 카드 , 롯데 카드 등 주요 파트너사와 함께 온오프라인 할인 이벤트를 진행한다."
+     ],
+     "link": "https://www.raonnews.com/news/article.html?no=63449",
+     "source": "네이버 뉴스",
+     "date": "2026-12-08T04:20:00.000Z",
+     "found": "2026-12-08",
+     "cards": [
+      "우리카드"
+     ],
+     "airlines": [],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "우리카드 항공권 할인",
+     "bodyAt": "2026-12-08",
+     "body": [
+      "현재 삼성 월렛에는 디지털 신분증부터 멤버십, 항공권, 디지털 키 등 일상에 필요한 기능이 담겨 있다.",
+      "애플페이의 경우 0.15%의 수수료를 받는 것으로 알려지고 있다.",
+      "지난 2016년 당시 국내 간편 결제 시장 규모는 약 23조5000억원 내외였다.",
+      "지난해 기준으로 보면 삼성페이 결제금액이 전체의 25%를 차지하는 것으로 추산된다."
+     ],
+     "ai": {
+      "v": 2,
+      "cv": 3,
+      "card": {
+       "ok": false,
+       "why": "간편결제 실적·수수료 소식",
+       "cards": [],
+       "use": null,
+       "airlines": [],
+       "countries": [],
+       "amount": null,
+       "pct": null,
+       "min": null,
+       "period": null
+      },
+      "at": "2026-12-08",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://theviewers.co.kr/View.aspx|[유통갤러리] 쿠팡로지스틱스서비스, 혹한기 배송기사 건강관리 外",
+     "kind": "card",
+     "title": "[유통갤러리] 쿠팡로지스틱스서비스, 혹한기 배송기사 건강관리 外",
+     "desc": "구글플레이 기프트코드는 8%, 밀리의서재 전자책 12개월 구독권은 30% 할인 판매한다. 해외여행 을 준비하는... ◆배민- 우리카드 , 포인트 적립 카드 선봬 배달의민족(배민)이 우리카드 와 함께 전월 실적 조건 없이...",
+     "summary": [
+      "구글플레이 기프트코드는 8%, 밀리의서재 전자책 12개월 구독권은 30% 할인 판매한다.",
+      "해외여행 을 준비하는...",
+      "◆배민- 우리카드 , 포인트 적립 카드 선봬 배달의민족(배민)이 우리카드 와 함께 전월 실적 조건 없이…"
+     ],
+     "link": "https://theviewers.co.kr/View.aspx?No=4353476",
+     "source": "네이버 뉴스",
+     "date": "2026-12-11T00:12:00.000Z",
+     "found": "2026-12-11",
+     "cards": [
+      "우리카드"
+     ],
+     "airlines": [],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "우리카드 해외여행 할인",
+     "bodyAt": "2026-12-11",
+     "ai": {
+      "v": 2,
+      "cv": 3,
+      "card": {
+       "ok": false,
+       "why": "유통 소식 모음, 여행결제 혜택 아님",
+       "cards": [],
+       "use": null,
+       "airlines": [],
+       "countries": [],
+       "amount": null,
+       "pct": null,
+       "min": null,
+       "period": null
+      },
+      "at": "2026-12-11",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.safetimes.co.kr/news/articleView.html|[오늘의 주요일정·10일] 한성숙 국무총리, 국가정책조정회의",
+     "kind": "card",
+     "title": "[오늘의 주요일정·10일] 한성숙 국무총리, 국가정책조정회의",
+     "desc": "대리수술 특가 법 고발 관련 기자회견] 15:40 염태영 의원, [지방재정 정상화 촉구 기자회견] ■ 시민단체... 프로배구= 대한항공 -우리카드(인천 계양체육관) GS칼텍스-현대건설(서울 장충체육관·이상 19시)...",
+     "summary": [
+      "대리수술 특가 법 고발 관련 기자회견] 15:40 염태영 의원, [지방재정 정상화 촉구 기자회견] ■ 시민단체...",
+      "프로배구= 대한항공 -우리카드(인천 계양체육관) GS칼텍스-현대건설(서울 장충체육관·이상 19시)…"
+     ],
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248381",
+     "source": "네이버 뉴스",
+     "date": "2026-12-09T22:06:00.000Z",
+     "found": "2026-12-10",
+     "cards": [
+      "우리카드"
+     ],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 {특가말}",
+     "bodyAt": "2026-12-10",
+     "ai": {
+      "v": 2,
+      "cv": 3,
+      "card": {
+       "ok": false,
+       "why": "주요일정·스포츠 경기 소식",
+       "cards": [],
+       "use": null,
+       "airlines": [],
+       "countries": [],
+       "amount": null,
+       "pct": null,
+       "min": null,
+       "period": null
+      },
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://thetravelnews.co.kr/2026/12/philippine-airlines-tag-and-go-manila-2027/|필리핀항공, 마닐라 왕복 항공권 4매 증정…1월 10일까지 친구 태그 이",
+   "kind": "airline",
+   "title": "필리핀항공, 마닐라 왕복 항공권 4매 증정…1월 10일까지 친구 태그 이벤트",
+   "desc": "필리핀항공이 2027년 1월 10일까지 마닐라 왕복 항공권 증정 이벤트를 진행한다. 인천·부산 출발 각 2매씩 총 4매를 제공하며, 인스타그램 친구 태그와 카카오톡 채널 추가, 응모 절차 및 당첨자 발표 일정을 안내한다.",
+   "summary": [
+    "필리핀항공이 2027년 1월 10일까지 마닐라 왕복 항공권 증정 이벤트를 진행한다.",
+    "인천·부산 출발 각 2매씩 총 4매를 제공하며, 인스타그램 친구 태그와 카카오톡 채널 추가, 응모 절차 및 당첨자 발표 일정을 안내한다."
+   ],
+   "link": "https://thetravelnews.co.kr/2026/12/philippine-airlines-tag-and-go-manila-2027/",
+   "source": "여행레저신문",
+   "date": "2026-12-09T16:00:00.000Z",
+   "found": "2026-12-10",
+   "cards": [],
+   "airlines": [
+    "PR"
+   ],
+   "countries": [
+    "필리핀"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "필리핀 항공권 {특가말}",
+   "bodyAt": "2026-12-10",
+   "body": [
+    "필리핀항공이 2027년 새해 여행을 앞두고 한국 고객을 대상으로 마닐라 왕복 항공권 증정 이벤트를 진행한다.",
+    "접수는 1월 10일까지이며 당첨자는 1월 15일 발표한다.",
+    "필리핀항공은 10일 한국 고객을 대상으로 ‘Tag & Go to the Philippines’ 이벤트를 진행한다고 밝혔다.",
+    "지난 12월 4일 시작된 이번 행사는 2027년 1월 10일까지 이어진다.",
+    "댓글만으로는 응모 완료되지 않아…참여 인증까지 필요",
+    "이어 필리핀항공 카카오톡 채널을 친구 추가한다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": false,
+    "why": "항공권 증정 이벤트, 운임 할인 아님",
+    "airlines": [
+     "필리핀항공"
+    ],
+    "name": "Tag & Go to the Philippines",
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": true,
+    "at": "2026-12-10",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-11T00:06:30.000Z",
+   "lastFound": "2026-12-11",
+   "more": [
+    {
+     "id": "2dl95MDdqeWZ4TTFVaEEyQk9INEwtS1ZtOUVSc3BXV2J0ZW9jX1JHN2NPejQ2ejFJRURNNXZoNlRUdnNYWktQb2Y3T1dSc0xtQUR5SHJCdnR6ZjU1aHdxRVE|필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027",
+     "kind": "airline",
+     "title": "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해",
+     "desc": "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해 스페셜타임스",
+     "summary": [
+      "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해 스페셜타임스…"
+     ],
+     "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496513",
+     "source": "스페셜타임스",
+     "date": "2026-12-10T00:18:54.000Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "PR"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "필리핀 항공권 {특가말}",
+     "bodyAt": "2026-12-10",
+     "body": [
+      "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해",
+      "필리핀항공이 2027년 새해를 맞아 한국 고객을 대상으로 무료 왕복 항공권을 증정하는 ‘Tag & Go to the Philippines’ 인스타그램 이벤트를 진행한다.",
+      "필리핀항공이 한국 고객을 대상으로 무료 왕복 항공권을 증정하는 ‘Tag & Go’ 인스타그램 이벤트를 진행한다",
+      "이벤트는 오는 2027년 1월 10일까지 진행되며, 당첨자는 1월 15일 발표될 예정이다.",
+      "1941년 설립된 필리핀항공은 필리핀 국적의 풀서비스 항공사(FSC)로, 인천과 부산에서 필리핀을 연결하는 직항 노선을 운영하고 있다.",
+      "· 배포 : 2026년 12월 10일 오전 9시 00분"
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권 추첨 증정 이벤트",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "A0QWxzMVhJRE95NVdIQVVxVHcwaG5KUkZRa0NpVm0wUlNoVk1uZW9DZ2NjUXg2aDYtT1BwbS1BM3dkejAxU3EyREV0TFVyaUt1NndKWGJsWElVYmVYaDBpUQ|필리핀항공, 무료 항공권 증정 이벤트…인천·부산~마닐라 왕복 총 4매",
+     "kind": "airline",
+     "title": "필리핀항공, 무료 항공권 증정 이벤트…인천·부산~마닐라 왕복 총 4매",
+     "desc": "필리핀항공, 무료 항공권 증정 이벤트…인천·부산~마닐라 왕복 총 4매 www.seou1.com",
+     "summary": [
+      "필리핀항공, 무료 항공권 증정 이벤트…인천·부산~마닐라 왕복 총 4매 www.seou1.com…"
+     ],
+     "link": "https://www.seou1.com/news/articleView.html?idxno=15216",
+     "source": "www.seou1.com",
+     "date": "2026-12-10T00:20:15.000Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "PR"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "마닐라 항공권 {특가말}",
+     "bodyAt": "2026-12-10",
+     "body": [
+      "필리핀항공, 무료 항공권 증정 이벤트…인천·부산~마닐라 왕복 총 4매",
+      "함께 여행하고 싶은 친구를 태그하고 필리핀으로 떠나는 ‘Tag & Go’ 이벤트…12월 4일부터 내년 1월 10일까지 공식 인스타그램을 통해 참여 가능",
+      "【 서울 = 상호문화뉴스 】 이수진 기자 = 필리핀항공이 2027년 새해를 맞아 한국 고객을 대상으로 무료 왕복 항공권을 증정하는 'Tag & Go to the Philippines' 인스타그램 이벤트를 진행한다.",
+      "이벤트는 오는 2027년 1월 10일까지 진행되며, 당첨자는 1월 15일 발표될 예정이다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권 증정 이벤트, 운임 할인 아님",
+      "airlines": [
+       "필리핀항공"
+      ],
+      "name": "Tag & Go to the Philippines",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "NVElRYUZfam9uYnl5ekI2YnJNNDBhZVZMeE1pNDNEZGhaQVFPUEM1TGR4R3g2N0ZmR2RNVkNZNVpOaGoyaVFsNzZVNG11SGZoNkppZ01URmF6eE5iM2d1MTE|필리핀항공, 새해 여행 이벤트…마닐라 왕복 항공권 4매 증정",
+     "kind": "airline",
+     "title": "필리핀항공, 새해 여행 이벤트…마닐라 왕복 항공권 4매 증정",
+     "desc": "필리핀항공, 새해 여행 이벤트…마닐라 왕복 항공권 4매 증정 숙박매거진",
+     "summary": [
+      "필리핀항공, 새해 여행 이벤트…마닐라 왕복 항공권 4매 증정 숙박매거진…"
+     ],
+     "link": "http://www.sukbakmagazine.com/news/articleView.html?idxno=70269",
+     "source": "숙박매거진",
+     "date": "2026-12-10T01:11:11.000Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "PR"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "필리핀 항공권 {특가말}",
+     "bodyAt": "2026-12-10",
+     "body": [
+      "필리핀항공, 새해 여행 이벤트…마닐라 왕복 항공권 4매 증정",
+      "필리핀항공이 한국 고객에게 왕복 항공권 총 4매를 제공하는 ‘Tag & Go to the Philippines’ 이벤트를 인스타그램에서 진행한다.",
+      "2027년 새해를 맞아 마련한 행사로, 참여 기간은 12월 4일부터 내년 1월 10일까지다.",
+      "필리핀항공 카카오톡 채널도 친구로 추가해야 하며, 인스타그램 프로필에 있는 링크에서 희망 노선(인천-마닐라 또는 부산-마닐라)과 참여 인증 정보를 제출해야 응모가 끝난다.",
+      "필리핀항공은 필리핀 여행에 대한 관심과 브랜드 인지도를 높이고 국내 고객과 소통하고자 이번 행사를 마련했다.",
+      "1941년 설립된 필리핀 국적 풀서비스 항공사(FSC)로, 인천과 부산을 출발해 필리핀으로 향하는 직항편을 운항하고 있다.",
+      "당첨자 발표는 1월 15일로 예정돼 있다.",
+      "여기어때, 베이징 숙소 최대 13만원 쿠폰…설 연휴 체크인 가능",
+      "‘문화가 있는 날’ 확대 후 영화관 이용객 35.2% 증가"
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권 증정 이벤트, 운임 할인 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "TE5zckx1M1JyazRjU0UzMkN3Wi03cm1sN0pzYjRiTnhRai03U01tU0NPMzhtYWFuenRyZDRiQ01pN21RRi12TXRTZTVLZGY4aGl0Q2ZyRDdHdFNVMnlQLW40|필리핀항공, 친구와 함께 떠나는 새해 여행… 무료 항공권 증정 이벤트",
+     "kind": "airline",
+     "title": "필리핀항공, 친구와 함께 떠나는 새해 여행… 무료 항공권 증정 이벤트",
+     "desc": "필리핀항공, 친구와 함께 떠나는 새해 여행… 무료 항공권 증정 이벤트 뉴스와이어",
+     "summary": [
+      "필리핀항공, 친구와 함께 떠나는 새해 여행… 무료 항공권 증정 이벤트 뉴스와이어…"
+     ],
+     "link": "https://www.newswire.co.kr/newsRead.php?no=1049140",
+     "source": "뉴스와이어",
+     "date": "2026-12-10T00:00:00.000Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "PR"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 필리핀 {특가말}",
+     "bodyAt": "2026-12-10",
+     "body": [
+      "필리핀항공, 친구와 함께 떠나는 새해 여행… 무료 항공권 증정 이벤트"
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권 증정 이벤트, 운임 할인 아님",
+      "airlines": [
+       "필리핀항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "U4SmdDcF82cHN4SmdsOGlSSWU1MXBQU2ZJSWZwc0dfQTBOazF5RkVtZjFydGZLUTVRSDR2Ym1wQVcwNWVPUGludmhKZGRLaWhzVXNBWXlGT3dfc3cyQUx0dw|필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션",
+     "kind": "airline",
+     "title": "필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션 진행",
+     "desc": "필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션 진행 디스커버리뉴스(DISCOVERYNEWS)",
+     "summary": [
+      "필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션 진행 디스커버리뉴스(DISCOVERYNEWS)…"
+     ],
+     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1109278",
+     "source": "디스커버리뉴스(DISCOVERYNEWS)",
+     "date": "2026-12-10T00:43:42.000Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "PR"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "필리핀 항공권 {특가말}",
+     "bodyAt": "2026-12-10",
+     "body": [
+      "필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션 진행",
+      "- 내년 1월 10일까지 공식 인스타그램 및 카카오톡 채널 연동한 온라인 참여 방식 운영",
+      "필리핀항공은 2027년 새해를 앞두고 한국 거주 이용자를 대상으로 왕복 항공권을 제공하는 ‘Tag & Go to the Philippines’ 온라인 이벤트를 진행한다.",
+      "12월 4일부터 내년 1월 10일까지 운영… SNS 댓글 및 희망 노선 정보 접수 방식",
+      "운영 기간은 지난 12월 4일부터 오는 2027년 1월 10일까지다.",
+      "인천·부산 출발 마닐라 왕복 항공권 총 4매 배정… 내년 1월 15일 결과 발표",
+      "필리핀항공은 오는 2027년 1월 10일 응모 접수를 마감한 뒤 추첨 절차를 거쳐 1월 15일 최종 당첨자를 발표할 예정이다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권은 경품, 운임 할인 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "FuZ3d6TlBfZ2phR3RoU19YbWhTRDdyd1VLTTlKeS1Mcjg2cUhNMGdYMGFlUGlfam5EVURlTHgzcTZEYXJ1eE5oc2hJeVBDZjI5QVNkWnR1a0o5WWtYZGI0Tg|필리핀항공 '무료 왕복 항공권' 이벤트 진행...\"브랜드 인지도 확대\"",
+     "kind": "airline",
+     "title": "필리핀항공 '무료 왕복 항공권' 이벤트 진행...\"브랜드 인지도 확대\"",
+     "desc": "필리핀항공 '무료 왕복 항공권' 이벤트 진행...\"브랜드 인지도 확대\" 도농라이프타임즈",
+     "summary": [
+      "필리핀항공 '무료 왕복 항공권' 이벤트 진행...\"브랜드 인지도 확대\" 도농라이프타임즈…"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xRWliaDNUVS1JRGFuZ3d6TlBfZ2phR3RoU19YbWhTRDdyd1VLTTlKeS1Mcjg2cUhNMGdYMGFlUGlfam5EVURlTHgzcTZEYXJ1eE5oc2hJeVBDZjI5QVNkWnR1a0o5WWtYZGI0Tg?oc=5",
+     "source": "도농라이프타임즈",
+     "date": "2026-12-10T11:57:08.000Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "PR"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "필리핀 항공권 {특가말}",
+     "bodyAt": "2026-12-10",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권 증정 이벤트, 운임 할인 아님",
+      "airlines": [
+       "필리핀항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "ZHZ19VR0hsWDVtVEZxbXJVQ1FQZzFWWHVqVE5GMnhxWXhqbW5zRnBzY1V5UGRRa2tuYzRtdEpaQkYwZFU4Z1hzWXFhWDVhVmN3Q3FGVXd2WE1BdEI5Zl9Bdw|필리핀항공, 새해맞이 ‘Tag & Go’ 이벤트… 인천·부산~마닐라 무료",
+     "kind": "airline",
+     "title": "필리핀항공, 새해맞이 ‘Tag & Go’ 이벤트… 인천·부산~마닐라 무료 항공권 증정 ㅣ Philippine Airlines Launches New Year ‘Tag & Go’ Giveaway Offering Free Round-Trip Tickets from Incheon and Busan",
+     "desc": "필리핀항공, 새해맞이 ‘Tag & Go’ 이벤트… 인천·부산~마닐라 무료 항공권 증정 ㅣ Philippine Airlines Launches New Year ‘Tag & Go’ Giveaway Offering Free Round-Trip Tickets from Incheon and Busan 글로벌휴먼타임즈",
+     "summary": [
+      "필리핀항공, 새해맞이 ‘Tag & Go’ 이벤트… 인천·부산~마닐라 무료 항공권 증정 ㅣ Philippine Airlines Launches New Year ‘Tag & Go’ Giveaway Offering Free Round-…"
+     ],
+     "link": "https://www.globalhumantimes.kr/news/articleView.html?idxno=6314",
+     "source": "글로벌휴먼타임즈",
+     "date": "2026-12-11T00:06:30.000Z",
+     "found": "2026-12-11",
+     "cards": [],
+     "airlines": [
+      "PR"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "필리핀 항공권 {특가말}",
+     "bodyAt": "2026-12-11",
+     "body": [
+      "필리핀항공, 새해맞이 ‘Tag & Go’ 이벤트… 인천·부산~마닐라 무료 항공권 증정 ㅣ Philippine Airlines Launches New Year ‘Tag & Go’ Giveaway Offering Free Round-Trip Tickets from Incheon and Busan",
+      "[글로벌휴먼타임즈=김은체 기자] 필리핀항공 (Philippine Airlines)이 2027년 새해를 맞아 한국 고객과의 소통을 강화하고 필리핀 여행 수요를 확대하기 위한 특별 프로모션에 나선다.",
+      "필리핀항공 은 오는 2027년 1월 10일까지 공식 인스타그램 을 통해 무료 왕복 항공권을 증정하는 ‘Tag & Go to the Philippines’ 이벤트를 진행한다고 밝혔다.",
+      "필리핀항공 한국 공식 인스타그램 계정 (@flypalkr)을 팔로우한 뒤, 이벤트 게시물에 방문하고 싶은 필리핀 여행지와 동반하고 싶은 친구를 태그해 댓글을 작성하면 된다.",
+      "이어 필리핀항공 카카오톡 채널을 추가하고, 인스타그램 프로필에 연결된 링크를 통해 희망 노선(인천~마닐라 또는 부산~마닐라)과 응모 인증 정보를 제출하면 최종 접수된다.",
+      "필리핀항공 은 추첨을 통해 선정된 총 2명의 당첨자에게 동반 1인과 함께 이용할 수 있는 왕복 항공권을 제공한다.",
+      "수도권뿐만 아니라 영남권 출발 노선까지 포함해 지역 고객들의 편의성과 참여 폭을 넓힌 것이 특징이다.",
+      "응모는 2027년 1월 10일 마감되며, 최종 당첨자는 1월 15일 발표될 예정이다.",
+      "[GlobalHumanTimes=Seoul, South Korea] Philippine Airlines is launching a special New Year social media promotion aimed at strengthening engagement with South Korean travelers and boosting tourism demand to the Philippi…"
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권 증정 이벤트, 운임 할인 아님",
+      "airlines": [
+       "필리핀항공"
+      ],
+      "name": "Tag & Go to the Philippines",
+      "book": {
+       "from": null,
+       "to": "2027-01-10"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-11",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
    "id": "c:https://cafe.naver.com/move79/6288782|에어프레미아 항공 도쿄 왕복 총액 27만원 올해 마지막 세일이래요",
    "kind": "airline",
    "community": true,
@@ -2673,344 +5013,6 @@
       "pct": null,
       "seoul": null,
       "at": "2026-12-03",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
-   "id": "https://thetravelnews.co.kr/2026/12/philippine-airlines-tag-and-go-manila-2027/|필리핀항공, 마닐라 왕복 항공권 4매 증정…1월 10일까지 친구 태그 이",
-   "kind": "airline",
-   "title": "필리핀항공, 마닐라 왕복 항공권 4매 증정…1월 10일까지 친구 태그 이벤트",
-   "desc": "필리핀항공이 2027년 1월 10일까지 마닐라 왕복 항공권 증정 이벤트를 진행한다. 인천·부산 출발 각 2매씩 총 4매를 제공하며, 인스타그램 친구 태그와 카카오톡 채널 추가, 응모 절차 및 당첨자 발표 일정을 안내한다.",
-   "summary": [
-    "필리핀항공이 2027년 1월 10일까지 마닐라 왕복 항공권 증정 이벤트를 진행한다.",
-    "인천·부산 출발 각 2매씩 총 4매를 제공하며, 인스타그램 친구 태그와 카카오톡 채널 추가, 응모 절차 및 당첨자 발표 일정을 안내한다."
-   ],
-   "link": "https://thetravelnews.co.kr/2026/12/philippine-airlines-tag-and-go-manila-2027/",
-   "source": "여행레저신문",
-   "date": "2026-12-09T16:00:00.000Z",
-   "found": "2026-12-10",
-   "cards": [],
-   "airlines": [
-    "PR"
-   ],
-   "countries": [
-    "필리핀"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "필리핀 항공권 {특가말}",
-   "bodyAt": "2026-12-10",
-   "body": [
-    "필리핀항공이 2027년 새해 여행을 앞두고 한국 고객을 대상으로 마닐라 왕복 항공권 증정 이벤트를 진행한다.",
-    "접수는 1월 10일까지이며 당첨자는 1월 15일 발표한다.",
-    "필리핀항공은 10일 한국 고객을 대상으로 ‘Tag & Go to the Philippines’ 이벤트를 진행한다고 밝혔다.",
-    "지난 12월 4일 시작된 이번 행사는 2027년 1월 10일까지 이어진다.",
-    "댓글만으로는 응모 완료되지 않아…참여 인증까지 필요",
-    "이어 필리핀항공 카카오톡 채널을 친구 추가한다."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": false,
-    "why": "항공권 증정 이벤트, 운임 할인 아님",
-    "airlines": [
-     "필리핀항공"
-    ],
-    "name": "Tag & Go to the Philippines",
-    "book": null,
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": true,
-    "at": "2026-12-10",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-10T11:57:08.000Z",
-   "lastFound": "2026-12-10",
-   "more": [
-    {
-     "id": "2dl95MDdqeWZ4TTFVaEEyQk9INEwtS1ZtOUVSc3BXV2J0ZW9jX1JHN2NPejQ2ejFJRURNNXZoNlRUdnNYWktQb2Y3T1dSc0xtQUR5SHJCdnR6ZjU1aHdxRVE|필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027",
-     "kind": "airline",
-     "title": "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해",
-     "desc": "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해 스페셜타임스",
-     "summary": [
-      "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해 스페셜타임스…"
-     ],
-     "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496513",
-     "source": "스페셜타임스",
-     "date": "2026-12-10T00:18:54.000Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "PR"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "필리핀 항공권 {특가말}",
-     "bodyAt": "2026-12-10",
-     "body": [
-      "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해",
-      "필리핀항공이 2027년 새해를 맞아 한국 고객을 대상으로 무료 왕복 항공권을 증정하는 ‘Tag & Go to the Philippines’ 인스타그램 이벤트를 진행한다.",
-      "필리핀항공이 한국 고객을 대상으로 무료 왕복 항공권을 증정하는 ‘Tag & Go’ 인스타그램 이벤트를 진행한다",
-      "이벤트는 오는 2027년 1월 10일까지 진행되며, 당첨자는 1월 15일 발표될 예정이다.",
-      "1941년 설립된 필리핀항공은 필리핀 국적의 풀서비스 항공사(FSC)로, 인천과 부산에서 필리핀을 연결하는 직항 노선을 운영하고 있다.",
-      "· 배포 : 2026년 12월 10일 오전 9시 00분"
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공권 추첨 증정 이벤트",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "A0QWxzMVhJRE95NVdIQVVxVHcwaG5KUkZRa0NpVm0wUlNoVk1uZW9DZ2NjUXg2aDYtT1BwbS1BM3dkejAxU3EyREV0TFVyaUt1NndKWGJsWElVYmVYaDBpUQ|필리핀항공, 무료 항공권 증정 이벤트…인천·부산~마닐라 왕복 총 4매",
-     "kind": "airline",
-     "title": "필리핀항공, 무료 항공권 증정 이벤트…인천·부산~마닐라 왕복 총 4매",
-     "desc": "필리핀항공, 무료 항공권 증정 이벤트…인천·부산~마닐라 왕복 총 4매 www.seou1.com",
-     "summary": [
-      "필리핀항공, 무료 항공권 증정 이벤트…인천·부산~마닐라 왕복 총 4매 www.seou1.com…"
-     ],
-     "link": "https://www.seou1.com/news/articleView.html?idxno=15216",
-     "source": "www.seou1.com",
-     "date": "2026-12-10T00:20:15.000Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "PR"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "마닐라 항공권 {특가말}",
-     "bodyAt": "2026-12-10",
-     "body": [
-      "필리핀항공, 무료 항공권 증정 이벤트…인천·부산~마닐라 왕복 총 4매",
-      "함께 여행하고 싶은 친구를 태그하고 필리핀으로 떠나는 ‘Tag & Go’ 이벤트…12월 4일부터 내년 1월 10일까지 공식 인스타그램을 통해 참여 가능",
-      "【 서울 = 상호문화뉴스 】 이수진 기자 = 필리핀항공이 2027년 새해를 맞아 한국 고객을 대상으로 무료 왕복 항공권을 증정하는 'Tag & Go to the Philippines' 인스타그램 이벤트를 진행한다.",
-      "이벤트는 오는 2027년 1월 10일까지 진행되며, 당첨자는 1월 15일 발표될 예정이다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공권 증정 이벤트, 운임 할인 아님",
-      "airlines": [
-       "필리핀항공"
-      ],
-      "name": "Tag & Go to the Philippines",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "NVElRYUZfam9uYnl5ekI2YnJNNDBhZVZMeE1pNDNEZGhaQVFPUEM1TGR4R3g2N0ZmR2RNVkNZNVpOaGoyaVFsNzZVNG11SGZoNkppZ01URmF6eE5iM2d1MTE|필리핀항공, 새해 여행 이벤트…마닐라 왕복 항공권 4매 증정",
-     "kind": "airline",
-     "title": "필리핀항공, 새해 여행 이벤트…마닐라 왕복 항공권 4매 증정",
-     "desc": "필리핀항공, 새해 여행 이벤트…마닐라 왕복 항공권 4매 증정 숙박매거진",
-     "summary": [
-      "필리핀항공, 새해 여행 이벤트…마닐라 왕복 항공권 4매 증정 숙박매거진…"
-     ],
-     "link": "http://www.sukbakmagazine.com/news/articleView.html?idxno=70269",
-     "source": "숙박매거진",
-     "date": "2026-12-10T01:11:11.000Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "PR"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "필리핀 항공권 {특가말}",
-     "bodyAt": "2026-12-10",
-     "body": [
-      "필리핀항공, 새해 여행 이벤트…마닐라 왕복 항공권 4매 증정",
-      "필리핀항공이 한국 고객에게 왕복 항공권 총 4매를 제공하는 ‘Tag & Go to the Philippines’ 이벤트를 인스타그램에서 진행한다.",
-      "2027년 새해를 맞아 마련한 행사로, 참여 기간은 12월 4일부터 내년 1월 10일까지다.",
-      "필리핀항공 카카오톡 채널도 친구로 추가해야 하며, 인스타그램 프로필에 있는 링크에서 희망 노선(인천-마닐라 또는 부산-마닐라)과 참여 인증 정보를 제출해야 응모가 끝난다.",
-      "필리핀항공은 필리핀 여행에 대한 관심과 브랜드 인지도를 높이고 국내 고객과 소통하고자 이번 행사를 마련했다.",
-      "1941년 설립된 필리핀 국적 풀서비스 항공사(FSC)로, 인천과 부산을 출발해 필리핀으로 향하는 직항편을 운항하고 있다.",
-      "당첨자 발표는 1월 15일로 예정돼 있다.",
-      "여기어때, 베이징 숙소 최대 13만원 쿠폰…설 연휴 체크인 가능",
-      "‘문화가 있는 날’ 확대 후 영화관 이용객 35.2% 증가"
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공권 증정 이벤트, 운임 할인 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "TE5zckx1M1JyazRjU0UzMkN3Wi03cm1sN0pzYjRiTnhRai03U01tU0NPMzhtYWFuenRyZDRiQ01pN21RRi12TXRTZTVLZGY4aGl0Q2ZyRDdHdFNVMnlQLW40|필리핀항공, 친구와 함께 떠나는 새해 여행… 무료 항공권 증정 이벤트",
-     "kind": "airline",
-     "title": "필리핀항공, 친구와 함께 떠나는 새해 여행… 무료 항공권 증정 이벤트",
-     "desc": "필리핀항공, 친구와 함께 떠나는 새해 여행… 무료 항공권 증정 이벤트 뉴스와이어",
-     "summary": [
-      "필리핀항공, 친구와 함께 떠나는 새해 여행… 무료 항공권 증정 이벤트 뉴스와이어…"
-     ],
-     "link": "https://www.newswire.co.kr/newsRead.php?no=1049140",
-     "source": "뉴스와이어",
-     "date": "2026-12-10T00:00:00.000Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "PR"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 필리핀 {특가말}",
-     "bodyAt": "2026-12-10",
-     "body": [
-      "필리핀항공, 친구와 함께 떠나는 새해 여행… 무료 항공권 증정 이벤트"
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공권 증정 이벤트, 운임 할인 아님",
-      "airlines": [
-       "필리핀항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "U4SmdDcF82cHN4SmdsOGlSSWU1MXBQU2ZJSWZwc0dfQTBOazF5RkVtZjFydGZLUTVRSDR2Ym1wQVcwNWVPUGludmhKZGRLaWhzVXNBWXlGT3dfc3cyQUx0dw|필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션",
-     "kind": "airline",
-     "title": "필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션 진행",
-     "desc": "필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션 진행 디스커버리뉴스(DISCOVERYNEWS)",
-     "summary": [
-      "필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션 진행 디스커버리뉴스(DISCOVERYNEWS)…"
-     ],
-     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1109278",
-     "source": "디스커버리뉴스(DISCOVERYNEWS)",
-     "date": "2026-12-10T00:43:42.000Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "PR"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "필리핀 항공권 {특가말}",
-     "bodyAt": "2026-12-10",
-     "body": [
-      "필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션 진행",
-      "- 내년 1월 10일까지 공식 인스타그램 및 카카오톡 채널 연동한 온라인 참여 방식 운영",
-      "필리핀항공은 2027년 새해를 앞두고 한국 거주 이용자를 대상으로 왕복 항공권을 제공하는 ‘Tag & Go to the Philippines’ 온라인 이벤트를 진행한다.",
-      "12월 4일부터 내년 1월 10일까지 운영… SNS 댓글 및 희망 노선 정보 접수 방식",
-      "운영 기간은 지난 12월 4일부터 오는 2027년 1월 10일까지다.",
-      "인천·부산 출발 마닐라 왕복 항공권 총 4매 배정… 내년 1월 15일 결과 발표",
-      "필리핀항공은 오는 2027년 1월 10일 응모 접수를 마감한 뒤 추첨 절차를 거쳐 1월 15일 최종 당첨자를 발표할 예정이다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공권은 경품, 운임 할인 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "FuZ3d6TlBfZ2phR3RoU19YbWhTRDdyd1VLTTlKeS1Mcjg2cUhNMGdYMGFlUGlfam5EVURlTHgzcTZEYXJ1eE5oc2hJeVBDZjI5QVNkWnR1a0o5WWtYZGI0Tg|필리핀항공 '무료 왕복 항공권' 이벤트 진행...\"브랜드 인지도 확대\"",
-     "kind": "airline",
-     "title": "필리핀항공 '무료 왕복 항공권' 이벤트 진행...\"브랜드 인지도 확대\"",
-     "desc": "필리핀항공 '무료 왕복 항공권' 이벤트 진행...\"브랜드 인지도 확대\" 도농라이프타임즈",
-     "summary": [
-      "필리핀항공 '무료 왕복 항공권' 이벤트 진행...\"브랜드 인지도 확대\" 도농라이프타임즈…"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xRWliaDNUVS1JRGFuZ3d6TlBfZ2phR3RoU19YbWhTRDdyd1VLTTlKeS1Mcjg2cUhNMGdYMGFlUGlfam5EVURlTHgzcTZEYXJ1eE5oc2hJeVBDZjI5QVNkWnR1a0o5WWtYZGI0Tg?oc=5",
-     "source": "도농라이프타임즈",
-     "date": "2026-12-10T11:57:08.000Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "PR"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "필리핀 항공권 {특가말}",
-     "bodyAt": "2026-12-10",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공권 증정 이벤트, 운임 할인 아님",
-      "airlines": [
-       "필리핀항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
       "model": "deepseek-v4-flash"
      }
     }
@@ -8069,1483 +10071,6 @@
    "lastFound": "2026-12-10"
   },
   {
-   "id": "c:https://cafe.naver.com/grownman/1186741|(정보)진에어 블랙프라이데이! | JIN(진)짜 혜택이 이륙한다",
-   "kind": "airline",
-   "community": true,
-   "title": "(정보)진에어 블랙프라이데이! | JIN(진)짜 혜택이 이륙한다",
-   "desc": "블랙 항공권 초특가 할인 할인 혜택: 항공 운임 최대 15% 할인 대상 노선: 국제선 54개 노선 프로모션 코드 : 26BLACKLJ 구매 기간: 2026년 11월 13일 ~ 11월 27일 탑승 기간: 2026년 11월 13일 ~ 2027년 3월 27일 2.",
-   "summary": [
-    "블랙 항공권 초특가 할인 할인 혜택: 항공 운임 최대 15% 할인 대상 노선: 국제선 54개 노선 프로모션 코드 : 26BLACKLJ 구매 기간: 2026년 11월 13일 ~ 11월 27일 탑승 기간: 2026년 11월 13일 ~…"
-   ],
-   "link": "https://cafe.naver.com/grownman/1186741",
-   "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-   "date": "2026-11-13T05:00:40.211Z",
-   "found": "2026-11-13",
-   "cards": [],
-   "airlines": [
-    "LJ"
-   ],
-   "countries": [
-    "일본",
-    "베트남",
-    "마카오"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 30000,
-    "trip": "oneway?"
-   },
-   "query": "항공권 할인코드",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "진에어 블프 항공권 특가",
-    "airlines": [
-     "진에어"
-    ],
-    "name": "블랙프라이데이 특가",
-    "book": {
-     "from": "2026-11-13",
-     "to": "2026-11-27"
-    },
-    "board": {
-     "from": "2026-11-13",
-     "to": "2027-03-27"
-    },
-    "price": null,
-    "trip": null,
-    "pct": 15,
-    "seoul": null,
-    "at": "2026-11-13",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-10T01:00:51.821Z",
-   "lastFound": "2026-12-10",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/20daelee/952968|진에어, 일본 노선 최대 15% 할인! 블랙프라이데이 (~11/27)",
-     "kind": "airline",
-     "community": true,
-     "title": "진에어, 일본 노선 최대 15% 할인! 블랙프라이데이 (~11/27)",
-     "desc": "",
-     "link": "https://cafe.naver.com/20daelee/952968",
-     "source": "네이버 카페 · 체크인데이#일본여행,도쿄여행,후쿠오카여행,오사카,교토,삿포로",
-     "date": "2026-11-13T05:00:40.211Z",
-     "found": "2026-11-13",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 프로모션 코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 일본 노선 할인 프로모션",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "블랙프라이데이",
-      "book": {
-       "from": null,
-       "to": "2026-11-27"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 15,
-      "seoul": null,
-      "at": "2026-11-13",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1087|[ 진에어 ] 단 10일간 열리는 역대급 찬스!! 11월 매진 특가 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 진에어 ] 단 10일간 열리는 역대급 찬스!! 11월 매진 특가 !",
-     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1087",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-06T05:00:45.112Z",
-     "found": "2026-11-06",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 11월 매진 특가 프로모션",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "11월 매진 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1103|[진에어] 지금이 바로, 제주 여행의 제철! 제주 도 항공 권 할인 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[진에어] 지금이 바로, 제주 여행의 제철! 제주 도 항공 권 할인 !",
-     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1103",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-10T05:00:46.618Z",
-     "found": "2026-11-10",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 제주 항공권 할인 프로모션",
-      "airlines": [
-       "진에어"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1104|[ 진에어 ] 진에어 항공권 카카오페이 결제 시 즉시 할인 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 진에어 ] 진에어 항공권 카카오페이 결제 시 즉시 할인 !",
-     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1104",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-10T05:00:46.618Z",
-     "found": "2026-11-10",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 카카오페이 결제 즉시 할인",
-      "airlines": [
-       "진에어"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/stereovinylcruiser/326350|호치민 노랑풍선 패키지 진에어 신규출항이라 특가 떠서..",
-     "kind": "airline",
-     "community": true,
-     "title": "호치민 노랑풍선 패키지 진에어 신규출항이라 특가 떠서..",
-     "desc": "",
-     "link": "https://cafe.naver.com/stereovinylcruiser/326350",
-     "source": "네이버 카페 · 호치민 도깨비 - 베트남 호치민 자유여행,호텔,맛집,항공권",
-     "date": "2026-11-12T05:00:45.234Z",
-     "found": "2026-11-12",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "베트남 항공권 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 신규취항 특가 소식",
-      "airlines": [
-       "진에어"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1186853|✈️진에어 항공 : 11월에도 함께하는 국제선 타임세일 정보",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️진에어 항공 : 11월에도 함께하는 국제선 타임세일 정보",
-     "desc": "",
-     "link": "https://cafe.naver.com/grownman/1186853",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-11-13T07:00:42.872Z",
-     "found": "2026-11-13",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "항공 타임세일",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 국제선 타임세일 특가",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "국제선 타임세일",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-13",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/guamsaipanstory/76156|진에어 블프 세일",
-     "kind": "airline",
-     "community": true,
-     "title": "진에어 블프 세일",
-     "desc": "카카오페이 결재최대3만원까지.",
-     "link": "https://cafe.naver.com/guamsaipanstory/76156",
-     "source": "네이버 카페 · 괌사이판스토리",
-     "date": "2026-11-13T09:00:44.576Z",
-     "found": "2026-11-13",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 30000,
-      "trip": "oneway?"
-     },
-     "query": "진에어 세일",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 블프 항공권 세일",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "블프 세일",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-13",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1187016|진에어 세일",
-     "kind": "airline",
-     "community": true,
-     "title": "진에어 세일",
-     "desc": "https://www.jinair.com/promotion/eventView?evntSeq=15698&cid=SharedLink_copyurl_etc_15698_na_na_2026-11-13_na 기간 맞으신분보세요.",
-     "summary": [
-      "https://www.jinair.com/promotion/eventView?evntSeq=15698&cid=SharedLink_copyurl_etc_15698_na_na_2026-11-13_na 기간 맞으신분보세요."
-     ],
-     "link": "https://cafe.naver.com/grownman/1187016",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-11-13T13:00:43.217Z",
-     "found": "2026-11-13",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 세일 프로모션 공유",
-      "airlines": [
-       "진에어"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-13",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/promocode/26|진에어 특가 항공권 11월 연말 노선 마이리얼트립 프로모션",
-     "kind": "airline",
-     "community": true,
-     "title": "진에어 특가 항공권 11월 연말 노선 마이리얼트립 프로모션",
-     "desc": "진에어 항공권 특가 11월 연말 노선 프로모션 (마이리얼트립) (11/15... 공항까지의 이동 시간과 비용, 실제 항공 편 시간까지 함께... 코드 의날 카페가 신규로 개설되었습니다.",
-     "summary": [
-      "진에어 항공권 특가 11월 연말 노선 프로모션 (마이리얼트립) (11/15...",
-      "공항까지의 이동 시간과 비용, 실제 항공 편 시간까지 함께...",
-      "코드 의날 카페가 신규로 개설되었습니다."
-     ],
-     "link": "https://cafe.naver.com/promocode/26",
-     "source": "네이버 카페 · 코드의날",
-     "date": "2026-11-15T09:00:41.562Z",
-     "found": "2026-11-15",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 프로모션 코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 항공권 특가 프로모션 소식",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "진에어 11월 연말 노선 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-15",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/thaiinfo/681143|진에어 , 블프 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "진에어 , 블프 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/thaiinfo/681143",
-     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
-     "date": "2026-11-16T05:00:45.646Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 블프 항공권 특가",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "블프 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/minecraftpe/4017568|[블프 특가 ] 진에어 BLACK FLY-DAY",
-     "kind": "airline",
-     "community": true,
-     "title": "[블프 특가 ] 진에어 BLACK FLY-DAY",
-     "desc": "진에어가 1년에 한 번 하는 블랙프라이데이 특가 를 진행중이네요.",
-     "summary": [
-      "진에어가 1년에 한 번 하는 블랙프라이데이 특가 를 진행중이네요."
-     ],
-     "link": "https://cafe.naver.com/minecraftpe/4017568",
-     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
-     "date": "2026-11-16T13:00:56.201Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "베트남 항공권 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 블프 항공권 특가 진행",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "BLACK FLY-DAY",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/jpnstory/4446068|진에어 블프",
-     "kind": "airline",
-     "community": true,
-     "title": "진에어 블프",
-     "desc": "진에어 블프 괜찮긴한데.. 3월운행까지라ㅠ 1월에 가다보니 거지인 저는 포기하구 맙니당..",
-     "summary": [
-      "진에어 블프 괜찮긴한데..",
-      "3월운행까지라ㅠ 1월에 가다보니 거지인 저는 포기하구 맙니당.."
-     ],
-     "link": "https://cafe.naver.com/jpnstory/4446068",
-     "source": "네이버 카페 · 네일동 : 일본여행카페",
-     "date": "2026-11-16T13:00:56.201Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 블프 특가 언급",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "블프",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/minecraftpe/4017955|✈️ 푸꾸옥 특가 프로모션 : 진에어",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 푸꾸옥 특가 프로모션 : 진에어",
-     "desc": "인천 푸꾸옥 노선이 포함된 진에어 프로모션입니다! https://www.jinair.com/promotion/eventView?evntSeq=15703&cid=SharedLink_copyurl_etc_15703_na_na_2026-11-13_na.",
-     "summary": [
-      "인천 푸꾸옥 노선이 포함된 진에어 프로모션입니다! https://www.jinair.com/promotion/eventView?evntSeq=15703&cid=SharedLink_copyurl_etc_15703_na_na_2026…"
-     ],
-     "link": "https://cafe.naver.com/minecraftpe/4017955",
-     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
-     "date": "2026-11-17T03:00:47.274Z",
-     "found": "2026-11-17",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "베트남 항공권 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 푸꾸옥 특가 프로모션",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "푸꾸옥 특가 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-11-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/warcraftgamemap/3537090|✈️ 다낭 특가 프로모션 : 진에어",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 다낭 특가 프로모션 : 진에어",
-     "desc": "인천 다낭 부산 다낭 노선이 포함된 진에어 프로모션입니다! https://www.jinair.com/promotion/eventView?evntSeq=15703&cid=SharedLink_copyurl_etc_15703_na_na_2026-11-13_na.",
-     "summary": [
-      "인천 다낭 부산 다낭 노선이 포함된 진에어 프로모션입니다! https://www.jinair.com/promotion/eventView?evntSeq=15703&cid=SharedLink_copyurl_etc_15703_na_na…"
-     ],
-     "link": "https://cafe.naver.com/warcraftgamemap/3537090",
-     "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
-     "date": "2026-11-17T03:00:47.274Z",
-     "found": "2026-11-17",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "베트남 항공권 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 다낭 노선 특가 프로모션",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "다낭 특가 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-11-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/tybwondergirl5/117954|✈️ 트립닷컴 × 진에어 국제선 빅세일! 베트남 호찌민도 포함됐어요",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 트립닷컴 × 진에어 국제선 빅세일! 베트남 호찌민도 포함됐어요",
-     "desc": "전에는 출발 공항, 수하물 포함 여부, 취소·변경 조건까지 꼭 확인~~!!! 항공권은 타이밍이라는데… 우리에게도 착한 가격의 티켓이 찾아오길 바래봅니다. ✈️ # 진에어 # 진에어특가 #트립닷컴 #호찌민여행 #베트남항공권.",
-     "summary": [
-      "전에는 출발 공항, 수하물 포함 여부, 취소·변경 조건까지 꼭 확인~~!!! 항공권은 타이밍이라는데… 우리에게도 착한 가격의 티켓이 찾아오길 바래봅니다.",
-      "✈️ # 진에어 # 진에어특가 #트립닷컴 #호찌민여행 #베트남항공권."
-     ],
-     "link": "https://cafe.naver.com/tybwondergirl5/117954",
-     "source": "네이버 카페 · 베트남 디고-다낭나트랑자유여행,맛집,호텔,리조트,마사지,골프",
-     "date": "2026-11-17T03:00:47.274Z",
-     "found": "2026-11-17",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "진에어 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 국제선 항공권 세일 소식",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "트립닷컴 × 진에어 국제선 빅세일",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/moneyinsights/12544|[삼성카드] 중복 할인 을 곁들인 진에어 최대 3만원 할인 외 2건",
-     "kind": "airline",
-     "community": true,
-     "title": "[삼성카드] 중복 할인 을 곁들인 진에어 최대 3만원 할인 외 2건",
-     "desc": "",
-     "link": "https://cafe.naver.com/moneyinsights/12544",
-     "source": "네이버 카페 · 돈이되는모든정보(주식,코인,이벤트)",
-     "date": "2026-11-18T01:00:43.319Z",
-     "found": "2026-11-18",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 항공권 결제 할인 소식",
-      "airlines": [
-       "진에어"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-18",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1191381|(정보)♥️♥️ 진에어 . 수험생들. 할인 이벤트♥️♥️",
-     "kind": "airline",
-     "community": true,
-     "title": "(정보)♥️♥️ 진에어 . 수험생들. 할인 이벤트♥️♥️",
-     "desc": "진에어 서 수험생들 할인 을 해주네용~~ 금액은 소소하지만 이런 혜택들도 수험표 받으러 수능보는 친구들 있잖아요~~ 여행가는 아이들 있을텐데 작지만.",
-     "summary": [
-      "진에어 서 수험생들 할인 을 해주네용~~ 금액은 소소하지만 이런 혜택들도 수험표 받으러 수능보는 친구들 있잖아요~~ 여행가는 아이들 있을텐데 작지만."
-     ],
-     "link": "https://cafe.naver.com/grownman/1191381",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-11-21T03:00:43.776Z",
-     "found": "2026-11-21",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 수험생 할인 이벤트",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "수험생 할인 이벤트",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-21",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1191523|✈️ 진에어 × 여기어때 LIVE 단독 특가 소식!",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 진에어 × 여기어때 LIVE 단독 특가 소식!",
-     "desc": "✈️ 진에어 × 여기어때 LIVE 단독 특가 소식! 진에어 와 여기어때가 함께하는 국제선·국내선 라이브 특가 가 진행된다고 해요!",
-     "summary": [
-      "✈️ 진에어 × 여기어때 LIVE 단독 특가 소식! 진에어 와 여기어때가 함께하는 국제선·국내선 라이브 특가 가 진행된다고 해요!…"
-     ],
-     "link": "https://cafe.naver.com/grownman/1191523",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-11-21T09:00:40.165Z",
-     "found": "2026-11-21",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "진에어 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어·여기어때 항공권 특가",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "여기어때 LIVE 단독 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-21",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1193136|진에어 & 여기어때 라이브 특가 오늘입니다아~✨️",
-     "kind": "airline",
-     "community": true,
-     "title": "진에어 & 여기어때 라이브 특가 오늘입니다아~✨️",
-     "desc": "",
-     "link": "https://cafe.naver.com/grownman/1193136",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-11-25T01:00:46.437Z",
-     "found": "2026-11-25",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 라이브 특가 소식",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "여기어때 라이브 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-25",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1194019|✈️진에어 항공 : 부산에서 출발하는 15가지 겨울 설렘 여행지 할인 정",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️진에어 항공 : 부산에서 출발하는 15가지 겨울 설렘 여행지 할인 정보",
-     "desc": "",
-     "link": "https://cafe.naver.com/grownman/1194019",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-11-26T21:00:43.519Z",
-     "found": "2026-11-27",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 프로모션 코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 겨울 여행지 항공권 할인",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "겨울 설렘 여행지 할인",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": false,
-      "at": "2026-11-27",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1196192|✈️ 진에어 항공: 진돌 산타의 선물배송 대작전 할인 정보",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 진에어 항공: 진돌 산타의 선물배송 대작전 할인 정보",
-     "desc": "",
-     "link": "https://cafe.naver.com/grownman/1196192",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-01T05:00:43.949Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 할인 프로모션 소식",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "진돌 산타의 선물배송 대작전",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/bluefild/37262|제주 도 진에어 연말 특가 행사 진행, 국내선 항공 권과 국제선 쿠폰 확",
-     "kind": "airline",
-     "community": true,
-     "title": "제주 도 진에어 연말 특가 행사 진행, 국내선 항공 권과 국제선 쿠폰 확인하....",
-     "desc": "",
-     "link": "https://cafe.naver.com/bluefild/37262",
-     "source": "네이버 카페 · 괌플레이(Guamplay) - 괌 자유여행의 모든 것",
-     "date": "2026-12-01T07:00:42.978Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 연말 특가 행사",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "연말 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/jpnstory/4461469|진에어 유니온페이 할인 되요!",
-     "kind": "airline",
-     "community": true,
-     "title": "진에어 유니온페이 할인 되요!",
-     "desc": "진에어 에서 진에어 페이에 유니온페이카드 등록하시면 20만원 이상 결제하실때 6만원 할인 됩니다!!! 표 아직 구매 안하신분들 꼭 진에어 페-유니온페이카드로 결제하세용! ㅎㅎ.",
-     "summary": [
-      "진에어 에서 진에어 페이에 유니온페이카드 등록하시면 20만원 이상 결제하실때 6만원 할인 됩니다!!! 표 아직 구매 안하신분들 꼭 진에어 페-유니온페이카드로 결제하세용! ㅎㅎ."
-     ],
-     "link": "https://cafe.naver.com/jpnstory/4461469",
-     "source": "네이버 카페 · 네일동 : 일본여행카페",
-     "date": "2026-12-03T01:00:45.546Z",
-     "found": "2026-12-03",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 200000,
-      "trip": "oneway?"
-     },
-     "query": "진에어 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 결제수단 할인 프로모션",
-      "airlines": [
-       "진에어"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-03",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1197287|✈️ 진에어 항공: 12월 매진 특가 정보",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 진에어 항공: 12월 매진 특가 정보",
-     "desc": "",
-     "link": "https://cafe.naver.com/grownman/1197287",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-03T07:00:45.139Z",
-     "found": "2026-12-03",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 12월 매진 특가 소식",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "12월 매진 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-03",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/everydaywiki/189|진에어 국제선 할인 쿠폰, 항공권 예약하셨다면 확인하세요",
-     "kind": "airline",
-     "community": true,
-     "title": "진에어 국제선 할인 쿠폰, 항공권 예약하셨다면 확인하세요",
-     "desc": "수하물팩이 할인 금액은 더 크지만, 개별 수하물 구매가 오히려 저렴한 경우도 있습니다. 쿠폰 적용 후 결제 금액과 부가서비스별 구매 마감시간을 비교해 보세요. 진에어 할인 쿠폰 적용 후 비용 비교 및 이용 조건.",
-     "summary": [
-      "수하물팩이 할인 금액은 더 크지만, 개별 수하물 구매가 오히려 저렴한 경우도 있습니다.",
-      "쿠폰 적용 후 결제 금액과 부가서비스별 구매 마감시간을 비교해 보세요.",
-      "진에어 할인 쿠폰 적용 후 비용 비교 및 이용 조건."
-     ],
-     "link": "https://cafe.naver.com/everydaywiki/189",
-     "source": "네이버 카페 · 알아두면 쓸모있는 신비한 일상사전",
-     "date": "2026-12-03T09:00:44.304Z",
-     "found": "2026-12-03",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "진에어 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 항공권 할인 쿠폰 소식",
-      "airlines": [
-       "진에어"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-03",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/gun9987/91343|진에어 겨울옷 보관 서비스(코트룸) 20% 할인 , 인천공항 2터미널에 ",
-     "kind": "airline",
-     "community": true,
-     "title": "진에어 겨울옷 보관 서비스(코트룸) 20% 할인 , 인천공항 2터미널에 맡기고 출....",
-     "desc": "(유료) 인천공항 2터미널 진에어 옷보관 서브시 관련내용 올려드립니다. 진에어 코트룸(외투보관) 서비스... 참고로 진에어 에서 제공 받은건 1도 없습니다.",
-     "summary": [
-      "(유료) 인천공항 2터미널 진에어 옷보관 서브시 관련내용 올려드립니다.",
-      "진에어 코트룸(외투보관) 서비스...",
-      "참고로 진에어 에서 제공 받은건 1도 없습니다."
-     ],
-     "link": "https://cafe.naver.com/gun9987/91343",
-     "source": "네이버 카페 · 플러스괌 - 괌 자유여행 렌트카 괌여행 픽업 투어 맛집 호텔",
-     "date": "2026-12-03T09:00:44.304Z",
-     "found": "2026-12-03",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "옷보관 서비스 할인, 항공권 운임 아님",
-      "airlines": [
-       "진에어"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-03",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/wjdrkrjqn/227411|진에어 유니온페이 결제 할인 (최대 8만원)",
-     "kind": "airline",
-     "community": true,
-     "title": "진에어 유니온페이 결제 할인 (최대 8만원)",
-     "desc": "",
-     "link": "https://cafe.naver.com/wjdrkrjqn/227411",
-     "source": "네이버 카페 · 정가를 거부하는 사람들 (알뜰폰, 절약, 재테크)",
-     "date": "2026-12-04T11:00:49.700Z",
-     "found": "2026-12-04",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 80000,
-      "trip": "oneway?"
-     },
-     "query": "진에어 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 결제수단 할인 프로모션",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "유니온페이 결제 할인",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-04",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/promocode/45|진에어 특가 항공권 12월 마이리얼트립 프로모션",
-     "kind": "airline",
-     "community": true,
-     "title": "진에어 특가 항공권 12월 마이리얼트립 프로모션",
-     "desc": "진에어 항공권 특가로 예약하기 (클릭!) 즐거운 여행 준비에 도움이 되었길 바랍니다. 감사합니다! 코드 의날 카페가 신규로 개설되었습니다.",
-     "summary": [
-      "진에어 항공권 특가로 예약하기 (클릭!) 즐거운 여행 준비에 도움이 되었길 바랍니다.",
-      "감사합니다! 코드 의날 카페가 신규로 개설되었습니다."
-     ],
-     "link": "https://cafe.naver.com/promocode/45",
-     "source": "네이버 카페 · 코드의날",
-     "date": "2026-12-05T11:00:49.296Z",
-     "found": "2026-12-05",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 프로모션 코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 항공권 특가 프로모션 소식",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "12월 마이리얼트립 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-05",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/thaiinfo/682775|진에어 , 12월 매진 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "진에어 , 12월 매진 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/thaiinfo/682775",
-     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
-     "date": "2026-12-07T01:00:48.482Z",
-     "found": "2026-12-07",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 12월 매진 특가 소식",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "12월 매진 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-07",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/minecraftpe/4029484|정보) 진에어 매진 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "정보) 진에어 매진 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/minecraftpe/4029484",
-     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
-     "date": "2026-12-07T05:00:44.904Z",
-     "found": "2026-12-07",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 매진 특가 정보",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "매진 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-07",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1200272|(정보)✈️ 진에어 얼리버드 특가 ! NOL 라이브 오늘 오전 11시",
-     "kind": "airline",
-     "community": true,
-     "title": "(정보)✈️ 진에어 얼리버드 특가 ! NOL 라이브 오늘 오전 11시",
-     "desc": "",
-     "link": "https://cafe.naver.com/grownman/1200272",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-10T01:00:51.821Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 특가 오픈",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "진에어 얼리버드 특가 소식",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/jpnstory/4432919|진에어 좌석팩 1만원 할인 쿠폰 이벤트해요",
-     "kind": "airline",
-     "community": true,
-     "title": "진에어 좌석팩 1만원 할인 쿠폰 이벤트해요",
-     "desc": "모든좌석가능+빠른짐찾기해서 19000원인데 쿠폰하면 9000원이에요^^ 맨 앞자리도 추가금없이 가능해요.",
-     "summary": [
-      "모든좌석가능+빠른짐찾기해서 19000원인데 쿠폰하면 9000원이에요^^ 맨 앞자리도 추가금없이 가능해요."
-     ],
-     "link": "https://cafe.naver.com/jpnstory/4432919",
-     "source": "네이버 카페 · 네일동 : 일본여행카페",
-     "date": "2026-11-04T13:00:41.766Z",
-     "found": "2026-11-04",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "좌석팩 할인 쿠폰, 운임 아님",
-      "airlines": [
-       "진에어"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/macauhandal/2051|갤럭시 마카오 진에어 보딩패스 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "갤럭시 마카오 진에어 보딩패스 할인",
-     "desc": "",
-     "link": "https://cafe.naver.com/macauhandal/2051",
-     "source": "네이버 카페 · 마카오&다낭 한달살기",
-     "date": "2026-11-09T11:00:48.524Z",
-     "found": "2026-11-09",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [
-      "마카오"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "Air Macau 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "보딩패스 제시 할인, 운임 특가 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/mindy7857/5526144|진에어 온라인 좌석 구매 할인 요금 공유해요",
-     "kind": "airline",
-     "community": true,
-     "title": "진에어 온라인 좌석 구매 할인 요금 공유해요",
-     "desc": "",
-     "link": "https://cafe.naver.com/mindy7857/5526144",
-     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
-     "date": "2026-11-10T07:00:45.317Z",
-     "found": "2026-11-10",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "베트남 항공권 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "좌석 구매 할인, 운임 특가 아님",
-      "airlines": [
-       "진에어"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1137|[ 진에어 ] 사전주문 기내식 할인 혜택!",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 진에어 ] 사전주문 기내식 할인 혜택!",
-     "desc": "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1137",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-17T05:00:43.473Z",
-     "found": "2026-11-17",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "기내식 할인, 운임 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/jpnstory/4468400|또다시 찾아온 진에어 좌석팩 1만원 할 인쿠폰 이벤트",
-     "kind": "airline",
-     "community": true,
-     "title": "또다시 찾아온 진에어 좌석팩 1만원 할 인쿠폰 이벤트",
-     "desc": "11월에 했던 이벤트 인데 12월에 또 하네요^^ 모든좌석가능+빠른짐찾기해서 19000원인데 쿠폰하면 9000 원이에요. 맨 앞자리도 추가금없이 가능해요. 계정당 쿠폰 1장 가능해요.",
-     "summary": [
-      "11월에 했던 이벤트 인데 12월에 또 하네요^^ 모든좌석가능+빠른짐찾기해서 19000원인데 쿠폰하면 9000 원이에요.",
-      "맨 앞자리도 추가금없이 가능해요.",
-      "계정당 쿠폰 1장 가능해요."
-     ],
-     "link": "https://cafe.naver.com/jpnstory/4468400",
-     "source": "네이버 카페 · 네일동 : 일본여행카페",
-     "date": "2026-12-09T11:00:49.647Z",
-     "found": "2026-12-09",
-     "cards": [],
-     "airlines": [
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "진에어 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "좌석팩 부가서비스 할인쿠폰",
-      "airlines": [
-       "진에어"
-      ],
-      "name": "좌석팩 1만원 할인쿠폰 이벤트",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-09",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
    "id": "c:https://cafe.naver.com/japanpackagetour/14068|연말 일본 항공권 8만 원대, 12월 25일까지만 합니다",
    "kind": "airline",
    "community": true,
@@ -9969,176 +10494,6 @@
       "trip": null,
       "pct": null,
       "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
-   "id": "http://www.4th.kr/news/articleView.html|[경제소식] KB금융, 음악으로 고객과 소통…별방 수면회 개최",
-   "kind": "card",
-   "title": "[경제소식] KB금융, 음악으로 고객과 소통…별방 수면회 개최",
-   "desc": "디자인과 항공권 을 모티브로 한 디자인을 우선 출시한다. 세계 주요 도시를 표시한 목적지 보드 디자인은 내년 1월 중 공개할 예정이다. 신규 카드 출시를 기념한 고객 이벤트 는 내년 2월 28일까지 운영한다. 우리카드...",
-   "summary": [
-    "디자인과 항공권 을 모티브로 한 디자인을 우선 출시한다.",
-    "세계 주요 도시를 표시한 목적지 보드 디자인은 내년 1월 중 공개할 예정이다.",
-    "신규 카드 출시를 기념한 고객 이벤트 는 내년 2월 28일까지 운영한다."
-   ],
-   "link": "http://www.4th.kr/news/articleView.html?idxno=2123565",
-   "source": "네이버 뉴스",
-   "date": "2026-12-07T01:36:00.000Z",
-   "found": "2026-12-07",
-   "cards": [
-    "우리카드"
-   ],
-   "airlines": [
-    "KE"
-   ],
-   "countries": [
-    "미국"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "베트남 항공권 {특가말}",
-   "bodyAt": "2026-12-07",
-   "body": [
-    "항공기에 탑승한 춘식이 등 카카오프렌즈 캐릭터 디자인과 항공권을 모티브로 한 디자인을 우선 출시한다.",
-    "세계 주요 도시를 표시한 목적지 보드 디자인은 내년 1월 중 공개할 예정이다.",
-    "신규 카드 출시를 기념한 고객 이벤트는 내년 2월 28일까지 운영한다.",
-    "현대해상은 SK와 공동으로 추진하는 미래인재 양성사업의 일환인 ‘트레일마크 프론티어’ 1기 참가자를 13일까지 모집한다고 7일 밝혔다.",
-    "참가자 선발은 2027년 1월 이뤄지며 모집 인원은 총 60명이다.",
-    "선발된 청년들은 2월부터 4주간 합숙 교육을 받은 후 춘천·옥천·제천·곡성·청송 등 5개 지역에서 8개월간 활동하게 된다.",
-    "전체 교육과 활동 기간은 9개월이다.",
-    "개인별 활동 지원금은 1000만원이며 프로그램 수료자가 현대해상 입사 전형에 지원할 경우 채용 우대 혜택도 제공한다.",
-    "정경선 현대해상 최고지속가능책임자(CSO)는 “트레일마크가 또 하나의 스펙이 되기보다는, 청년이 자신만의 서사를 갖도록 돕고 싶다”며 “이번 프로젝트가 경험 제공에 그치지 않고, 교육과 평가, 채용 연계까지 이어질 수 있도록 기업이 함께하겠다”고 강조했다.",
-    "기부된 물품은 우리금융그룹 굿윌스토어를 통해 판매될 예정이다.",
-    "우리카드 관계자는 “최근 태블릿 PC의 사용 가능기간이 증가하고 있어 지속 사용이 가능한 기기를 전량 폐기하기 보다는 필요한 곳에 공급해 ESG를 실천할 수 있는 기회로 활용할 수 있기를 기대한다”고 말했다.",
-    "미래에셋자산운용은 'TIGER 머니마켓액티브 ETF(0043B0)'의 순자산이 이달 4일 기준 4조1524억원으로 집계됐다고 7일 밝혔다.",
-    "올해 8월 3조원을 돌파한 이후 약 4개월 만에 1조원 이상 증가한 규모다.",
-    "한국은행은 올해 기준금리를 세 차례 인상해 연 2.50%에서 3.25%로 높였다.",
-    "한국거래소 자료를 인용한 미래에셋자산운용 발표에 따르면 이달 4일 종가 기준 TIGER 머니마켓액티브 ETF의 최근 6개월 연환산 수익률은 3.7%다.",
-    "상품의 연간 총보수는 0.04%로 동종 ETF 가운데 최저 수준이다.",
-    "미래에셋자산운용 관계자는 \"투자 대기기간이 길어질수록 작은 수익률 차이도 쌓이는 만큼 머니마켓 ETF를 선택할 때는 기간별 운용성과와 보수를 함께 살펴볼 필요가 있다\"고 말했다.",
-    "삼성자산운용, 퇴직연금 30% 운용에 ETF 5종 제시",
-    "삼성자산운용은 확정기여형(DC) 퇴직연금과 개인형퇴직연금(IRP)이 주식형 펀드와 ETF 등 위험자산에 적립금의 최대 70%까지 투자할 수 있다고 7일 밝혔다.",
-    "나머지 30%는 위험자산 투자한도 적용을 받지 않는 상품으로 운용해야 한다.",
-    "삼성자산운용은 이 같은 운용 규정에 맞춰 퇴직연금 계좌에서 적립금의 100%까지 투자할 수 있는 KODEX ETF 5종을 추천했다.",
-    "KODEX 삼성전자SK하이닉스채권혼합50은 삼성전자와 SK하이닉스를 각각 약 25% 편입한다.",
-    "11월 10일 상장한 KODEX 미국나스닥100미국채혼합50은 미국 나스닥100 지수와 만기 1~3개월의 미국 국채에 각각 약 50%를 투자한다.",
-    "한국투자증권, ISA 신규 가입 고객에 최대 104만원 혜택",
-    "한국투자증권이 연말 개인종합자산관리계좌(ISA) 신규 가입 고객을 대상으로 최대 104만원 상당의 혜택을 제공한다."
-   ],
-   "ai": {
-    "v": 2,
-    "cv": 3,
-    "card": {
-     "ok": false,
-     "why": "카드 신상품 출시·이벤트 소식",
-     "cards": [],
-     "use": null,
-     "airlines": [],
-     "countries": [],
-     "amount": null,
-     "pct": null,
-     "min": null,
-     "period": null
-    },
-    "at": "2026-12-07",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-09T22:06:00.000Z",
-   "lastFound": "2026-12-10",
-   "more": [
-    {
-     "id": "https://www.raonnews.com/news/article.html|수수료 없는 삼성페이 연간 결제 금액 100조 돌파",
-     "kind": "card",
-     "title": "수수료 없는 삼성페이 연간 결제 금액 100조 돌파",
-     "desc": "현재 삼성 월렛에는 디지털 신분증부터 멤버십, 항공권 , 디지털 키 등 일상에 필요한 기능이 담겨 있다.... 삼성 카드 , 우리카드 , BC 카드 , 롯데 카드 등 주요 파트너사와 함께 온오프라인 할인 이벤트를 진행한다. 사진...",
-     "summary": [
-      "현재 삼성 월렛에는 디지털 신분증부터 멤버십, 항공권 , 디지털 키 등 일상에 필요한 기능이 담겨 있다.",
-      "삼성 카드 , 우리카드 , BC 카드 , 롯데 카드 등 주요 파트너사와 함께 온오프라인 할인 이벤트를 진행한다."
-     ],
-     "link": "https://www.raonnews.com/news/article.html?no=63449",
-     "source": "네이버 뉴스",
-     "date": "2026-12-08T04:20:00.000Z",
-     "found": "2026-12-08",
-     "cards": [
-      "우리카드"
-     ],
-     "airlines": [],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "우리카드 항공권 할인",
-     "bodyAt": "2026-12-08",
-     "body": [
-      "현재 삼성 월렛에는 디지털 신분증부터 멤버십, 항공권, 디지털 키 등 일상에 필요한 기능이 담겨 있다.",
-      "애플페이의 경우 0.15%의 수수료를 받는 것으로 알려지고 있다.",
-      "지난 2016년 당시 국내 간편 결제 시장 규모는 약 23조5000억원 내외였다.",
-      "지난해 기준으로 보면 삼성페이 결제금액이 전체의 25%를 차지하는 것으로 추산된다."
-     ],
-     "ai": {
-      "v": 2,
-      "cv": 3,
-      "card": {
-       "ok": false,
-       "why": "간편결제 실적·수수료 소식",
-       "cards": [],
-       "use": null,
-       "airlines": [],
-       "countries": [],
-       "amount": null,
-       "pct": null,
-       "min": null,
-       "period": null
-      },
-      "at": "2026-12-08",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.safetimes.co.kr/news/articleView.html|[오늘의 주요일정·10일] 한성숙 국무총리, 국가정책조정회의",
-     "kind": "card",
-     "title": "[오늘의 주요일정·10일] 한성숙 국무총리, 국가정책조정회의",
-     "desc": "대리수술 특가 법 고발 관련 기자회견] 15:40 염태영 의원, [지방재정 정상화 촉구 기자회견] ■ 시민단체... 프로배구= 대한항공 -우리카드(인천 계양체육관) GS칼텍스-현대건설(서울 장충체육관·이상 19시)...",
-     "summary": [
-      "대리수술 특가 법 고발 관련 기자회견] 15:40 염태영 의원, [지방재정 정상화 촉구 기자회견] ■ 시민단체...",
-      "프로배구= 대한항공 -우리카드(인천 계양체육관) GS칼텍스-현대건설(서울 장충체육관·이상 19시)…"
-     ],
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248381",
-     "source": "네이버 뉴스",
-     "date": "2026-12-09T22:06:00.000Z",
-     "found": "2026-12-10",
-     "cards": [
-      "우리카드"
-     ],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 {특가말}",
-     "bodyAt": "2026-12-10",
-     "ai": {
-      "v": 2,
-      "cv": 3,
-      "card": {
-       "ok": false,
-       "why": "주요일정·스포츠 경기 소식",
-       "cards": [],
-       "use": null,
-       "airlines": [],
-       "countries": [],
-       "amount": null,
-       "pct": null,
-       "min": null,
-       "period": null
-      },
       "at": "2026-12-10",
       "model": "deepseek-v4-flash"
      }
@@ -13286,96 +13641,6 @@
       "why": "개인 발권 후기·가격 공유",
       "airlines": [],
       "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-09",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
-   "id": "c:https://cafe.naver.com/tybwondergirl5/122107|비엣젯 12.12 더블데이 특가 소식~",
-   "kind": "airline",
-   "community": true,
-   "title": "비엣젯 12.12 더블데이 특가 소식~",
-   "desc": "12월 12일 더블데이 특가 비엣젯 과 함께 슈퍼 세일! 편도 총액 129,000원부터 (2026년 12월 10일~2026년 12월 12일) 1.",
-   "summary": [
-    "12월 12일 더블데이 특가 비엣젯 과 함께 슈퍼 세일! 편도 총액 129,000원부터 (2026년 12월 10일~2026년 12월 12일) 1."
-   ],
-   "link": "https://cafe.naver.com/tybwondergirl5/122107",
-   "source": "네이버 카페 · 베트남 디고-다낭나트랑자유여행,맛집,호텔,리조트,마사지,골프",
-   "date": "2026-12-09T05:00:42.200Z",
-   "found": "2026-12-09",
-   "cards": [],
-   "airlines": [
-    "VJ"
-   ],
-   "countries": [],
-   "allRoutes": false,
-   "routes": [],
-   "price": {
-    "amount": 129000,
-    "trip": "oneway"
-   },
-   "query": "비엣젯 특가",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "비엣젯 12.12 특가 운임 소식",
-    "airlines": [
-     "비엣젯"
-    ],
-    "name": "12.12 더블데이 특가",
-    "book": {
-     "from": "2026-12-10",
-     "to": "2026-12-12"
-    },
-    "board": null,
-    "price": 129000,
-    "trip": "편도",
-    "pct": null,
-    "seoul": null,
-    "at": "2026-12-09",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-09T05:00:42.200Z",
-   "lastFound": "2026-12-09",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/warcraftgamemap/3554677|비엣젯 특가 !!! 잡아가세요!!",
-     "kind": "airline",
-     "community": true,
-     "title": "비엣젯 특가 !!! 잡아가세요!!",
-     "desc": "❤️ 비엣젯 항공 에서 크리스마스를 맞아 12.12 항공권 특가 프로모션을 진행합니다.",
-     "summary": [
-      "❤️ 비엣젯 항공 에서 크리스마스를 맞아 12.12 항공권 특가 프로모션을 진행합니다."
-     ],
-     "link": "https://cafe.naver.com/warcraftgamemap/3554677",
-     "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
-     "date": "2026-12-09T05:00:42.200Z",
-     "found": "2026-12-09",
-     "cards": [],
-     "airlines": [
-      "VJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "베트남 항공권 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "비엣젯 항공권 특가 프로모션",
-      "airlines": [
-       "비엣젯"
-      ],
-      "name": "12.12 항공권 특가",
       "book": null,
       "board": null,
       "price": null,
@@ -58643,24 +58908,24 @@
    "lastFound": "2026-11-17"
   }
  ],
- "updated": "2026-12-10T23:00:45.922Z",
- "runs": 465,
+ "updated": "2026-12-11T01:00:45.442Z",
+ "runs": 466,
  "checked": {
-  "베트남": "2026-12-10T23:00:45.922Z",
-  "태국": "2026-12-10T23:00:45.922Z",
-  "필리핀": "2026-12-10T23:00:45.922Z",
-  "인도네시아": "2026-12-10T23:00:45.922Z",
-  "말레이시아": "2026-12-10T23:00:45.922Z",
-  "싱가포르": "2026-12-10T23:00:45.922Z",
-  "일본": "2026-12-10T23:00:45.922Z",
-  "대만": "2026-12-10T23:00:45.922Z",
-  "홍콩": "2026-12-10T23:00:45.922Z",
-  "마카오": "2026-12-10T23:00:45.922Z",
-  "중국": "2026-12-10T23:00:45.922Z",
-  "미국령": "2026-12-10T23:00:45.922Z",
-  "미국": "2026-12-10T23:00:45.922Z"
+  "베트남": "2026-12-11T01:00:45.442Z",
+  "태국": "2026-12-11T01:00:45.442Z",
+  "필리핀": "2026-12-11T01:00:45.442Z",
+  "인도네시아": "2026-12-11T01:00:45.442Z",
+  "말레이시아": "2026-12-11T01:00:45.442Z",
+  "싱가포르": "2026-12-11T01:00:45.442Z",
+  "일본": "2026-12-11T01:00:45.442Z",
+  "대만": "2026-12-11T01:00:45.442Z",
+  "홍콩": "2026-12-11T01:00:45.442Z",
+  "마카오": "2026-12-11T01:00:45.442Z",
+  "중국": "2026-12-11T01:00:45.442Z",
+  "미국령": "2026-12-11T01:00:45.442Z",
+  "미국": "2026-12-11T01:00:45.442Z"
  },
- "auto": "2026-12-10T23:00:45.922Z",
+ "auto": "2026-12-11T01:00:45.442Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -58873,73 +59138,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "samuel1004/3637",
-   "wphonew/630130",
-   "wphonew/630071",
-   "lovemongol/284199",
-   "fobn/168152",
-   "mindy7857/5561224",
-   "busanjungonara/6170175",
-   "wphonew/631438",
-   "joonggonara/1139022307",
-   "golmarket/13209508",
-   "wphonew/630945",
-   "wphonew/630710",
-   "airplanetiket/1555",
-   "wphonew/631058",
-   "wphonew/630353",
-   "okinawago/618442",
-   "mindy7857/5561248",
-   "mindy7857/5561245",
-   "mindy7857/5561244",
-   "mindy7857/5561243",
-   "mindy7857/5561241",
-   "mindy7857/5561240",
-   "mindy7857/5561238",
-   "mindy7857/5561236",
-   "mindy7857/5561235",
-   "smartravelapp/1486",
-   "loyaltylife/373768",
-   "nctownnet11/219571",
-   "mindy7857/5561219",
-   "mindy7857/5561185",
-   "happyibook/6373145",
-   "ysm5828/9656722",
-   "happyibook/6373090",
-   "japanpackagetour/13999",
-   "vinpearl/578328",
-   "minecraftpe/4026825",
-   "happyibook/6373144",
-   "nctownnet11/219566",
-   "ysm5828/9656740",
-   "wphonew/630596",
-   "mindy7857/5561096",
-   "warcraftgamemap/3549212",
-   "vinpearl/578362",
-   "warcraftgamemap/3549206",
-   "warcraftgamemap/3549198",
-   "vinpearl/578354",
-   "vinpearl/575809",
-   "jpnstory/4460669",
-   "warcraftgamemap/3487489",
-   "warcraftgamemap/3486980",
-   "wphonew/630861",
-   "joonggonara/1139023401",
-   "wphonew/630985",
-   "jpnstory/4460369",
-   "beautycool/523488",
-   "cafebeautyup/185540",
-   "wphonew/631244",
-   "mindy7857/5561147",
-   "beautycool/522347",
-   "cafebeautyup/185773",
-   "beautycool/523458",
-   "samuel1004/3661",
-   "joonggonara/1139023419",
-   "thaiinfo/682404",
-   "wphonew/631172",
-   "wphonew/631019",
-   "wphonew/630930",
    "waateam/166709",
    "loyaltylife/373763",
    "mindy7857/5561118",
@@ -64872,7 +65070,74 @@
    "macauhandal/2051",
    "bundangsuji22/2899",
    "engmstudy/3172498",
-   "mnmfreaks/41078"
+   "mnmfreaks/41078",
+   "gold151/134886",
+   "itguro/16473",
+   "worldtravelcafe/1174566",
+   "worldtravelcafe/1174563",
+   "worldtravelcafe/1174559",
+   "worldtravelcafe/1174558",
+   "slatepc/121046",
+   "zmzm6506/93377",
+   "talktalktea/273",
+   "yongchondown/189915",
+   "nonglamart/673302",
+   "vinpearl/582670",
+   "warcraftgamemap/3556075",
+   "ysm5828/9660810",
+   "minecraftpe/4031617",
+   "minecraftpe/4031609",
+   "vinpearl/582642",
+   "mindy7857/5576121",
+   "ipfc/73197",
+   "manadoplanner/334",
+   "reslrlng/8508",
+   "010freebaram/274799",
+   "joonggonara/1139446149",
+   "possmartorder/118",
+   "010freebaram/274814",
+   "lookatthecharts/2523",
+   "dailytour1/5131",
+   "010freebaram/274807",
+   "whiskycognac/977534",
+   "ofad/3587079",
+   "grownman/1200730",
+   "ipfc/72714",
+   "monsternet/603851",
+   "ipfc/73393",
+   "monsternet/603668",
+   "redzn0aw/335",
+   "reslrlng/8530",
+   "notj2/33096",
+   "pinkbrgd1/14655",
+   "enjoyvietnamese/54630",
+   "blackdkdul/302",
+   "notj2/34852",
+   "ipfc/73342",
+   "reslrlng/8571",
+   "whiskycognac/977540",
+   "moneyswitch/485",
+   "ipfc/73476",
+   "loveloveloveovelove/1049152",
+   "reslrlng/8988",
+   "010freebaram/274832",
+   "youjinfruit/7183",
+   "ipfc/73471",
+   "notj2/34480",
+   "notj2/34421",
+   "reslrlng/8835",
+   "notj2/34251",
+   "reslrlng/8770",
+   "notj2/34049",
+   "malltail/7570551",
+   "loyaltylife/375641",
+   "reslrlng/8798",
+   "notj2/33944",
+   "mexlife/145",
+   "reslrlng/9081",
+   "reslrlng/9024",
+   "ipfc/73445",
+   "ipfc/72363"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"

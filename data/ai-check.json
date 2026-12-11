@@ -1,6 +1,162 @@
 [
  {
   "at": "2026-12-11",
+  "title": "✈️비엣젯 더블데이 특가 ~12/12",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "비엣젯 더블데이 항공권 특가",
+   "airlines": [
+    "비엣젯"
+   ],
+   "name": "더블데이 특가",
+   "book": {
+    "from": null,
+    "to": "2026-12-12"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-11",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-12"
+  ]
+ },
+ {
+  "at": "2026-12-11",
+  "title": "️ 놓치기 아까운 비엣젯 12.12 세일! 베트남 편도 12만 9천원부터",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "비엣젯 12.12 특가 운임 소식",
+   "airlines": [
+    "비엣젯"
+   ],
+   "name": "12.12 세일",
+   "book": null,
+   "board": null,
+   "price": 129000,
+   "trip": "편도",
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-11",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 129000
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-11",
+  "title": "2027 베트남 여행 준비! 비엣젯 12.12 더블데이 특가 , 편도 129,000원부터",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "비엣젯 12.12 특가 운임 소식",
+   "airlines": [
+    "비엣젯"
+   ],
+   "name": "12.12 더블데이 특가",
+   "book": null,
+   "board": null,
+   "price": 129000,
+   "trip": "편도",
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-11",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 129000
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-11",
+  "title": "✈️ 여기어때 라이브 × 진에어 국내선·국제선 단독 특가 예고!",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "진에어 단독 특가 예고",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "여기어때 라이브 단독 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-11",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-11",
+  "title": "필리핀항공, 새해맞이 ‘Tag & Go’ 이벤트… 인천·부산~마닐라 무료 항공권 증정 ㅣ Philippine Airlines Launches N",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "항공권 증정 이벤트, 운임 할인 아님",
+   "airlines": [
+    "필리핀항공"
+   ],
+   "name": "Tag & Go to the Philippines",
+   "book": {
+    "from": null,
+    "to": "2027-01-10"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-11",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "예약 마감 규칙 - / AI 2027-01-10"
+  ]
+ },
+ {
+  "at": "2026-12-11",
   "title": "에어프레미아 블랙 프라이데이 세일 ✈️",
   "community": true,
   "ai": {
@@ -9851,164 +10007,6 @@
   },
   "diff": [
    "예약 마감 규칙 2027-03-31 / AI -"
-  ]
- },
- {
-  "at": "2026-12-02",
-  "title": "롯데면세점, 연말 겨울여행 프로모션... 멜버른·베트남·대만 항공권 쏜다",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "면세점 행사, 항공권은 경품",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "제주항공 탑승객 짐캐리 코트룸 10% 할인 (12월 한 달)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "짐캐리 할인, 항공권 운임 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 10,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "할인율 규칙 10 / AI -"
-  ]
- },
- {
-  "at": "2026-12-01",
-  "title": "✈️ 대한 항공 다낭 노선 10% 할인 (12월 한 달 예약)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "대한항공 다낭 노선 10% 할인 프로모션",
-   "airlines": [
-    "대한항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 10,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 10,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-01",
-  "title": "이스타항공 임박 특가",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "이스타항공 임박 특가 소식",
-   "airlines": [
-    "이스타항공"
-   ],
-   "name": "임박 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-01",
-  "title": "진에어 제주행 특가 …대구발 2만9600원·포항경주발 3만9200원부터",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "국내선 특가·국제선 부가서비스 할인",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "12월 제철코어 국내선 특집",
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-01",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 - / AI 2026-12-23"
   ]
  }
 ]
