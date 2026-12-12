@@ -1,6 +1,100 @@
 [
  {
   "at": "2026-12-12",
+  "title": "진에어 오사카 2월 항공권 39만원 + 수하물 쿠폰",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "개인 가격 공유·발권 후기",
+   "airlines": [
+    "진에어"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-12",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 390000
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "가격 규칙 390000 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-12",
+  "title": "필리핀 항공 , 2027년 새해맞이 항공 권 증정 이벤트 …1월 10일까지 응모",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "항공권 증정 이벤트, 운임 할인 아님",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-12",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-01-10"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "예약 마감 규칙 2027-01-10 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-12",
+  "title": "트리니티항공, 국제선 얼리버드 프로모션 실시…할인코드·쿠폰 등 혜택",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 얼리버드 운임 할인코드",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "얼리버드 프로모션",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 14,
+   "seoul": null,
+   "at": "2026-12-12",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 14,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-12",
   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 12일[토] ▶ 비엣젯·....",
   "community": true,
   "ai": {
@@ -9900,101 +9994,6 @@
     "제주항공"
    ],
    "name": "국내선 겨울 성수기 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-02",
-  "title": "✈️ 진에어 오늘 하루 타임세일",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 타임세일 할인운임 소식",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "타임세일",
-   "book": {
-    "from": "2026-12-02",
-    "to": "2026-12-02"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-02"
-  ]
- },
- {
-  "at": "2026-12-02",
-  "title": "제주항공 , 코트룸 서비스 10% 할인",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공권 운임 아닌 부가서비스 할인",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 10,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "할인율 규칙 10 / AI -"
-  ]
- },
- {
-  "at": "2026-12-02",
-  "title": "제주항공 , 도쿄/시즈오카 특가",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 도쿄/시즈오카 특가 소식",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": null,
    "book": null,
    "board": null,
    "price": null,
