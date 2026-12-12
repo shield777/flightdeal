@@ -1,6 +1,76 @@
 [
  {
   "at": "2026-12-12",
+  "title": "에어프레미아 신규 회원가입 5% 할인 받는 방법",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 신규회원 할인코드 안내",
+   "airlines": [
+    "에어프레미아"
+   ],
+   "name": "신규 회원가입 5% 할인",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 5,
+   "seoul": null,
+   "at": "2026-12-12",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 5,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-12",
+  "title": "트리니티항공, 내년 국제선 항공권 최대 14% 할인…20일까지",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "국제선 항공권 얼리버드 할인",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "얼리버드 프로모션",
+   "book": {
+    "from": null,
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2027-03-01",
+    "to": "2027-10-30"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 14,
+   "seoul": null,
+   "at": "2026-12-12",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2027-03-01",
+    "to": "2027-10-30"
+   },
+   "pct": 14,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-12",
   "title": "진에어 오사카 2월 항공권 39만원 + 수하물 쿠폰",
   "community": true,
   "ai": {
@@ -9952,63 +10022,5 @@
   "diff": [
    "가격 규칙 30000 / AI -"
   ]
- },
- {
-  "at": "2026-12-02",
-  "title": "진에어 12/2 국제선 타임세일 체크해보세요",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 국제선 타임세일 할인 운임",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "국제선 타임세일",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-02",
-  "title": "제주항공 , 국내선 겨울 성수기 특가",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 국내선 특가 소식",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "국내선 겨울 성수기 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
