@@ -1,6 +1,119 @@
 [
  {
   "at": "2026-12-13",
+  "title": "대한항공 스카이샵 글렌모렌지 시그넷 2병 할인 조합 (병당 체감가 12만원대....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "기내면세점 위스키 할인 글",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-13",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-13",
+  "title": "트리니티항공 , 내년 3~10월 탑승 해외 노선 얼리버드 프로모션 전개",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "국제선 얼리버드 특가",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "국제선 얼리버드 프로모션",
+   "book": {
+    "from": null,
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2027-03-01",
+    "to": "2027-10-31"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-13",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2027-03-01",
+    "to": "2027-10-31"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-13",
+  "title": "트리니티항공 '해외 노선 얼리버드 프로모션' 실시",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 얼리버드 운임 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "국제선 얼리버드 프로모션",
+   "book": {
+    "from": "2026-12-12",
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2027-03-01",
+    "to": "2027-10-30"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 14,
+   "seoul": null,
+   "at": "2026-12-13",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-12",
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2027-03-01",
+    "to": "2027-10-30"
+   },
+   "pct": 14,
+   "price": 40000
+  },
+  "diff": [
+   "가격 규칙 40000 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-13",
   "title": "전자제품 매장들이 연말에 파격적인 할인을 제공하고 있으며, 설 연휴 항공권 가격은 터무니없이 비쌉니다.",
   "community": false,
   "ai": {
@@ -9898,104 +10011,5 @@
   "diff": [
    "AI: 특가 아님"
   ]
- },
- {
-  "at": "2026-12-03",
-  "title": "썬푸꾸옥항공, 내년 1월 인천~다낭 신규 취항…항공권 기본 운임 20% 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 기념 운임 20% 할인",
-   "airlines": [
-    "썬푸꾸옥항공"
-   ],
-   "name": "신규 취항 기념 할인",
-   "book": {
-    "from": "2026-11-21",
-    "to": "2026-12-21"
-   },
-   "board": {
-    "from": "2027-01-15",
-    "to": "2027-03-27"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 20,
-   "seoul": true,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-21",
-    "to": "2026-12-21"
-   },
-   "board": {
-    "from": "2027-01-15",
-    "to": "2027-03-27"
-   },
-   "pct": 20,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-03",
-  "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 3일[목] ▶ 푸꾸옥 편....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "베트남항공 항공권 특가 공유",
-   "airlines": [
-    "베트남항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-03",
-  "title": "진에어 유니온페이 할인 되요!",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 결제수단 할인 프로모션",
-   "airlines": [
-    "진에어"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
