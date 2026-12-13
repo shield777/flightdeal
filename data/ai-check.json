@@ -1,5 +1,34 @@
 [
  {
+  "at": "2026-12-14",
+  "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 14일[월] ▶ 베트남 항....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남 항공 특가 소식",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-14",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
   "at": "2026-12-13",
   "title": "대한항공 스카이샵 글렌모렌지 시그넷 2병 할인 조합 (병당 체감가 12만원대....",
   "community": true,
@@ -9982,34 +10011,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-03",
-  "title": "여기어때, 마카오 정부관광청과 공동 프로모션 …숙소·항공 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "숙소·투어 중심 복합 프로모션",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
