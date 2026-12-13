@@ -1,52 +1,6 @@
 {
  "items": [
   {
-   "id": "c:https://cafe.naver.com/grownman/1201533|✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 13일[일] ",
-   "kind": "airline",
-   "community": true,
-   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 13일[일] ▶ 썬푸꾸옥 ....",
-   "desc": "푸꾸옥 항공 에서 매주 일요일에 열리는 '일요일 특가 오픈 ' 프로모션과 함께, 오늘[12월 13일]까지... 보플이벤트 #나트랑여행 #다낭여행 #푸꾸옥여행 #베트남자유여행 #베트남 항공 특가 #해외 항공권특가 #여행카페추천.",
-   "summary": [
-    "푸꾸옥 항공 에서 매주 일요일에 열리는 '일요일 특가 오픈 ' 프로모션과 함께, 오늘[12월 13일]까지...",
-    "보플이벤트 #나트랑여행 #다낭여행 #푸꾸옥여행 #베트남자유여행 #베트남 항공 특가 #해외 항공권특가 #여행카페추천."
-   ],
-   "link": "https://cafe.naver.com/grownman/1201533",
-   "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-   "date": "2026-12-12T23:00:46.055Z",
-   "found": "2026-12-13",
-   "cards": [],
-   "airlines": [],
-   "countries": [
-    "베트남"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "항공권 특가 오픈",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "베트남 항공 특가 프로모션 소식",
-    "airlines": [
-     "베트남항공"
-    ],
-    "name": "일요일 특가 오픈",
-    "book": {
-     "from": null,
-     "to": "2026-12-13"
-    },
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-12-13",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-12T23:00:46.055Z",
-   "lastFound": "2026-12-13"
-  },
-  {
    "id": "http://www.iminju.net/news/articleView.html|[금융계 동향] NH농협 카드 ·롯데 카드 · 신한카드",
    "kind": "card",
    "title": "[금융계 동향] NH농협 카드 ·롯데 카드 · 신한카드",
@@ -104,7 +58,7 @@
     "at": "2026-12-10",
     "model": "deepseek-v4-flash"
    },
-   "lastDate": "2026-12-12T22:00:00.000Z",
+   "lastDate": "2026-12-13T00:02:00.000Z",
    "lastFound": "2026-12-13",
    "more": [
     {
@@ -395,6 +349,51 @@
      }
     },
     {
+     "id": "https://www.sentv.co.kr/article/view/sentv202612130006|카카오뱅크, 트래블 체크 카드 출시…외화통장 연계 경쟁 가세",
+     "kind": "card",
+     "title": "카카오뱅크, 트래블 체크 카드 출시…외화통장 연계 경쟁 가세",
+     "desc": "해외여행 특화 카드 시장에 카카오뱅크가 뛰어들었다. 해외 결제 수수료 면제와 환율 우대는 이미... 면제하고 해외 이용금액의 10%를 할인 해준다. 시장은 하나 카드 와 신한카드 가 양분하고 있다. 올해 1~3분기 8개...",
+     "summary": [
+      "해외여행 특화 카드 시장에 카카오뱅크가 뛰어들었다.",
+      "해외 결제 수수료 면제와 환율 우대는 이미...",
+      "면제하고 해외 이용금액의 10%를 할인 해준다."
+     ],
+     "link": "https://www.sentv.co.kr/article/view/sentv202612130006",
+     "source": "네이버 뉴스",
+     "date": "2026-12-13T00:02:00.000Z",
+     "found": "2026-12-13",
+     "cards": [
+      "신한카드"
+     ],
+     "airlines": [],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "신한카드 해외여행 할인",
+     "bodyAt": "2026-12-13",
+     "ai": {
+      "v": 2,
+      "cv": 3,
+      "card": {
+       "ok": false,
+       "why": "카드 신상품 출시 소개",
+       "cards": [
+        "카카오뱅크"
+       ],
+       "use": null,
+       "airlines": [],
+       "countries": [],
+       "amount": null,
+       "pct": null,
+       "min": null,
+       "period": null
+      },
+      "at": "2026-12-13",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
      "id": "https://www.lcnews.co.kr/news/articleView.html|[ 카드 Pick] 카드 사, 연말 쇼핑· 해외여행 수요에 맞춰 제휴 행",
      "kind": "card",
      "title": "[ 카드 Pick] 카드 사, 연말 쇼핑· 해외여행 수요에 맞춰 제휴 행사",
@@ -497,6 +496,52 @@
      }
     }
    ]
+  },
+  {
+   "id": "c:https://cafe.naver.com/grownman/1201533|✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 13일[일] ",
+   "kind": "airline",
+   "community": true,
+   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 13일[일] ▶ 썬푸꾸옥 ....",
+   "desc": "푸꾸옥 항공 에서 매주 일요일에 열리는 '일요일 특가 오픈 ' 프로모션과 함께, 오늘[12월 13일]까지... 보플이벤트 #나트랑여행 #다낭여행 #푸꾸옥여행 #베트남자유여행 #베트남 항공 특가 #해외 항공권특가 #여행카페추천.",
+   "summary": [
+    "푸꾸옥 항공 에서 매주 일요일에 열리는 '일요일 특가 오픈 ' 프로모션과 함께, 오늘[12월 13일]까지...",
+    "보플이벤트 #나트랑여행 #다낭여행 #푸꾸옥여행 #베트남자유여행 #베트남 항공 특가 #해외 항공권특가 #여행카페추천."
+   ],
+   "link": "https://cafe.naver.com/grownman/1201533",
+   "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+   "date": "2026-12-12T23:00:46.055Z",
+   "found": "2026-12-13",
+   "cards": [],
+   "airlines": [],
+   "countries": [
+    "베트남"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "항공권 특가 오픈",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "베트남 항공 특가 프로모션 소식",
+    "airlines": [
+     "베트남항공"
+    ],
+    "name": "일요일 특가 오픈",
+    "book": {
+     "from": null,
+     "to": "2026-12-13"
+    },
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-13",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-12T23:00:46.055Z",
+   "lastFound": "2026-12-13"
   },
   {
    "id": "c:https://cafe.naver.com/lifemarket001/547|튀르키예 일주 9일 아시아나 직항 120만 원대 패키지 예약 전 알아둘 ",
@@ -58649,24 +58694,24 @@
    "lastFound": "2026-11-18"
   }
  ],
- "updated": "2026-12-12T23:00:46.055Z",
- "runs": 486,
+ "updated": "2026-12-13T01:00:47.908Z",
+ "runs": 487,
  "checked": {
-  "베트남": "2026-12-12T23:00:46.055Z",
-  "태국": "2026-12-12T23:00:46.055Z",
-  "필리핀": "2026-12-12T23:00:46.055Z",
-  "인도네시아": "2026-12-12T23:00:46.055Z",
-  "말레이시아": "2026-12-12T23:00:46.055Z",
-  "싱가포르": "2026-12-12T23:00:46.055Z",
-  "일본": "2026-12-12T23:00:46.055Z",
-  "대만": "2026-12-12T23:00:46.055Z",
-  "홍콩": "2026-12-12T23:00:46.055Z",
-  "마카오": "2026-12-12T23:00:46.055Z",
-  "중국": "2026-12-12T23:00:46.055Z",
-  "미국령": "2026-12-12T23:00:46.055Z",
-  "미국": "2026-12-12T23:00:46.055Z"
+  "베트남": "2026-12-13T01:00:47.908Z",
+  "태국": "2026-12-13T01:00:47.908Z",
+  "필리핀": "2026-12-13T01:00:47.908Z",
+  "인도네시아": "2026-12-13T01:00:47.908Z",
+  "말레이시아": "2026-12-13T01:00:47.908Z",
+  "싱가포르": "2026-12-13T01:00:47.908Z",
+  "일본": "2026-12-13T01:00:47.908Z",
+  "대만": "2026-12-13T01:00:47.908Z",
+  "홍콩": "2026-12-13T01:00:47.908Z",
+  "마카오": "2026-12-13T01:00:47.908Z",
+  "중국": "2026-12-13T01:00:47.908Z",
+  "미국령": "2026-12-13T01:00:47.908Z",
+  "미국": "2026-12-13T01:00:47.908Z"
  },
- "auto": "2026-12-12T23:00:46.055Z",
+ "auto": "2026-12-13T01:00:47.908Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -58879,32 +58924,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "wphonew/653073",
-   "in2theblue/173402",
-   "worldtravelcafe/1172318",
-   "worldtravelcafe/1172315",
-   "worldtravelcafe/1172313",
-   "joonggonara/1139091975",
-   "lesyndromekr/23509",
-   "wphonew/653270",
-   "tourngoodmans/198328",
-   "stereovinylcruiser/324929",
-   "brandnew1/298",
-   "nintentostoryseason2/65610",
-   "nyctourdesign/1193637",
-   "saju1002/241",
-   "hawaiiphoto/1583060",
-   "audionote/6",
-   "squaresever/35074",
-   "skyblueph5nw/1129",
-   "sineraria/70224",
-   "ukissfm/31978",
-   "dfan/29103",
-   "purpleqep5t/500",
-   "cyontouch/259120",
-   "carefullyselected/32691",
-   "manijuicy/56810",
-   "momory1942/378636",
    "worldtravelcafe/1172355",
    "beautycool/548596",
    "beautycool/548544",
@@ -64878,7 +64897,33 @@
    "lafesv/5734",
    "redvxy8h/9113",
    "mymalaysia/498013",
-   "skyfall1/63963"
+   "skyfall1/63963",
+   "worldtravelcafe/1175078",
+   "dailyjun/79",
+   "worldtravelcafe/1175069",
+   "worldtravelcafe/1175068",
+   "worldtravelcafe/1175065",
+   "onnurirotour/161",
+   "nyctourdesign/1209975",
+   "010freebaram/275805",
+   "pusanmommy/1598168",
+   "bikecargogo/9841056",
+   "010freebaram/275819",
+   "jejusch/160243",
+   "ipfc/94915",
+   "notj2/61121",
+   "taesarang/898591",
+   "blackdkdul/312",
+   "joonggonara/1139528530",
+   "tori1107/1809",
+   "anyousports/98895",
+   "investcommunity/235",
+   "macaunoblesse/247202",
+   "ikeri/938",
+   "ipfc/94698",
+   "landmoa97/1085",
+   "airplanetiket/1566",
+   "redzn0aw/353"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"
