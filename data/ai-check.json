@@ -1,6 +1,117 @@
 [
  {
   "at": "2026-12-13",
+  "title": "트리니티항공 , 국제선 얼리버드 프로모션 진행",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "국제선 얼리버드 특가 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "국제선 얼리버드 프로모션",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-13",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-13",
+  "title": "[대구소식]트리니티항공, 국제선 얼리버드 프로모션…최대 14% 등",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "국제선 얼리버드 운임 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "국제선 얼리버드 프로모션",
+   "book": {
+    "from": null,
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2027-03-01",
+    "to": "2027-10-30"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 14,
+   "seoul": null,
+   "at": "2026-12-13",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2027-03-01",
+    "to": "2027-10-30"
+   },
+   "pct": 14,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-13",
+  "title": "트리니티항공, 내년 3~10월 탑승 국제선 항공권 할인 프로모션",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "국제선 항공권 운임 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "국제선 얼리버드 프로모션",
+   "book": {
+    "from": null,
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2027-03-01",
+    "to": "2027-10-30"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 14,
+   "seoul": null,
+   "at": "2026-12-13",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-20"
+   },
+   "board": {
+    "from": "2027-03-01",
+    "to": "2027-10-30"
+   },
+   "pct": 14,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-13",
   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 13일[일] ▶ 썬푸꾸옥 ....",
   "community": true,
   "ai": {
@@ -9866,116 +9977,5 @@
   "diff": [
    "예약 마감 규칙 - / AI 2026-12-07"
   ]
- },
- {
-  "at": "2026-12-02",
-  "title": "트리니티항공, 해외 노선 항공권 할인... 문화·제휴 할인 활짝",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 할인코드 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": null,
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 12,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "pct": 12,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-02",
-  "title": "트리니티항공, 해외 노선 항공권 할인...문화·제휴 할인 ‘활짝’",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 할인코드·쿠폰 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": null,
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 12,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "pct": 12,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-02",
-  "title": "트리니티항공 겨울 특가 진행, 항공 권 및 관광 혜택 미리 확인할 것",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "트리니티항공 겨울 특가 운임 소식",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "겨울 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-02",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
