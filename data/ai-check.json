@@ -1,6 +1,106 @@
 [
  {
   "at": "2026-12-14",
+  "title": "여기어때, 일본 돗토리현 숙박 최대 22만원 쿠폰팩…항공권 2만원 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "숙박 중심 프로모션, 항공권은 곁가지",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-14",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-03-31"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "예약 마감 규칙 2027-03-31 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-14",
+  "title": "항공업계, 연말연시·내년 여행객 잡기 나서...“무료 항공권부터 일본행 8만원대 특가까지”…",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "트리니티항공 얼리버드·에어서울 특가",
+   "airlines": [
+    "트리니티항공",
+    "에어서울"
+   ],
+   "name": "얼리버드 프로모션·크리스마스 프로모션",
+   "book": {
+    "from": null,
+    "to": "2026-12-25"
+   },
+   "board": {
+    "from": "2027-03-01",
+    "to": "2027-10-30"
+   },
+   "price": 89200,
+   "trip": "편도",
+   "pct": 14,
+   "seoul": true,
+   "at": "2026-12-14",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-25",
+   "할인율 규칙 - / AI 14",
+   "가격 규칙 - / AI 89200"
+  ]
+ },
+ {
+  "at": "2026-12-14",
+  "title": "항공업계, 연말연시·내년 여행객 잡기 나서... 무료 항공권부터 일본행 8만원대 특가까지",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "일본행 8만원대 특가 등 운임 할인",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": 80000,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-14",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 80000
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-14",
   "title": "✈️ 이스타항공 최대10% 할인 프로모션 ✈️",
   "community": true,
   "ai": {
@@ -9889,107 +9989,6 @@
   "diff": [
    "AI: 특가 아님",
    "할인율 규칙 62 / AI -"
-  ]
- },
- {
-  "at": "2026-12-03",
-  "title": "대한 항공 설연휴 김포-하네다 54만원 특가 중입니다.",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 특가 운임 공유",
-   "airlines": [
-    "대한항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": 540000,
-   "trip": "왕복",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 540000
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-03",
-  "title": "' 항공 권 구매부터 여행 준비까지'··· 트리니티항공 12월 할인 행사",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 결제 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "12월 할인 행사",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 20,
-   "seoul": true,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 20,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-03",
-  "title": "‘항공권 구매부터 여행 준비까지’···트리니티항공 12월 할인 행사",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 결제 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "이달의 결제 할인 혜택",
-   "book": {
-    "from": null,
-    "to": "2026-12-31"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-01-31"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-31"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-01-31"
-   },
-   "pct": 20,
-   "price": null
-  },
-  "diff": [
-   "할인율 규칙 20 / AI -"
   ]
  }
 ]
