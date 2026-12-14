@@ -1,6 +1,146 @@
 [
  {
   "at": "2026-12-14",
+  "title": "[이벤트] 에바 항공 대만 노선 13% 할인 이벤트! 연말에 찾아온 깜짝 선물, 에....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에바항공 대만노선 할인 이벤트",
+   "airlines": [
+    "에바항공"
+   ],
+   "name": "연말 깜짝 선물 할인 이벤트",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 13,
+   "seoul": null,
+   "at": "2026-12-14",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 13,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-14",
+  "title": "더베스트-f 약관변경 (그랜드조선 부산 조선델리, 대한항공 할인 )",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "호텔·델리 중심, 항공권은 곁가지",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-14",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-14",
+  "title": "섬에어로 떠나는 연말연시 경남 여행… 항공권 할인·포인트 증정",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 최대 50% 할인 프로모션",
+   "airlines": [
+    "섬에어"
+   ],
+   "name": null,
+   "book": {
+    "from": "2026-12-11",
+    "to": "2026-12-16"
+   },
+   "board": {
+    "from": "2026-12-11",
+    "to": "2027-03-27"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 50,
+   "seoul": true,
+   "at": "2026-12-14",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-11",
+    "to": "2026-12-16"
+   },
+   "board": {
+    "from": "2026-12-11",
+    "to": "2027-03-27"
+   },
+   "pct": 50,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-14",
+  "title": "제주항공 웨이하이 9만6700원·싱가포르 13만2300원부터…15일 마감 두 특가",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 특가·할인코드 프로모션",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "알짜노선 특가·아듀 동남아",
+   "book": {
+    "from": "2026-12-10",
+    "to": "2026-12-15"
+   },
+   "board": {
+    "from": "2026-12-10",
+    "to": "2027-03-27"
+   },
+   "price": 96700,
+   "trip": "편도",
+   "pct": 50,
+   "seoul": true,
+   "at": "2026-12-14",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-10",
+    "to": "2026-12-15"
+   },
+   "board": {
+    "from": "2026-12-10",
+    "to": "2027-03-27"
+   },
+   "pct": 50,
+   "price": 96700
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-14",
   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 14일[월] ▶ 베트남 항....",
   "community": true,
   "ai": {
@@ -9884,128 +10024,6 @@
   },
   "rules": {
    "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-03",
-  "title": "여기어때, 마카오 여행 부담 낮춘다…최대 19만원 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "숙소·패키지 중심, 항공권은 곁가지",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-03",
-  "title": "하나투어, '랜드팩' 기획전 진행→여행이지, 일본·중국 테마여행 출시",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "여행 패키지 상품 기획전",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-03",
-  "title": "여기어때 \" 마카오 여행, 최대 19만원 할인 해드려요\"",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "숙소·투어 중심 여행 프로모션",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-03",
-  "title": "진에어 매진특가(12/3~12/13)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 매진특가 프로모션 안내",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "매진특가",
-   "book": {
-    "from": "2026-12-03",
-    "to": "2026-12-13"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-03",
-    "to": "2026-12-13"
-   },
    "board": null,
    "pct": null,
    "price": null
