@@ -1,6 +1,122 @@
 [
  {
   "at": "2026-12-14",
+  "title": "[10월신규,이벤트] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다이....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "항공기 모형 판매 글",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-14",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-14",
+  "title": "[12월신규, 연말 세일 ]아시아나,대한항공,항공기,여객기,비행기,다이캐스트,....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "항공기 다이캐스트 등 굿즈 판매",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-14",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-14",
+  "title": "[2월신규,이벤트]아시아나,대한항공,항공기,여객기,비행기,다이캐스트,공항....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "항공기 모형 판매 행사",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-14",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-14",
+  "title": "섬에어 항공권 최대 50% 할인! 김포 출발 5,000포인트 받고 진주·사천·남해 겨울 여행",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 최대 50% 할인 특가",
+   "airlines": [
+    "섬에어"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 50,
+   "seoul": true,
+   "at": "2026-12-14",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 50,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-14",
   "title": "태국 치앙마이 골프여행｜1~2월 제주항공 보유좌석 특가 가싼쿤탄 신관 골....",
   "community": true,
   "ai": {
@@ -9874,137 +9990,6 @@
   },
   "diff": [
    "AI: 특가 아님",
-   "할인율 규칙 20 / AI -"
-  ]
- },
- {
-  "at": "2026-12-03",
-  "title": "여기어때, 마카오정부관광청과 맞손···숙소·항공 등 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "숙소·투어 중심 프로모션, 항공권은 곁가지",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-03",
-  "title": "하나투어, 항공권 없이 현지 일정 이용하는 '랜드팩' 기획전 선봬",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "랜드팩 상품 기획전, 항공권 미포함",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-03",
-  "title": "대한항공 스카이샵 11% 모바일 할인 권!!",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "기내면세점 할인권, 항공권 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 11,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "할인율 규칙 11 / AI -"
-  ]
- },
- {
-  "at": "2026-12-03",
-  "title": "트리니티항공 12월 ‘이달의 결제 할인 혜택’ 살펴보니",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 결제 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "이달의 결제 할인 혜택",
-   "book": {
-    "from": null,
-    "to": "2026-12-31"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-01-31"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-31"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-01-31"
-   },
-   "pct": 20,
-   "price": null
-  },
-  "diff": [
    "할인율 규칙 20 / AI -"
   ]
  }
