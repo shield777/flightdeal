@@ -1,6 +1,64 @@
 [
  {
   "at": "2026-12-14",
+  "title": "[261214 긴급모객/땡처리 여행정보] 대한 항공 X도쿠시마",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "긴급모객 땡처리 여행정보, 운임할인 아님",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-14",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-14",
+  "title": "✈️ 대한 항공 연 1회 특별 프로모션! 전 세계 노선 최대 10% 할인",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대한항공 전 세계 노선 운임 할인 프로모션",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": "연 1회 특별 프로모션",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 10,
+   "seoul": true,
+   "at": "2026-12-14",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 10,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-14",
   "title": "여기어때, 일본 돗토리현 숙박 최대 22만원 쿠폰팩…항공권 2만원 할인",
   "community": false,
   "ai": {
@@ -9916,79 +9974,6 @@
   },
   "diff": [
    "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-03",
-  "title": "트리니티항공, 12월 '이달의 결제 할인 혜택' 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 결제 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "이달의 결제 할인 혜택",
-   "book": {
-    "from": null,
-    "to": "2026-12-31"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-01-31"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-31"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-01-31"
-   },
-   "pct": 20,
-   "price": null
-  },
-  "diff": [
-   "할인율 규칙 20 / AI -"
-  ]
- },
- {
-  "at": "2026-12-03",
-  "title": "한투운용, 美 대표지수 ACE ETF 4종 매수 이벤트…대한항공 기프트카드 제공",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "ETF 이벤트, 항공권은 경품",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-03",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 62,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "할인율 규칙 62 / AI -"
   ]
  }
 ]
