@@ -1,6 +1,240 @@
 [
  {
   "at": "2026-12-15",
+  "title": "에바 항공 ·스타럭스·캐세이퍼시픽, 연말 항공권 특가…12월 18일까지",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 연말 항공권 특가",
+   "airlines": [
+    "에바항공",
+    "스타럭스",
+    "캐세이퍼시픽"
+   ],
+   "name": "연말 항공권 특가",
+   "book": {
+    "from": null,
+    "to": "2026-12-18"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 19,
+   "seoul": null,
+   "at": "2026-12-15",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-18"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 - / AI 19"
+  ]
+ },
+ {
+  "at": "2026-12-15",
+  "title": "제주항공할인 받는 법, 월~목 예매 시 최대 절감",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 예매 할인 안내",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-15",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-15",
+  "title": "제주 청주 항공 권 특가 , 제주항공 28,800원부터 시작",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 특가 운임 소식",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-15",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-15",
+  "title": "에어서울 요나고 특가",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어서울 요나고 특가 소식",
+   "airlines": [
+    "에어서울"
+   ],
+   "name": "요나고 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-15",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-15",
+  "title": "제주항공 특가 비행기표 예매, 일본 중국 노선 가격 비교",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 특가 항공권 소식",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-15",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-15",
+  "title": "트리니티항공, 지역 공항 출발 항공권 최대 2만원 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "지역 공항 출발 항공권 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "우리 동네 할인",
+   "book": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-15",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-15",
+  "title": "편도 219,900원부터! 에어부산 발리 항공권 특별 할인 프로모션 (~12/21)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 발리 항공권 특가 프로모션",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "에어부산 발리 항공권 특별 할인 프로모션",
+   "book": {
+    "from": "2026-12-15",
+    "to": "2026-12-21"
+   },
+   "board": {
+    "from": "2026-12-15",
+    "to": "2027-03-27"
+   },
+   "price": 219900,
+   "trip": "편도",
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-15",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-21"
+   },
+   "board": null,
+   "pct": null,
+   "price": 219900
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-15",
   "title": "✈️✈️ 트리니티항공 국제선 얼리버드 특가 (할인쿠폰)✈️✈️",
   "community": true,
   "ai": {
@@ -9679,256 +9913,5 @@
   "diff": [
    "AI: 특가 아님"
   ]
- },
- {
-  "at": "2026-12-05",
-  "title": "[하늘길] 12월 2주, 크리스마스·연말 여행 특가 …에어프레미아 외 3가지...",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 운임 할인 프로모션",
-   "airlines": [
-    "에어프레미아",
-    "트리니티항공",
-    "진에어"
-   ],
-   "name": "크리스마스·연말 여행 특가",
-   "book": {
-    "from": "2026-12-07",
-    "to": "2026-12-20"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-10-30"
-   },
-   "price": 274400,
-   "trip": "왕복",
-   "pct": 25,
-   "seoul": true,
-   "at": "2026-12-05",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 2026-12-13 / AI 2026-12-20",
-   "할인율 규칙 - / AI 25",
-   "가격 규칙 - / AI 274400"
-  ]
- },
- {
-  "at": "2026-12-05",
-  "title": "에어부산 특가 떳다!",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어부산 신규 노선 특가",
-   "airlines": [
-    "에어부산"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-05",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-05",
-  "title": "[이벤트] 진에어 유니온페이 결제, 최대 8만원 할인 (~12/12)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 결제 할인 프로모션",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "유니온페이 결제 할인",
-   "book": {
-    "from": null,
-    "to": "2026-12-12"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-05",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-12"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-05",
-  "title": "일본 센다이 여행, 제주항공 12만원대 직항… 온천과 일본 3대 절경을 한 번에",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 기념 항공권 특가",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "센다이 신규 취항 기념 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2027-01-08",
-    "to": null
-   },
-   "price": 125900,
-   "trip": "편도",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-05",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-06"
-   },
-   "board": {
-    "from": "2027-01-08",
-    "to": "2027-01-08"
-   },
-   "pct": null,
-   "price": 125900
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-05",
-  "title": "대한 항공 특가 항공권 12월 마이리얼트립 프로모션",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "대한항공 특가 항공권 프로모션 소식",
-   "airlines": [
-    "대한항공"
-   ],
-   "name": "12월 마이리얼트립 프로모션",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-05",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-04",
-  "title": "하와이 왕복 83만원대…에어프레미아 크리스마스 특가",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어프레미아 크리스마스 항공권 할인",
-   "airlines": [
-    "에어프레미아"
-   ],
-   "name": "크리스마스 프로모션",
-   "book": {
-    "from": "2026-12-07",
-    "to": "2026-12-20"
-   },
-   "board": {
-    "from": "2026-12-07",
-    "to": "2027-10-30"
-   },
-   "price": 274400,
-   "trip": "왕복",
-   "pct": 25,
-   "seoul": true,
-   "at": "2026-12-04",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-07",
-    "to": "2026-12-20"
-   },
-   "board": {
-    "from": "2026-12-07",
-    "to": "2027-10-30"
-   },
-   "pct": 25,
-   "price": 274400
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-04",
-  "title": "진에어 유니온페이 결제 할인 (최대 8만원)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 결제수단 할인 프로모션",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "유니온페이 결제 할인",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-04",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
