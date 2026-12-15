@@ -1,5 +1,251 @@
 [
  {
+  "at": "2026-12-16",
+  "title": "✈️ 베트남 항공 창립 18주년 특가! 항공권 15% + 좌석 50% 할인 코드 공유",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 할인코드 특가",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": "창립 18주년 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 15,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 50,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 50 / AI 15"
+  ]
+ },
+ {
+  "at": "2026-12-16",
+  "title": "✈️ 베트남 항공 18주년 생일 특가 프로모션",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 생일 특가 프로모션",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": "18주년 생일 특가 프로모션",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
+  "title": "겨울 베트남 여행 준비하셨나요? 파라타 항공 왕복 37만원대부터!",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "파라타항공 베트남 노선 할인 행사",
+   "airlines": [
+    "파라타항공"
+   ],
+   "name": "연말 베트남 노선 할인",
+   "book": null,
+   "board": null,
+   "price": 370000,
+   "trip": "왕복",
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 370000
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
+  "title": "✈️ 파라타 항공 2026 마지막 특가 ! 다낭 37만원대부터",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "파라타항공 항공권 특가 진행",
+   "airlines": [
+    "파라타항공"
+   ],
+   "name": "2026 마지막 특가",
+   "book": null,
+   "board": null,
+   "price": 370000,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 370000
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
+  "title": "이스타 항공 2~3월 얼리버드 특가 ! 다낭 편도 15만원대부터",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 얼리버드 특가 소식",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": "얼리버드 특가",
+   "book": null,
+   "board": null,
+   "price": 150000,
+   "trip": "편도",
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 150000
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
+  "title": "♥️♥️ 파라타 항공 Adieu 2026 특가 ♥️♥️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "파라타항공 연말 특가 소식",
+   "airlines": [
+    "파라타항공"
+   ],
+   "name": "Adieu 2026 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
+  "title": "트리니티항공, ‘우리 동네 할인’ 프로모션",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "지역 공항 출발 항공권 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "우리 동네 할인",
+   "book": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
+  "title": "✈️ 베트남 항공 생일 특가 행사",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 생일 특가 행사",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": "생일 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
   "at": "2026-12-15",
   "title": "☃️파라타 항공 특가 !",
   "community": true,
@@ -9722,256 +9968,5 @@
   "diff": [
    "AI: 특가 아님"
   ]
- },
- {
-  "at": "2026-12-06",
-  "title": "트리니티항공, 13일까지 ‘해외 노선 항공권 할인 프로모션’…국제선 최대 12% 할인 및 결제액별 최대 3만원 쿠폰 제공",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 할인코드 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "해외 노선 항공권 할인 프로모션",
-   "book": {
-    "from": "2026-12-06",
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 12,
-   "seoul": null,
-   "at": "2026-12-06",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-06",
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "pct": 12,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-06",
-  "title": "✈️(정보) 베트남 항공 18주년 축하 이벤트✨",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "베트남항공 18주년 항공권 할인 프로모션",
-   "airlines": [
-    "베트남항공"
-   ],
-   "name": "18주년 축하 이벤트",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-06",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-06",
-  "title": "중국 남방항공 10% 세일",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 10% 할인 프로모션",
-   "airlines": [
-    "중국남방항공"
-   ],
-   "name": null,
-   "book": {
-    "from": null,
-    "to": "2026-12-31"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 10,
-   "seoul": null,
-   "at": "2026-12-06",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 10,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-31"
-  ]
- },
- {
-  "at": "2026-12-06",
-  "title": "트리니티항공, 12월 국제선 항공권 결제 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 결제 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "12월 국제선 항공권 결제 할인",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-06",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-06",
-  "title": "내년 상반기 베트남 항공권 알아보시는 분들! 베트남 항공 18주년 할인 소식....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "베트남항공 18주년 항공권 할인",
-   "airlines": [
-    "베트남항공"
-   ],
-   "name": "18주년 기념 할인",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 15,
-   "seoul": null,
-   "at": "2026-12-06",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "할인율 규칙 - / AI 15"
-  ]
- },
- {
-  "at": "2026-12-06",
-  "title": "[특가정보✈️] 베트남 항공 웹사이트 18주년 기념! 항공권 최대 15% 할인 + 좌....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 18주년 항공권 할인",
-   "airlines": [
-    "베트남항공"
-   ],
-   "name": "18주년 기념",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 15,
-   "seoul": null,
-   "at": "2026-12-06",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 15,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-06",
-  "title": "아시아나항공 직항 튀르키예 패키지 129만 원대 코스별 이동 동선 파악",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "패키지 상품, 항공권은 구성요소",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-06",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-06",
-  "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 6일[일] ▶ 나트랑 편....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "베트남 항공권 특가 공유",
-   "airlines": [
-    "베트남항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-06",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
