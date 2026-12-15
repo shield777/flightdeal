@@ -1,6 +1,259 @@
 [
  {
   "at": "2026-12-15",
+  "title": "에어부산 특가 항공권 12월 프로모션(마이리얼트립)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 12월 항공권 특가 프로모션",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "에어부산 12월 특가 항공권",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-15",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-15",
+  "title": "트리니티항공, ‘우리 동네 할인’ 프로모션 실시 우리 동네 하늘길로 국내부터 해외까지…지역 공항 혜택 마련",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "지역공항 출발 항공권 할인쿠폰",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "우리 동네 할인",
+   "book": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-15",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-15",
+  "title": "트리니티항공, 대구발 국내·국제선 최대 2만원 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대구발 항공권 즉시 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "우리 동네 할인",
+   "book": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-15",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-15",
+  "title": "대한항공, '착한 기부대상' 대통령 표창... 트리니티항공, 5개 지역 공항 출발 편 할인 외 [시경Today-항공]",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "트리니티항공 지역공항 출발 할인",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "우리 동네 할인",
+   "book": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-15",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-23"
+  ]
+ },
+ {
+  "at": "2026-12-15",
+  "title": "( 항공 정보) 이스타 항공 얼리버드 특가 오픈 소식✈️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 얼리버드 특가 오픈 소식",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": "얼리버드 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-15",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-15",
+  "title": "트리니티항공 \"하늘길 확대\"... 대구 등 지역공항 5곳 항공권 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "지역공항 항공권 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-15",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-15",
+  "title": "트리니티항공 , 지역 공항 이용객 대상 '우리 동네 할인 ' 프로모션 실시",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "지역 공항 항공권 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "우리 동네 할인",
+   "book": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-15",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-15",
   "title": "에바 항공 ·스타럭스·캐세이퍼시픽, 연말 항공권 특가…12월 18일까지",
   "community": true,
   "ai": {
@@ -9710,208 +9963,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-05",
-  "title": "베트남 여행 준비하시는 분들! 진에어 연말 특가 확인해 보세요",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 연말 항공권 특가 소식",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "12월 매진특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-05",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-05",
-  "title": "진에어 푸꾸옥 노선 최대 10% 할인 ! 연말 항공권 특가 소식",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 항공권 할인 특가 소식",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "12월 매진특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 10,
-   "seoul": null,
-   "at": "2026-12-05",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 10,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-05",
-  "title": "진에어 연말 특가 시작! 베트남 항공권 최대 15% 할인 ✈️",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 베트남 항공권 특가 할인",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "연말 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 15,
-   "seoul": null,
-   "at": "2026-12-05",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 15,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-05",
-  "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 5일[토] ▶ 푸꾸옥 왕....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "베트남 항공권 특가 공유 글",
-   "airlines": [
-    "베트남항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-05",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-05",
-  "title": "추석 튀르키예 일주 9일 여행 129만 원대 아시아나 직항 핵심 일정 비교",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "여행 패키지 상품 글",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-05",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-05",
-  "title": "아시아나 직항 튀르키예 일주 9일 패키지 120만 원대 혜택과 210유로 옵션 점....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "패키지 상품 글, 항공권 특가 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-05",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-05",
-  "title": "[퍼스 항공 권 체크] 2월 출발 87만 원대 · 싱가포르 항공 이 저비용 항공 사보....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "개인 가격 조사 공유",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-05",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
