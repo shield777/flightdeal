@@ -1,6 +1,96 @@
 [
  {
   "at": "2026-12-16",
+  "title": "오늘(12월16일)부터 시작된 제주항공 12월 멤버스위크 연말 결산 할인 프로모....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 멤버스위크 항공권 할인",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "12월 멤버스위크 연말 결산 할인 프로모션",
+   "book": {
+    "from": "2026-12-16",
+    "to": null
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
+  "title": "제주항공 사이판 항공 권 특가 연말 결산 마지막 할인 프로모션 안내",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 사이판 항공권 특가 프로모션",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "연말 결산 마지막 할인 프로모션",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
+  "title": "베트남항공 18주년 이벤트",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 18주년 프로모션 코드 공유",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": "18주년 이벤트",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
   "title": "☃️제주 항공 연말 특가!",
   "community": true,
   "ai": {
@@ -9824,123 +9914,6 @@
   "rules": {
    "book": null,
    "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-07",
-  "title": "양양공항 국제선 재개 앞두고 상하이 노선 항공권 5만원 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "양양~상하이 항공권 할인코드 프로모션",
-   "airlines": [
-    "파라타항공"
-   ],
-   "name": null,
-   "book": {
-    "from": "2026-12-08",
-    "to": "2026-12-18"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-08",
-    "to": "2026-12-18"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-07",
-  "title": "파라타항공, 양양~상하이 신규 취항 기념…항공권 5만원 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 기념 항공권 할인 코드",
-   "airlines": [
-    "파라타항공"
-   ],
-   "name": "양양~상하이 신규 취항 기념 프로모션",
-   "book": {
-    "from": "2026-12-08",
-    "to": "2026-12-18"
-   },
-   "board": {
-    "from": "2026-12-21",
-    "to": "2027-02-08"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-08",
-    "to": "2026-12-18"
-   },
-   "board": {
-    "from": "2026-12-21",
-    "to": "2027-02-08"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-07",
-  "title": "파라타항공, 양양~상하이 신규 취항 기념 5만원 할인 프로모션 실시",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 기념 항공권 할인코드 프로모션",
-   "airlines": [
-    "파라타항공"
-   ],
-   "name": "양양~상하이 신규 취항 기념 프로모션",
-   "book": {
-    "from": "2026-12-08",
-    "to": "2026-12-18"
-   },
-   "board": {
-    "from": "2026-12-21",
-    "to": "2027-02-08"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-08",
-    "to": "2026-12-18"
-   },
-   "board": {
-    "from": "2026-12-21",
-    "to": "2027-02-08"
-   },
    "pct": null,
    "price": null
   },
