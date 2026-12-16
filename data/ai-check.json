@@ -1,6 +1,110 @@
 [
  {
   "at": "2026-12-16",
+  "title": "✈️ 제주 항공 항공권 특가! 2027년 3월 다낭·나트랑·푸꾸옥 여행 준비하세....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 항공권 특가·할인코드",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 81,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 - / AI 81"
+  ]
+ },
+ {
+  "at": "2026-12-16",
+  "title": "트리니티항공, 태국 노선 최대 20% 할인…방콕·치앙마이 특가 공략",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "태국 노선 항공권 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "태국정부관광청 공동 프로모션",
+   "book": {
+    "from": null,
+    "to": "2027-01-13"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-03-27"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 20,
+   "seoul": true,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-01-13"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-03-27"
+   },
+   "pct": 20,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
+  "title": "마이리얼트립, 마쓰야마 항공 권 1만원·숙소 최대 8만원 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 1인당 1만원 할인 특가",
+   "airlines": [
+    "제주항공",
+    "에어부산"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 72,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 72 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-16",
   "title": "오늘(12월16일)부터 시작된 제주항공 12월 멤버스위크 연말 결산 할인 프로모....",
   "community": true,
   "ai": {
@@ -9825,98 +9929,5 @@
   "diff": [
    "AI: 특가 아님"
   ]
- },
- {
-  "at": "2026-12-07",
-  "title": "에어프레미아 세일 ~~",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "개인 발권 후기",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-07",
-  "title": "양양에서 상하이까지… 파라타항공 , 신규 하늘길 열고 할인 혜택",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 특가 프로모션",
-   "airlines": [
-    "파라타항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": {
-    "from": "2026-12-21",
-    "to": "2027-02-08"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": {
-    "from": "2026-12-21",
-    "to": "2027-02-08"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-07",
-  "title": "타이항공 인천-방콕 구간 왕복 프로모션 합니다",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "타이항공 인천-방콕 왕복 프로모션",
-   "airlines": [
-    "타이항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": "왕복",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
