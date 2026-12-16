@@ -1,6 +1,140 @@
 [
  {
   "at": "2026-12-16",
+  "title": "3월 초 이스타 항공 특가 예약완료!",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "개인 발권 후기·가격 공유",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-16",
+  "title": "트리니티항공, 23일까지 ‘우리 동네 할인’ 프로모션…대구 등 5개 지방 공항 출발 국내·외 항공권 최대 2만원 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "지방공항 출발 항공권 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "우리 동네 할인",
+   "book": {
+    "from": "2026-12-16",
+    "to": "2026-12-23"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-16",
+    "to": "2026-12-23"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
+  "title": "트리니티항공 , 23일까지 '우리 동네 할인 ' 프로모션 …대구 등 5개 지방 ...",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "지방공항 노선 항공권 할인쿠폰",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "우리 동네 할인 프로모션",
+   "book": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-23"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
+  "title": "[한달 40만원 살기] 스타벅스 굿딜 할인 / 컬쳐랜드 상테크 / 대한항공 1주 / ....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "스타벅스·상테크 등 생활 할인 모음",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-16",
   "title": "마이리얼트립, 내달 15일까지 日 시코쿠 에히메현 항공권·숙소 프로모션",
   "community": false,
   "ai": {
@@ -9807,135 +9941,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-07",
-  "title": "에어프레미아, 미주발 최대 25% 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 할인코드 프로모션",
-   "airlines": [
-    "에어프레미아"
-   ],
-   "name": "크리스마스 시즌 할인",
-   "book": {
-    "from": "2026-12-07",
-    "to": "2026-12-20"
-   },
-   "board": {
-    "from": "2026-12-07",
-    "to": "2027-10-30"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 25,
-   "seoul": null,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-07",
-    "to": "2026-12-20"
-   },
-   "board": {
-    "from": "2026-12-07",
-    "to": "2027-10-30"
-   },
-   "pct": 25,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-07",
-  "title": "에어프레미아 할인 행사",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어프레미아 항공권 할인 행사",
-   "airlines": [
-    "에어프레미아"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-07",
-  "title": "\"5만 원 할인받고 상하이로\"…파라타항공, 양양발 신규 취항 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 항공권 할인 프로모션",
-   "airlines": [
-    "파라타항공"
-   ],
-   "name": "양양발 신규 취항 프로모션",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-07",
-  "title": "이스타항공 제주 할인 쿠폰",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "국내선 제주 할인 쿠폰",
-   "airlines": [
-    "이스타항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
