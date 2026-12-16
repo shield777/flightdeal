@@ -1,6 +1,185 @@
 [
  {
   "at": "2026-12-16",
+  "title": "✈️ 베트남 항공 18주년 특가‼️ 항공권 15% 할인 ‼️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 18주년 항공권 15% 할인",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": "베트남 항공 18주년 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 15,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 15,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
+  "title": "[ 이스타항공 ] 2월~3월 출발 얼리버드 (지난달보단 좀 가격이 내렸네요)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 얼리버드 특가 소식",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": "2월~3월 출발 얼리버드",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
+  "title": "이스타항공 2-3월 얼리버드 떴어욤",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 얼리버드 특가 소식",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": "얼리버드",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
+  "title": "중국 일본 이스타항공 )2-3월 얼리버드 떴습니다",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 얼리버드 특가 소식",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": "얼리버드",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
+  "title": "✈️ 이스타 항공 2027년 2~3월 출발 얼리버드 특가 ! 다낭 15만원대부터",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 얼리버드 특가 소식",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": "2027년 2~3월 출발 얼리버드 특가",
+   "book": null,
+   "board": {
+    "from": "2027-02-01",
+    "to": "2027-03-31"
+   },
+   "price": 155200,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 150000
+  },
+  "diff": [
+   "가격 규칙 150000 / AI 155200"
+  ]
+ },
+ {
+  "at": "2026-12-16",
+  "title": "파라타 항공 2026 마지막 특가 이벤트",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 특가 이벤트 공유",
+   "airlines": [
+    "파라타항공"
+   ],
+   "name": "Adieu 2026 올해의 마지막 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-16",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-16",
   "title": "제목: ✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 16일[수] ▶ 연....",
   "community": true,
   "ai": {
@@ -9787,190 +9966,6 @@
   },
   "diff": [
    "할인율 규칙 - / AI 25"
-  ]
- },
- {
-  "at": "2026-12-07",
-  "title": "태국 방콕 할인 항공권 에어프레미아 항공 특가 연말+연초 25% 할인티켓..12월....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어프레미아 방콕 노선 연말연초 25% 할인 특가",
-   "airlines": [
-    "에어프레미아"
-   ],
-   "name": "연말+연초 25% 할인티켓",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 25,
-   "seoul": null,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 25,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-07",
-  "title": "[ 특가오픈 ] 에어프레미아 2026 마지막 항공권 할인 특가 (12.07 오전 10시 오픈 )",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어프레미아 항공권 할인 특가",
-   "airlines": [
-    "에어프레미아"
-   ],
-   "name": "2026 마지막 항공권 할인 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-07",
-  "title": "에어프레미아 항공 도쿄 왕복 총액 27만원 올해 마지막 세일이래요",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어프레미아 할인코드 특가",
-   "airlines": [
-    "에어프레미아"
-   ],
-   "name": "연말 세일",
-   "book": {
-    "from": "2026-12-07",
-    "to": "2026-12-07"
-   },
-   "board": null,
-   "price": 270000,
-   "trip": "왕복",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 270000
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-07"
-  ]
- },
- {
-  "at": "2026-12-07",
-  "title": "[ 에어프레미아 ] 2026 마지막 할인 , 도쿄 항공권 왕복 총액 27만 원대부터",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어프레미아 도쿄 항공권 특가",
-   "airlines": [
-    "에어프레미아"
-   ],
-   "name": "2026 마지막 할인",
-   "book": null,
-   "board": null,
-   "price": 270000,
-   "trip": "왕복",
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 270000
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-06",
-  "title": "[보라카이 항공 권] 트리니티항공 (12월) 결제 할인 혜택",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "트리니티항공 결제 할인 혜택",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "12월 결제 할인",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-06",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-06",
-  "title": "2026 제주 항공 삿포로·하코다테 항공권 특가｜12월 7일 마감·편도 11만원대·....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 삿포로 특가 안내",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": null,
-   "book": {
-    "from": null,
-    "to": "2026-12-07"
-   },
-   "board": null,
-   "price": 110000,
-   "trip": "편도",
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-06",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 110000
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-07"
   ]
  }
 ]
