@@ -1,6 +1,66 @@
 [
  {
   "at": "2026-12-17",
+  "title": "삼성카드 진에어 3% 즉시 할인",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "카드 결제 시 항공권 즉시 할인",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "삼성카드 진에어 3% 즉시 할인",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 3,
+   "seoul": null,
+   "at": "2026-12-17",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 3,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-17",
+  "title": "진에어 항공권 삼성카드 3% 즉시 할인 , 최대 3만 원까지 지니쿠폰과 중복 가....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "삼성카드 결제 시 항공권 즉시 할인",
+   "airlines": [
+    "진에어"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 3,
+   "seoul": null,
+   "at": "2026-12-17",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 3,
+   "price": 30000
+  },
+  "diff": [
+   "가격 규칙 30000 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-17",
   "title": "마쓰야마 항공권 발권 72%↑…마이리얼트립, 일본 소도시 겨울 프로모션",
   "community": false,
   "ai": {
@@ -9882,63 +9942,5 @@
   "diff": [
    "예약 마감 규칙 - / AI 2026-12-09"
   ]
- },
- {
-  "at": "2026-12-07",
-  "title": "✈️ (정보) 제주 항공 3일 앵콜특가｜1~2월 베트남 항공권 ·할인",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 앵콜특가 항공권 할인",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "3일 앵콜특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-07",
-  "title": "정보) 진에어 매진 특가",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 매진 특가 정보",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "매진 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
