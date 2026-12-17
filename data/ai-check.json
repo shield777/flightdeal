@@ -1,6 +1,42 @@
 [
  {
   "at": "2026-12-17",
+  "title": "마이리얼트립, 마쓰야마행 항공권·숙소 할인 프로모션",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 자동 할인 프로모션",
+   "airlines": [],
+   "name": "마쓰야마 항공권·숙소 할인 프로모션",
+   "book": {
+    "from": null,
+    "to": "2027-01-15"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-17",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-01-15"
+   },
+   "board": null,
+   "pct": 72,
+   "price": 10000
+  },
+  "diff": [
+   "할인율 규칙 72 / AI -",
+   "가격 규칙 10000 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-17",
   "title": "삼성카드 진에어 3% 즉시 할인",
   "community": true,
   "ai": {
@@ -9905,42 +9941,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-07",
-  "title": "제주 항공 푸꾸옥 노선 특가 안내 (12월 7일부터 9일까지, 1·2월 탑승)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 푸꾸옥 노선 특가 안내",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": null,
-   "book": {
-    "from": "2026-12-07",
-    "to": "2026-12-09"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": {
-    "from": "2026-12-07",
-    "to": "2026-12-09"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-09"
-  ]
  }
 ]
