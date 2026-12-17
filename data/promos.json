@@ -1,6 +1,3490 @@
 {
  "items": [
   {
+   "id": "c:https://cafe.naver.com/thaiinfo/680670|제주항공 , 3일간의 특가",
+   "kind": "airline",
+   "community": true,
+   "title": "제주항공 , 3일간의 특가",
+   "desc": "❄️ 특가 항공 권 지금 Get 하세요❄️ 프로모션 기간 : 2026.11.09~11.11 │ 탑승기간 : 2026.12.01~2027.01.31 국내선 편도총액 3만원대, 국제선 9만원대부터.",
+   "summary": [
+    "❄️ 특가 항공 권 지금 Get 하세요❄️ 프로모션 기간 : 2026.11.09~11.11 │ 탑승기간 : 2026.12.01~2027.01.31 국내선 편도총액 3만원대, 국제선 9만원대부터."
+   ],
+   "link": "https://cafe.naver.com/thaiinfo/680670",
+   "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
+   "date": "2026-11-09T03:00:46.835Z",
+   "found": "2026-11-09",
+   "cards": [],
+   "airlines": [
+    "7C"
+   ],
+   "countries": [
+    "홍콩",
+    "미국령",
+    "말레이시아",
+    "일본",
+    "필리핀",
+    "베트남",
+    "태국",
+    "중국"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 30000,
+    "trip": "oneway"
+   },
+   "query": "제주항공 특가",
+   "notified": "2026-11-12",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "제주항공 특가 프로모션 안내",
+    "airlines": [
+     "제주항공"
+    ],
+    "name": "3일간의 특가",
+    "book": {
+     "from": "2026-11-09",
+     "to": "2026-11-11"
+    },
+    "board": {
+     "from": "2026-12-01",
+     "to": "2027-01-31"
+    },
+    "price": 90000,
+    "trip": "편도",
+    "pct": null,
+    "seoul": null,
+    "at": "2026-11-12",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-17T01:38:16.169Z",
+   "lastFound": "2026-12-17",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1117|[ 제주항공 ] 동남아&사이판 윈터페스타! 최대 80% 할인 !!!",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 제주항공 ] 동남아&사이판 윈터페스타! 최대 80% 할인 !!!",
+     "desc": "▼ 자세한 내용은 공식 홈페이지에서 확인하세요 &.",
+     "summary": [
+      "▼ 자세한 내용은 공식 홈페이지에서 확인하세요 &."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1117",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-12T03:00:45.593Z",
+     "found": "2026-11-12",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "미국령"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "notified": "2026-11-12",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 동남아 특가 프로모션",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "윈터페스타",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 80,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1115|[ 제주항공 ] 올겨울 코타키나발루 최대 50% 할인 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 제주항공 ] 올겨울 코타키나발루 최대 50% 할인 !",
+     "desc": "▼ 자세한 내용은 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1115",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-12T03:00:45.593Z",
+     "found": "2026-11-12",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "말레이시아"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "notified": "2026-11-12",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 겨울 특가 할인",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "올겨울 코타키나발루 최대 50% 할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 50,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1116|[ 제주항공 ] 11월~1월 출발 특가 ! 알짜노선 빅세일 최대 78% ",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 제주항공 ] 11월~1월 출발 특가 ! 알짜노선 빅세일 최대 78% 할인",
+     "desc": "▼ 자세한 내용은 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1116",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-12T03:00:45.593Z",
+     "found": "2026-11-12",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "notified": "2026-11-12",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 특가·할인 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "알짜노선 빅세일",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 78,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1360|제주항공 제주 노선 할인코드",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 제주 노선 할인코드",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1360",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-11-16T03:00:48.126Z",
+     "found": "2026-11-16",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 할인코드 특가",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/eom5816/83751|코타키나발루 항공 권 최대 50% 할인 제주항공 겨울여행 특가 프로모션",
+     "kind": "airline",
+     "community": true,
+     "title": "코타키나발루 항공 권 최대 50% 할인 제주항공 겨울여행 특가 프로모션",
+     "desc": "코타키나발루 항공 권 최대 50% 할인 제주항공 겨울여행 특가 프로모션 안녕하세요! 놀다코타키나발루입니다. 올겨울 코타키나발루 여행 준비하시는 분들께 반가운 소식이 있어요!",
+     "summary": [
+      "코타키나발루 항공 권 최대 50% 할인 제주항공 겨울여행 특가 프로모션 안녕하세요! 놀다코타키나발루입니다.",
+      "올겨울 코타키나발루 여행 준비하시는 분들께 반가운 소식이 있어요!…"
+     ],
+     "link": "https://cafe.naver.com/eom5816/83751",
+     "source": "네이버 카페 · 놀다코타키나발루 _ 코타키나발루 자유여행 대표브랜드",
+     "date": "2026-11-16T03:00:48.126Z",
+     "found": "2026-11-16",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "말레이시아"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 프로모션",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 겨울 특가 프로모션",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "겨울여행 특가 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 50,
+      "seoul": null,
+      "at": "2026-11-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/blackspel/5692|제주항공 코타키나발루 항공 편 올겨울 특가 ! 최대 50% 할인 11~1",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 코타키나발루 항공 편 올겨울 특가 ! 최대 50% 할인 11~1월 특가 .",
+     "desc": "",
+     "link": "https://cafe.naver.com/blackspel/5692",
+     "source": "네이버 카페 · 벨라코타키나발루ㅣ코타키나발루 자유여행 대표 커뮤니티",
+     "date": "2026-11-16T05:00:45.646Z",
+     "found": "2026-11-16",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "말레이시아"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 겨울 특가 운임 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "올겨울 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 50,
+      "seoul": null,
+      "at": "2026-11-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1144|[ 제주항공 ] 수험생도 동반자도 모두 20% 할인 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 제주항공 ] 수험생도 동반자도 모두 20% 할인 !",
+     "desc": "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1144",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-17T07:00:55.048Z",
+     "found": "2026-11-17",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 수험생·동반자 20% 할인 프로모션",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "수험생·동반자 20% 할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 20,
+      "seoul": null,
+      "at": "2026-11-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/quizlivequiz/473434|11월 18일 11시 '『JEJUair』 제주항공 멤버스위크 최대 79%",
+     "kind": "airline",
+     "community": true,
+     "title": "11월 18일 11시 '『JEJUair』 제주항공 멤버스위크 최대 79% 할인 !' OK캐시백 오퀴....",
+     "desc": "https://cafe.naver.com/quizlivequiz/331995 11월 18일 11시 '『JEJUair』 제주항공 멤버스위크 최대 79% 할인 !' OK캐시백 오퀴즈 현재답 변경되는 정답은 댓글로 먼저 추가될 예정입니다.",
+     "summary": [
+      "https://cafe.naver.com/quizlivequiz/331995 11월 18일 11시 '『JEJUair』 제주항공 멤버스위크 최대 79% 할인 !' OK캐시백 오퀴즈 현재답 변경되는 정답은 댓글로 먼저 추가될 예정입니다."
+     ],
+     "link": "https://cafe.naver.com/quizlivequiz/473434",
+     "source": "네이버 카페 · 퀴즈앤라이프",
+     "date": "2026-11-18T02:37:52.693Z",
+     "found": "2026-11-18",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 멤버스위크 할인 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "멤버스위크",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 79,
+      "seoul": null,
+      "at": "2026-11-18",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1149|[ 제주항공 ] 3월 출발 대상 / 최대 79% 할인 ! ONLY 회원에",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 제주항공 ] 3월 출발 대상 / 최대 79% 할인 ! ONLY 회원에게",
+     "desc": "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1149",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-18T07:00:43.439Z",
+     "found": "2026-11-18",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 회원 대상 항공권 할인",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 79,
+      "seoul": null,
+      "at": "2026-11-18",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1155|[ 제주항공 ] 홍콩윈터페스트 최대 72% 할인 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 제주항공 ] 홍콩윈터페스트 최대 72% 할인 !",
+     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1155",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-19T05:00:41.518Z",
+     "found": "2026-11-19",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "홍콩"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 홍콩 노선 할인 프로모션",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "홍콩윈터페스트",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 72,
+      "seoul": null,
+      "at": "2026-11-19",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1407|제주항공 홍콩 할인코드 1+1 행사",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 홍콩 할인코드 1+1 행사",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1407",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-11-19T13:00:52.897Z",
+     "found": "2026-11-19",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "홍콩"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 홍콩 할인코드 1+1 특가",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "홍콩 할인코드 1+1",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-19",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/playtomato/1197102|[ 제주항공 ] 홍콩 특별 프로모션 소문내기 이벤트",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 제주항공 ] 홍콩 특별 프로모션 소문내기 이벤트",
+     "desc": "",
+     "link": "https://cafe.naver.com/playtomato/1197102",
+     "source": "네이버 카페 · ♥행복한여왕♥-인테리어/리폼/DIY/요리/결혼/웨딩/육아/살림",
+     "date": "2026-11-03T14:18:02.174Z",
+     "dateFound": true,
+     "found": "2026-11-03",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "홍콩"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "Air Macau 특가",
+     "notified": "2026-11-12",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 홍콩 특가 프로모션",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "홍콩 특별 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1276|제주항공 제주 노선 프로모션",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 제주 노선 프로모션",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1276",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-11-04T07:00:42.909Z",
+     "found": "2026-11-04",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "notified": "2026-11-12",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 제주 노선 프로모션 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "제주 노선 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1303|제주항공 앵콜 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 앵콜 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1303",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-11-09T03:00:46.835Z",
+     "found": "2026-11-09",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "notified": "2026-11-12",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 앵콜 특가 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "앵콜 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1184112|❤️❤️ 제주항공 3일간 앵콜 특가 ❤️❤️",
+     "kind": "airline",
+     "community": true,
+     "title": "❤️❤️ 제주항공 3일간 앵콜 특가 ❤️❤️",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1184112",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-11-10T02:59:08.151Z",
+     "found": "2026-11-10",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "notified": "2026-11-12",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 앵콜 특가 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "앵콜 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1342|제주항공 동남아 사이판 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 동남아 사이판 할인",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1342",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-11-14T11:00:41.072Z",
+     "found": "2026-11-14",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "미국령"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 동남아 할인 특가",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-14",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1343|제주항공 일본 노선 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 일본 노선 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1343",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-11-14T13:00:42.785Z",
+     "found": "2026-11-14",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 일본 노선 특가",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-14",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/promocode/30|제주항공 특가 항공 권 11월 프로모션(마이리얼트립)",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 특가 항공 권 11월 프로모션(마이리얼트립)",
+     "desc": "제주항공 특가 항공 권 마이리얼트립 11월 프로모션 (11/16 Updated) 감사합니다!",
+     "summary": [
+      "제주항공 특가 항공 권 마이리얼트립 11월 프로모션 (11/16 Updated) 감사합니다!…"
+     ],
+     "link": "https://cafe.naver.com/promocode/30",
+     "source": "네이버 카페 · 코드의날",
+     "date": "2026-11-16T09:00:47.660Z",
+     "found": "2026-11-16",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 특가 프로모션 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "11월 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1145|[ 제주항공 ] 제주 도 항공 권 최대 2만원 할인 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 제주항공 ] 제주 도 항공 권 최대 2만원 할인 !",
+     "desc": "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요 `.",
+     "summary": [
+      "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요 `."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1145",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-17T07:00:55.048Z",
+     "found": "2026-11-17",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 항공권 할인 프로모션",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/cebu100x/1782169|제주항공 3월출발 할인합니다~!",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 3월출발 할인합니다~!",
+     "desc": "https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004458.",
+     "summary": [
+      "https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004458."
+     ],
+     "link": "https://cafe.naver.com/cebu100x/1782169",
+     "source": "네이버 카페 · [세부100배즐기기] 필리핀 여행카페 1위",
+     "date": "2026-11-18T03:00:43.452Z",
+     "found": "2026-11-18",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 3월 출발 할인 프로모션",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-18",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/discountspot/45|제주항공 카카오페이 즉시 할인 최대 10만원",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 카카오페이 즉시 할인 최대 10만원",
+     "desc": "11월에 제주항공 항공 권을 알아보고 계신다면, 제주항공 카카오페이 즉시 할인 을 먼저 확인해 보세요. 기간 중 카카오페이로 결제하면 조건별로 최대 100,000원까지 바로 할인 돼요.",
+     "summary": [
+      "11월에 제주항공 항공 권을 알아보고 계신다면, 제주항공 카카오페이 즉시 할인 을 먼저 확인해 보세요.",
+      "기간 중 카카오페이로 결제하면 조건별로 최대 100,000원까지 바로 할인 돼요."
+     ],
+     "link": "https://cafe.naver.com/discountspot/45",
+     "source": "네이버 카페 · 디스팟 - 할인코드·쿠폰 (트립닷컴, 아고다, 오늘의집)",
+     "date": "2026-11-19T10:48:05.834Z",
+     "found": "2026-11-19",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 카카오페이 결제 즉시 할인",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "제주항공 카카오페이 즉시 할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-19",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/sonyngp1/36697|보홀 특가 항공 권, 지금 제주항공 에 떴네요! (12월달 항공 권)",
+     "kind": "airline",
+     "community": true,
+     "title": "보홀 특가 항공 권, 지금 제주항공 에 떴네요! (12월달 항공 권)",
+     "desc": "보홀 여행 계획하고 계신 분들이라면 제주항공 지금 한번 체크해 보세요! 어제부터 오늘까지 이틀간 진행되는 보홀 항공 권 특가 가 떴거든요. 어제 놓치셨던 분들도 아직 기회가 있는데요.",
+     "summary": [
+      "보홀 여행 계획하고 계신 분들이라면 제주항공 지금 한번 체크해 보세요! 어제부터 오늘까지 이틀간 진행되는 보홀 항공 권 특가 가 떴거든요.",
+      "어제 놓치셨던 분들도 아직 기회가 있는데요."
+     ],
+     "link": "https://cafe.naver.com/sonyngp1/36697",
+     "source": "네이버 카페 · 벨라보홀ㅣ필리핀 보홀 자유여행 투어 마사지 호핑 호텔 맛집",
+     "date": "2026-11-25T23:00:53.764Z",
+     "found": "2026-11-26",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 보홀 특가 항공권 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-26",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/tourngoodmans/198448|[261126 긴급모객/땡처리 여행정보] 인천-센다이 제주항공 신규취항",
+     "kind": "airline",
+     "community": true,
+     "title": "[261126 긴급모객/땡처리 여행정보] 인천-센다이 제주항공 신규취항",
+     "desc": "★★카페에서 예약 요청 시 회원 할인 적용★★ -정회원 상품은... 27년 동계에만 갈 수 있는 항공 스케줄!",
+     "summary": [
+      "★★카페에서 예약 요청 시 회원 할인 적용★★ -정회원 상품은...",
+      "27년 동계에만 갈 수 있는 항공 스케줄!…"
+     ],
+     "link": "https://cafe.naver.com/tourngoodmans/198448",
+     "source": "네이버 카페 · [여행과좋은사람들 ] 여행N무역 회원할인(여행정보/수익공유)",
+     "date": "2026-11-27T01:00:42.991Z",
+     "found": "2026-11-27",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 신규취항 특가",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-11-27",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/yamipapa/10083|트립닷컴- 제주항공 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "트립닷컴- 제주항공 특가",
+     "desc": "올해 마지막 최대 특가 ! 제주항공 단독 라이브 ㅣ Trip.com 한번 도전해 보시죠.",
+     "summary": [
+      "올해 마지막 최대 특가 ! 제주항공 단독 라이브 ㅣ Trip.com 한번 도전해 보시죠."
+     ],
+     "link": "https://cafe.naver.com/yamipapa/10083",
+     "source": "네이버 카페 · 야미파파놀이터",
+     "date": "2026-11-30T07:00:44.124Z",
+     "found": "2026-11-30",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 단독 특가 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "제주항공 단독 라이브 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-30",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1543|제주항공 삿포로 하코다테 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 삿포로 하코다테 특가",
+     "desc": "매일 주는 더드림 포인트도 잊지마세요‼️.",
+     "summary": [
+      "매일 주는 더드림 포인트도 잊지마세요‼️."
+     ],
+     "link": "https://cafe.naver.com/airplanetiket/1543",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-12-01T01:00:42.400Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 삿포로 특가 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/jinjululu/2756347|상해 디즈니랜드 특가 예약 즉시 3만원 추가 할인 제주항공 밤도깨비 상해",
+     "kind": "airline",
+     "community": true,
+     "title": "상해 디즈니랜드 특가 예약 즉시 3만원 추가 할인 제주항공 밤도깨비 상해시....",
+     "desc": "",
+     "link": "https://cafe.naver.com/jinjululu/2756347",
+     "source": "네이버 카페 · 진주아지매",
+     "date": "2026-12-01T03:00:48.139Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 상해 특가 예약 할인",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "밤도깨비",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/minecraftpe/4026522|제주항공 탑승객 짐캐리 코트룸 10% 할인 (12월 한 달)",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 탑승객 짐캐리 코트룸 10% 할인 (12월 한 달)",
+     "desc": "",
+     "link": "https://cafe.naver.com/minecraftpe/4026522",
+     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
+     "date": "2026-12-01T13:00:51.282Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "짐캐리 할인, 항공권 운임 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/thaiinfo/682401|제주항공 , 도쿄/시즈오카 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 , 도쿄/시즈오카 특가",
+     "desc": "&.",
+     "link": "https://cafe.naver.com/thaiinfo/682401",
+     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
+     "date": "2026-12-02T05:00:43.340Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 도쿄/시즈오카 특가 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/thaiinfo/682399|제주항공 , 코트룸 서비스 10% 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 , 코트룸 서비스 10% 할인",
+     "desc": "10%는 쪼꼼 아쉽네요 ㅋ.",
+     "link": "https://cafe.naver.com/thaiinfo/682399",
+     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
+     "date": "2026-12-02T05:00:43.340Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권 운임 아닌 부가서비스 할인",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/mindy7857/5569700|✈️ 나트랑 특가 프로모션 : 제주항공",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 나트랑 특가 프로모션 : 제주항공",
+     "desc": "인천 나트랑 노선이 포함된 제주항공 프로모션입니다! 제주항공 https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004515 득켓하세요! *ㅁ*//.",
+     "summary": [
+      "인천 나트랑 노선이 포함된 제주항공 프로모션입니다! 제주항공 https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004515 득켓하세요! *ㅁ*//."
+     ],
+     "link": "https://cafe.naver.com/mindy7857/5569700",
+     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
+     "date": "2026-12-07T09:00:52.052Z",
+     "found": "2026-12-07",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 나트랑 노선 특가 프로모션",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-07",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/cheepboracay/866498|걷기15일차! 하나투어× 제주항공 라이브 특가 !",
+     "kind": "airline",
+     "community": true,
+     "title": "걷기15일차! 하나투어× 제주항공 라이브 특가 !",
+     "desc": "9일 수요일 2시에 하나투어에서 제주항공 라이브 특가 를 한다고해요!",
+     "summary": [
+      "9일 수요일 2시에 하나투어에서 제주항공 라이브 특가 를 한다고해요!…"
+     ],
+     "link": "https://cafe.naver.com/cheepboracay/866498",
+     "source": "네이버 카페 · 보자무싸-필리핀 보라카이 보홀 여행 보라카이 투어 보홀 호핑",
+     "date": "2026-12-07T11:00:52.499Z",
+     "found": "2026-12-07",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 라이브 특가 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "하나투어×제주항공 라이브 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-07",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/thaiinfo/682863|제주항공 , 1~2월 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 , 1~2월 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/thaiinfo/682863",
+     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
+     "date": "2026-12-08T02:39:03.959Z",
+     "found": "2026-12-08",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 1~2월 특가 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "1~2월 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-08",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/loveloveloveovelove/1048915|✈️ 보홀 특가 프로모션 : 제주항공",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 보홀 특가 프로모션 : 제주항공",
+     "desc": "인천 보홀 부산 보홀 노선이 포함된 제주항공 프로모션입니다!",
+     "summary": [
+      "인천 보홀 부산 보홀 노선이 포함된 제주항공 프로모션입니다!…"
+     ],
+     "link": "https://cafe.naver.com/loveloveloveovelove/1048915",
+     "source": "네이버 카페 · 보홀트래블-필리핀 보홀 자유여행 보홀 투어 맛집 호텔 리조트",
+     "date": "2026-12-10T03:00:47.127Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 보홀 노선 특가 프로모션",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "보홀 특가 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/minecraftpe/4031130|정보) 제주항공 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "정보) 제주항공 할인",
+     "desc": "제주항공 동남아 할인 한다네요~ 다른 동남아들도 할인 하던데, 베트남만 보이는^^ 푸꾸옥, 하노이, 다낭, 나트랑도 할인 하나봅니다 가셔서 한 번 표 보세요~ 그리고 새해.",
+     "summary": [
+      "제주항공 동남아 할인 한다네요~ 다른 동남아들도 할인 하던데, 베트남만 보이는^^ 푸꾸옥, 하노이, 다낭, 나트랑도 할인 하나봅니다 가셔서 한 번 표 보세요~ 그리고 새해."
+     ],
+     "link": "https://cafe.naver.com/minecraftpe/4031130",
+     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
+     "date": "2026-12-10T03:00:47.127Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 동남아 할인 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/2dayskr/41423|제주항공 특가 비행기표 예매, 일본 중국 노선 가격 비교",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 특가 비행기표 예매, 일본 중국 노선 가격 비교",
+     "desc": "",
+     "link": "https://cafe.naver.com/2dayskr/41423",
+     "source": "네이버 카페 · 투데이즈케이알",
+     "date": "2026-12-15T05:01:00.395Z",
+     "found": "2026-12-15",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "일본",
+      "중국"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 특가 항공권 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-15",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/2dayskr/41422|제주 청주 항공 권 특가 , 제주항공 28,800원부터 시작",
+     "kind": "airline",
+     "community": true,
+     "title": "제주 청주 항공 권 특가 , 제주항공 28,800원부터 시작",
+     "desc": "",
+     "link": "https://cafe.naver.com/2dayskr/41422",
+     "source": "네이버 카페 · 투데이즈케이알",
+     "date": "2026-12-15T05:01:00.395Z",
+     "found": "2026-12-15",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 28800,
+      "trip": "oneway?"
+     },
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 특가 운임 소식",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": false,
+      "at": "2026-12-15",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/2dayskr/41420|제주항공할인 받는 법, 월~목 예매 시 최대 절감",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공할인 받는 법, 월~목 예매 시 최대 절감",
+     "desc": "",
+     "link": "https://cafe.naver.com/2dayskr/41420",
+     "source": "네이버 카페 · 투데이즈케이알",
+     "date": "2026-12-15T05:01:00.395Z",
+     "found": "2026-12-15",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 예매 할인 안내",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-15",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/posudotcom/121139|제주항공 사이판 항공 권 특가 연말 결산 마지막 할인 프로모션 안내",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 사이판 항공 권 특가 연말 결산 마지막 할인 프로모션 안내",
+     "desc": "제주항공 에서 연말 결산 항공 권 특가 프로모션을 시작했습니다. 특히 아이들 겨울방학에 맞춰 사이판 가족여행을 준비하고 계신 분들이라면 이번 할인 혜택을 눈여겨보세요!",
+     "summary": [
+      "제주항공 에서 연말 결산 항공 권 특가 프로모션을 시작했습니다.",
+      "특히 아이들 겨울방학에 맞춰 사이판 가족여행을 준비하고 계신 분들이라면 이번 할인 혜택을 눈여겨보세요!…"
+     ],
+     "link": "https://cafe.naver.com/posudotcom/121139",
+     "source": "네이버 카페 · 놀다사이판_사이판자유여행,사이판여행,싸이판여행,한달살기",
+     "date": "2026-12-16T07:00:56.897Z",
+     "found": "2026-12-16",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "미국령"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 사이판 항공권 특가 프로모션",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "연말 결산 마지막 할인 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/quizlivequiz/475390|12월 17일 11시 '『JEJU air』 제주항공 회원 특가 1~3월 ",
+     "kind": "airline",
+     "community": true,
+     "title": "12월 17일 11시 '『JEJU air』 제주항공 회원 특가 1~3월 항공 권 할인' OK캐시백 오....",
+     "desc": "https://cafe.naver.com/quizlivequiz/331995 12월 17일 11시 '『JEJU air』 제주항공 회원 특가 1~3월 항공 권 할인' OK캐시백 오퀴즈 현재답 변경되는 정답은 댓글로 먼저 추가될 예정입니다.",
+     "summary": [
+      "https://cafe.naver.com/quizlivequiz/331995 12월 17일 11시 '『JEJU air』 제주항공 회원 특가 1~3월 항공 권 할인' OK캐시백 오퀴즈 현재답 변경되는 정답은 댓글로 먼저 추가될 예정…"
+     ],
+     "link": "https://cafe.naver.com/quizlivequiz/475390",
+     "source": "네이버 카페 · 퀴즈앤라이프",
+     "date": "2026-12-17T01:38:16.169Z",
+     "found": "2026-12-17",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 회원 특가 항공권 할인",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "제주항공 회원 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/jpnstory/4432072|제주항공 -노브랜드 버거 이벤트 있습니다.",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 -노브랜드 버거 이벤트 있습니다.",
+     "desc": "노브랜드 버거에서 진짜 비빔밥 버거가 나왔는데 이걸 사 먹으면 이런 제주항공 복권을 주고요 국제선 왕복 항공 권 or 3천~5만P 경품이라고 합니다.",
+     "summary": [
+      "노브랜드 버거에서 진짜 비빔밥 버거가 나왔는데 이걸 사 먹으면 이런 제주항공 복권을 주고요 국제선 왕복 항공 권 or 3천~5만P 경품이라고 합니다."
+     ],
+     "link": "https://cafe.naver.com/jpnstory/4432072",
+     "source": "네이버 카페 · 네일동 : 일본여행카페",
+     "date": "2026-11-04T03:00:45.320Z",
+     "found": "2026-11-04",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "notified": "2026-11-12",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권은 경품일 뿐",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/loveloveloveovelove/1039611|제주항공 앱에서 할인 받으니까 제일 저렴하네여",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 앱에서 할인 받으니까 제일 저렴하네여",
+     "desc": "",
+     "link": "https://cafe.naver.com/loveloveloveovelove/1039611",
+     "source": "네이버 카페 · 보홀트래블-필리핀 보홀 자유여행 보홀 투어 맛집 호텔 리조트",
+     "date": "2026-11-04T09:58:31.491Z",
+     "found": "2026-11-04",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "notified": "2026-11-12",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "개인 발권 후기·가격 공유",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/checkincafe/148810|노브랜드버거 제주항공 쿠폰 구해용~~",
+     "kind": "airline",
+     "community": true,
+     "title": "노브랜드버거 제주항공 쿠폰 구해용~~",
+     "desc": "",
+     "link": "https://cafe.naver.com/checkincafe/148810",
+     "source": "네이버 카페 · [어디든 체크인] 전 세계 호텔 정보 No.1",
+     "date": "2026-11-12T01:00:50.398Z",
+     "found": "2026-11-12",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 이벤트",
+     "notified": "2026-11-12",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "쿠폰 교환·구함 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/jpnstory/4443546|제주항공 이벤트 중 노브랜드 버거로 체크인",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 이벤트 중 노브랜드 버거로 체크인",
+     "desc": "제주항공 이벤트 중 괜찮은 이벤트 가 있어 공유합니다.",
+     "summary": [
+      "제주항공 이벤트 중 괜찮은 이벤트 가 있어 공유합니다."
+     ],
+     "link": "https://cafe.naver.com/jpnstory/4443546",
+     "source": "네이버 카페 · 네일동 : 일본여행카페",
+     "date": "2026-11-14T01:00:40.603Z",
+     "found": "2026-11-14",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공사 이름만 빌린 버거 이벤트",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-14",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/phmomstory/5208163|제주항공 ×노블버거 이벤트 공유해요 ^^",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 ×노블버거 이벤트 공유해요 ^^",
+     "desc": "",
+     "link": "https://cafe.naver.com/phmomstory/5208163",
+     "source": "네이버 카페 · 포항맘 놀이터",
+     "date": "2026-11-14T03:00:43.360Z",
+     "found": "2026-11-14",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공사 이름만 빌린 버거 이벤트",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-14",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/sakelove/79632|제주항공이벤트",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공이벤트",
+     "desc": "5900원짜리 햄부기를 사면 제주항공 3000 포인트++를 무조건 줍니다..",
+     "summary": [
+      "5900원짜리 햄부기를 사면 제주항공 3000 포인트++를 무조건 줍니다."
+     ],
+     "link": "https://cafe.naver.com/sakelove/79632",
+     "source": "네이버 카페 · 내가사케",
+     "date": "2026-11-16T18:57:45.661Z",
+     "found": "2026-11-17",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공사 이름만 빌린 상품 이벤트",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/macaunoblesse/246743|제주항공 특가 라이브",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 특가 라이브",
+     "desc": "엄청 기대햇는데 별거없네유 ㅠㅠ.",
+     "link": "https://cafe.naver.com/macaunoblesse/246743",
+     "source": "네이버 카페 · 마카오 노블레스",
+     "date": "2026-11-23T07:00:41.434Z",
+     "found": "2026-11-23",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "이미 진행된 특가 후기·불만",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-23",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/redzn0aw/189|제주항공 보홀 5일 더스토리 슬림 반자유 36만 원대 시내관광 불쇼 일정",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 보홀 5일 더스토리 슬림 반자유 36만 원대 시내관광 불쇼 일정 분....",
+     "desc": "",
+     "link": "https://cafe.naver.com/redzn0aw/189",
+     "source": "네이버 카페 · Hot shopping deal",
+     "date": "2026-11-26T09:00:56.903Z",
+     "found": "2026-11-26",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 360000,
+      "trip": "oneway?"
+     },
+     "query": "제주항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "패키지 여행 상품 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-26",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/atozproduct/1821|[핫딜] 제주항공 우주박물관+그림카페 이용권 예약 9,500원 가격 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "[핫딜] 제주항공 우주박물관+그림카페 이용권 예약 9,500원 가격 할인 정보, ....",
+     "desc": "제주항공 우주박물관과 그림카페가 묶인 이용권은 전시를 보고 음료를 고를 수 있는 구성이에요.",
+     "summary": [
+      "제주항공 우주박물관과 그림카페가 묶인 이용권은 전시를 보고 음료를 고를 수 있는 구성이에요."
+     ],
+     "link": "https://cafe.naver.com/atozproduct/1821",
+     "source": "네이버 카페 · 세상의모든것atoz",
+     "date": "2026-12-10T13:00:46.861Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권 아닌 이용권 할인",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/golfdcclub/1526778|태국 치앙마이 골프여행｜1~2월 제주항공 보유좌석 특가 가싼쿤탄 신관 골",
+     "kind": "airline",
+     "community": true,
+     "title": "태국 치앙마이 골프여행｜1~2월 제주항공 보유좌석 특가 가싼쿤탄 신관 골....",
+     "desc": "1~2월 ✈️ 항공 : 제주항공 숙소 : 가싼쿤탄 골프텔 신관 ⛳ 골프장 : 가싼쿤탄CC 골프 : 무제한 그린피 1인... 치앙마이무제한골프 #태국무제한골프 # 제주항공특가 #동계골프여행 #해외골프여행 #골프몬 #영실장.",
+     "summary": [
+      "1~2월 ✈️ 항공 : 제주항공 숙소 : 가싼쿤탄 골프텔 신관 ⛳ 골프장 : 가싼쿤탄CC 골프 : 무제한 그린피 1인...",
+      "치앙마이무제한골프 #태국무제한골프 # 제주항공특가 #동계골프여행 #해외골프여행 #골프몬 #영실장."
+     ],
+     "link": "https://cafe.naver.com/golfdcclub/1526778",
+     "source": "네이버 카페 · 골프몬 공식까페 [골프조인동호회,국내외골프부킹,골프정보]",
+     "date": "2026-12-14T03:00:44.525Z",
+     "found": "2026-12-14",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "태국"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "골프여행 패키지 상품",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-14",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/tourngoodmans/198494|[261214 긴급모객/땡처리 여행정보] 설연휴 제주항공 오사카 하드블럭",
+     "kind": "airline",
+     "community": true,
+     "title": "[261214 긴급모객/땡처리 여행정보] 설연휴 제주항공 오사카 하드블럭 OPEN",
+     "desc": "",
+     "link": "https://cafe.naver.com/tourngoodmans/198494",
+     "source": "네이버 카페 · 여행과좋은사람들",
+     "date": "2026-12-14T07:00:50.034Z",
+     "found": "2026-12-14",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "제주항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "긴급모객 땡처리 상품 공유",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-14",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/guamsaipanstory/78558|제주항공 인천 사이판 29만원대!",
+     "kind": "airline",
+     "community": true,
+     "title": "제주항공 인천 사이판 29만원대!",
+     "desc": "ㅋㅋ 맘이 급한 나머지 ㅋ 원래 1월말로 예약해뒀는데 오늘 귤 항공 에서 할인 소식 카톡이 와서 들어가보니 와우!! 기간에 따라 29만원대까지 내려갔어요!!",
+     "summary": [
+      "ㅋㅋ 맘이 급한 나머지 ㅋ 원래 1월말로 예약해뒀는데 오늘 귤 항공 에서 할인 소식 카톡이 와서 들어가보니 와우!! 기간에 따라 29만원대까지 내려갔어요!!…"
+     ],
+     "link": "https://cafe.naver.com/guamsaipanstory/78558",
+     "source": "네이버 카페 · 괌사이판스토리",
+     "date": "2026-12-16T03:58:05.296Z",
+     "found": "2026-12-16",
+     "cards": [],
+     "airlines": [
+      "7C"
+     ],
+     "countries": [
+      "미국령"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 290000,
+      "trip": "oneway?"
+     },
+     "query": "제주항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "개인 검색 가격 공유·발권 후기",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-16",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c:https://cafe.naver.com/warcraftgamemap/3537919|이스타항공 얼리버드 특가 !",
+   "kind": "airline",
+   "community": true,
+   "title": "이스타항공 얼리버드 특가 !",
+   "desc": "탑승기간:2027년1월~2월 11월18일부터 24일까지 티켓팅! 요즘은 편도가 10만원후반대라 어찌 특가 가 특가 가 아닌 느낌 들지만요~^^ 아이들 방학시즌이라 비싼 달인데 방학시즌 관심있으면 고고~요~^^.",
+   "summary": [
+    "탑승기간:2027년1월~2월 11월18일부터 24일까지 티켓팅! 요즘은 편도가 10만원후반대라 어찌 특가 가 특가 가 아닌 느낌 들지만요~^^ 아이들 방학시즌이라 비싼 달인데 방학시즌 관심있으면 고고~요~^^."
+   ],
+   "link": "https://cafe.naver.com/warcraftgamemap/3537919",
+   "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
+   "date": "2026-11-18T02:37:52.693Z",
+   "found": "2026-11-18",
+   "cards": [],
+   "airlines": [
+    "ZE"
+   ],
+   "countries": [
+    "홍콩",
+    "베트남",
+    "태국",
+    "일본",
+    "대만",
+    "중국"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 100000,
+    "trip": "oneway"
+   },
+   "query": "이스타항공 특가",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "이스타항공 얼리버드 특가 판매",
+    "airlines": [
+     "이스타항공"
+    ],
+    "name": "얼리버드 특가",
+    "book": {
+     "from": "2026-11-18",
+     "to": "2026-11-24"
+    },
+    "board": {
+     "from": "2027-01-01",
+     "to": "2027-02-28"
+    },
+    "price": null,
+    "trip": "편도",
+    "pct": null,
+    "seoul": null,
+    "at": "2026-11-18",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-17T01:38:16.169Z",
+   "lastFound": "2026-12-17",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1344|이스타항공 동남아 특가 홍콩 할인코드",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 동남아 특가 홍콩 할인코드",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1344",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-11-14T13:00:42.785Z",
+     "found": "2026-11-14",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "홍콩"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 동남아 특가 할인코드",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "동남아 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-14",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/tybwondergirl5/117881|✈️수능 끝나면 여행 가야쥬! 이스타항공 최대 25% 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️수능 끝나면 여행 가야쥬! 이스타항공 최대 25% 할인",
+     "desc": "물론 부모님들도요~~~ 이제 문제집 대신 여권 들고! 시험장 대신 공항으로~!! 출동해 보는 건 어떨까요? ✈️ # 이스타항공 #수험생 할인 # 항공 권 할인 #수능이벤트 #베트남여행.",
+     "summary": [
+      "물론 부모님들도요~~~ 이제 문제집 대신 여권 들고! 시험장 대신 공항으로~!! 출동해 보는 건 어떨까요? ✈️ # 이스타항공 #수험생 할인 # 항공 권 할인 #수능이벤트 #베트남여행."
+     ],
+     "link": "https://cafe.naver.com/tybwondergirl5/117881",
+     "source": "네이버 카페 · 베트남 디고-다낭나트랑자유여행,맛집,호텔,리조트,마사지,골프",
+     "date": "2026-11-16T18:57:45.661Z",
+     "found": "2026-11-17",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 항공권 할인 프로모션",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "수능 이벤트",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 25,
+      "seoul": null,
+      "at": "2026-11-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/20daelee/953530|이스타항공 , 1월~2월 출발 얼리버드 특가 (~11/24)",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 , 1월~2월 출발 얼리버드 특가 (~11/24)",
+     "desc": "",
+     "link": "https://cafe.naver.com/20daelee/953530",
+     "source": "네이버 카페 · 체크인데이#일본여행,도쿄여행,후쿠오카여행,오사카,교토,삿포로",
+     "date": "2026-11-18T05:00:41.713Z",
+     "found": "2026-11-18",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 얼리버드 특가",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "얼리버드 특가",
+      "book": {
+       "from": null,
+       "to": "2026-11-24"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-18",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1152|[ 이스타항공 ] 국내/국제선 할인 항공 권 수험생 할인 이벤트! (최대",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 이스타항공 ] 국내/국제선 할인 항공 권 수험생 할인 이벤트! (최대25% 할인 )",
+     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1152",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-19T05:00:41.518Z",
+     "found": "2026-11-19",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 수험생 할인 이벤트",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "수험생 할인 이벤트",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 25,
+      "seoul": null,
+      "at": "2026-11-19",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/tybwondergirl5/111626|✈️ 이스타항공 12월~1월 얼리버드 특가 오픈!",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 이스타항공 12월~1월 얼리버드 특가 오픈!",
+     "desc": "이스타항공 에서 겨울여행 얼리버드 특가를 진행하네요!",
+     "summary": [
+      "이스타항공 에서 겨울여행 얼리버드 특가를 진행하네요!…"
+     ],
+     "link": "https://cafe.naver.com/tybwondergirl5/111626",
+     "source": "네이버 카페 · 베트남 디고-다낭나트랑자유여행,맛집,호텔,리조트,마사지,골프",
+     "date": "2026-11-09T09:00:50.367Z",
+     "found": "2026-11-09",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "베트남",
+      "태국",
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 얼리버드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 얼리버드 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "겨울여행 얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1189661|♥️♥️ 이스타항공 얼리버드 특가 ♥️♥️",
+     "kind": "airline",
+     "community": true,
+     "title": "♥️♥️ 이스타항공 얼리버드 특가 ♥️♥️",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1189661",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-11-18T01:00:43.319Z",
+     "found": "2026-11-18",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 얼리버드 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-18",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1386|이스타항공 얼리버드 특가 내년 1-2월",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 얼리버드 특가 내년 1-2월",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1386",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-11-18T07:00:43.439Z",
+     "found": "2026-11-18",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 얼리버드 특가",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-18",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/thaiinfo/681381|이스타항공 , 1월~2월 출발 얼리버드 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 , 1월~2월 출발 얼리버드 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/thaiinfo/681381",
+     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
+     "date": "2026-11-19T02:03:58.082Z",
+     "found": "2026-11-19",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 얼리버드 특가",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-19",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1151|[ 이스타항공 ] 12월 항공 권할인 / 대만&홍콩 항공 특가 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 이스타항공 ] 12월 항공 권할인 / 대만&홍콩 항공 특가 !",
+     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1151",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-19T05:00:41.518Z",
+     "found": "2026-11-19",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "대만",
+      "홍콩"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 대만·홍콩 특가",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "12월 항공 권할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-19",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1493|이스타항공 동남아 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 동남아 특가",
+     "desc": "저는 후쿠오카에 ㅋㅋㅋ.",
+     "link": "https://cafe.naver.com/airplanetiket/1493",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-11-26T01:00:44.053Z",
+     "found": "2026-11-26",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 동남아 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "동남아 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-26",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/thaiinfo/681991|이스타항공 , 태국 여행 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 , 태국 여행 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/thaiinfo/681991",
+     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
+     "date": "2026-11-26T03:31:02.497Z",
+     "found": "2026-11-26",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "태국"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 태국 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "태국 여행 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-26",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/promocode/39|이스타항공 특가 항공 권 11월 프로모션 일본 대만 동남아 노선",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 특가 항공 권 11월 프로모션 일본 대만 동남아 노선",
+     "desc": "",
+     "link": "https://cafe.naver.com/promocode/39",
+     "source": "네이버 카페 · 코드의날",
+     "date": "2026-11-28T21:00:48.759Z",
+     "found": "2026-11-29",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "일본",
+      "대만"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 프로모션",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 11월 특가 프로모션 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "11월 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-29",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/thaiinfo/682268|이스타항공 , 12월~1월 임박 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 , 12월~1월 임박 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/thaiinfo/682268",
+     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
+     "date": "2026-11-30T07:00:44.124Z",
+     "found": "2026-11-30",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 임박 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "12월~1월 임박 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-30",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/mindy7857/5559034|✈️ 나트랑 특가 프로모션 : 이스타항공",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 나트랑 특가 프로모션 : 이스타항공",
+     "desc": "",
+     "link": "https://cafe.naver.com/mindy7857/5559034",
+     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
+     "date": "2026-12-01T03:00:48.139Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 나트랑 특가 프로모션",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "나트랑 특가 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1549|이스타항공 임박 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 임박 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1549",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-12-01T11:00:46.456Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 임박 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "임박 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1229|이스타항공 동남아 특가 ! 선착순",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 동남아 특가 ! 선착순",
+     "desc": "자세한 내용은 아래의 공식 홈페이지 확인하세요.",
+     "summary": [
+      "자세한 내용은 아래의 공식 홈페이지 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1229",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-12-08T09:00:44.257Z",
+     "found": "2026-12-08",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 동남아 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "동남아 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-08",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/happyibook/6380146|✈️ 이스타항공 베트남 항공 권 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 이스타항공 베트남 항공 권 할인",
+     "desc": "이번에는 수화물 포함이네요.",
+     "link": "https://cafe.naver.com/happyibook/6380146",
+     "source": "네이버 카페 · 다낭 도깨비 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
+     "date": "2026-12-08T09:00:44.257Z",
+     "found": "2026-12-08",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 베트남 항공권 할인 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-08",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1605|이스타항공 지바고 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 지바고 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1605",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-12-09T09:00:42.328Z",
+     "found": "2026-12-09",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "지바고 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-09",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/wegovy1/50707|중국 일본 이스타항공 )2-3월 얼리버드 떴습니다",
+     "kind": "airline",
+     "community": true,
+     "title": "중국 일본 이스타항공 )2-3월 얼리버드 떴습니다",
+     "desc": "",
+     "link": "https://cafe.naver.com/wegovy1/50707",
+     "source": "네이버 카페 · 공식 위고비&마운자로 사용자 모임 (위사모)",
+     "date": "2026-12-16T01:00:47.571Z",
+     "found": "2026-12-16",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "일본",
+      "중국"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 얼리버드 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "얼리버드",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/happyibook/6387887|이스타항공 2-3월 얼리버드 떴어욤",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 2-3월 얼리버드 떴어욤",
+     "desc": "",
+     "link": "https://cafe.naver.com/happyibook/6387887",
+     "source": "네이버 카페 · 다낭 도깨비 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
+     "date": "2026-12-16T01:00:47.571Z",
+     "found": "2026-12-16",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 얼리버드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 얼리버드 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "얼리버드",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/postmore/115283|[ 이스타항공 ] 2월~3월 출발 얼리버드 (지난달보단 좀 가격이 내렸네",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 이스타항공 ] 2월~3월 출발 얼리버드 (지난달보단 좀 가격이 내렸네요)",
+     "desc": "데일리로 항공 유 금액을 스크랩하고 있는데 1월은 18단계 수준으로 이번달 대비 7단계 가량 하락하지 않을까 싶습니다.(예상) 오후즘 발표될겁니다 ! https://main.eastarjet.com/event?eventNo=2714.",
+     "summary": [
+      "데일리로 항공 유 금액을 스크랩하고 있는데 1월은 18단계 수준으로 이번달 대비 7단계 가량 하락하지 않을까 싶습니다.",
+      "(예상) 오후즘 발표될겁니다 ! https://main.eastarjet.com/event?eventNo=2714."
+     ],
+     "link": "https://cafe.naver.com/postmore/115283",
+     "source": "네이버 카페 · 꿀 통",
+     "date": "2026-12-16T01:00:47.571Z",
+     "found": "2026-12-16",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 얼리버드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 얼리버드 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "2월~3월 출발 얼리버드",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/ls2007/256774|2월~3월 뱅기 타고 여행가실분은 [ 이스타항공 얼리버드 특가 ]",
+     "kind": "airline",
+     "community": true,
+     "title": "2월~3월 뱅기 타고 여행가실분은 [ 이스타항공 얼리버드 특가 ]",
+     "desc": "",
+     "link": "https://cafe.naver.com/ls2007/256774",
+     "source": "네이버 카페 · 장현맘 & 능곡, 장곡 시흥맘 [맘스블로썸]",
+     "date": "2026-12-16T05:00:50.674Z",
+     "found": "2026-12-16",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 얼리버드 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1651|이스타항공 얼리버드 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 얼리버드 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1651",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-12-16T05:00:50.674Z",
+     "found": "2026-12-16",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 얼리버드 특가 소식",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/zzop/4392667|인천-나트랑 이스타항공 특가 이벤트",
+     "kind": "airline",
+     "community": true,
+     "title": "인천-나트랑 이스타항공 특가 이벤트",
+     "desc": "",
+     "link": "https://cafe.naver.com/zzop/4392667",
+     "source": "네이버 카페 · 나트랑 도깨비 - 베트남 나트랑 자유여행,무이네,달랏,맛집,호텔",
+     "date": "2026-12-17T01:38:16.169Z",
+     "found": "2026-12-17",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 인천-나트랑 특가 이벤트",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": "인천-나트랑 특가 이벤트",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/jpnstory/4437988|특가 가 이스타항공 이던데",
+     "kind": "airline",
+     "community": true,
+     "title": "특가 가 이스타항공 이던데",
+     "desc": "혹시 이용해보신분들 비행기 출발 늦거나 그런 사건 많은 곳인가요? 특가 라서 저렴한맛에 가는 거지만 목숨값보다 중요하진 않아서 그냥 비싸더라도 국내 항공 사 홈페이지에서 구입할까.",
+     "summary": [
+      "혹시 이용해보신분들 비행기 출발 늦거나 그런 사건 많은 곳인가요? 특가 라서 저렴한맛에 가는 거지만 목숨값보다 중요하진 않아서 그냥 비싸더라도 국내 항공 사 홈페이지에서 구입할까."
+     ],
+     "link": "https://cafe.naver.com/jpnstory/4437988",
+     "source": "네이버 카페 · 네일동 : 일본여행카페",
+     "date": "2026-11-09T07:00:43.574Z",
+     "found": "2026-11-09",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "특가 항공권 문의·항공사 안전 질문",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/golmarket/13187756|[ 이스타항공 ] 태국 로얄 치앙마이 골프텔 특가 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 이스타항공 ] 태국 로얄 치앙마이 골프텔 특가 !",
+     "desc": "상이 ※ 이스타항공 선발권 특가 적용 기한 : 11월 20일 ※ 항공 권 개별 발권 고객은 골프텔 지상비 별도 견적 가능 ※ 총 라운딩 홀 수는 항공 일정과 현지 티타임에 따라 달라질 수 있습니다.",
+     "summary": [
+      "상이 ※ 이스타항공 선발권 특가 적용 기한 : 11월 20일 ※ 항공 권 개별 발권 고객은 골프텔 지상비 별도 견적 가능 ※ 총 라운딩 홀 수는 항공 일정과 현지 티타임에 따라 달라질 수 있습니다."
+     ],
+     "link": "https://cafe.naver.com/golmarket/13187756",
+     "source": "네이버 카페 · 골마켓 | 골프 대표 카페 |",
+     "date": "2026-11-11T07:00:46.194Z",
+     "found": "2026-11-11",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [
+      "태국"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "골프텔 상품이 중심, 항공권은 곁가지",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1587|이스타항공 제주 할인 쿠폰",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 제주 할인 쿠폰",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1587",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-12-07T02:07:23.576Z",
+     "found": "2026-12-07",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "국내선 제주 할인 쿠폰",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-07",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/engmstudy/3227451|이스타항공 댓글 이벤트",
+     "kind": "airline",
+     "community": true,
+     "title": "이스타항공 댓글 이벤트",
+     "desc": "참여하시는 분들을 위해 글양식에 간단하게라도 이벤트 정보를 넣어주세요. (글양식 삭제금지) 1.",
+     "summary": [
+      "참여하시는 분들을 위해 글양식에 간단하게라도 이벤트 정보를 넣어주세요.",
+      "(글양식 삭제금지) 1."
+     ],
+     "link": "https://cafe.naver.com/engmstudy/3227451",
+     "source": "네이버 카페 · ● 짠돌이카페 ● 짠돌이부자되기(재테크,절약,보험료줄이기)",
+     "date": "2026-12-14T21:00:49.007Z",
+     "found": "2026-12-15",
+     "cards": [],
+     "airlines": [
+      "ZE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "이스타항공 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "댓글 이벤트, 운임 할인 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-15",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c:https://cafe.naver.com/flytogether/24449|[2월신규,이벤트]아시아나,대한항공,항공기,여객기,비행기,다이캐스트,공항",
+   "kind": "airline",
+   "community": true,
+   "title": "[2월신규,이벤트]아시아나,대한항공,항공기,여객기,비행기,다이캐스트,공항....",
+   "desc": "[신년 세일 ] 최대10%할인 * 1월 28일 ~ 2월 11일1. 10만원이상구매시 10%할인 2. 20만원이상구매시 아래항목中 택1증정.",
+   "summary": [
+    "[신년 세일 ] 최대10%할인 * 1월 28일 ~ 2월 11일1.",
+    "10만원이상구매시 10%할인 2.",
+    "20만원이상구매시 아래항목中 택1증정."
+   ],
+   "link": "https://cafe.naver.com/flytogether/24449",
+   "source": "네이버 카페 · :::에비에이션 넷//비행기에 관한 그 모든 것:::",
+   "date": "2026-12-14T05:00:44.194Z",
+   "found": "2026-12-14",
+   "cards": [],
+   "airlines": [
+    "KE",
+    "OZ"
+   ],
+   "countries": [],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 100000,
+    "trip": "oneway?"
+   },
+   "query": "Ethiopian Airlines 세일",
+   "ai": {
+    "v": 2,
+    "promo": false,
+    "why": "항공기 모형 판매 행사",
+    "airlines": [],
+    "name": null,
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-14",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-17T01:38:16.169Z",
+   "lastFound": "2026-12-17",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/momsolleh/937428|대한항공 국제선 일반석 최대 10% 할인 ! 유럽노선은 7% 할인 !",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 국제선 일반석 최대 10% 할인 ! 유럽노선은 7% 할인 !",
+     "desc": "대한항공 국제선 일반석 최대 10% 할인 한대요!",
+     "summary": [
+      "대한항공 국제선 일반석 최대 10% 할인 한대요!…"
+     ],
+     "link": "https://cafe.naver.com/momsolleh/937428",
+     "source": "네이버 카페 · 체크인유럽#유럽여행,스위스,스페인,이탈리아,프랑스,영국,터키",
+     "date": "2026-12-17T01:38:16.169Z",
+     "found": "2026-12-17",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 국제선 운임 할인 소식",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 10,
+      "seoul": null,
+      "at": "2026-12-17",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://www.slist.kr/news/articleView.html|하나투어, '밍글링 투어' 확대→모두투어, 에어텔 기획전 개최",
+   "kind": "airline",
+   "title": "하나투어, '밍글링 투어' 확대→모두투어, 에어텔 기획전 개최",
+   "desc": "즉시 할인 과 마일리지 최대 10배 적립 혜택을 제공한다. 제휴 카드 결제일 할인 과 신규 발급 캐시백 혜택도... 에어텔은 항공권 과 숙박을 한 번에 예약하고 현지 일정은 여행자가 직접 짜는 상품이다. 모두투어는 짧은...",
+   "summary": [
+    "즉시 할인 과 마일리지 최대 10배 적립 혜택을 제공한다.",
+    "제휴 카드 결제일 할인 과 신규 발급 캐시백 혜택도...",
+    "에어텔은 항공권 과 숙박을 한 번에 예약하고 현지 일정은 여행자가 직접 짜는 상품이다."
+   ],
+   "link": "https://www.slist.kr/news/articleView.html?idxno=790519",
+   "source": "네이버 뉴스",
+   "date": "2026-12-17T01:38:00.000Z",
+   "found": "2026-12-17",
+   "cards": [],
+   "airlines": [],
+   "countries": [],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "도쿄 항공권 {특가말}",
+   "bodyAt": "2026-12-17",
+   "body": [
+    "지난 10일부터 내년 3월 14일까지 진행하는 ‘Be a Mingler’ 행사에서는 ‘밍글링 스페셜’ 상품에 가격대별로 2만~20만원 즉시 할인과 마일리지 최대 10배 적립 혜택을 제공한다.",
+    "모두투어는 내년 1~3월 출발하는 에어텔 상품 예약이 전년 동기 대비 28.4% 늘어난 가운데 ‘72시간 자유여행 에어텔’ 기획전을 선보였다.",
+    "에어텔은 항공권과 숙박을 한 번에 예약하고 현지 일정은 여행자가 직접 짜는 상품이다.",
+    "‘3일이면 충분해’를 주제로 연차를 쓰지 않고 주말에 다녀올 수 있는 상품부터 주말에 연차를 1~2일 더해 떠나는 3~4일 일정까지 마련했다.",
+    "수도권 공항까지 이동하는 시간을 줄일 수 있도록 부산·대구·청주 출발 상품도 따로 마련했다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": false,
+    "why": "에어텔·패키지 기획전, 항공권 할인 아님",
+    "airlines": [],
+    "name": null,
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-17",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-17T01:38:00.000Z",
+   "lastFound": "2026-12-17"
+  },
+  {
+   "id": "https://www.e-science.co.kr/news/articleView.html|현대카드, 일상 소비가 여행·공연으로 이어진다…NOL과 여가 특화 카드.",
+   "kind": "card",
+   "title": "현대카드, 일상 소비가 여행·공연으로 이어진다…NOL과 여가 특화 카드...",
+   "desc": "항공권 과 숙박, 공연 티켓 등을 하나의 플랫폼에서 이용할 수 있어 소비자의 생활 패턴에 따라 포인트 활용... 지난 8월에는 현대카드 앱을 통해 도쿄·오사카 등 일본 주요 여행지의 숙소와 현지 투어, 관광 티켓 할인 ...",
+   "summary": [
+    "항공권 과 숙박, 공연 티켓 등을 하나의 플랫폼에서 이용할 수 있어 소비자의 생활 패턴에 따라 포인트 활용...",
+    "지난 8월에는 현대카드 앱을 통해 도쿄·오사카 등 일본 주요 여행지의 숙소와 현지 투어, 관광 티켓 할인…"
+   ],
+   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142470",
+   "source": "네이버 뉴스",
+   "date": "2026-12-17T01:22:00.000Z",
+   "found": "2026-12-17",
+   "cards": [
+    "현대카드"
+   ],
+   "airlines": [],
+   "countries": [
+    "일본"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "일본 항공권 {특가말}",
+   "bodyAt": "2026-12-17",
+   "body": [
+    "프리미엄 상품인 NOL 현대카드 리저브는 전월 이용금액 50만 원 이상을 기준으로 NOL과 온라인 쇼핑몰, 해외 결제에서 각각 5%의 특별 적립 혜택을 제공한다.",
+    "전월 이용금액이 30만 원 이상이면 NOL 결제금액의 5%, 배달앱과 편의점, 해외 결제금액의 3%를 영역별 한도 내에서 적립한다.",
+    "연회비는 리저브가 20만 원, 일반 상품이 2만 원이다.",
+    "현대카드와 NOL은 2023년 4월 첫 제휴카드를 출시한 이후 누적 약 17만 장을 발급했다.",
+    "지난 8월에는 현대카드 앱을 통해 도쿄·오사카 등 일본 주요 여행지의 숙소와 현지 투어, 관광 티켓 할인 서비스를 선보이며 여행 관련 혜택을 확대했다."
+   ],
+   "ai": {
+    "v": 2,
+    "cv": 3,
+    "card": {
+     "ok": false,
+     "why": "카드 상품 출시·적립 소개",
+     "cards": [
+      "현대카드"
+     ],
+     "use": null,
+     "airlines": [],
+     "countries": [],
+     "amount": null,
+     "pct": null,
+     "min": null,
+     "period": null
+    },
+    "at": "2026-12-17",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-17T01:22:00.000Z",
+   "lastFound": "2026-12-17",
+   "more": [
+    {
+     "id": "https://www.ajunews.com/view/20261217081709880|현대카드, NOL과 프리미엄 카드 출시…여행·여가 혜택 강화",
+     "kind": "card",
+     "title": "현대카드, NOL과 프리미엄 카드 출시…여행·여가 혜택 강화",
+     "desc": "국내 숙소 할인 쿠폰을 포함한 50% 할인 쿠폰팩 5종과 일본 노선 항공권 최대 10만원 할인 , 연말 공연 예매 할인 혜택 등을 제공한다. NOL 현대카드 리저브 발급 회원에게는 첫 결제 시 5만원을 캐시백으로...",
+     "summary": [
+      "국내 숙소 할인 쿠폰을 포함한 50% 할인 쿠폰팩 5종과 일본 노선 항공권 최대 10만원 할인 , 연말 공연 예매 할인 혜택 등을 제공한다.",
+      "NOL 현대카드 리저브 발급 회원에게는 첫 결제 시 5만원을 캐시백으로…"
+     ],
+     "link": "https://www.ajunews.com/view/20261217081709880",
+     "source": "네이버 뉴스",
+     "date": "2026-12-16T23:28:00.000Z",
+     "found": "2026-12-17",
+     "cards": [
+      "현대카드"
+     ],
+     "airlines": [],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "일본 항공권 {특가말}",
+     "bodyAt": "2026-12-17",
+     "body": [
+      "내년 2월 15일까지 카드 발급 회원을 대상으로 할인 쿠폰팩을 제공하는 등 출시 기념 이벤트도 진행한다.",
+      "국내 숙소 할인 쿠폰을 포함한 50% 할인 쿠폰팩 5종과 일본 노선 항공권 최대 10만원 할인, 연말 공연 예매 할인 혜택 등을 제공한다.",
+      "NOL 현대카드 리저브 발급 회원에게는 첫 결제 시 5만원을 캐시백으로 지급한다."
+     ],
+     "ai": {
+      "v": 2,
+      "cv": 3,
+      "card": {
+       "ok": true,
+       "why": "일본 항공권 할인 포함 출시 이벤트",
+       "cards": [
+        "현대카드"
+       ],
+       "use": "항공권",
+       "airlines": [],
+       "countries": [
+        "일본"
+       ],
+       "amount": 100000,
+       "pct": null,
+       "min": null,
+       "period": {
+        "from": null,
+        "to": "2027-02-15"
+       }
+      },
+      "at": "2026-12-17",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
    "id": "https://www.segye.com/newsView/20261107501686|신라호텔 최대 28%·조선호텔 최대 77% 할인 …호텔가 연말 특가 경쟁",
    "kind": "card",
    "title": "신라호텔 최대 28%·조선호텔 최대 77% 할인 …호텔가 연말 특가 경쟁",
@@ -87,7 +3571,7 @@
     "at": "2026-11-13",
     "model": "deepseek-v4-flash"
    },
-   "lastDate": "2026-12-17T00:58:00.000Z",
+   "lastDate": "2026-12-17T01:16:00.000Z",
    "lastFound": "2026-12-17",
    "more": [
     {
@@ -1104,6 +4588,181 @@
      }
     },
     {
+     "id": "https://www.businessplus.kr/news/articleView.html|[금융권 이모저모]신한자산운용, 美 DTCC 디지털자산 협의체 합류 外",
+     "kind": "card",
+     "title": "[금융권 이모저모]신한자산운용, 美 DTCC 디지털자산 협의체 합류 外",
+     "desc": "일본 노선 항공권 구매 시 최대 10만원을 할인 받을 수 있으며 연말 공연 예매 시 3만원 할인 쿠폰과 최대 40% 할인 혜택도 제공한다. NOL 현대카드 리저브 발급 회원은 첫 결제 시 5만원을 캐시백으로 받을 수 있다....",
+     "summary": [
+      "일본 노선 항공권 구매 시 최대 10만원을 할인 받을 수 있으며 연말 공연 예매 시 3만원 할인 쿠폰과 최대 40% 할인 혜택도 제공한다.",
+      "NOL 현대카드 리저브 발급 회원은 첫 결제 시 5만원을 캐시백으로 받을 수 있다."
+     ],
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121594",
+     "source": "네이버 뉴스",
+     "date": "2026-12-17T01:04:00.000Z",
+     "found": "2026-12-17",
+     "cards": [
+      "현대카드"
+     ],
+     "airlines": [],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "일본 항공권 {특가말}",
+     "bodyAt": "2026-12-17",
+     "body": [
+      "일본 노선 항공권 구매 시 최대 10만원을 할인받을 수 있으며 연말 공연 예매 시 3만원 할인 쿠폰과 최대 40% 할인 혜택도 제공한다.",
+      "NOL 현대카드 리저브 발급 회원은 첫 결제 시 5만원을 캐시백으로 받을 수 있다.",
+      "연회비는 NOL 현대카드 리저브가 20만원, NOL 현대카드가 2만원이다.",
+      "현대카드와 NOL이 2023년 4월 처음 선보인 NOL 카드의 누적 발급량은 약 17만장이다.",
+      "양사는 지난 8월 현대카드 앱을 통해 일본 주요 지역의 숙소와 현지 투어·티켓 할인 혜택도 선보였다.",
+      "현대해상, 임직원 기부 30년째…아동 치료비 9500만원 지원",
+      "현대해상은 올해 임직원이 조성한 사회공헌 기금 '마음펀드' 9500만원을 소아암 및 발달지연·장애 아동의 치료비와 수술비로 지원한다고 17일 밝혔다.",
+      "마음펀드는 현대해상이 1997년부터 운영해 온 임직원 참여형 사회공헌 기금인 '드림플러스기금'의 새로운 명칭이다.",
+      "올해까지 누적 기금은 17억3000만원에 달한다.",
+      "현대해상은 지난 14일 서울 마포구 한국백혈병소아암협회를 방문해 올해 모인 기금 가운데 5000만원을 전달했다.",
+      "오는 22일에는 밀알복지재단에 나머지 4500만원을 전달할 예정이다.",
+      "2023년 처음 개최해 올해로 4회째를 맞은 이번 공모전에는 지난해의 약 두 배에 달하는 1289점의 작품이 접수됐다.",
+      "상금은 1등 500만원, 2등 2개 작품에 각각 200만원, 3등 4개 작품에 각각 100만원, 4등 10개 작품에 각각 50만원이 지급될 예정이다."
+     ],
+     "ai": {
+      "v": 2,
+      "cv": 3,
+      "card": {
+       "ok": true,
+       "why": "일본 노선 항공권 할인 혜택",
+       "cards": [
+        "현대카드"
+       ],
+       "use": "항공권",
+       "airlines": [],
+       "countries": [
+        "일본"
+       ],
+       "amount": 100000,
+       "pct": null,
+       "min": null,
+       "period": null
+      },
+      "at": "2026-12-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.insightkorea.co.kr/news/articleView.html|NOL, 현대카드 라인업 개편…프리미엄 카드 로 여행 혜택 강화",
+     "kind": "card",
+     "title": "NOL, 현대카드 라인업 개편…프리미엄 카드 로 여행 혜택 강화",
+     "desc": "소비부터 해외여행 까지 고객 접점을 확대한다는 전략이다. 놀유니버스는 현대카드 와 협력해 'NOL... 신규 카드 출시를 기념한 프로모션도 진행한다. 두 카드 신규 고객에게 웰컴 50% 할인 쿠폰팩을 제공하고, NOL 카드 ...",
+     "summary": [
+      "소비부터 해외여행 까지 고객 접점을 확대한다는 전략이다.",
+      "놀유니버스는 현대카드 와 협력해 'NOL...",
+      "두 카드 신규 고객에게 웰컴 50% 할인 쿠폰팩을 제공하고, NOL 카드…"
+     ],
+     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261582",
+     "source": "네이버 뉴스",
+     "date": "2026-12-17T01:08:00.000Z",
+     "found": "2026-12-17",
+     "cards": [
+      "현대카드"
+     ],
+     "airlines": [],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "현대카드 해외여행 할인",
+     "bodyAt": "2026-12-17",
+     "body": [
+      "기존 카드의 포인트 적립 구조를 손질하고 프리미엄 상품을 추가해 일상 소비부터 해외여행까지 고객 접점을 확대한다는 전략이다.",
+      "NOL은 2023년 4월 현대카드와 여행·여가 특화 PLCC를 처음 선보인 이후 누적 17만장을 발급했다.",
+      "올해 여행·여가·문화 서비스를 NOL로 통합한 데 이어 카드 혜택까지 재정비해 플랫폼 내 소비와 서비스 이용을 연결한다는 구상이다.",
+      "기존 NOL 현대카드는 연회비 2만원을 유지하면서 혜택 적용을 위한 전월 이용 실적 기준을 낮췄다.",
+      "기존 40만원과 80만원으로 나뉘었던 실적 구간을 30만원으로 통일했다.",
+      "NOL 결제 시 최대 5%, 배달앱·편의점·해외 가맹점에서는 최대 3%의 NOL 포인트를 적립할 수 있다.",
+      "가맹점 구분 없이 결제 금액의 0.7%를 한도 제한 없이 적립하는 기본 혜택도 새롭게 도입했다.",
+      "프리미엄 수요를 겨냥한 Reserve 카드는 연회비 20만원으로 책정됐다.",
+      "전월 이용 실적 50만원을 충족하면 NOL과 온라인 쇼핑, 해외 가맹점에서 최대 5%의 포인트를 쌓을 수 있다.",
+      "기본 적립률은 1%로 한도 제한이 없으며, 연간 15만원 상당의 NOL 포인트 바우처도 제공한다.",
+      "두 카드 신규 고객에게 웰컴 50% 할인 쿠폰팩을 제공하고, NOL 카드 페이로 호텔·리조트 상품을 20만원 이상 결제하면 1만원을 즉시 할인해준다.",
+      "최대 30만 NOL 포인트 긴급 적립과 토핑 멤버십 연간 가입비 1만원 지원 혜택도 마련했다.",
+      "일반 NOL 현대카드 고객에게는 로밍 관련 혜택을 제공하며, Reserve 신규 고객은 첫 결제 시 5만원 캐시백과 전 세계 142개국에서 사용할 수 있는 eSIM 1년 무료 이용 혜택을 받을 수 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "cv": 3,
+      "card": {
+       "ok": false,
+       "why": "카드 라인업 개편·포인트 적립 소개",
+       "cards": [
+        "현대카드"
+       ],
+       "use": null,
+       "airlines": [],
+       "countries": [],
+       "amount": null,
+       "pct": null,
+       "min": null,
+       "period": null
+      },
+      "at": "2026-12-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.wsobi.com/news/articleView.html|현대해상·현대카드, 한국백혈병소아암협회에 '마음펀드' 전달·'NOL 현대",
+     "kind": "card",
+     "title": "현대해상·현대카드, 한국백혈병소아암협회에 '마음펀드' 전달·'NOL 현대...",
+     "desc": "일본 노선 항공권 구매시 최대 10만원을 할인 받을 수 있으며, 연말 공연 예매시 3만원 할인 쿠폰과 최대 40% 할인 이 주어진다. 'NOL 현대카드 Reserve'를 발급받는 회원은 첫 결제시 5만원을 캐시백으로 받을 수 있다.",
+     "summary": [
+      "일본 노선 항공권 구매시 최대 10만원을 할인 받을 수 있으며, 연말 공연 예매시 3만원 할인 쿠폰과 최대 40% 할인 이 주어진다.",
+      "'NOL 현대카드 Reserve'를 발급받는 회원은 첫 결제시 5만원을 캐시백으로 받을 수 있다."
+     ],
+     "link": "https://www.wsobi.com/news/articleView.html?idxno=400592",
+     "source": "네이버 뉴스",
+     "date": "2026-12-17T01:16:00.000Z",
+     "found": "2026-12-17",
+     "cards": [
+      "현대카드"
+     ],
+     "airlines": [],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "일본 항공권 {특가말}",
+     "bodyAt": "2026-12-17",
+     "body": [
+      "일본 노선 항공권 구매시 최대 10만원을 할인 받을 수 있으며, 연말 공연 예매시 3만원 할인 쿠폰과 최대 40% 할인이 주어진다.",
+      "‘NOL 현대카드 Reserve’를 발급받는 회원은 첫 결제시 5만원을 캐시백으로 받을 수 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "cv": 3,
+      "card": {
+       "ok": true,
+       "why": "일본 노선 항공권 할인 혜택",
+       "cards": [
+        "현대카드"
+       ],
+       "use": "항공권",
+       "airlines": [],
+       "countries": [
+        "일본"
+       ],
+       "amount": 100000,
+       "pct": null,
+       "min": null,
+       "period": null
+      },
+      "at": "2026-12-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
      "id": "http://www.whitepaper.co.kr/news/articleView.html|현대카드, 4년 연속 이익 증가…PLCC 2.0·스테이블코인 송금 고도화",
      "kind": "card",
      "title": "현대카드, 4년 연속 이익 증가…PLCC 2.0·스테이블코인 송금 고도화",
@@ -2047,64 +5706,6 @@
      }
     }
    ]
-  },
-  {
-   "id": "https://www.ajunews.com/view/20261217081709880|현대카드, NOL과 프리미엄 카드 출시…여행·여가 혜택 강화",
-   "kind": "card",
-   "title": "현대카드, NOL과 프리미엄 카드 출시…여행·여가 혜택 강화",
-   "desc": "국내 숙소 할인 쿠폰을 포함한 50% 할인 쿠폰팩 5종과 일본 노선 항공권 최대 10만원 할인 , 연말 공연 예매 할인 혜택 등을 제공한다. NOL 현대카드 리저브 발급 회원에게는 첫 결제 시 5만원을 캐시백으로...",
-   "summary": [
-    "국내 숙소 할인 쿠폰을 포함한 50% 할인 쿠폰팩 5종과 일본 노선 항공권 최대 10만원 할인 , 연말 공연 예매 할인 혜택 등을 제공한다.",
-    "NOL 현대카드 리저브 발급 회원에게는 첫 결제 시 5만원을 캐시백으로…"
-   ],
-   "link": "https://www.ajunews.com/view/20261217081709880",
-   "source": "네이버 뉴스",
-   "date": "2026-12-16T23:28:00.000Z",
-   "found": "2026-12-17",
-   "cards": [
-    "현대카드"
-   ],
-   "airlines": [],
-   "countries": [
-    "일본"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "일본 항공권 {특가말}",
-   "bodyAt": "2026-12-17",
-   "body": [
-    "내년 2월 15일까지 카드 발급 회원을 대상으로 할인 쿠폰팩을 제공하는 등 출시 기념 이벤트도 진행한다.",
-    "국내 숙소 할인 쿠폰을 포함한 50% 할인 쿠폰팩 5종과 일본 노선 항공권 최대 10만원 할인, 연말 공연 예매 할인 혜택 등을 제공한다.",
-    "NOL 현대카드 리저브 발급 회원에게는 첫 결제 시 5만원을 캐시백으로 지급한다."
-   ],
-   "ai": {
-    "v": 2,
-    "cv": 3,
-    "card": {
-     "ok": true,
-     "why": "일본 항공권 할인 포함 출시 이벤트",
-     "cards": [
-      "현대카드"
-     ],
-     "use": "항공권",
-     "airlines": [],
-     "countries": [
-      "일본"
-     ],
-     "amount": 100000,
-     "pct": null,
-     "min": null,
-     "period": {
-      "from": null,
-      "to": "2027-02-15"
-     }
-    },
-    "at": "2026-12-17",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-16T23:28:00.000Z",
-   "lastFound": "2026-12-17"
   },
   {
    "id": "NtVEduOENMXzl1VFpCX0tQMGp2RDFUX3djc2pjRlJPTTVkdkRjZGN1ZHlrclZWX2xxT3BtYll3NWtQckhMUWNPaDM0UWJINzhabGlWY1U5MzUyakNTX18ycw|마이리얼트립, 마쓰야마행 항공권·숙소 할인 프로모션",
@@ -5094,2049 +8695,6 @@
    ]
   },
   {
-   "id": "c:https://cafe.naver.com/thaiinfo/680670|제주항공 , 3일간의 특가",
-   "kind": "airline",
-   "community": true,
-   "title": "제주항공 , 3일간의 특가",
-   "desc": "❄️ 특가 항공 권 지금 Get 하세요❄️ 프로모션 기간 : 2026.11.09~11.11 │ 탑승기간 : 2026.12.01~2027.01.31 국내선 편도총액 3만원대, 국제선 9만원대부터.",
-   "summary": [
-    "❄️ 특가 항공 권 지금 Get 하세요❄️ 프로모션 기간 : 2026.11.09~11.11 │ 탑승기간 : 2026.12.01~2027.01.31 국내선 편도총액 3만원대, 국제선 9만원대부터."
-   ],
-   "link": "https://cafe.naver.com/thaiinfo/680670",
-   "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
-   "date": "2026-11-09T03:00:46.835Z",
-   "found": "2026-11-09",
-   "cards": [],
-   "airlines": [
-    "7C"
-   ],
-   "countries": [
-    "홍콩",
-    "미국령",
-    "말레이시아",
-    "일본",
-    "필리핀",
-    "베트남",
-    "태국",
-    "중국"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 30000,
-    "trip": "oneway"
-   },
-   "query": "제주항공 특가",
-   "notified": "2026-11-12",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "제주항공 특가 프로모션 안내",
-    "airlines": [
-     "제주항공"
-    ],
-    "name": "3일간의 특가",
-    "book": {
-     "from": "2026-11-09",
-     "to": "2026-11-11"
-    },
-    "board": {
-     "from": "2026-12-01",
-     "to": "2027-01-31"
-    },
-    "price": 90000,
-    "trip": "편도",
-    "pct": null,
-    "seoul": null,
-    "at": "2026-11-12",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-16T07:00:56.897Z",
-   "lastFound": "2026-12-16",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1117|[ 제주항공 ] 동남아&사이판 윈터페스타! 최대 80% 할인 !!!",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 제주항공 ] 동남아&사이판 윈터페스타! 최대 80% 할인 !!!",
-     "desc": "▼ 자세한 내용은 공식 홈페이지에서 확인하세요 &.",
-     "summary": [
-      "▼ 자세한 내용은 공식 홈페이지에서 확인하세요 &."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1117",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-12T03:00:45.593Z",
-     "found": "2026-11-12",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "미국령"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "notified": "2026-11-12",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 동남아 특가 프로모션",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "윈터페스타",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 80,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1115|[ 제주항공 ] 올겨울 코타키나발루 최대 50% 할인 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 제주항공 ] 올겨울 코타키나발루 최대 50% 할인 !",
-     "desc": "▼ 자세한 내용은 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1115",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-12T03:00:45.593Z",
-     "found": "2026-11-12",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "말레이시아"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "notified": "2026-11-12",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 겨울 특가 할인",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "올겨울 코타키나발루 최대 50% 할인",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 50,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1116|[ 제주항공 ] 11월~1월 출발 특가 ! 알짜노선 빅세일 최대 78% ",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 제주항공 ] 11월~1월 출발 특가 ! 알짜노선 빅세일 최대 78% 할인",
-     "desc": "▼ 자세한 내용은 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1116",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-12T03:00:45.593Z",
-     "found": "2026-11-12",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "notified": "2026-11-12",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 특가·할인 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "알짜노선 빅세일",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 78,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1360|제주항공 제주 노선 할인코드",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 제주 노선 할인코드",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1360",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-16T03:00:48.126Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 할인코드 특가",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/eom5816/83751|코타키나발루 항공 권 최대 50% 할인 제주항공 겨울여행 특가 프로모션",
-     "kind": "airline",
-     "community": true,
-     "title": "코타키나발루 항공 권 최대 50% 할인 제주항공 겨울여행 특가 프로모션",
-     "desc": "코타키나발루 항공 권 최대 50% 할인 제주항공 겨울여행 특가 프로모션 안녕하세요! 놀다코타키나발루입니다. 올겨울 코타키나발루 여행 준비하시는 분들께 반가운 소식이 있어요!",
-     "summary": [
-      "코타키나발루 항공 권 최대 50% 할인 제주항공 겨울여행 특가 프로모션 안녕하세요! 놀다코타키나발루입니다.",
-      "올겨울 코타키나발루 여행 준비하시는 분들께 반가운 소식이 있어요!…"
-     ],
-     "link": "https://cafe.naver.com/eom5816/83751",
-     "source": "네이버 카페 · 놀다코타키나발루 _ 코타키나발루 자유여행 대표브랜드",
-     "date": "2026-11-16T03:00:48.126Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "말레이시아"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 프로모션",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 겨울 특가 프로모션",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "겨울여행 특가 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 50,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/blackspel/5692|제주항공 코타키나발루 항공 편 올겨울 특가 ! 최대 50% 할인 11~1",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 코타키나발루 항공 편 올겨울 특가 ! 최대 50% 할인 11~1월 특가 .",
-     "desc": "",
-     "link": "https://cafe.naver.com/blackspel/5692",
-     "source": "네이버 카페 · 벨라코타키나발루ㅣ코타키나발루 자유여행 대표 커뮤니티",
-     "date": "2026-11-16T05:00:45.646Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "말레이시아"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 겨울 특가 운임 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "올겨울 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 50,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1144|[ 제주항공 ] 수험생도 동반자도 모두 20% 할인 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 제주항공 ] 수험생도 동반자도 모두 20% 할인 !",
-     "desc": "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1144",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-17T07:00:55.048Z",
-     "found": "2026-11-17",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 수험생·동반자 20% 할인 프로모션",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "수험생·동반자 20% 할인",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 20,
-      "seoul": null,
-      "at": "2026-11-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/quizlivequiz/473434|11월 18일 11시 '『JEJUair』 제주항공 멤버스위크 최대 79%",
-     "kind": "airline",
-     "community": true,
-     "title": "11월 18일 11시 '『JEJUair』 제주항공 멤버스위크 최대 79% 할인 !' OK캐시백 오퀴....",
-     "desc": "https://cafe.naver.com/quizlivequiz/331995 11월 18일 11시 '『JEJUair』 제주항공 멤버스위크 최대 79% 할인 !' OK캐시백 오퀴즈 현재답 변경되는 정답은 댓글로 먼저 추가될 예정입니다.",
-     "summary": [
-      "https://cafe.naver.com/quizlivequiz/331995 11월 18일 11시 '『JEJUair』 제주항공 멤버스위크 최대 79% 할인 !' OK캐시백 오퀴즈 현재답 변경되는 정답은 댓글로 먼저 추가될 예정입니다."
-     ],
-     "link": "https://cafe.naver.com/quizlivequiz/473434",
-     "source": "네이버 카페 · 퀴즈앤라이프",
-     "date": "2026-11-18T02:37:52.693Z",
-     "found": "2026-11-18",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 멤버스위크 할인 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "멤버스위크",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 79,
-      "seoul": null,
-      "at": "2026-11-18",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1149|[ 제주항공 ] 3월 출발 대상 / 최대 79% 할인 ! ONLY 회원에",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 제주항공 ] 3월 출발 대상 / 최대 79% 할인 ! ONLY 회원에게",
-     "desc": "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1149",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-18T07:00:43.439Z",
-     "found": "2026-11-18",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 회원 대상 항공권 할인",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 79,
-      "seoul": null,
-      "at": "2026-11-18",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1155|[ 제주항공 ] 홍콩윈터페스트 최대 72% 할인 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 제주항공 ] 홍콩윈터페스트 최대 72% 할인 !",
-     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1155",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-19T05:00:41.518Z",
-     "found": "2026-11-19",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "홍콩"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 홍콩 노선 할인 프로모션",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "홍콩윈터페스트",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 72,
-      "seoul": null,
-      "at": "2026-11-19",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1407|제주항공 홍콩 할인코드 1+1 행사",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 홍콩 할인코드 1+1 행사",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1407",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-19T13:00:52.897Z",
-     "found": "2026-11-19",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "홍콩"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 홍콩 할인코드 1+1 특가",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "홍콩 할인코드 1+1",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-19",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/playtomato/1197102|[ 제주항공 ] 홍콩 특별 프로모션 소문내기 이벤트",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 제주항공 ] 홍콩 특별 프로모션 소문내기 이벤트",
-     "desc": "",
-     "link": "https://cafe.naver.com/playtomato/1197102",
-     "source": "네이버 카페 · ♥행복한여왕♥-인테리어/리폼/DIY/요리/결혼/웨딩/육아/살림",
-     "date": "2026-11-03T14:18:02.174Z",
-     "dateFound": true,
-     "found": "2026-11-03",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "홍콩"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "Air Macau 특가",
-     "notified": "2026-11-12",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 홍콩 특가 프로모션",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "홍콩 특별 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1276|제주항공 제주 노선 프로모션",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 제주 노선 프로모션",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1276",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-04T07:00:42.909Z",
-     "found": "2026-11-04",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "notified": "2026-11-12",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 제주 노선 프로모션 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "제주 노선 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1303|제주항공 앵콜 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 앵콜 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1303",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-09T03:00:46.835Z",
-     "found": "2026-11-09",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "notified": "2026-11-12",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 앵콜 특가 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "앵콜 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1184112|❤️❤️ 제주항공 3일간 앵콜 특가 ❤️❤️",
-     "kind": "airline",
-     "community": true,
-     "title": "❤️❤️ 제주항공 3일간 앵콜 특가 ❤️❤️",
-     "desc": "",
-     "link": "https://cafe.naver.com/grownman/1184112",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-11-10T02:59:08.151Z",
-     "found": "2026-11-10",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "notified": "2026-11-12",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 앵콜 특가 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "앵콜 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1342|제주항공 동남아 사이판 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 동남아 사이판 할인",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1342",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-14T11:00:41.072Z",
-     "found": "2026-11-14",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "미국령"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 동남아 할인 특가",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-14",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1343|제주항공 일본 노선 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 일본 노선 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1343",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-14T13:00:42.785Z",
-     "found": "2026-11-14",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 일본 노선 특가",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-14",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/promocode/30|제주항공 특가 항공 권 11월 프로모션(마이리얼트립)",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 특가 항공 권 11월 프로모션(마이리얼트립)",
-     "desc": "제주항공 특가 항공 권 마이리얼트립 11월 프로모션 (11/16 Updated) 감사합니다!",
-     "summary": [
-      "제주항공 특가 항공 권 마이리얼트립 11월 프로모션 (11/16 Updated) 감사합니다!…"
-     ],
-     "link": "https://cafe.naver.com/promocode/30",
-     "source": "네이버 카페 · 코드의날",
-     "date": "2026-11-16T09:00:47.660Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 특가 프로모션 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "11월 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1145|[ 제주항공 ] 제주 도 항공 권 최대 2만원 할인 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 제주항공 ] 제주 도 항공 권 최대 2만원 할인 !",
-     "desc": "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요 `.",
-     "summary": [
-      "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요 `."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1145",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-17T07:00:55.048Z",
-     "found": "2026-11-17",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 항공권 할인 프로모션",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/cebu100x/1782169|제주항공 3월출발 할인합니다~!",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 3월출발 할인합니다~!",
-     "desc": "https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004458.",
-     "summary": [
-      "https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004458."
-     ],
-     "link": "https://cafe.naver.com/cebu100x/1782169",
-     "source": "네이버 카페 · [세부100배즐기기] 필리핀 여행카페 1위",
-     "date": "2026-11-18T03:00:43.452Z",
-     "found": "2026-11-18",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 3월 출발 할인 프로모션",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-18",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/discountspot/45|제주항공 카카오페이 즉시 할인 최대 10만원",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 카카오페이 즉시 할인 최대 10만원",
-     "desc": "11월에 제주항공 항공 권을 알아보고 계신다면, 제주항공 카카오페이 즉시 할인 을 먼저 확인해 보세요. 기간 중 카카오페이로 결제하면 조건별로 최대 100,000원까지 바로 할인 돼요.",
-     "summary": [
-      "11월에 제주항공 항공 권을 알아보고 계신다면, 제주항공 카카오페이 즉시 할인 을 먼저 확인해 보세요.",
-      "기간 중 카카오페이로 결제하면 조건별로 최대 100,000원까지 바로 할인 돼요."
-     ],
-     "link": "https://cafe.naver.com/discountspot/45",
-     "source": "네이버 카페 · 디스팟 - 할인코드·쿠폰 (트립닷컴, 아고다, 오늘의집)",
-     "date": "2026-11-19T10:48:05.834Z",
-     "found": "2026-11-19",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 카카오페이 결제 즉시 할인",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "제주항공 카카오페이 즉시 할인",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-19",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/sonyngp1/36697|보홀 특가 항공 권, 지금 제주항공 에 떴네요! (12월달 항공 권)",
-     "kind": "airline",
-     "community": true,
-     "title": "보홀 특가 항공 권, 지금 제주항공 에 떴네요! (12월달 항공 권)",
-     "desc": "보홀 여행 계획하고 계신 분들이라면 제주항공 지금 한번 체크해 보세요! 어제부터 오늘까지 이틀간 진행되는 보홀 항공 권 특가 가 떴거든요. 어제 놓치셨던 분들도 아직 기회가 있는데요.",
-     "summary": [
-      "보홀 여행 계획하고 계신 분들이라면 제주항공 지금 한번 체크해 보세요! 어제부터 오늘까지 이틀간 진행되는 보홀 항공 권 특가 가 떴거든요.",
-      "어제 놓치셨던 분들도 아직 기회가 있는데요."
-     ],
-     "link": "https://cafe.naver.com/sonyngp1/36697",
-     "source": "네이버 카페 · 벨라보홀ㅣ필리핀 보홀 자유여행 투어 마사지 호핑 호텔 맛집",
-     "date": "2026-11-25T23:00:53.764Z",
-     "found": "2026-11-26",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 보홀 특가 항공권 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-26",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/tourngoodmans/198448|[261126 긴급모객/땡처리 여행정보] 인천-센다이 제주항공 신규취항",
-     "kind": "airline",
-     "community": true,
-     "title": "[261126 긴급모객/땡처리 여행정보] 인천-센다이 제주항공 신규취항",
-     "desc": "★★카페에서 예약 요청 시 회원 할인 적용★★ -정회원 상품은... 27년 동계에만 갈 수 있는 항공 스케줄!",
-     "summary": [
-      "★★카페에서 예약 요청 시 회원 할인 적용★★ -정회원 상품은...",
-      "27년 동계에만 갈 수 있는 항공 스케줄!…"
-     ],
-     "link": "https://cafe.naver.com/tourngoodmans/198448",
-     "source": "네이버 카페 · [여행과좋은사람들 ] 여행N무역 회원할인(여행정보/수익공유)",
-     "date": "2026-11-27T01:00:42.991Z",
-     "found": "2026-11-27",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 신규취항 특가",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-11-27",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/yamipapa/10083|트립닷컴- 제주항공 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "트립닷컴- 제주항공 특가",
-     "desc": "올해 마지막 최대 특가 ! 제주항공 단독 라이브 ㅣ Trip.com 한번 도전해 보시죠.",
-     "summary": [
-      "올해 마지막 최대 특가 ! 제주항공 단독 라이브 ㅣ Trip.com 한번 도전해 보시죠."
-     ],
-     "link": "https://cafe.naver.com/yamipapa/10083",
-     "source": "네이버 카페 · 야미파파놀이터",
-     "date": "2026-11-30T07:00:44.124Z",
-     "found": "2026-11-30",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 단독 특가 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "제주항공 단독 라이브 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-30",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1543|제주항공 삿포로 하코다테 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 삿포로 하코다테 특가",
-     "desc": "매일 주는 더드림 포인트도 잊지마세요‼️.",
-     "summary": [
-      "매일 주는 더드림 포인트도 잊지마세요‼️."
-     ],
-     "link": "https://cafe.naver.com/airplanetiket/1543",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-12-01T01:00:42.400Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 삿포로 특가 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/jinjululu/2756347|상해 디즈니랜드 특가 예약 즉시 3만원 추가 할인 제주항공 밤도깨비 상해",
-     "kind": "airline",
-     "community": true,
-     "title": "상해 디즈니랜드 특가 예약 즉시 3만원 추가 할인 제주항공 밤도깨비 상해시....",
-     "desc": "",
-     "link": "https://cafe.naver.com/jinjululu/2756347",
-     "source": "네이버 카페 · 진주아지매",
-     "date": "2026-12-01T03:00:48.139Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 상해 특가 예약 할인",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "밤도깨비",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/minecraftpe/4026522|제주항공 탑승객 짐캐리 코트룸 10% 할인 (12월 한 달)",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 탑승객 짐캐리 코트룸 10% 할인 (12월 한 달)",
-     "desc": "",
-     "link": "https://cafe.naver.com/minecraftpe/4026522",
-     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
-     "date": "2026-12-01T13:00:51.282Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "짐캐리 할인, 항공권 운임 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/thaiinfo/682401|제주항공 , 도쿄/시즈오카 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 , 도쿄/시즈오카 특가",
-     "desc": "&.",
-     "link": "https://cafe.naver.com/thaiinfo/682401",
-     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
-     "date": "2026-12-02T05:00:43.340Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 도쿄/시즈오카 특가 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/thaiinfo/682399|제주항공 , 코트룸 서비스 10% 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 , 코트룸 서비스 10% 할인",
-     "desc": "10%는 쪼꼼 아쉽네요 ㅋ.",
-     "link": "https://cafe.naver.com/thaiinfo/682399",
-     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
-     "date": "2026-12-02T05:00:43.340Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공권 운임 아닌 부가서비스 할인",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/mindy7857/5569700|✈️ 나트랑 특가 프로모션 : 제주항공",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 나트랑 특가 프로모션 : 제주항공",
-     "desc": "인천 나트랑 노선이 포함된 제주항공 프로모션입니다! 제주항공 https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004515 득켓하세요! *ㅁ*//.",
-     "summary": [
-      "인천 나트랑 노선이 포함된 제주항공 프로모션입니다! 제주항공 https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004515 득켓하세요! *ㅁ*//."
-     ],
-     "link": "https://cafe.naver.com/mindy7857/5569700",
-     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
-     "date": "2026-12-07T09:00:52.052Z",
-     "found": "2026-12-07",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 나트랑 노선 특가 프로모션",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-07",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/cheepboracay/866498|걷기15일차! 하나투어× 제주항공 라이브 특가 !",
-     "kind": "airline",
-     "community": true,
-     "title": "걷기15일차! 하나투어× 제주항공 라이브 특가 !",
-     "desc": "9일 수요일 2시에 하나투어에서 제주항공 라이브 특가 를 한다고해요!",
-     "summary": [
-      "9일 수요일 2시에 하나투어에서 제주항공 라이브 특가 를 한다고해요!…"
-     ],
-     "link": "https://cafe.naver.com/cheepboracay/866498",
-     "source": "네이버 카페 · 보자무싸-필리핀 보라카이 보홀 여행 보라카이 투어 보홀 호핑",
-     "date": "2026-12-07T11:00:52.499Z",
-     "found": "2026-12-07",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 라이브 특가 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "하나투어×제주항공 라이브 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-07",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/thaiinfo/682863|제주항공 , 1~2월 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 , 1~2월 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/thaiinfo/682863",
-     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
-     "date": "2026-12-08T02:39:03.959Z",
-     "found": "2026-12-08",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 1~2월 특가 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "1~2월 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-08",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/loveloveloveovelove/1048915|✈️ 보홀 특가 프로모션 : 제주항공",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 보홀 특가 프로모션 : 제주항공",
-     "desc": "인천 보홀 부산 보홀 노선이 포함된 제주항공 프로모션입니다!",
-     "summary": [
-      "인천 보홀 부산 보홀 노선이 포함된 제주항공 프로모션입니다!…"
-     ],
-     "link": "https://cafe.naver.com/loveloveloveovelove/1048915",
-     "source": "네이버 카페 · 보홀트래블-필리핀 보홀 자유여행 보홀 투어 맛집 호텔 리조트",
-     "date": "2026-12-10T03:00:47.127Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 보홀 노선 특가 프로모션",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "보홀 특가 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/minecraftpe/4031130|정보) 제주항공 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "정보) 제주항공 할인",
-     "desc": "제주항공 동남아 할인 한다네요~ 다른 동남아들도 할인 하던데, 베트남만 보이는^^ 푸꾸옥, 하노이, 다낭, 나트랑도 할인 하나봅니다 가셔서 한 번 표 보세요~ 그리고 새해.",
-     "summary": [
-      "제주항공 동남아 할인 한다네요~ 다른 동남아들도 할인 하던데, 베트남만 보이는^^ 푸꾸옥, 하노이, 다낭, 나트랑도 할인 하나봅니다 가셔서 한 번 표 보세요~ 그리고 새해."
-     ],
-     "link": "https://cafe.naver.com/minecraftpe/4031130",
-     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
-     "date": "2026-12-10T03:00:47.127Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 동남아 할인 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/2dayskr/41423|제주항공 특가 비행기표 예매, 일본 중국 노선 가격 비교",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 특가 비행기표 예매, 일본 중국 노선 가격 비교",
-     "desc": "",
-     "link": "https://cafe.naver.com/2dayskr/41423",
-     "source": "네이버 카페 · 투데이즈케이알",
-     "date": "2026-12-15T05:01:00.395Z",
-     "found": "2026-12-15",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "일본",
-      "중국"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 특가 항공권 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-15",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/2dayskr/41422|제주 청주 항공 권 특가 , 제주항공 28,800원부터 시작",
-     "kind": "airline",
-     "community": true,
-     "title": "제주 청주 항공 권 특가 , 제주항공 28,800원부터 시작",
-     "desc": "",
-     "link": "https://cafe.naver.com/2dayskr/41422",
-     "source": "네이버 카페 · 투데이즈케이알",
-     "date": "2026-12-15T05:01:00.395Z",
-     "found": "2026-12-15",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 28800,
-      "trip": "oneway?"
-     },
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 특가 운임 소식",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": false,
-      "at": "2026-12-15",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/2dayskr/41420|제주항공할인 받는 법, 월~목 예매 시 최대 절감",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공할인 받는 법, 월~목 예매 시 최대 절감",
-     "desc": "",
-     "link": "https://cafe.naver.com/2dayskr/41420",
-     "source": "네이버 카페 · 투데이즈케이알",
-     "date": "2026-12-15T05:01:00.395Z",
-     "found": "2026-12-15",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 예매 할인 안내",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-15",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/posudotcom/121139|제주항공 사이판 항공 권 특가 연말 결산 마지막 할인 프로모션 안내",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 사이판 항공 권 특가 연말 결산 마지막 할인 프로모션 안내",
-     "desc": "제주항공 에서 연말 결산 항공 권 특가 프로모션을 시작했습니다. 특히 아이들 겨울방학에 맞춰 사이판 가족여행을 준비하고 계신 분들이라면 이번 할인 혜택을 눈여겨보세요!",
-     "summary": [
-      "제주항공 에서 연말 결산 항공 권 특가 프로모션을 시작했습니다.",
-      "특히 아이들 겨울방학에 맞춰 사이판 가족여행을 준비하고 계신 분들이라면 이번 할인 혜택을 눈여겨보세요!…"
-     ],
-     "link": "https://cafe.naver.com/posudotcom/121139",
-     "source": "네이버 카페 · 놀다사이판_사이판자유여행,사이판여행,싸이판여행,한달살기",
-     "date": "2026-12-16T07:00:56.897Z",
-     "found": "2026-12-16",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "미국령"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 사이판 항공권 특가 프로모션",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "연말 결산 마지막 할인 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/jpnstory/4432072|제주항공 -노브랜드 버거 이벤트 있습니다.",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 -노브랜드 버거 이벤트 있습니다.",
-     "desc": "노브랜드 버거에서 진짜 비빔밥 버거가 나왔는데 이걸 사 먹으면 이런 제주항공 복권을 주고요 국제선 왕복 항공 권 or 3천~5만P 경품이라고 합니다.",
-     "summary": [
-      "노브랜드 버거에서 진짜 비빔밥 버거가 나왔는데 이걸 사 먹으면 이런 제주항공 복권을 주고요 국제선 왕복 항공 권 or 3천~5만P 경품이라고 합니다."
-     ],
-     "link": "https://cafe.naver.com/jpnstory/4432072",
-     "source": "네이버 카페 · 네일동 : 일본여행카페",
-     "date": "2026-11-04T03:00:45.320Z",
-     "found": "2026-11-04",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "notified": "2026-11-12",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공권은 경품일 뿐",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/loveloveloveovelove/1039611|제주항공 앱에서 할인 받으니까 제일 저렴하네여",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 앱에서 할인 받으니까 제일 저렴하네여",
-     "desc": "",
-     "link": "https://cafe.naver.com/loveloveloveovelove/1039611",
-     "source": "네이버 카페 · 보홀트래블-필리핀 보홀 자유여행 보홀 투어 맛집 호텔 리조트",
-     "date": "2026-11-04T09:58:31.491Z",
-     "found": "2026-11-04",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "notified": "2026-11-12",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "개인 발권 후기·가격 공유",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/checkincafe/148810|노브랜드버거 제주항공 쿠폰 구해용~~",
-     "kind": "airline",
-     "community": true,
-     "title": "노브랜드버거 제주항공 쿠폰 구해용~~",
-     "desc": "",
-     "link": "https://cafe.naver.com/checkincafe/148810",
-     "source": "네이버 카페 · [어디든 체크인] 전 세계 호텔 정보 No.1",
-     "date": "2026-11-12T01:00:50.398Z",
-     "found": "2026-11-12",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 이벤트",
-     "notified": "2026-11-12",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "쿠폰 교환·구함 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/jpnstory/4443546|제주항공 이벤트 중 노브랜드 버거로 체크인",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 이벤트 중 노브랜드 버거로 체크인",
-     "desc": "제주항공 이벤트 중 괜찮은 이벤트 가 있어 공유합니다.",
-     "summary": [
-      "제주항공 이벤트 중 괜찮은 이벤트 가 있어 공유합니다."
-     ],
-     "link": "https://cafe.naver.com/jpnstory/4443546",
-     "source": "네이버 카페 · 네일동 : 일본여행카페",
-     "date": "2026-11-14T01:00:40.603Z",
-     "found": "2026-11-14",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공사 이름만 빌린 버거 이벤트",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-14",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/phmomstory/5208163|제주항공 ×노블버거 이벤트 공유해요 ^^",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 ×노블버거 이벤트 공유해요 ^^",
-     "desc": "",
-     "link": "https://cafe.naver.com/phmomstory/5208163",
-     "source": "네이버 카페 · 포항맘 놀이터",
-     "date": "2026-11-14T03:00:43.360Z",
-     "found": "2026-11-14",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공사 이름만 빌린 버거 이벤트",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-14",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/sakelove/79632|제주항공이벤트",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공이벤트",
-     "desc": "5900원짜리 햄부기를 사면 제주항공 3000 포인트++를 무조건 줍니다..",
-     "summary": [
-      "5900원짜리 햄부기를 사면 제주항공 3000 포인트++를 무조건 줍니다."
-     ],
-     "link": "https://cafe.naver.com/sakelove/79632",
-     "source": "네이버 카페 · 내가사케",
-     "date": "2026-11-16T18:57:45.661Z",
-     "found": "2026-11-17",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공사 이름만 빌린 상품 이벤트",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/macaunoblesse/246743|제주항공 특가 라이브",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 특가 라이브",
-     "desc": "엄청 기대햇는데 별거없네유 ㅠㅠ.",
-     "link": "https://cafe.naver.com/macaunoblesse/246743",
-     "source": "네이버 카페 · 마카오 노블레스",
-     "date": "2026-11-23T07:00:41.434Z",
-     "found": "2026-11-23",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "이미 진행된 특가 후기·불만",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-23",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/redzn0aw/189|제주항공 보홀 5일 더스토리 슬림 반자유 36만 원대 시내관광 불쇼 일정",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 보홀 5일 더스토리 슬림 반자유 36만 원대 시내관광 불쇼 일정 분....",
-     "desc": "",
-     "link": "https://cafe.naver.com/redzn0aw/189",
-     "source": "네이버 카페 · Hot shopping deal",
-     "date": "2026-11-26T09:00:56.903Z",
-     "found": "2026-11-26",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 360000,
-      "trip": "oneway?"
-     },
-     "query": "제주항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "패키지 여행 상품 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-26",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/atozproduct/1821|[핫딜] 제주항공 우주박물관+그림카페 이용권 예약 9,500원 가격 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "[핫딜] 제주항공 우주박물관+그림카페 이용권 예약 9,500원 가격 할인 정보, ....",
-     "desc": "제주항공 우주박물관과 그림카페가 묶인 이용권은 전시를 보고 음료를 고를 수 있는 구성이에요.",
-     "summary": [
-      "제주항공 우주박물관과 그림카페가 묶인 이용권은 전시를 보고 음료를 고를 수 있는 구성이에요."
-     ],
-     "link": "https://cafe.naver.com/atozproduct/1821",
-     "source": "네이버 카페 · 세상의모든것atoz",
-     "date": "2026-12-10T13:00:46.861Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공권 아닌 이용권 할인",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/golfdcclub/1526778|태국 치앙마이 골프여행｜1~2월 제주항공 보유좌석 특가 가싼쿤탄 신관 골",
-     "kind": "airline",
-     "community": true,
-     "title": "태국 치앙마이 골프여행｜1~2월 제주항공 보유좌석 특가 가싼쿤탄 신관 골....",
-     "desc": "1~2월 ✈️ 항공 : 제주항공 숙소 : 가싼쿤탄 골프텔 신관 ⛳ 골프장 : 가싼쿤탄CC 골프 : 무제한 그린피 1인... 치앙마이무제한골프 #태국무제한골프 # 제주항공특가 #동계골프여행 #해외골프여행 #골프몬 #영실장.",
-     "summary": [
-      "1~2월 ✈️ 항공 : 제주항공 숙소 : 가싼쿤탄 골프텔 신관 ⛳ 골프장 : 가싼쿤탄CC 골프 : 무제한 그린피 1인...",
-      "치앙마이무제한골프 #태국무제한골프 # 제주항공특가 #동계골프여행 #해외골프여행 #골프몬 #영실장."
-     ],
-     "link": "https://cafe.naver.com/golfdcclub/1526778",
-     "source": "네이버 카페 · 골프몬 공식까페 [골프조인동호회,국내외골프부킹,골프정보]",
-     "date": "2026-12-14T03:00:44.525Z",
-     "found": "2026-12-14",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "태국"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "골프여행 패키지 상품",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-14",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/tourngoodmans/198494|[261214 긴급모객/땡처리 여행정보] 설연휴 제주항공 오사카 하드블럭",
-     "kind": "airline",
-     "community": true,
-     "title": "[261214 긴급모객/땡처리 여행정보] 설연휴 제주항공 오사카 하드블럭 OPEN",
-     "desc": "",
-     "link": "https://cafe.naver.com/tourngoodmans/198494",
-     "source": "네이버 카페 · 여행과좋은사람들",
-     "date": "2026-12-14T07:00:50.034Z",
-     "found": "2026-12-14",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "제주항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "긴급모객 땡처리 상품 공유",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-14",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/guamsaipanstory/78558|제주항공 인천 사이판 29만원대!",
-     "kind": "airline",
-     "community": true,
-     "title": "제주항공 인천 사이판 29만원대!",
-     "desc": "ㅋㅋ 맘이 급한 나머지 ㅋ 원래 1월말로 예약해뒀는데 오늘 귤 항공 에서 할인 소식 카톡이 와서 들어가보니 와우!! 기간에 따라 29만원대까지 내려갔어요!!",
-     "summary": [
-      "ㅋㅋ 맘이 급한 나머지 ㅋ 원래 1월말로 예약해뒀는데 오늘 귤 항공 에서 할인 소식 카톡이 와서 들어가보니 와우!! 기간에 따라 29만원대까지 내려갔어요!!…"
-     ],
-     "link": "https://cafe.naver.com/guamsaipanstory/78558",
-     "source": "네이버 카페 · 괌사이판스토리",
-     "date": "2026-12-16T03:58:05.296Z",
-     "found": "2026-12-16",
-     "cards": [],
-     "airlines": [
-      "7C"
-     ],
-     "countries": [
-      "미국령"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 290000,
-      "trip": "oneway?"
-     },
-     "query": "제주항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "개인 검색 가격 공유·발권 후기",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-16",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
    "id": "c:https://cafe.naver.com/sineraria/73223|오늘(12월16일)부터 시작된 제주항공 12월 멤버스위크 연말 결산 할인",
    "kind": "airline",
    "community": true,
@@ -7221,1120 +8779,6 @@
    },
    "lastDate": "2026-12-16T07:00:56.897Z",
    "lastFound": "2026-12-16"
-  },
-  {
-   "id": "c:https://cafe.naver.com/warcraftgamemap/3537919|이스타항공 얼리버드 특가 !",
-   "kind": "airline",
-   "community": true,
-   "title": "이스타항공 얼리버드 특가 !",
-   "desc": "탑승기간:2027년1월~2월 11월18일부터 24일까지 티켓팅! 요즘은 편도가 10만원후반대라 어찌 특가 가 특가 가 아닌 느낌 들지만요~^^ 아이들 방학시즌이라 비싼 달인데 방학시즌 관심있으면 고고~요~^^.",
-   "summary": [
-    "탑승기간:2027년1월~2월 11월18일부터 24일까지 티켓팅! 요즘은 편도가 10만원후반대라 어찌 특가 가 특가 가 아닌 느낌 들지만요~^^ 아이들 방학시즌이라 비싼 달인데 방학시즌 관심있으면 고고~요~^^."
-   ],
-   "link": "https://cafe.naver.com/warcraftgamemap/3537919",
-   "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
-   "date": "2026-11-18T02:37:52.693Z",
-   "found": "2026-11-18",
-   "cards": [],
-   "airlines": [
-    "ZE"
-   ],
-   "countries": [
-    "홍콩",
-    "베트남",
-    "태국",
-    "일본",
-    "대만",
-    "중국"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 100000,
-    "trip": "oneway"
-   },
-   "query": "이스타항공 특가",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "이스타항공 얼리버드 특가 판매",
-    "airlines": [
-     "이스타항공"
-    ],
-    "name": "얼리버드 특가",
-    "book": {
-     "from": "2026-11-18",
-     "to": "2026-11-24"
-    },
-    "board": {
-     "from": "2027-01-01",
-     "to": "2027-02-28"
-    },
-    "price": null,
-    "trip": "편도",
-    "pct": null,
-    "seoul": null,
-    "at": "2026-11-18",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-16T05:00:50.674Z",
-   "lastFound": "2026-12-16",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1344|이스타항공 동남아 특가 홍콩 할인코드",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 동남아 특가 홍콩 할인코드",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1344",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-14T13:00:42.785Z",
-     "found": "2026-11-14",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "홍콩"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 동남아 특가 할인코드",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "동남아 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-14",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/tybwondergirl5/117881|✈️수능 끝나면 여행 가야쥬! 이스타항공 최대 25% 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️수능 끝나면 여행 가야쥬! 이스타항공 최대 25% 할인",
-     "desc": "물론 부모님들도요~~~ 이제 문제집 대신 여권 들고! 시험장 대신 공항으로~!! 출동해 보는 건 어떨까요? ✈️ # 이스타항공 #수험생 할인 # 항공 권 할인 #수능이벤트 #베트남여행.",
-     "summary": [
-      "물론 부모님들도요~~~ 이제 문제집 대신 여권 들고! 시험장 대신 공항으로~!! 출동해 보는 건 어떨까요? ✈️ # 이스타항공 #수험생 할인 # 항공 권 할인 #수능이벤트 #베트남여행."
-     ],
-     "link": "https://cafe.naver.com/tybwondergirl5/117881",
-     "source": "네이버 카페 · 베트남 디고-다낭나트랑자유여행,맛집,호텔,리조트,마사지,골프",
-     "date": "2026-11-16T18:57:45.661Z",
-     "found": "2026-11-17",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 항공권 할인 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수능 이벤트",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 25,
-      "seoul": null,
-      "at": "2026-11-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/20daelee/953530|이스타항공 , 1월~2월 출발 얼리버드 특가 (~11/24)",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 , 1월~2월 출발 얼리버드 특가 (~11/24)",
-     "desc": "",
-     "link": "https://cafe.naver.com/20daelee/953530",
-     "source": "네이버 카페 · 체크인데이#일본여행,도쿄여행,후쿠오카여행,오사카,교토,삿포로",
-     "date": "2026-11-18T05:00:41.713Z",
-     "found": "2026-11-18",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 얼리버드 특가",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "얼리버드 특가",
-      "book": {
-       "from": null,
-       "to": "2026-11-24"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-18",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1152|[ 이스타항공 ] 국내/국제선 할인 항공 권 수험생 할인 이벤트! (최대",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 이스타항공 ] 국내/국제선 할인 항공 권 수험생 할인 이벤트! (최대25% 할인 )",
-     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1152",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-19T05:00:41.518Z",
-     "found": "2026-11-19",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 수험생 할인 이벤트",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "수험생 할인 이벤트",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 25,
-      "seoul": null,
-      "at": "2026-11-19",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/tybwondergirl5/111626|✈️ 이스타항공 12월~1월 얼리버드 특가 오픈!",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 이스타항공 12월~1월 얼리버드 특가 오픈!",
-     "desc": "이스타항공 에서 겨울여행 얼리버드 특가를 진행하네요!",
-     "summary": [
-      "이스타항공 에서 겨울여행 얼리버드 특가를 진행하네요!…"
-     ],
-     "link": "https://cafe.naver.com/tybwondergirl5/111626",
-     "source": "네이버 카페 · 베트남 디고-다낭나트랑자유여행,맛집,호텔,리조트,마사지,골프",
-     "date": "2026-11-09T09:00:50.367Z",
-     "found": "2026-11-09",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "베트남",
-      "태국",
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 얼리버드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 얼리버드 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "겨울여행 얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1189661|♥️♥️ 이스타항공 얼리버드 특가 ♥️♥️",
-     "kind": "airline",
-     "community": true,
-     "title": "♥️♥️ 이스타항공 얼리버드 특가 ♥️♥️",
-     "desc": "",
-     "link": "https://cafe.naver.com/grownman/1189661",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-11-18T01:00:43.319Z",
-     "found": "2026-11-18",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 얼리버드 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-18",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1386|이스타항공 얼리버드 특가 내년 1-2월",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 얼리버드 특가 내년 1-2월",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1386",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-18T07:00:43.439Z",
-     "found": "2026-11-18",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 얼리버드 특가",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-18",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/thaiinfo/681381|이스타항공 , 1월~2월 출발 얼리버드 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 , 1월~2월 출발 얼리버드 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/thaiinfo/681381",
-     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
-     "date": "2026-11-19T02:03:58.082Z",
-     "found": "2026-11-19",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 얼리버드 특가",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-19",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1151|[ 이스타항공 ] 12월 항공 권할인 / 대만&홍콩 항공 특가 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 이스타항공 ] 12월 항공 권할인 / 대만&홍콩 항공 특가 !",
-     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1151",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-19T05:00:41.518Z",
-     "found": "2026-11-19",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "대만",
-      "홍콩"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 대만·홍콩 특가",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "12월 항공 권할인",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-19",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1493|이스타항공 동남아 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 동남아 특가",
-     "desc": "저는 후쿠오카에 ㅋㅋㅋ.",
-     "link": "https://cafe.naver.com/airplanetiket/1493",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-26T01:00:44.053Z",
-     "found": "2026-11-26",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 동남아 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "동남아 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-26",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/thaiinfo/681991|이스타항공 , 태국 여행 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 , 태국 여행 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/thaiinfo/681991",
-     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
-     "date": "2026-11-26T03:31:02.497Z",
-     "found": "2026-11-26",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "태국"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 태국 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "태국 여행 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-26",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/promocode/39|이스타항공 특가 항공 권 11월 프로모션 일본 대만 동남아 노선",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 특가 항공 권 11월 프로모션 일본 대만 동남아 노선",
-     "desc": "",
-     "link": "https://cafe.naver.com/promocode/39",
-     "source": "네이버 카페 · 코드의날",
-     "date": "2026-11-28T21:00:48.759Z",
-     "found": "2026-11-29",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "일본",
-      "대만"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 프로모션",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 11월 특가 프로모션 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "11월 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-29",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/thaiinfo/682268|이스타항공 , 12월~1월 임박 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 , 12월~1월 임박 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/thaiinfo/682268",
-     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
-     "date": "2026-11-30T07:00:44.124Z",
-     "found": "2026-11-30",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 임박 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "12월~1월 임박 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-30",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/mindy7857/5559034|✈️ 나트랑 특가 프로모션 : 이스타항공",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 나트랑 특가 프로모션 : 이스타항공",
-     "desc": "",
-     "link": "https://cafe.naver.com/mindy7857/5559034",
-     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
-     "date": "2026-12-01T03:00:48.139Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 나트랑 특가 프로모션",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "나트랑 특가 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1549|이스타항공 임박 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 임박 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1549",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-12-01T11:00:46.456Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 임박 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "임박 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1229|이스타항공 동남아 특가 ! 선착순",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 동남아 특가 ! 선착순",
-     "desc": "자세한 내용은 아래의 공식 홈페이지 확인하세요.",
-     "summary": [
-      "자세한 내용은 아래의 공식 홈페이지 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1229",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-12-08T09:00:44.257Z",
-     "found": "2026-12-08",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 동남아 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "동남아 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-08",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/happyibook/6380146|✈️ 이스타항공 베트남 항공 권 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 이스타항공 베트남 항공 권 할인",
-     "desc": "이번에는 수화물 포함이네요.",
-     "link": "https://cafe.naver.com/happyibook/6380146",
-     "source": "네이버 카페 · 다낭 도깨비 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
-     "date": "2026-12-08T09:00:44.257Z",
-     "found": "2026-12-08",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 베트남 항공권 할인 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-08",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1605|이스타항공 지바고 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 지바고 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1605",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-12-09T09:00:42.328Z",
-     "found": "2026-12-09",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "지바고 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-09",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/wegovy1/50707|중국 일본 이스타항공 )2-3월 얼리버드 떴습니다",
-     "kind": "airline",
-     "community": true,
-     "title": "중국 일본 이스타항공 )2-3월 얼리버드 떴습니다",
-     "desc": "",
-     "link": "https://cafe.naver.com/wegovy1/50707",
-     "source": "네이버 카페 · 공식 위고비&마운자로 사용자 모임 (위사모)",
-     "date": "2026-12-16T01:00:47.571Z",
-     "found": "2026-12-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "일본",
-      "중국"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 얼리버드 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "얼리버드",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/happyibook/6387887|이스타항공 2-3월 얼리버드 떴어욤",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 2-3월 얼리버드 떴어욤",
-     "desc": "",
-     "link": "https://cafe.naver.com/happyibook/6387887",
-     "source": "네이버 카페 · 다낭 도깨비 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
-     "date": "2026-12-16T01:00:47.571Z",
-     "found": "2026-12-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 얼리버드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 얼리버드 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "얼리버드",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/postmore/115283|[ 이스타항공 ] 2월~3월 출발 얼리버드 (지난달보단 좀 가격이 내렸네",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 이스타항공 ] 2월~3월 출발 얼리버드 (지난달보단 좀 가격이 내렸네요)",
-     "desc": "데일리로 항공 유 금액을 스크랩하고 있는데 1월은 18단계 수준으로 이번달 대비 7단계 가량 하락하지 않을까 싶습니다.(예상) 오후즘 발표될겁니다 ! https://main.eastarjet.com/event?eventNo=2714.",
-     "summary": [
-      "데일리로 항공 유 금액을 스크랩하고 있는데 1월은 18단계 수준으로 이번달 대비 7단계 가량 하락하지 않을까 싶습니다.",
-      "(예상) 오후즘 발표될겁니다 ! https://main.eastarjet.com/event?eventNo=2714."
-     ],
-     "link": "https://cafe.naver.com/postmore/115283",
-     "source": "네이버 카페 · 꿀 통",
-     "date": "2026-12-16T01:00:47.571Z",
-     "found": "2026-12-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 얼리버드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 얼리버드 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "2월~3월 출발 얼리버드",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/ls2007/256774|2월~3월 뱅기 타고 여행가실분은 [ 이스타항공 얼리버드 특가 ]",
-     "kind": "airline",
-     "community": true,
-     "title": "2월~3월 뱅기 타고 여행가실분은 [ 이스타항공 얼리버드 특가 ]",
-     "desc": "",
-     "link": "https://cafe.naver.com/ls2007/256774",
-     "source": "네이버 카페 · 장현맘 & 능곡, 장곡 시흥맘 [맘스블로썸]",
-     "date": "2026-12-16T05:00:50.674Z",
-     "found": "2026-12-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 얼리버드 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1651|이스타항공 얼리버드 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 얼리버드 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1651",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-12-16T05:00:50.674Z",
-     "found": "2026-12-16",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 얼리버드 특가 소식",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": "얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/jpnstory/4437988|특가 가 이스타항공 이던데",
-     "kind": "airline",
-     "community": true,
-     "title": "특가 가 이스타항공 이던데",
-     "desc": "혹시 이용해보신분들 비행기 출발 늦거나 그런 사건 많은 곳인가요? 특가 라서 저렴한맛에 가는 거지만 목숨값보다 중요하진 않아서 그냥 비싸더라도 국내 항공 사 홈페이지에서 구입할까.",
-     "summary": [
-      "혹시 이용해보신분들 비행기 출발 늦거나 그런 사건 많은 곳인가요? 특가 라서 저렴한맛에 가는 거지만 목숨값보다 중요하진 않아서 그냥 비싸더라도 국내 항공 사 홈페이지에서 구입할까."
-     ],
-     "link": "https://cafe.naver.com/jpnstory/4437988",
-     "source": "네이버 카페 · 네일동 : 일본여행카페",
-     "date": "2026-11-09T07:00:43.574Z",
-     "found": "2026-11-09",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "특가 항공권 문의·항공사 안전 질문",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/golmarket/13187756|[ 이스타항공 ] 태국 로얄 치앙마이 골프텔 특가 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 이스타항공 ] 태국 로얄 치앙마이 골프텔 특가 !",
-     "desc": "상이 ※ 이스타항공 선발권 특가 적용 기한 : 11월 20일 ※ 항공 권 개별 발권 고객은 골프텔 지상비 별도 견적 가능 ※ 총 라운딩 홀 수는 항공 일정과 현지 티타임에 따라 달라질 수 있습니다.",
-     "summary": [
-      "상이 ※ 이스타항공 선발권 특가 적용 기한 : 11월 20일 ※ 항공 권 개별 발권 고객은 골프텔 지상비 별도 견적 가능 ※ 총 라운딩 홀 수는 항공 일정과 현지 티타임에 따라 달라질 수 있습니다."
-     ],
-     "link": "https://cafe.naver.com/golmarket/13187756",
-     "source": "네이버 카페 · 골마켓 | 골프 대표 카페 |",
-     "date": "2026-11-11T07:00:46.194Z",
-     "found": "2026-11-11",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [
-      "태국"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "골프텔 상품이 중심, 항공권은 곁가지",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1587|이스타항공 제주 할인 쿠폰",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 제주 할인 쿠폰",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1587",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-12-07T02:07:23.576Z",
-     "found": "2026-12-07",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "국내선 제주 할인 쿠폰",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-07",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/engmstudy/3227451|이스타항공 댓글 이벤트",
-     "kind": "airline",
-     "community": true,
-     "title": "이스타항공 댓글 이벤트",
-     "desc": "참여하시는 분들을 위해 글양식에 간단하게라도 이벤트 정보를 넣어주세요. (글양식 삭제금지) 1.",
-     "summary": [
-      "참여하시는 분들을 위해 글양식에 간단하게라도 이벤트 정보를 넣어주세요.",
-      "(글양식 삭제금지) 1."
-     ],
-     "link": "https://cafe.naver.com/engmstudy/3227451",
-     "source": "네이버 카페 · ● 짠돌이카페 ● 짠돌이부자되기(재테크,절약,보험료줄이기)",
-     "date": "2026-12-14T21:00:49.007Z",
-     "found": "2026-12-15",
-     "cards": [],
-     "airlines": [
-      "ZE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "이스타항공 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "댓글 이벤트, 운임 할인 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-15",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
   },
   {
    "id": "c:https://cafe.naver.com/grownman/1198993|✈️ 제주 항공 다낭·나트랑·푸꾸옥 특가 안내 (12월 7일부터 9일까지",
@@ -21086,52 +21530,6 @@
      }
     }
    ]
-  },
-  {
-   "id": "c:https://cafe.naver.com/flytogether/24449|[2월신규,이벤트]아시아나,대한항공,항공기,여객기,비행기,다이캐스트,공항",
-   "kind": "airline",
-   "community": true,
-   "title": "[2월신규,이벤트]아시아나,대한항공,항공기,여객기,비행기,다이캐스트,공항....",
-   "desc": "[신년 세일 ] 최대10%할인 * 1월 28일 ~ 2월 11일1. 10만원이상구매시 10%할인 2. 20만원이상구매시 아래항목中 택1증정.",
-   "summary": [
-    "[신년 세일 ] 최대10%할인 * 1월 28일 ~ 2월 11일1.",
-    "10만원이상구매시 10%할인 2.",
-    "20만원이상구매시 아래항목中 택1증정."
-   ],
-   "link": "https://cafe.naver.com/flytogether/24449",
-   "source": "네이버 카페 · :::에비에이션 넷//비행기에 관한 그 모든 것:::",
-   "date": "2026-12-14T05:00:44.194Z",
-   "found": "2026-12-14",
-   "cards": [],
-   "airlines": [
-    "KE",
-    "OZ"
-   ],
-   "countries": [],
-   "allRoutes": false,
-   "routes": [],
-   "price": {
-    "amount": 100000,
-    "trip": "oneway?"
-   },
-   "query": "Ethiopian Airlines 세일",
-   "ai": {
-    "v": 2,
-    "promo": false,
-    "why": "항공기 모형 판매 행사",
-    "airlines": [],
-    "name": null,
-    "book": null,
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-12-14",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-14T05:00:44.194Z",
-   "lastFound": "2026-12-14"
   },
   {
    "id": "NoVkdtdXhiQWxBb0VkR2tjMmRZRk5ab29pVk9rTlZqZVNYY0FfaGNVb2N3TDExd3JQenNMcTZFWlY4Q2NBcm45c093OEE5X3JjLWpzalZXWFRROHRnUkFfQQ|트리니티항공, 해외노선 얼리버드 프로모션...日부터 미주",
@@ -63456,159 +63854,26 @@
    },
    "lastDate": "2026-11-23T03:00:44.401Z",
    "lastFound": "2026-11-23"
-  },
-  {
-   "id": "iWEFVX3lxTE9YZERnQ3Y3RlFoNlQwdUdlUkpfemN3TjVDenpTa1doVzc5OVB6RWE3UUduaDFaU0hjVmNZX2NqbDBRTFFPejljQjlDTm9Sc1J0ekc3X2NkdFU|필리핀항공, 필리핀관광진흥청과 공동 프로모션 실시...3인 예약 시 항공",
-   "kind": "airline",
-   "title": "필리핀항공, 필리핀관광진흥청과 공동 프로모션 실시...3인 예약 시 항공권 50% 할인",
-   "desc": "필리핀항공, 필리핀관광진흥청과 공동 프로모션 실시...3인 예약 시 항공권 50% 할인 스포츠서울",
-   "summary": [
-    "필리핀항공, 필리핀관광진흥청과 공동 프로모션 실시...3인 예약 시 항공권 50% 할인 스포츠서울…"
-   ],
-   "link": "https://www.sportsseoul.com/news/read/1651604",
-   "source": "스포츠서울",
-   "date": "2026-11-23T02:00:18.000Z",
-   "found": "2026-11-23",
-   "cards": [],
-   "airlines": [
-    "PR"
-   ],
-   "countries": [
-    "필리핀"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "필리핀 항공권 {특가말}",
-   "bodyAt": "2026-11-23",
-   "body": [
-    "[스포츠서울 | 신재유 기자] 필리핀항공이 필리핀관광진흥청과 협력해 한국 여행객을 대상으로 ‘그룹 밸류 프로모션’을 실시한다.",
-    "두 기관은 한국 내 필리핀 관광 수요 확대를 위해 동반 예약 인원에 따라 항공권 운임 할인율이 달라지는 공동 프로모션을 마련했다.",
-    "2인이 함께 예약하면 항공권 운임의 30%, 3인 예약 시 50%의 할인이 적용된다.",
-    "예약 기간은 오는 30일까지이며, 여행 기간은 지난 1일부터 시작됐다.",
-    "할인을 받으려면 동일 예약에 포함된 모든 승객이 함께 여행해야 하며, 항공편과 운임 조건에 따라 할인 적용 여부가 달라질 수 있다.",
-    "필리핀항공은 이번 프로모션을 통해 동반 여행객 수요에 맞춘 맞춤형 혜택을 제공하고 필리핀 여행의 접근성을 높일 계획이다.",
-    "필리핀항공 이지현 한국지사장은 “이번 그룹 밸류 프로모션은 필리핀관광진흥청과의 협력을 통해 한국 여행객에게 합리적인 항공권 혜택을 제공하고자 마련됐다”며 앞으로도 다양한 여행객 수요에 맞춘 프로모션을 선보이겠다고 밝혔다.",
-    "1 “포르노보다 걸린 박지윤” 악플러 최동석, ‘몰카’ 폭로전까지…자녀들만 상처",
-    "5 ‘서울대 출신·1000억 건물주 딸’ 신슬기, 군살 제로 몸매까지 ‘다 가졌네’",
-    "6 통장 ‘25만원’에 발목 잡힌 도경완…120억 집과 ‘가난 코스프레’의 무한소환",
-    "9 1000만원 팔찌가 커 보일 정도…고현정, 갈비뼈 이어 이번엔 손목 ‘뼈말라’",
-    "6 아버지 영정 들고 입장, 딸 사랑이는 울었다…추성훈, 마지막 돈까지 후배들에 남겼다",
-    "4 ‘서울대 출신·1000억 건물주 딸’ 신슬기, 군살 제로 몸매까지 ‘다 가졌네’",
-    "5 통장 ‘25만원’에 발목 잡힌 도경완…120억 집과 ‘가난 코스프레’의 무한소환",
-    "8 1000만원 팔찌가 커 보일 정도…고현정, 갈비뼈 이어 이번엔 손목 ‘뼈말라’"
-   ],
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "항공권 운임 할인 프로모션",
-    "airlines": [
-     "필리핀항공"
-    ],
-    "name": "그룹 밸류 프로모션",
-    "book": {
-     "from": null,
-     "to": "2026-11-30"
-    },
-    "board": {
-     "from": "2026-11-01",
-     "to": null
-    },
-    "price": null,
-    "trip": null,
-    "pct": 50,
-    "seoul": null,
-    "at": "2026-11-23",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-23T02:00:18.000Z",
-   "lastFound": "2026-11-23",
-   "more": [
-    {
-     "id": "iWDV5UEtzdEtWT2k4cGhNVC02cGk2TVQxakFrYzcxN0tVWUxNS0dNNTd3Y3lwMl9vX1FsbzFNVnJqU1YxcEpLTjRhV1kzbFpoS2tNTUk4bVJHZEdKV0s4cU8|필리핀항공, 필리핀관광진흥청과 항공권 프로모션 진행",
-     "kind": "airline",
-     "title": "필리핀항공, 필리핀관광진흥청과 항공권 프로모션 진행",
-     "desc": "필리핀항공, 필리핀관광진흥청과 항공권 프로모션 진행 Chosunbiz",
-     "summary": [
-      "필리핀항공, 필리핀관광진흥청과 항공권 프로모션 진행 Chosunbiz…"
-     ],
-     "link": "https://biz.chosun.com/industry/business_info/2026/11/22/PNP77J6ORFAGXHWMKBKD273IIQ/?outputType=amp",
-     "source": "Chosunbiz",
-     "date": "2026-11-21T23:03:26.000Z",
-     "found": "2026-11-22",
-     "cards": [],
-     "airlines": [
-      "PR"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "필리핀 항공권 {특가말}",
-     "bodyAt": "2026-11-22",
-     "body": [
-      "필리핀항공, 필리핀관광진흥청과 항공권 프로모션 진행",
-      "입력 2026.11.22. 08:00",
-      "필리핀항공이 필리핀관광진흥청과 협력해 한국 출발 여행객을 대상으로 항공권 공동 할인 프로모션을 진행한다.",
-      "필리핀항공과 필리핀관광진흥청은 여러 명이 함께 여행하는 고객을 대상으로 '그룹 밸류 프로모션'을 선보인다.",
-      "함께 예약하는 인원에 따라 할인율이 달라지는 방식이다.",
-      "프로모션은 2인 예약 시 항공권 운임의 30%, 3인 예약 시 50%를 할인한다.",
-      "동반 예약 인원에 따라 항공권 구매 비용을 줄일 수 있도록 구성됐다.",
-      "예약 기간은 2026년 10월 15일부터 11월 30일까지이며, 여행은 11월 1일부터 가능하다.",
-      "프로모션을 이용하려면 동일한 예약에 포함된 승객이 함께 여행해야 한다.",
-      "항공편과 예약 운임에 따라 적용 여부가 달라질 수 있다.",
-      "필리핀항공, 그룹 밸류 프로모션 혜택에 국내선 네트워크 강점 더해",
-      "필리핀항공은 이번 그룹 밸류 프로모션과 함께 필리핀 주요 관광지를 잇는 국내선 항공편을 운영하고 있다.",
-      "필리핀항공 이지현 한국지사장은 \"이번 그룹 밸류 프로모션이 가족, 친구들과 함께 필리핀의 다양한 매력을 보다 합리적인 가격으로 경험할 수 있는 기회가 되기를 바란다\"며 \"앞으로도 폭넓은 국내선 네트워크와 다양한 항공 서비스를 바탕으로 여행객들에게 더욱 편리하고 만족스러운 여행 경험을 제공할 계획\"이라고 말했다.",
-      "200억 들여 사들였지만… '5000원 순댓국' 가게의 추락"
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 운임 할인 프로모션",
-      "airlines": [
-       "필리핀항공"
-      ],
-      "name": "그룹 밸류 프로모션",
-      "book": {
-       "from": "2026-10-15",
-       "to": "2026-11-30"
-      },
-      "board": {
-       "from": "2026-11-01",
-       "to": null
-      },
-      "price": null,
-      "trip": null,
-      "pct": 50,
-      "seoul": true,
-      "at": "2026-11-22",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
   }
  ],
- "updated": "2026-12-17T01:00:45.723Z",
- "runs": 529,
+ "updated": "2026-12-17T01:38:16.169Z",
+ "runs": 530,
  "checked": {
-  "베트남": "2026-12-17T01:00:45.723Z",
-  "태국": "2026-12-17T01:00:45.723Z",
-  "필리핀": "2026-12-17T01:00:45.723Z",
-  "인도네시아": "2026-12-17T01:00:45.723Z",
-  "말레이시아": "2026-12-17T01:00:45.723Z",
-  "싱가포르": "2026-12-17T01:00:45.723Z",
-  "일본": "2026-12-17T01:00:45.723Z",
-  "대만": "2026-12-17T01:00:45.723Z",
-  "홍콩": "2026-12-17T01:00:45.723Z",
-  "마카오": "2026-12-17T01:00:45.723Z",
-  "중국": "2026-12-17T01:00:45.723Z",
-  "미국령": "2026-12-17T01:00:45.723Z",
-  "미국": "2026-12-17T01:00:45.723Z"
+  "베트남": "2026-12-17T01:38:16.169Z",
+  "태국": "2026-12-17T01:38:16.169Z",
+  "필리핀": "2026-12-17T01:38:16.169Z",
+  "인도네시아": "2026-12-17T01:38:16.169Z",
+  "말레이시아": "2026-12-17T01:38:16.169Z",
+  "싱가포르": "2026-12-17T01:38:16.169Z",
+  "일본": "2026-12-17T01:38:16.169Z",
+  "대만": "2026-12-17T01:38:16.169Z",
+  "홍콩": "2026-12-17T01:38:16.169Z",
+  "마카오": "2026-12-17T01:38:16.169Z",
+  "중국": "2026-12-17T01:38:16.169Z",
+  "미국령": "2026-12-17T01:38:16.169Z",
+  "미국": "2026-12-17T01:38:16.169Z"
  },
- "auto": "2026-12-17T01:00:45.723Z",
+ "auto": "2026-12-17T01:38:16.169Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -63821,34 +64086,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "dondondondon/348445",
-   "komongmanado/30",
-   "senior100s/346",
-   "anyousports/98568",
-   "lovelycafeluck/50129",
-   "dgmom365/7454161",
-   "dkrnl2/2318",
-   "esmartwoman/271507",
-   "true8/4033910",
-   "010freebaram/272938",
-   "ipfc/29146",
-   "ipfc/29003",
-   "ipfc/28972",
-   "dihighvill2/5842",
-   "ungsangjang/890708",
-   "plandclub1/34329",
-   "ipfc/28796",
-   "plandclub1/34181",
-   "maplepath/118092",
-   "nocodeprogram/462",
-   "seochom/1064906",
-   "pilote/53674",
-   "pilote/53673",
-   "stonagebug2/148",
-   "stonagebug2/146",
-   "rem8949/104272",
-   "cruisein/35024",
-   "messebaby/120122",
    "moksuya/70285",
    "plandclub1/35779",
    "megserver/57159",
@@ -69820,7 +70057,35 @@
    "loveloveloveovelove/1050958",
    "realtimevfx/1965",
    "taiwantour/1161549",
-   "notj2/80962"
+   "notj2/80962",
+   "notj2/81538",
+   "worldtravelcafe/1176246",
+   "mindy7857/5585949",
+   "thaiinfo/683457",
+   "zzop/4392667",
+   "squaresever/40417",
+   "brownkqtdy/621815",
+   "010freebaram/277905",
+   "hotengnet/988055",
+   "multizonevoto/11677",
+   "youjinfruit/7206",
+   "quizlivequiz/475390",
+   "bbersa7759/6737",
+   "joonggonara/1139699748",
+   "traveldiscovery/217",
+   "happyibook/6378764",
+   "loyaltylife/370348",
+   "nyctourdesign/1209242",
+   "bluegrayrlp26/442",
+   "daitdachangup/331",
+   "bebettergirls/2105163",
+   "momsolleh/937428",
+   "japanpackagetour/14132",
+   "joonggonara/1139700146",
+   "freetourincebu/2028",
+   "astonishiacafe/135048",
+   "multizonevoto/11676",
+   "loyaltylife/376948"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"

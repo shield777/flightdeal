@@ -1,6 +1,127 @@
 [
  {
   "at": "2026-12-17",
+  "title": "인천-나트랑 이스타항공 특가 이벤트",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 인천-나트랑 특가 이벤트",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": "인천-나트랑 특가 이벤트",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-17",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-17",
+  "title": "하나투어, '밍글링 투어' 확대→모두투어, 에어텔 기획전 개최",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "에어텔·패키지 기획전, 항공권 할인 아님",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-17",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-10",
+    "to": "2027-03-14"
+   },
+   "board": null,
+   "pct": null,
+   "price": 200000
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "예약 마감 규칙 2027-03-14 / AI -",
+   "가격 규칙 200000 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-17",
+  "title": "대한항공 국제선 일반석 최대 10% 할인 ! 유럽노선은 7% 할인 !",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대한항공 국제선 운임 할인 소식",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 10,
+   "seoul": null,
+   "at": "2026-12-17",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 10,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-17",
+  "title": "12월 17일 11시 '『JEJU air』 제주항공 회원 특가 1~3월 항공 권 할인' OK캐시백 오....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 회원 특가 항공권 할인",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "제주항공 회원 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-17",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-17",
   "title": "마이리얼트립, 마쓰야마행 항공권·숙소 할인 프로모션",
   "community": false,
   "ai": {
@@ -9783,160 +9904,6 @@
     "from": "2026-12-21",
     "to": "2027-02-08"
    },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-07",
-  "title": "파라타항공, 강원도와 양양공항 국제선 수요 확보…상하이 노선 5만원 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 기념 항공권 할인 코드",
-   "airlines": [
-    "파라타항공"
-   ],
-   "name": "양양~상하이 신규 취항 기념 프로모션",
-   "book": {
-    "from": "2026-12-08",
-    "to": "2026-12-18"
-   },
-   "board": {
-    "from": "2026-12-21",
-    "to": "2027-02-08"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-08",
-    "to": "2026-12-18"
-   },
-   "board": {
-    "from": "2026-12-21",
-    "to": "2027-02-08"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-07",
-  "title": "캐세이퍼시픽항공, 블랙 프라이데이 ‘Fly Like It’s Friday’ 프로모션 실시",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 블프 운임 할인 프로모션",
-   "airlines": [
-    "캐세이퍼시픽항공"
-   ],
-   "name": "Fly Like It's Friday",
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": "2027-01-07",
-    "to": "2027-07-15"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 7,
-   "seoul": null,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-11-30"
-   },
-   "board": {
-    "from": "2027-01-07",
-    "to": "2027-07-15"
-   },
-   "pct": 7,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-07",
-  "title": "✈️ 제주 항공 다낭·나트랑·푸꾸옥 특가 안내 (12월 7일부터 9일까지)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 국제선 특가·할인코드",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "앵콜특가국제2612",
-   "book": {
-    "from": "2026-12-07",
-    "to": "2026-12-09"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 10,
-   "seoul": null,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-07",
-    "to": "2026-12-09"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "할인율 규칙 - / AI 10"
-  ]
- },
- {
-  "at": "2026-12-07",
-  "title": "제주항공 다낭 특가 안내 (12월 7일부터 9일까지)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 앵콜 특가 안내",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "앵콜 특가",
-   "book": {
-    "from": "2026-12-07",
-    "to": "2026-12-09"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-07",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-07",
-    "to": "2026-12-09"
-   },
-   "board": null,
    "pct": null,
    "price": null
   },
