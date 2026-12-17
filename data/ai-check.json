@@ -1,6 +1,40 @@
 [
  {
   "at": "2026-12-17",
+  "title": "제주 항공 필리핀 보홀 항공 편 연말 결산 ! 최대 81% 할인 27년 1~3월 특가.",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 보홀 노선 특가",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "연말 결산 특가",
+   "book": null,
+   "board": {
+    "from": "2027-01-01",
+    "to": "2027-03-31"
+   },
+   "price": 136200,
+   "trip": "편도",
+   "pct": 81,
+   "seoul": true,
+   "at": "2026-12-17",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 81,
+   "price": null
+  },
+  "diff": [
+   "가격 규칙 - / AI 136200"
+  ]
+ },
+ {
+  "at": "2026-12-17",
   "title": "마이리얼트립, 에히메현 겨울 여행 할인…직항 항공권 1인당 약 1만원",
   "community": false,
   "ai": {
@@ -9830,34 +9864,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-08",
-  "title": "베트남항공할인 코드 고민이라면 신축 하얏트 이것부터 보세요",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공권 할인코드보다 숙박·일정 결합 상품 중심",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-08",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
