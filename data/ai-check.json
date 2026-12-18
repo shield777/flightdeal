@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-18",
+  "title": "[대구] 트리니티항공 , 지방 공항 출발 항공 권 최대 2만원 할인",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "지방공항 출발 항공권 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-18",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-18",
   "title": "✈️ 까진토끼의 베트남 항공권 특가 소식",
   "community": true,
   "ai": {
@@ -9842,34 +9871,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-08",
-  "title": "에어프레미아 크리스마스 할인",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "개인 가격 문의·후기 글",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-08",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
