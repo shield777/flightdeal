@@ -21954,6 +21954,49 @@
    ]
   },
   {
+   "id": "bkR5SXFzWG1UOGd0VVg1YlQyeGt1U2NzdVJSOElwYXBBQi14Yy1MNkJzNnd2MTdveXQ1WHhxeU1uc0t5QnAxQTVtUkdJbFVGd1I4eEEtYVFJWlEtMzJRejJB|9할 할인 항공권도, 스키장이 있는 도시로 향하는 국내선이 인기 - 중국",
+   "kind": "airline",
+   "title": "9할 할인 항공권도, 스키장이 있는 도시로 향하는 국내선이 인기 - 중국",
+   "desc": "9할 할인 항공권도, 스키장이 있는 도시로 향하는 국내선이 인기 - 중국 Record China",
+   "summary": [
+    "9할 할인 항공권도, 스키장이 있는 도시로 향하는 국내선이 인기 - 중국 Record China…"
+   ],
+   "link": "https://www.recordchina.co.jp/ko/newsinfo?id=1001168",
+   "source": "Record China",
+   "date": "2026-12-15T11:30:01.000Z",
+   "found": "2026-12-18",
+   "cards": [],
+   "airlines": [],
+   "countries": [
+    "중국"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "일본 항공권 {특가말}",
+   "bodyAt": "2026-12-18",
+   "body": [
+    "no-repeat center center / contain; padding-top: 75%; \""
+   ],
+   "ai": {
+    "v": 2,
+    "promo": false,
+    "why": "중국 국내선 인기 기사, 할인 정보 아님",
+    "airlines": [],
+    "name": null,
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-18",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-15T11:30:01.000Z",
+   "lastFound": "2026-12-18"
+  },
+  {
    "id": "c:https://cafe.naver.com/redekpvg/1272|제주 도 비행기표가 3만원대부터?…에어부산 연말 특가 에 제주 노선 좌석",
    "kind": "airline",
    "community": true,
@@ -64471,77 +64514,26 @@
      }
     }
    ]
-  },
-  {
-   "id": "c:https://cafe.naver.com/rankingking/15843|파라타 항공 , 인천~LA 왕복 99만6800원부터…24일부터 신규 취항",
-   "kind": "airline",
-   "community": true,
-   "title": "파라타 항공 , 인천~LA 왕복 99만6800원부터…24일부터 신규 취항 특가",
-   "desc": "미주와 일본, 베트남 노선 이용 고객을 위한 이심(eSIM) 할인 혜택도 마련했다. 여행 일정과 데이터... LA 신규 취항 기념 특가 항공권 은 11월 24일 오전 10시부터 30일까지 파라타 항공 공식 홈페이지에서 예약할 수 있다.",
-   "summary": [
-    "미주와 일본, 베트남 노선 이용 고객을 위한 이심(eSIM) 할인 혜택도 마련했다.",
-    "여행 일정과 데이터...",
-    "LA 신규 취항 기념 특가 항공권 은 11월 24일 오전 10시부터 30일까지 파라타 항공 공식 홈페이지에서 예약할 수 있다."
-   ],
-   "link": "https://cafe.naver.com/rankingking/15843",
-   "source": "네이버 카페 · 캠핑.여행.트레킹 정보 - 랭킹킹",
-   "date": "2026-11-24T00:25:47.544Z",
-   "found": "2026-11-24",
-   "cards": [],
-   "airlines": [],
-   "countries": [
-    "베트남",
-    "일본"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": {
-    "amount": 996800,
-    "trip": "round"
-   },
-   "query": "베트남 항공권 특가",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "신규 취항 특가 운임 판매",
-    "airlines": [
-     "파라타항공"
-    ],
-    "name": "LA 신규 취항 특가",
-    "book": {
-     "from": "2026-11-24",
-     "to": "2026-11-30"
-    },
-    "board": null,
-    "price": 996800,
-    "trip": "왕복",
-    "pct": null,
-    "seoul": true,
-    "at": "2026-11-24",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-24T00:25:47.544Z",
-   "lastFound": "2026-11-24"
   }
  ],
- "updated": "2026-12-18T05:00:48.154Z",
- "runs": 543,
+ "updated": "2026-12-18T05:58:04.137Z",
+ "runs": 544,
  "checked": {
-  "베트남": "2026-12-18T05:00:48.154Z",
-  "태국": "2026-12-18T05:00:48.154Z",
-  "필리핀": "2026-12-18T05:00:48.154Z",
-  "인도네시아": "2026-12-18T05:00:48.154Z",
-  "말레이시아": "2026-12-18T05:00:48.154Z",
-  "싱가포르": "2026-12-18T05:00:48.154Z",
-  "일본": "2026-12-18T05:00:48.154Z",
-  "대만": "2026-12-18T05:00:48.154Z",
-  "홍콩": "2026-12-18T05:00:48.154Z",
-  "마카오": "2026-12-18T05:00:48.154Z",
-  "중국": "2026-12-18T05:00:48.154Z",
-  "미국령": "2026-12-18T05:00:48.154Z",
-  "미국": "2026-12-18T05:00:48.154Z"
+  "베트남": "2026-12-18T05:58:04.137Z",
+  "태국": "2026-12-18T05:58:04.137Z",
+  "필리핀": "2026-12-18T05:58:04.137Z",
+  "인도네시아": "2026-12-18T05:58:04.137Z",
+  "말레이시아": "2026-12-18T05:58:04.137Z",
+  "싱가포르": "2026-12-18T05:58:04.137Z",
+  "일본": "2026-12-18T05:58:04.137Z",
+  "대만": "2026-12-18T05:58:04.137Z",
+  "홍콩": "2026-12-18T05:58:04.137Z",
+  "마카오": "2026-12-18T05:58:04.137Z",
+  "중국": "2026-12-18T05:58:04.137Z",
+  "미국령": "2026-12-18T05:58:04.137Z",
+  "미국": "2026-12-18T05:58:04.137Z"
  },
- "auto": "2026-12-18T05:00:48.154Z",
+ "auto": "2026-12-18T05:58:04.137Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -64754,29 +64746,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "wlalsguswns/16912",
-   "andersonkr/149900",
-   "jungnangbaby/770552",
-   "travelerslab/1312",
-   "bestgamecafe70770/10048",
-   "ipfc/35656",
-   "m1n04/3033",
-   "trekking/90656",
-   "zhcafe/853207",
-   "ipfc/37800",
-   "megserver/59956",
-   "worldtravelcafe/1173758",
-   "moksuya/84020",
-   "moksuya/83800",
-   "worldtravelcafe/1173755",
-   "moksuya/83498",
-   "worldtravelcafe/1173750",
-   "worldtravelcafe/1173749",
-   "worldtravelcafe/1173748",
-   "moksuya/83054",
-   "promocode/50",
-   "moksuya/82679",
-   "happyibook/6379934",
    "megserver/59321",
    "moksuya/82029",
    "worldtravelcafe/1173721",
@@ -70753,7 +70722,30 @@
    "wegovy1/51372",
    "numbernroom/14755",
    "chinatripatoz/34386",
-   "zootopiamembership/393449"
+   "zootopiamembership/393449",
+   "worldtravelcafe/1176630",
+   "notj2/89428",
+   "notj2/89375",
+   "worldtravelcafe/1176628",
+   "gctripholic/26547",
+   "mania7777777/459569",
+   "hyosung0626/38943",
+   "010freebaram/278557",
+   "010freebaram/278548",
+   "pusanmommy/1602590",
+   "firenze/9012401",
+   "loyaltylife/377292",
+   "zzop/4378501",
+   "loveloveloveovelove/1048349",
+   "joonggonara/1139754760",
+   "jpnstory/4476386",
+   "cheap0909/521339",
+   "010freebaram/278561",
+   "tjposco/7764",
+   "gorillacampingss/4777",
+   "24hourmadine114/21607",
+   "skybluenufk8/14753",
+   "samgyeopsaltayo/17394"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"
