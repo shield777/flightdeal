@@ -1,6 +1,37 @@
 [
  {
   "at": "2026-12-18",
+  "title": "(예고) 제주항공 출석 이벤트",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "출석 이벤트 예고, 운임 할인 아님",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-18",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-18",
   "title": "9할 할인 항공권도, 스키장이 있는 도시로 향하는 국내선이 인기 - 중국",
   "community": false,
   "ai": {
@@ -9815,47 +9846,6 @@
   "rules": {
    "book": null,
    "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-08",
-  "title": "에어부산 KB 할인, 도쿄도 출발지 따라 2만원·3만원 갈린다",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어부산 KB카드 항공권 할인 이벤트",
-   "airlines": [
-    "에어부산"
-   ],
-   "name": "에어부산 KB국민카드 연계 이벤트",
-   "book": {
-    "from": "2026-12-03",
-    "to": "2026-12-31"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-08",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-03",
-    "to": "2026-12-31"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
    "pct": null,
    "price": null
   },
