@@ -1,6 +1,72 @@
 [
  {
   "at": "2026-12-18",
+  "title": "✈️ 까진토끼의 베트남 항공권 특가 소식",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남 항공권 특가·할인코드 소식",
+   "airlines": [],
+   "name": null,
+   "book": {
+    "from": null,
+    "to": "2026-12-18"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-18",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-18"
+  ]
+ },
+ {
+  "at": "2026-12-18",
+  "title": "진에어 타임세일 특가 프로모션(~12.18일 자정)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "진에어 타임세일 항공권 특가",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "진에어 타임세일 특가 프로모션",
+   "book": {
+    "from": null,
+    "to": "2026-12-18"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-18",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-18"
+  ]
+ },
+ {
+  "at": "2026-12-18",
   "title": "NOL, 홍콩 관광청과 무료 왕복 페리 프로모션 진행",
   "community": false,
   "ai": {
@@ -9805,69 +9871,5 @@
   "diff": [
    "AI: 특가 아님"
   ]
- },
- {
-  "at": "2026-12-08",
-  "title": "파라타항공 , 양양∼상하이 첫 취항 ‘ 항공 권 할인 ’",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "신규 취항 항공권 할인 행사",
-   "airlines": [
-    "파라타항공"
-   ],
-   "name": null,
-   "book": {
-    "from": "2026-12-08",
-    "to": "2026-12-18"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-08",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-08",
-    "to": "2026-12-18"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-08",
-  "title": "이스타 항공 베트남 항공 료 특가 이벤트",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "이스타항공 베트남 특가 이벤트",
-   "airlines": [
-    "이스타항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-08",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
