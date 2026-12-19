@@ -1,6 +1,86 @@
 [
  {
   "at": "2026-12-20",
+  "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 20일[일] ▶ 주말 특가 ....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남 항공 주말 특가 안내",
+   "airlines": [
+    "베트남항공",
+    "에어프레미아",
+    "트리니티항공"
+   ],
+   "name": "주말 특가",
+   "book": {
+    "from": null,
+    "to": "2026-12-20"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-20",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-20"
+  ]
+ },
+ {
+  "at": "2026-12-20",
+  "title": "[하늘길] 12월 4주, 연말 마지막 항공권 할인…제주항공 외 2가지 항공",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 연말 항공권 특가",
+   "airlines": [
+    "제주항공",
+    "트리니티항공"
+   ],
+   "name": "연말 결산 특가 프로모션",
+   "book": {
+    "from": null,
+    "to": "2026-12-22"
+   },
+   "board": {
+    "from": "2027-01-01",
+    "to": "2027-03-27"
+   },
+   "price": 92300,
+   "trip": "편도",
+   "pct": 81,
+   "seoul": true,
+   "at": "2026-12-20",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-22"
+   },
+   "board": {
+    "from": "2027-01-01",
+    "to": "2027-03-27"
+   },
+   "pct": 81,
+   "price": null
+  },
+  "diff": [
+   "가격 규칙 - / AI 92300"
+  ]
+ },
+ {
+  "at": "2026-12-20",
   "title": "✈️ 파라타 항공 2026년 마지막 특가 !다낭·나트랑·하노이 항공권 할인 소식",
   "community": true,
   "ai": {
@@ -9770,66 +9850,6 @@
   "diff": [
    "AI: 특가 아님",
    "예약 마감 규칙 2026-12-13 / AI -"
-  ]
- },
- {
-  "at": "2026-12-09",
-  "title": "트리니티항공, ‘친한친구’ 고객 300명에 항공권 할인쿠폰 제공",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "선정 고객 300명 대상 쿠폰 증정 이벤트",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-09",
-  "title": "트리니티항공, 인스타그램 이벤트…\"고객과 소통\"",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "SNS 이벤트, 항공권 할인 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
   ]
  }
 ]
