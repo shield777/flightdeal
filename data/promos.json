@@ -1,6 +1,579 @@
 {
  "items": [
   {
+   "id": "c:https://cafe.naver.com/grownman/1198993|✈️ 제주 항공 다낭·나트랑·푸꾸옥 특가 안내 (12월 7일부터 9일까지",
+   "kind": "airline",
+   "community": true,
+   "title": "✈️ 제주 항공 다낭·나트랑·푸꾸옥 특가 안내 (12월 7일부터 9일까지)",
+   "desc": "국제선 앱 할인 코드 제주 항공 앱에서 국제선 코드 ‘앵콜특가국제2612’를 입력하면 최대 10% 할인으로... 수하물을 추가할 예정이라면 항공권 과 함께 확인해 보세요.",
+   "summary": [
+    "국제선 앱 할인 코드 제주 항공 앱에서 국제선 코드 ‘앵콜특가국제2612’를 입력하면 최대 10% 할인으로...",
+    "수하물을 추가할 예정이라면 항공권 과 함께 확인해 보세요."
+   ],
+   "link": "https://cafe.naver.com/grownman/1198993",
+   "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+   "date": "2026-12-07T05:00:44.904Z",
+   "found": "2026-12-07",
+   "cards": [],
+   "airlines": [],
+   "countries": [
+    "베트남",
+    "일본"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 80000,
+    "trip": "oneway?"
+   },
+   "query": "항공권 프로모션 코드",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "제주항공 국제선 특가·할인코드",
+    "airlines": [
+     "제주항공"
+    ],
+    "name": "앵콜특가국제2612",
+    "book": {
+     "from": "2026-12-07",
+     "to": "2026-12-09"
+    },
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": 10,
+    "seoul": null,
+    "at": "2026-12-07",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-19T05:00:50.102Z",
+   "lastFound": "2026-12-19",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/minecraftpe/4029454|제주 항공 푸꾸옥 노선 특가 안내 (12월 7일부터 9일까지, 1·2월 ",
+     "kind": "airline",
+     "community": true,
+     "title": "제주 항공 푸꾸옥 노선 특가 안내 (12월 7일부터 9일까지, 1·2월 탑승)",
+     "desc": "푸꾸옥 여행 준비 중이신 분들 참고하시라고 항공권 행사 소식 공유해요.",
+     "summary": [
+      "푸꾸옥 여행 준비 중이신 분들 참고하시라고 항공권 행사 소식 공유해요."
+     ],
+     "link": "https://cafe.naver.com/minecraftpe/4029454",
+     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
+     "date": "2026-12-07T05:00:44.904Z",
+     "found": "2026-12-07",
+     "cards": [],
+     "airlines": [],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 프로모션 코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 푸꾸옥 노선 특가 안내",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": null,
+      "book": {
+       "from": "2026-12-07",
+       "to": "2026-12-09"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-07",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/redekpvg/1259|2026 제주 항공 12월 앵콜특가 오늘 마감｜2027년 1~2월 일본 ",
+     "kind": "airline",
+     "community": true,
+     "title": "2026 제주 항공 12월 앵콜특가 오늘 마감｜2027년 1~2월 일본 항공권 8만원대·할....",
+     "desc": "제주 항공 이 12월 7일부터 진행한 항공권 할인 행사가 오늘인 12월 9일 종료됩니다.",
+     "summary": [
+      "제주 항공 이 12월 7일부터 진행한 항공권 할인 행사가 오늘인 12월 9일 종료됩니다."
+     ],
+     "link": "https://cafe.naver.com/redekpvg/1259",
+     "source": "네이버 카페 · 여행일까",
+     "date": "2026-12-09T09:00:42.328Z",
+     "found": "2026-12-09",
+     "cards": [],
+     "airlines": [],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 80000,
+      "trip": "oneway?"
+     },
+     "query": "항공권 프로모션 코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 항공권 앵콜특가",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "12월 앵콜특가",
+      "book": {
+       "from": "2026-12-07",
+       "to": "2026-12-09"
+      },
+      "board": null,
+      "price": 80000,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-09",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/warcraftgamemap/3548690|✈️ 대한 항공 다낭 노선 10% 할인 (12월 한 달 예약)",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 대한 항공 다낭 노선 10% 할인 (12월 한 달 예약)",
+     "desc": "대한 항공 에서 전 세계 주요 노선 할인 프로모션 을 진행 중인데, 다낭 노선은 최대 할인율인 10%가 적용돼 공유드려요.",
+     "summary": [
+      "대한 항공 에서 전 세계 주요 노선 할인 프로모션 을 진행 중인데, 다낭 노선은 최대 할인율인 10%가 적용돼 공유드려요."
+     ],
+     "link": "https://cafe.naver.com/warcraftgamemap/3548690",
+     "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
+     "date": "2026-12-01T13:00:51.282Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남항공 프로모션",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 다낭 노선 10% 할인 프로모션",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 10,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/vinpearl/580756|✈️ (정보) 제주 항공 3일 앵콜특가｜1~2월 베트남 항공권 ·할인",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ (정보) 제주 항공 3일 앵콜특가｜1~2월 베트남 항공권 ·할인",
+     "desc": "국제선 할인 코드 도 확인하세요 국제선은 제주 항공 앱에서 프로모션 코드 ‘앵콜특가국제2612’ 입력 시... 항공권 대상 노선과 수하물 쿠폰 대상 노선은 다르니 구분해서 확인해 주세요.",
+     "summary": [
+      "국제선 할인 코드 도 확인하세요 국제선은 제주 항공 앱에서 프로모션 코드 ‘앵콜특가국제2612’ 입력 시...",
+      "항공권 대상 노선과 수하물 쿠폰 대상 노선은 다르니 구분해서 확인해 주세요."
+     ],
+     "link": "https://cafe.naver.com/vinpearl/580756",
+     "source": "네이버 카페 · 베트남 피크타임 푸꾸옥 나트랑 다낭 호치민 무이네 하노이 여행",
+     "date": "2026-12-07T05:00:44.904Z",
+     "found": "2026-12-07",
+     "cards": [],
+     "airlines": [],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "항공권 프로모션 코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 앵콜특가 항공권 할인",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "3일 앵콜특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-07",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-07"
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1199169|✈️제주 항공 : 1~2월 동남아 앵콜특가(최대 78% 할인) 정보",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️제주 항공 : 1~2월 동남아 앵콜특가(최대 78% 할인) 정보",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1199169",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-07T12:12:14.583Z",
+     "found": "2026-12-07",
+     "cards": [],
+     "airlines": [],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 프로모션 코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 동남아 앵콜특가 할인",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "동남아 앵콜특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 78,
+      "seoul": null,
+      "at": "2026-12-07",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-07"
+    },
+    {
+     "id": "c:https://cafe.naver.com/vinpearl/581951|[이스타 항공 ] 추운 겨울엔 베트남 ! 다낭·나트랑·푸꾸옥 항공권 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "[이스타 항공 ] 추운 겨울엔 베트남 ! 다낭·나트랑·푸꾸옥 항공권 특가 + 최대....",
+     "desc": "이스타 항공 에서 베트남 항공권 할인 이벤트가 시작돼서... ✈️ 동남아 항공권 선착순 특가 (편도 총액) ️ 인천 → 다낭: 156... eventNo=2712 추운 겨울, 따뜻한 베트남 으로 떠나보세요~ 즐거운 여행 되세요!",
+     "summary": [
+      "이스타 항공 에서 베트남 항공권 할인 이벤트가 시작돼서...",
+      "✈️ 동남아 항공권 선착순 특가 (편도 총액) ️ 인천 → 다낭: 156...",
+      "eventNo=2712 추운 겨울, 따뜻한 베트남 으로 떠나보세요~ 즐거운 여행 되세요!…"
+     ],
+     "link": "https://cafe.naver.com/vinpearl/581951",
+     "source": "네이버 카페 · 베트남 피크타임 푸꾸옥 나트랑 다낭 호치민 무이네 하노이 여행",
+     "date": "2026-12-09T07:00:48.001Z",
+     "found": "2026-12-09",
+     "cards": [],
+     "airlines": [],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남 항공권 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "이스타항공 베트남 항공권 특가",
+      "airlines": [
+       "이스타항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": 156000,
+      "trip": "편도",
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-09",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/mindy7857/5576403|베트남 항공 프로모션 이상해요",
+     "kind": "airline",
+     "community": true,
+     "title": "베트남 항공 프로모션 이상해요",
+     "desc": "ㅋㅋ 니가 이기나 내가 이기나 할만큼 맨날 아침저녁 들락거려요 요일별로 프로모션이 다 다른데 한번이 안되네요. 15일날은 전체 15프로 라고 하니 그때까지만 해보려구요. 할인 적용받으신분들 있으신지 진심 궁금합니다^^.",
+     "summary": [
+      "ㅋㅋ 니가 이기나 내가 이기나 할만큼 맨날 아침저녁 들락거려요 요일별로 프로모션이 다 다른데 한번이 안되네요.",
+      "15일날은 전체 15프로 라고 하니 그때까지만 해보려구요.",
+      "할인 적용받으신분들 있으신지 진심 궁금합니다^^."
+     ],
+     "link": "https://cafe.naver.com/mindy7857/5576403",
+     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
+     "date": "2026-12-11T03:56:34.520Z",
+     "found": "2026-12-11",
+     "cards": [],
+     "airlines": [],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "베트남항공 프로모션 진행 정보 공유",
+      "airlines": [
+       "베트남항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 15,
+      "seoul": null,
+      "at": "2026-12-11",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1202527|✈️ 대한 항공 연 1회 특별 프로모션! 전 세계 노선 최대 10% 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 대한 항공 연 1회 특별 프로모션! 전 세계 노선 최대 10% 할인",
+     "desc": "대한 항공 에서 1년에 단 한 번 진행하는 특별 할인 프로모션이 오픈 했다고 합니다! ✈️ 한국 출발 전 세계... 겨울부터 내년 초까지 해외여행 계획 있으신 분들은 대한 항공 항공권 가격도 한번 비교해 보세요! ✈️.",
+     "summary": [
+      "대한 항공 에서 1년에 단 한 번 진행하는 특별 할인 프로모션이 오픈 했다고 합니다! ✈️ 한국 출발 전 세계...",
+      "겨울부터 내년 초까지 해외여행 계획 있으신 분들은 대한 항공 항공권 가격도 한번 비교해 보세요! ✈️."
+     ],
+     "link": "https://cafe.naver.com/grownman/1202527",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-14T13:01:00.090Z",
+     "found": "2026-12-14",
+     "cards": [],
+     "airlines": [],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 특가 오픈",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 전 세계 노선 운임 할인 프로모션",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "연 1회 특별 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 10,
+      "seoul": true,
+      "at": "2026-12-14",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1203631|제목: ✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 16일[",
+     "kind": "airline",
+     "community": true,
+     "title": "제목: ✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 16일[수] ▶ 연....",
+     "desc": "국제선 항공권 최대 15% 운임 할인 을 받으실 수 있어요.",
+     "summary": [
+      "국제선 항공권 최대 15% 운임 할인 을 받으실 수 있어요."
+     ],
+     "link": "https://cafe.naver.com/grownman/1203631",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-15T23:00:56.879Z",
+     "found": "2026-12-16",
+     "cards": [],
+     "airlines": [],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "항공권 할인코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "베트남항공 국제선 운임 할인 특가",
+      "airlines": [
+       "베트남항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 15,
+      "seoul": null,
+      "at": "2026-12-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/warcraftgamemap/3559849|☃️제주 항공 연말 특가!",
+     "kind": "airline",
+     "community": true,
+     "title": "☃️제주 항공 연말 특가!",
+     "desc": "최대 81% 할인 항공권 특가 소식!",
+     "summary": [
+      "최대 81% 할인 항공권 특가 소식!…"
+     ],
+     "link": "https://cafe.naver.com/warcraftgamemap/3559849",
+     "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
+     "date": "2026-12-16T05:00:50.674Z",
+     "found": "2026-12-16",
+     "cards": [],
+     "airlines": [],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 할인코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 연말 항공권 특가",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "연말 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 81,
+      "seoul": null,
+      "at": "2026-12-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/minecraftpe/4035689|정보) 베트남 항공 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "정보) 베트남 항공 할인",
+     "desc": "베티남비행기표 최대 50프로까지도 할인 이 된데요^^ 푸꾸옥은 없는건가? 우선 보이길래 캡쳐하고 저도 이제 보려고요^^ 혹시 비행기표 보시고 계시면 가서 구경해보세요~.",
+     "summary": [
+      "베티남비행기표 최대 50프로까지도 할인 이 된데요^^ 푸꾸옥은 없는건가? 우선 보이길래 캡쳐하고 저도 이제 보려고요^^ 혹시 비행기표 보시고 계시면 가서 구경해보세요~."
+     ],
+     "link": "https://cafe.naver.com/minecraftpe/4035689",
+     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
+     "date": "2026-12-19T05:00:50.102Z",
+     "found": "2026-12-19",
+     "cards": [],
+     "airlines": [],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "베트남항공 항공권 할인 정보 공유",
+      "airlines": [
+       "베트남항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 50,
+      "seoul": null,
+      "at": "2026-12-19",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/promocode/44|대한 항공 특가 항공권 12월 마이리얼트립 프로모션",
+     "kind": "airline",
+     "community": true,
+     "title": "대한 항공 특가 항공권 12월 마이리얼트립 프로모션",
+     "desc": "대한 항공 특가 항공권 12월 마이리얼트립 프로모션 (12/5 Updated) 감사합니다!",
+     "summary": [
+      "대한 항공 특가 항공권 12월 마이리얼트립 프로모션 (12/5 Updated) 감사합니다!…"
+     ],
+     "link": "https://cafe.naver.com/promocode/44",
+     "source": "네이버 카페 · 코드의날",
+     "date": "2026-12-04T17:28:42.191Z",
+     "found": "2026-12-05",
+     "cards": [],
+     "airlines": [],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 할인코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 특가 항공권 프로모션 소식",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "12월 마이리얼트립 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-05",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1200446|❤️❤️제주 항공 동남아 연말특가 이벤트❤️❤️",
+     "kind": "airline",
+     "community": true,
+     "title": "❤️❤️제주 항공 동남아 연말특가 이벤트❤️❤️",
+     "desc": "제주 항공 에서.",
+     "link": "https://cafe.naver.com/grownman/1200446",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-10T07:00:44.298Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 할인코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "제주항공 동남아 연말특가 이벤트",
+      "airlines": [
+       "제주항공"
+      ],
+      "name": "동남아 연말특가 이벤트",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
    "id": "c:https://cafe.naver.com/flytogether/24449|[2월신규,이벤트]아시아나,대한항공,항공기,여객기,비행기,다이캐스트,공항",
    "kind": "airline",
    "community": true,
@@ -20501,539 +21074,6 @@
    },
    "lastDate": "2026-12-16T07:00:56.897Z",
    "lastFound": "2026-12-16"
-  },
-  {
-   "id": "c:https://cafe.naver.com/grownman/1198993|✈️ 제주 항공 다낭·나트랑·푸꾸옥 특가 안내 (12월 7일부터 9일까지",
-   "kind": "airline",
-   "community": true,
-   "title": "✈️ 제주 항공 다낭·나트랑·푸꾸옥 특가 안내 (12월 7일부터 9일까지)",
-   "desc": "국제선 앱 할인 코드 제주 항공 앱에서 국제선 코드 ‘앵콜특가국제2612’를 입력하면 최대 10% 할인으로... 수하물을 추가할 예정이라면 항공권 과 함께 확인해 보세요.",
-   "summary": [
-    "국제선 앱 할인 코드 제주 항공 앱에서 국제선 코드 ‘앵콜특가국제2612’를 입력하면 최대 10% 할인으로...",
-    "수하물을 추가할 예정이라면 항공권 과 함께 확인해 보세요."
-   ],
-   "link": "https://cafe.naver.com/grownman/1198993",
-   "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-   "date": "2026-12-07T05:00:44.904Z",
-   "found": "2026-12-07",
-   "cards": [],
-   "airlines": [],
-   "countries": [
-    "베트남",
-    "일본"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 80000,
-    "trip": "oneway?"
-   },
-   "query": "항공권 프로모션 코드",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "제주항공 국제선 특가·할인코드",
-    "airlines": [
-     "제주항공"
-    ],
-    "name": "앵콜특가국제2612",
-    "book": {
-     "from": "2026-12-07",
-     "to": "2026-12-09"
-    },
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": 10,
-    "seoul": null,
-    "at": "2026-12-07",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-16T05:00:50.674Z",
-   "lastFound": "2026-12-16",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/minecraftpe/4029454|제주 항공 푸꾸옥 노선 특가 안내 (12월 7일부터 9일까지, 1·2월 ",
-     "kind": "airline",
-     "community": true,
-     "title": "제주 항공 푸꾸옥 노선 특가 안내 (12월 7일부터 9일까지, 1·2월 탑승)",
-     "desc": "푸꾸옥 여행 준비 중이신 분들 참고하시라고 항공권 행사 소식 공유해요.",
-     "summary": [
-      "푸꾸옥 여행 준비 중이신 분들 참고하시라고 항공권 행사 소식 공유해요."
-     ],
-     "link": "https://cafe.naver.com/minecraftpe/4029454",
-     "source": "네이버 카페 · 푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집",
-     "date": "2026-12-07T05:00:44.904Z",
-     "found": "2026-12-07",
-     "cards": [],
-     "airlines": [],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 프로모션 코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 푸꾸옥 노선 특가 안내",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": null,
-      "book": {
-       "from": "2026-12-07",
-       "to": "2026-12-09"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-07",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/redekpvg/1259|2026 제주 항공 12월 앵콜특가 오늘 마감｜2027년 1~2월 일본 ",
-     "kind": "airline",
-     "community": true,
-     "title": "2026 제주 항공 12월 앵콜특가 오늘 마감｜2027년 1~2월 일본 항공권 8만원대·할....",
-     "desc": "제주 항공 이 12월 7일부터 진행한 항공권 할인 행사가 오늘인 12월 9일 종료됩니다.",
-     "summary": [
-      "제주 항공 이 12월 7일부터 진행한 항공권 할인 행사가 오늘인 12월 9일 종료됩니다."
-     ],
-     "link": "https://cafe.naver.com/redekpvg/1259",
-     "source": "네이버 카페 · 여행일까",
-     "date": "2026-12-09T09:00:42.328Z",
-     "found": "2026-12-09",
-     "cards": [],
-     "airlines": [],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 80000,
-      "trip": "oneway?"
-     },
-     "query": "항공권 프로모션 코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 항공권 앵콜특가",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "12월 앵콜특가",
-      "book": {
-       "from": "2026-12-07",
-       "to": "2026-12-09"
-      },
-      "board": null,
-      "price": 80000,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-09",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/warcraftgamemap/3548690|✈️ 대한 항공 다낭 노선 10% 할인 (12월 한 달 예약)",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 대한 항공 다낭 노선 10% 할인 (12월 한 달 예약)",
-     "desc": "대한 항공 에서 전 세계 주요 노선 할인 프로모션 을 진행 중인데, 다낭 노선은 최대 할인율인 10%가 적용돼 공유드려요.",
-     "summary": [
-      "대한 항공 에서 전 세계 주요 노선 할인 프로모션 을 진행 중인데, 다낭 노선은 최대 할인율인 10%가 적용돼 공유드려요."
-     ],
-     "link": "https://cafe.naver.com/warcraftgamemap/3548690",
-     "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
-     "date": "2026-12-01T13:00:51.282Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "베트남항공 프로모션",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 다낭 노선 10% 할인 프로모션",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 10,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/vinpearl/580756|✈️ (정보) 제주 항공 3일 앵콜특가｜1~2월 베트남 항공권 ·할인",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ (정보) 제주 항공 3일 앵콜특가｜1~2월 베트남 항공권 ·할인",
-     "desc": "국제선 할인 코드 도 확인하세요 국제선은 제주 항공 앱에서 프로모션 코드 ‘앵콜특가국제2612’ 입력 시... 항공권 대상 노선과 수하물 쿠폰 대상 노선은 다르니 구분해서 확인해 주세요.",
-     "summary": [
-      "국제선 할인 코드 도 확인하세요 국제선은 제주 항공 앱에서 프로모션 코드 ‘앵콜특가국제2612’ 입력 시...",
-      "항공권 대상 노선과 수하물 쿠폰 대상 노선은 다르니 구분해서 확인해 주세요."
-     ],
-     "link": "https://cafe.naver.com/vinpearl/580756",
-     "source": "네이버 카페 · 베트남 피크타임 푸꾸옥 나트랑 다낭 호치민 무이네 하노이 여행",
-     "date": "2026-12-07T05:00:44.904Z",
-     "found": "2026-12-07",
-     "cards": [],
-     "airlines": [],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "항공권 프로모션 코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 앵콜특가 항공권 할인",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "3일 앵콜특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-07",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-07"
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1199169|✈️제주 항공 : 1~2월 동남아 앵콜특가(최대 78% 할인) 정보",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️제주 항공 : 1~2월 동남아 앵콜특가(최대 78% 할인) 정보",
-     "desc": "",
-     "link": "https://cafe.naver.com/grownman/1199169",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-07T12:12:14.583Z",
-     "found": "2026-12-07",
-     "cards": [],
-     "airlines": [],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 프로모션 코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 동남아 앵콜특가 할인",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "동남아 앵콜특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 78,
-      "seoul": null,
-      "at": "2026-12-07",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-07"
-    },
-    {
-     "id": "c:https://cafe.naver.com/vinpearl/581951|[이스타 항공 ] 추운 겨울엔 베트남 ! 다낭·나트랑·푸꾸옥 항공권 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "[이스타 항공 ] 추운 겨울엔 베트남 ! 다낭·나트랑·푸꾸옥 항공권 특가 + 최대....",
-     "desc": "이스타 항공 에서 베트남 항공권 할인 이벤트가 시작돼서... ✈️ 동남아 항공권 선착순 특가 (편도 총액) ️ 인천 → 다낭: 156... eventNo=2712 추운 겨울, 따뜻한 베트남 으로 떠나보세요~ 즐거운 여행 되세요!",
-     "summary": [
-      "이스타 항공 에서 베트남 항공권 할인 이벤트가 시작돼서...",
-      "✈️ 동남아 항공권 선착순 특가 (편도 총액) ️ 인천 → 다낭: 156...",
-      "eventNo=2712 추운 겨울, 따뜻한 베트남 으로 떠나보세요~ 즐거운 여행 되세요!…"
-     ],
-     "link": "https://cafe.naver.com/vinpearl/581951",
-     "source": "네이버 카페 · 베트남 피크타임 푸꾸옥 나트랑 다낭 호치민 무이네 하노이 여행",
-     "date": "2026-12-09T07:00:48.001Z",
-     "found": "2026-12-09",
-     "cards": [],
-     "airlines": [],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "베트남 항공권 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "이스타항공 베트남 항공권 특가",
-      "airlines": [
-       "이스타항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": 156000,
-      "trip": "편도",
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-09",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/mindy7857/5576403|베트남 항공 프로모션 이상해요",
-     "kind": "airline",
-     "community": true,
-     "title": "베트남 항공 프로모션 이상해요",
-     "desc": "ㅋㅋ 니가 이기나 내가 이기나 할만큼 맨날 아침저녁 들락거려요 요일별로 프로모션이 다 다른데 한번이 안되네요. 15일날은 전체 15프로 라고 하니 그때까지만 해보려구요. 할인 적용받으신분들 있으신지 진심 궁금합니다^^.",
-     "summary": [
-      "ㅋㅋ 니가 이기나 내가 이기나 할만큼 맨날 아침저녁 들락거려요 요일별로 프로모션이 다 다른데 한번이 안되네요.",
-      "15일날은 전체 15프로 라고 하니 그때까지만 해보려구요.",
-      "할인 적용받으신분들 있으신지 진심 궁금합니다^^."
-     ],
-     "link": "https://cafe.naver.com/mindy7857/5576403",
-     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
-     "date": "2026-12-11T03:56:34.520Z",
-     "found": "2026-12-11",
-     "cards": [],
-     "airlines": [],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "베트남항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "베트남항공 프로모션 진행 정보 공유",
-      "airlines": [
-       "베트남항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 15,
-      "seoul": null,
-      "at": "2026-12-11",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1202527|✈️ 대한 항공 연 1회 특별 프로모션! 전 세계 노선 최대 10% 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 대한 항공 연 1회 특별 프로모션! 전 세계 노선 최대 10% 할인",
-     "desc": "대한 항공 에서 1년에 단 한 번 진행하는 특별 할인 프로모션이 오픈 했다고 합니다! ✈️ 한국 출발 전 세계... 겨울부터 내년 초까지 해외여행 계획 있으신 분들은 대한 항공 항공권 가격도 한번 비교해 보세요! ✈️.",
-     "summary": [
-      "대한 항공 에서 1년에 단 한 번 진행하는 특별 할인 프로모션이 오픈 했다고 합니다! ✈️ 한국 출발 전 세계...",
-      "겨울부터 내년 초까지 해외여행 계획 있으신 분들은 대한 항공 항공권 가격도 한번 비교해 보세요! ✈️."
-     ],
-     "link": "https://cafe.naver.com/grownman/1202527",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-14T13:01:00.090Z",
-     "found": "2026-12-14",
-     "cards": [],
-     "airlines": [],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 특가 오픈",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 전 세계 노선 운임 할인 프로모션",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "연 1회 특별 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 10,
-      "seoul": true,
-      "at": "2026-12-14",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1203631|제목: ✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 16일[",
-     "kind": "airline",
-     "community": true,
-     "title": "제목: ✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 16일[수] ▶ 연....",
-     "desc": "국제선 항공권 최대 15% 운임 할인 을 받으실 수 있어요.",
-     "summary": [
-      "국제선 항공권 최대 15% 운임 할인 을 받으실 수 있어요."
-     ],
-     "link": "https://cafe.naver.com/grownman/1203631",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-15T23:00:56.879Z",
-     "found": "2026-12-16",
-     "cards": [],
-     "airlines": [],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "항공권 할인코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "베트남항공 국제선 운임 할인 특가",
-      "airlines": [
-       "베트남항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 15,
-      "seoul": null,
-      "at": "2026-12-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/warcraftgamemap/3559849|☃️제주 항공 연말 특가!",
-     "kind": "airline",
-     "community": true,
-     "title": "☃️제주 항공 연말 특가!",
-     "desc": "최대 81% 할인 항공권 특가 소식!",
-     "summary": [
-      "최대 81% 할인 항공권 특가 소식!…"
-     ],
-     "link": "https://cafe.naver.com/warcraftgamemap/3559849",
-     "source": "네이버 카페 · 다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트",
-     "date": "2026-12-16T05:00:50.674Z",
-     "found": "2026-12-16",
-     "cards": [],
-     "airlines": [],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 할인코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 연말 항공권 특가",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "연말 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 81,
-      "seoul": null,
-      "at": "2026-12-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/promocode/44|대한 항공 특가 항공권 12월 마이리얼트립 프로모션",
-     "kind": "airline",
-     "community": true,
-     "title": "대한 항공 특가 항공권 12월 마이리얼트립 프로모션",
-     "desc": "대한 항공 특가 항공권 12월 마이리얼트립 프로모션 (12/5 Updated) 감사합니다!",
-     "summary": [
-      "대한 항공 특가 항공권 12월 마이리얼트립 프로모션 (12/5 Updated) 감사합니다!…"
-     ],
-     "link": "https://cafe.naver.com/promocode/44",
-     "source": "네이버 카페 · 코드의날",
-     "date": "2026-12-04T17:28:42.191Z",
-     "found": "2026-12-05",
-     "cards": [],
-     "airlines": [],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 할인코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 특가 항공권 프로모션 소식",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "12월 마이리얼트립 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-05",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1200446|❤️❤️제주 항공 동남아 연말특가 이벤트❤️❤️",
-     "kind": "airline",
-     "community": true,
-     "title": "❤️❤️제주 항공 동남아 연말특가 이벤트❤️❤️",
-     "desc": "제주 항공 에서.",
-     "link": "https://cafe.naver.com/grownman/1200446",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-10T07:00:44.298Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 할인코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "제주항공 동남아 연말특가 이벤트",
-      "airlines": [
-       "제주항공"
-      ],
-      "name": "동남아 연말특가 이벤트",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
   },
   {
    "id": "c:https://cafe.naver.com/loyaltylife/368934|홍콩익스프레스 단 4일간 플래시 세일",
@@ -64677,24 +64717,24 @@
    ]
   }
  ],
- "updated": "2026-12-19T03:00:52.042Z",
- "runs": 553,
+ "updated": "2026-12-19T05:00:50.102Z",
+ "runs": 554,
  "checked": {
-  "베트남": "2026-12-19T03:00:52.042Z",
-  "태국": "2026-12-19T03:00:52.042Z",
-  "필리핀": "2026-12-19T03:00:52.042Z",
-  "인도네시아": "2026-12-19T03:00:52.042Z",
-  "말레이시아": "2026-12-19T03:00:52.042Z",
-  "싱가포르": "2026-12-19T03:00:52.042Z",
-  "일본": "2026-12-19T03:00:52.042Z",
-  "대만": "2026-12-19T03:00:52.042Z",
-  "홍콩": "2026-12-19T03:00:52.042Z",
-  "마카오": "2026-12-19T03:00:52.042Z",
-  "중국": "2026-12-19T03:00:52.042Z",
-  "미국령": "2026-12-19T03:00:52.042Z",
-  "미국": "2026-12-19T03:00:52.042Z"
+  "베트남": "2026-12-19T05:00:50.102Z",
+  "태국": "2026-12-19T05:00:50.102Z",
+  "필리핀": "2026-12-19T05:00:50.102Z",
+  "인도네시아": "2026-12-19T05:00:50.102Z",
+  "말레이시아": "2026-12-19T05:00:50.102Z",
+  "싱가포르": "2026-12-19T05:00:50.102Z",
+  "일본": "2026-12-19T05:00:50.102Z",
+  "대만": "2026-12-19T05:00:50.102Z",
+  "홍콩": "2026-12-19T05:00:50.102Z",
+  "마카오": "2026-12-19T05:00:50.102Z",
+  "중국": "2026-12-19T05:00:50.102Z",
+  "미국령": "2026-12-19T05:00:50.102Z",
+  "미국": "2026-12-19T05:00:50.102Z"
  },
- "auto": "2026-12-19T03:00:52.042Z",
+ "auto": "2026-12-19T05:00:50.102Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -64907,60 +64947,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "2dayskr/37249",
-   "dfan/33865",
-   "dfan/33860",
-   "wlalsguswns/21819",
-   "worldtravelcafe/1173961",
-   "ipfc/43466",
-   "worldtravelcafe/1173959",
-   "worldtravelcafe/1173958",
-   "moksuya/96134",
-   "worldtravelcafe/1173956",
-   "worldtravelcafe/1173954",
-   "hexenyang/77052",
-   "saint24/201108",
-   "moksuya/95806",
-   "megserver/66008",
-   "changupboguk/2123",
-   "happyibook/6380696",
-   "mindy7857/5572656",
-   "warcraftgamemap/3554547",
-   "happyibook/6380660",
-   "ysm5828/9659834",
-   "vinpearl/581745",
-   "mindy7857/5572575",
-   "mindy7857/5572516",
-   "elf1672/4",
-   "zzop/4379820",
-   "fintechwarehouse/163908",
-   "manadoplanner/325",
-   "010freebaram/273765",
-   "joonggonara/1139353911",
-   "joonggonara/1139353832",
-   "010freebaram/273777",
-   "dlxogns01/456722",
-   "technomomis/208302",
-   "tlsxh/4303366",
-   "nonglamart/672910",
-   "aiastock/138",
-   "010freebaram/273771",
-   "dkdlfjsrmfla/44291",
-   "moksuya/96100",
-   "blackdkdul/292",
-   "warcraftgamemap/3554523",
-   "megserver/65957",
-   "megserver/65916",
-   "minecraftpe/4030453",
-   "zzop/4379671",
-   "nyctourdesign/1209475",
-   "vietnamsee/64681",
-   "hackor/80075",
-   "loyaltylife/375196",
-   "hawaiiphoto/1622935",
-   "joonggonara/1139352386",
-   "joonggonara/1139352360",
-   "polyteck/2667",
    "yoonsamo7win/63971",
    "chartreader/6288",
    "whiskycognac/976525",
@@ -70906,7 +70892,61 @@
    "mindy7857/5589169",
    "joonggonara/1139784864",
    "warcraftgamemap/3561792",
-   "taesarang/899054"
+   "taesarang/899054",
+   "notj2/97368",
+   "notj2/97234",
+   "yongchondown/192087",
+   "zmzm6506/96785",
+   "worldtravelcafe/1176831",
+   "dgmom365/7471471",
+   "loveloveloveovelove/1051619",
+   "notj2/96931",
+   "notj2/96910",
+   "worldtravelcafe/1176830",
+   "zzop/4395989",
+   "mindy7857/5589321",
+   "cebuboracay/313275",
+   "joonggonara/1139794277",
+   "phonehot/789353",
+   "busppomppu/707689",
+   "gumimom7/6771355",
+   "itguro/16641",
+   "codud8134/732962",
+   "bbbx/894433",
+   "aipromptlab26/1223",
+   "ssfdff/12394",
+   "technomomis/208872",
+   "itguro/16638",
+   "09tellecom/1359820",
+   "happyibook/6391122",
+   "uouv96/125945",
+   "enthusiasmlee/10341",
+   "ustock/5452685",
+   "ipfc/160176",
+   "schooluhak/30246",
+   "saint24/201734",
+   "minecraftpe/4035689",
+   "dfan/36537",
+   "npluskorea/9",
+   "joonggonara/1139789544",
+   "stocktraining/1232291",
+   "ipfc/160293",
+   "notj2/97262",
+   "joonggonara/1139791407",
+   "redgx7zk/417",
+   "joonggonara/1139789670",
+   "philsogoodman/33062",
+   "povo/52721",
+   "nyblog/2188559",
+   "aipromptlab26/1227",
+   "youjinfruit/7216",
+   "uouv96/125952",
+   "010freebaram/279063",
+   "lowhudle/57",
+   "makemywedding/686657",
+   "nyblog/2188554",
+   "taeyeon7989/507782",
+   "8282home/880992"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"

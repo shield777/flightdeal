@@ -1,6 +1,37 @@
 [
  {
   "at": "2026-12-19",
+  "title": "정보) 베트남 항공 할인",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 항공권 할인 정보 공유",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 50,
+   "seoul": null,
+   "at": "2026-12-19",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 - / AI 50"
+  ]
+ },
+ {
+  "at": "2026-12-19",
   "title": "인천에서 1시간 40분… 대한항공 히로시마 12월 23일 취항, 10% 할인 받으면 얼....",
   "community": true,
   "ai": {
@@ -9792,35 +9823,6 @@
     "에어서울"
    ],
    "name": "다카마쓰 크리스마스 프로모션",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-08",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-08",
-  "title": "에어부산 다카마쓰 특가",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어부산 다카마쓰 특가 소식",
-   "airlines": [
-    "에어부산"
-   ],
-   "name": "다카마쓰 특가",
    "book": null,
    "board": null,
    "price": null,
