@@ -1,6 +1,44 @@
 [
  {
   "at": "2026-12-21",
+  "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 21일[월] ▶ 럭키 먼데....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 항공권 20% 할인 특가",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": "럭키 먼데이",
+   "book": {
+    "from": "2026-12-21",
+    "to": "2026-12-21"
+   },
+   "board": {
+    "from": "2027-01-15",
+    "to": "2027-03-27"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 20,
+   "seoul": null,
+   "at": "2026-12-21",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-21",
+   "할인율 규칙 - / AI 20"
+  ]
+ },
+ {
+  "at": "2026-12-21",
   "title": "파라타항공 일본 특가 안내",
   "community": true,
   "ai": {
@@ -9795,37 +9833,6 @@
   },
   "diff": [
    "예약 마감 규칙 2026-12-08 / AI -"
-  ]
- },
- {
-  "at": "2026-12-09",
-  "title": "트리니티항공, 인스타그램 이벤트 ‘트리니티랑 친한친구 할래?’ 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "인스타그램 친한친구 이벤트, 운임할인 아님",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
   ]
  }
 ]
