@@ -1,6 +1,66 @@
 [
  {
   "at": "2026-12-20",
+  "title": "제주항공 앱 회원 쿠폰 챙겨요",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "앱 회원 쿠폰 안내, 운임 할인 특가 아님",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-20",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-20",
+  "title": "대한항공 항공 권 50% 할인 행사한다던데",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 50% 할인 행사 소식",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 50,
+   "seoul": null,
+   "at": "2026-12-20",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 50,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-20",
   "title": "괌 겨울방학 여행 특가 소식 대한항공 공동 프로모션 확인하세요",
   "community": true,
   "ai": {
@@ -9746,74 +9806,6 @@
    "promo": false,
    "why": "인스타 이벤트, 운임할인 아님",
    "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2026-12-13 / AI -"
-  ]
- },
- {
-  "at": "2026-12-09",
-  "title": "모두투어, 샤먼·씨엠립 '부모님 겨울 추천 여행' 기획전 출시",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "여행 패키지 기획전, 항공권 할인 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-01"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2026-12-01 / AI -"
-  ]
- },
- {
-  "at": "2026-12-09",
-  "title": "트리니티항공, 인스타 친한친구 300명 선정 이벤트...13일까지 참여 접수",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "SNS 이벤트, 항공권 할인 아님",
-   "airlines": [
-    "트리니티항공"
-   ],
    "name": null,
    "book": null,
    "board": null,
