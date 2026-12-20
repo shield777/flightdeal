@@ -1,6 +1,64 @@
 [
  {
   "at": "2026-12-20",
+  "title": "괌 겨울방학 여행 특가 소식 대한항공 공동 프로모션 확인하세요",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대한항공 괌 노선 항공권 특가 프로모션",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": "대한항공 공동 프로모션",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-20",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-20",
+  "title": "[통합 대한항공 청구서①] 적립 18%↓·문턱 5배…충성 고객은 봉이었다",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "마일리지 혜택 축소·독과점 분석 기사",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-20",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-20",
   "title": "✈️ 대한항공 전 노선 특가 ! 트립닷컴 단독 라이브",
   "community": true,
   "ai": {
@@ -9779,69 +9837,5 @@
    "AI: 특가 아님",
    "예약 마감 규칙 2026-12-13 / AI -"
   ]
- },
- {
-  "at": "2026-12-09",
-  "title": "이스타 항공 특가 로 본 다낭 항공 가격 마지노선",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "개인 발권 후기·가격 공유",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-09",
-  "title": "트리니티항공, 인스타그램 ‘친한친구’ 300명 모집…항공권 할인 혜택 제공",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 인스타 이벤트, 항공권 할인 혜택",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "친한친구 이벤트",
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
