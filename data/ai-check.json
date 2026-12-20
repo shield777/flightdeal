@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-20",
+  "title": "12월 대한항공 얼리버드 월요일 11시 시작, 국제선 반값 쿠폰 최대 10만원",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대한항공 얼리버드 항공권 할인",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": "대한항공 얼리버드",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-20",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-20",
   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 20일[일] ▶ 주말 특가 ....",
   "community": true,
   "ai": {
@@ -9794,39 +9823,6 @@
    "v": 2,
    "promo": false,
    "why": "SNS 이벤트·실적 공시, 운임 할인 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2026-12-13 / AI -"
-  ]
- },
- {
-  "at": "2026-12-09",
-  "title": "트리니티항공 , 공식 인스타그램서 ' 트리니티 랑 친한친구 할래?' 이벤트 ...",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "인스타 이벤트·실적 공시, 운임 할인 아님",
    "airlines": [],
    "name": null,
    "book": null,
