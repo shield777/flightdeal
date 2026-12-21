@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-21",
+  "title": "태국 골프여행 성수기 긴급 특가 ｜ 트리니티항공 취소좌석 방콕·파타야·카....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "골프여행 상품 특가, 항공권 중심 아님",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-21",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-21",
   "title": "✈️에어로케이 항공 Winter Holiday 최대 97% 특가 정보",
   "community": true,
   "ai": {
@@ -9760,35 +9789,6 @@
     "from": null,
     "to": "2026-12-25"
    },
-   "board": null,
-   "pct": null,
-   "price": 89200
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-09",
-  "title": "에어서울 \"크리스마스엔 다카마쓰로\"..편도 항공권 8만9200원부터",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어서울 인천~다카마쓰 특가 운임",
-   "airlines": [
-    "에어서울"
-   ],
-   "name": "크리스마스 다카마쓰 특가",
-   "book": null,
-   "board": null,
-   "price": 89200,
-   "trip": "편도",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
    "board": null,
    "pct": null,
    "price": 89200
