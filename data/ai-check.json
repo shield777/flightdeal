@@ -1,6 +1,136 @@
 [
  {
   "at": "2026-12-21",
+  "title": "❤️❤️ 제주항공 J멤버스 더-드림 이벤트❤️❤️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 쿠폰 할인 이벤트",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "J멤버스 더-드림 이벤트",
+   "book": {
+    "from": "2026-12-21",
+    "to": "2027-01-03"
+   },
+   "board": {
+    "from": "2026-12-21",
+    "to": "2027-02-28"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-21",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2027-01-03"
+  ]
+ },
+ {
+  "at": "2026-12-21",
+  "title": "대한항공 전노선 특가 라이브",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대한항공 전노선 특가 라이브",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": "전노선 특가 라이브",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-21",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-21",
+  "title": "에어 로케이, 국제선 17개 노선 | 윈터 홀리데이 특가 (~12/27)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어로케이 국제선 윈터 특가",
+   "airlines": [
+    "에어로케이"
+   ],
+   "name": "윈터 홀리데이 특가",
+   "book": {
+    "from": null,
+    "to": "2026-12-27"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-21",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-27"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-21",
+  "title": "트**컴, 대한항공 얼리버드 특가",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대한항공 얼리버드 특가 소식",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": "얼리버드 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-21",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-21",
   "title": "청주공항 에어로케이 항공 특가",
   "community": true,
   "ai": {
@@ -9701,122 +9831,6 @@
    },
    "pct": null,
    "price": 89200
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-09",
-  "title": "에어서울 , 다카마쓰 특가 프로모션 …편도 총액 8만9200원부터",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어서울 다카마쓰 특가 운임 프로모션",
-   "airlines": [
-    "에어서울"
-   ],
-   "name": "다카마쓰 특가 프로모션",
-   "book": null,
-   "board": null,
-   "price": 89200,
-   "trip": "편도",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 89200
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-09",
-  "title": "트리니티항공, 인스타그램 이벤트 진행…300명에 전용 혜택",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "SNS 이벤트, 항공권 운임 할인 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-09",
-  "title": "정보)트리니티 항공 할인",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "트리니티항공 할인 정보 공유",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-09",
-  "title": "비엣젯 특가 !!! 잡아가세요!!",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 항공권 특가 프로모션",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "12.12 항공권 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
   },
   "diff": []
  }
