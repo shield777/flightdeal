@@ -1,6 +1,70 @@
 [
  {
   "at": "2026-12-21",
+  "title": "\"오사카에서 오카야마로\"…여기어때, 소도시 여행 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "숙소 할인 중심, 항공권은 곁가지",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-21",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-21",
+  "title": "여기어때 일본 오카야마현과 맞손...숙소· 항공권 프로모션 진행",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "오카야마 항공권 결제 즉시할인",
+   "airlines": [],
+   "name": null,
+   "book": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-21",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "board": null,
+   "pct": null,
+   "price": 20000
+  },
+  "diff": [
+   "가격 규칙 20000 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-21",
   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 21일[월] ▶ 럭키 먼데....",
   "community": true,
   "ai": {
@@ -9758,81 +9822,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-09",
-  "title": "비엣젯 12.12 더블데이 특가 소식~",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 12.12 특가 운임 소식",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "12.12 더블데이 특가",
-   "book": {
-    "from": "2026-12-10",
-    "to": "2026-12-12"
-   },
-   "board": null,
-   "price": 129000,
-   "trip": "편도",
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-12",
-   "가격 규칙 - / AI 129000"
-  ]
- },
- {
-  "at": "2026-12-09",
-  "title": "태국은 새해를 맞아 항공권을 최대 60% 할인된 가격으로 제공합니다.",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "태국 국내선 항공권 할인 프로모션",
-   "airlines": [],
-   "name": null,
-   "book": {
-    "from": "2026-12-08",
-    "to": null
-   },
-   "board": {
-    "from": "2026-12-25",
-    "to": "2027-01-04"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 60,
-   "seoul": false,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-08",
-    "to": "2026-12-08"
-   },
-   "board": {
-    "from": "2026-12-25",
-    "to": "2027-01-04"
-   },
-   "pct": 60,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 2026-12-08 / AI -"
-  ]
  }
 ]
