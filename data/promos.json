@@ -1,6 +1,381 @@
 {
  "items": [
   {
+   "id": "c:https://cafe.naver.com/airportshopping/1239|에어서울 , 日 다카마쓰 항공권 8만9200원부터..",
+   "kind": "airline",
+   "community": true,
+   "title": "에어서울 , 日 다카마쓰 항공권 8만9200원부터..",
+   "desc": "인천~다카마쓰 편도 항공권은 총액 기준 8만9200원부터 판매하며, 특가 항공권에도 위탁 수하물 15㎏을 무료로 제공한다. 탑승 기간은 2027년 3월 16일까지이며, 12월 25일까지 에어서울 홈페이지와 앱에서 구매할 수 있다.",
+   "summary": [
+    "인천~다카마쓰 편도 항공권은 총액 기준 8만9200원부터 판매하며, 특가 항공권에도 위탁 수하물 15㎏을 무료로 제공한다.",
+    "탑승 기간은 2027년 3월 16일까지이며, 12월 25일까지 에어서울 홈페이지와 앱에서 구매할 수 있다."
+   ],
+   "link": "https://cafe.naver.com/airportshopping/1239",
+   "source": "네이버 카페 · 인천공항의 모든 것",
+   "date": "2026-12-10T07:00:44.298Z",
+   "found": "2026-12-10",
+   "cards": [],
+   "airlines": [
+    "RS"
+   ],
+   "countries": [
+    "일본",
+    "베트남"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": {
+    "amount": 89200,
+    "trip": "oneway"
+   },
+   "query": "에어서울 특가",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "에어서울 특가 항공권 판매",
+    "airlines": [
+     "에어서울"
+    ],
+    "name": null,
+    "book": {
+     "from": null,
+     "to": "2026-12-25"
+    },
+    "board": {
+     "from": null,
+     "to": "2027-03-16"
+    },
+    "price": 89200,
+    "trip": "편도",
+    "pct": null,
+    "seoul": true,
+    "at": "2026-12-10",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-21T11:00:57.744Z",
+   "lastFound": "2026-12-21",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/grownman/1199589|✈️ 에어서울 : 다카마쓰 크리스마스 프로모션 특가 정보",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 에어서울 : 다카마쓰 크리스마스 프로모션 특가 정보",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1199589",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-08T11:00:45.384Z",
+     "found": "2026-12-08",
+     "cards": [],
+     "airlines": [
+      "RS"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어서울 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어서울 특가 프로모션 소식",
+      "airlines": [
+       "에어서울"
+      ],
+      "name": "다카마쓰 크리스마스 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-08",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/promocode/52|에어서울 특가 항공권 12월 마이리얼트립 프로모션",
+     "kind": "airline",
+     "community": true,
+     "title": "에어서울 특가 항공권 12월 마이리얼트립 프로모션",
+     "desc": "왕복 항공 편을 찾고 계신가요? 마이골든티켓 12월 행사에는 일본... 숙소나 렌터카 할인 은 후속 혜택이므로 항공권 결제 금액에서 바로... 에어서울 특가 항공권 예약하기 (클릭!) 즐거운 여행 되세요!",
+     "summary": [
+      "왕복 항공 편을 찾고 계신가요? 마이골든티켓 12월 행사에는 일본...",
+      "숙소나 렌터카 할인 은 후속 혜택이므로 항공권 결제 금액에서 바로...",
+      "에어서울 특가 항공권 예약하기 (클릭!) 즐거운 여행 되세요!…"
+     ],
+     "link": "https://cafe.naver.com/promocode/52",
+     "source": "네이버 카페 · 코드의날",
+     "date": "2026-12-09T13:00:45.601Z",
+     "found": "2026-12-09",
+     "cards": [],
+     "airlines": [
+      "RS"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 할인코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어서울 항공권 특가 프로모션 소식",
+      "airlines": [
+       "에어서울"
+      ],
+      "name": "마이리얼트립 12월 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-09",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1644|에어서울 요나고 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "에어서울 요나고 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1644",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-12-15T05:01:00.395Z",
+     "found": "2026-12-15",
+     "cards": [],
+     "airlines": [
+      "RS"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어서울 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어서울 요나고 특가 소식",
+      "airlines": [
+       "에어서울"
+      ],
+      "name": "요나고 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-15",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/guitarnsong/302879|✈️(정보) 에어서울 - 제주 초 특가 프로모션",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️(정보) 에어서울 - 제주 초 특가 프로모션",
+     "desc": "",
+     "link": "https://cafe.naver.com/guitarnsong/302879",
+     "source": "네이버 카페 · 하노이 고스트-베트남하노이자유여행,하롱베이,호텔,마사지,맛집",
+     "date": "2026-12-17T05:00:52.262Z",
+     "found": "2026-12-17",
+     "cards": [],
+     "airlines": [
+      "RS"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어서울 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어서울 제주 초특가 프로모션",
+      "airlines": [
+       "에어서울"
+      ],
+      "name": "제주 초 특가 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/mindy7857/5592503|✈️ 나트랑 특가 프로모션 : 에어서울",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 나트랑 특가 프로모션 : 에어서울",
+     "desc": "flyairseoul.com/CM/ko/eventView.do?seq=2295&type=I 인천 나트랑 노선이 포함된 에어서울 프로모션입니다! 자세한 내용은 에어서울 홈페이지에서 확인해보세요! 이상 특가 알리미 숙취중이였습니다! *ㅁ*//.",
+     "summary": [
+      "flyairseoul.com/CM/ko/eventView.do?seq=2295&type=I 인천 나트랑 노선이 포함된 에어서울 프로모션입니다! 자세한 내용은 에어서울 홈페이지에서 확인해보세요! 이상 특가 알리미 숙취중이였습니다! …"
+     ],
+     "link": "https://cafe.naver.com/mindy7857/5592503",
+     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
+     "date": "2026-12-21T06:29:46.467Z",
+     "found": "2026-12-21",
+     "cards": [],
+     "airlines": [
+      "RS"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어서울 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어서울 나트랑 노선 특가 프로모션",
+      "airlines": [
+       "에어서울"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-21",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1682|에어서울 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "에어서울 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1682",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-12-21T11:00:57.744Z",
+     "found": "2026-12-21",
+     "cards": [],
+     "airlines": [
+      "RS"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어서울 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어서울 특가 소식",
+      "airlines": [
+       "에어서울"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-21",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c:https://cafe.naver.com/grownman/1207850|✈️에어로케이 항공 Winter Holiday 최대 97% 특가 정보",
+   "kind": "airline",
+   "community": true,
+   "title": "✈️에어로케이 항공 Winter Holiday 최대 97% 특가 정보",
+   "desc": "",
+   "link": "https://cafe.naver.com/grownman/1207850",
+   "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+   "date": "2026-12-21T11:00:57.744Z",
+   "found": "2026-12-21",
+   "cards": [],
+   "airlines": [
+    "RF"
+   ],
+   "countries": [],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "항공권 할인코드",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "에어로케이 항공권 특가 프로모션",
+    "airlines": [
+     "에어로케이"
+    ],
+    "name": "Winter Holiday 특가",
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": 97,
+    "seoul": null,
+    "at": "2026-12-21",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-21T11:00:57.744Z",
+   "lastFound": "2026-12-21",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/mindy7857/5591985|청주공항 에어로케이 항공 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "청주공항 에어로케이 항공 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/mindy7857/5591985",
+     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
+     "date": "2026-12-21T01:00:47.800Z",
+     "found": "2026-12-21",
+     "cards": [],
+     "airlines": [
+      "RF"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남 항공권 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어로케이 항공 특가 소식",
+      "airlines": [
+       "에어로케이"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": false,
+      "at": "2026-12-21",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-21"
+    }
+   ],
+   "notified": "2026-12-21"
+  },
+  {
    "id": "c:https://cafe.naver.com/20guide/1382|대한항공 x하나투어 라이브 특가 (~12/3)",
    "kind": "airline",
    "community": true,
@@ -1340,264 +1715,6 @@
       "pct": 81,
       "seoul": null,
       "at": "2026-12-16",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
-   "id": "c:https://cafe.naver.com/airportshopping/1239|에어서울 , 日 다카마쓰 항공권 8만9200원부터..",
-   "kind": "airline",
-   "community": true,
-   "title": "에어서울 , 日 다카마쓰 항공권 8만9200원부터..",
-   "desc": "인천~다카마쓰 편도 항공권은 총액 기준 8만9200원부터 판매하며, 특가 항공권에도 위탁 수하물 15㎏을 무료로 제공한다. 탑승 기간은 2027년 3월 16일까지이며, 12월 25일까지 에어서울 홈페이지와 앱에서 구매할 수 있다.",
-   "summary": [
-    "인천~다카마쓰 편도 항공권은 총액 기준 8만9200원부터 판매하며, 특가 항공권에도 위탁 수하물 15㎏을 무료로 제공한다.",
-    "탑승 기간은 2027년 3월 16일까지이며, 12월 25일까지 에어서울 홈페이지와 앱에서 구매할 수 있다."
-   ],
-   "link": "https://cafe.naver.com/airportshopping/1239",
-   "source": "네이버 카페 · 인천공항의 모든 것",
-   "date": "2026-12-10T07:00:44.298Z",
-   "found": "2026-12-10",
-   "cards": [],
-   "airlines": [
-    "RS"
-   ],
-   "countries": [
-    "일본",
-    "베트남"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": {
-    "amount": 89200,
-    "trip": "oneway"
-   },
-   "query": "에어서울 특가",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "에어서울 특가 항공권 판매",
-    "airlines": [
-     "에어서울"
-    ],
-    "name": null,
-    "book": {
-     "from": null,
-     "to": "2026-12-25"
-    },
-    "board": {
-     "from": null,
-     "to": "2027-03-16"
-    },
-    "price": 89200,
-    "trip": "편도",
-    "pct": null,
-    "seoul": true,
-    "at": "2026-12-10",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-21T06:29:46.467Z",
-   "lastFound": "2026-12-21",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/grownman/1199589|✈️ 에어서울 : 다카마쓰 크리스마스 프로모션 특가 정보",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 에어서울 : 다카마쓰 크리스마스 프로모션 특가 정보",
-     "desc": "",
-     "link": "https://cafe.naver.com/grownman/1199589",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-08T11:00:45.384Z",
-     "found": "2026-12-08",
-     "cards": [],
-     "airlines": [
-      "RS"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어서울 특가 프로모션 소식",
-      "airlines": [
-       "에어서울"
-      ],
-      "name": "다카마쓰 크리스마스 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-08",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/promocode/52|에어서울 특가 항공권 12월 마이리얼트립 프로모션",
-     "kind": "airline",
-     "community": true,
-     "title": "에어서울 특가 항공권 12월 마이리얼트립 프로모션",
-     "desc": "왕복 항공 편을 찾고 계신가요? 마이골든티켓 12월 행사에는 일본... 숙소나 렌터카 할인 은 후속 혜택이므로 항공권 결제 금액에서 바로... 에어서울 특가 항공권 예약하기 (클릭!) 즐거운 여행 되세요!",
-     "summary": [
-      "왕복 항공 편을 찾고 계신가요? 마이골든티켓 12월 행사에는 일본...",
-      "숙소나 렌터카 할인 은 후속 혜택이므로 항공권 결제 금액에서 바로...",
-      "에어서울 특가 항공권 예약하기 (클릭!) 즐거운 여행 되세요!…"
-     ],
-     "link": "https://cafe.naver.com/promocode/52",
-     "source": "네이버 카페 · 코드의날",
-     "date": "2026-12-09T13:00:45.601Z",
-     "found": "2026-12-09",
-     "cards": [],
-     "airlines": [
-      "RS"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 할인코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어서울 항공권 특가 프로모션 소식",
-      "airlines": [
-       "에어서울"
-      ],
-      "name": "마이리얼트립 12월 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-09",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1644|에어서울 요나고 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "에어서울 요나고 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1644",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-12-15T05:01:00.395Z",
-     "found": "2026-12-15",
-     "cards": [],
-     "airlines": [
-      "RS"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어서울 요나고 특가 소식",
-      "airlines": [
-       "에어서울"
-      ],
-      "name": "요나고 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-15",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/guitarnsong/302879|✈️(정보) 에어서울 - 제주 초 특가 프로모션",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️(정보) 에어서울 - 제주 초 특가 프로모션",
-     "desc": "",
-     "link": "https://cafe.naver.com/guitarnsong/302879",
-     "source": "네이버 카페 · 하노이 고스트-베트남하노이자유여행,하롱베이,호텔,마사지,맛집",
-     "date": "2026-12-17T05:00:52.262Z",
-     "found": "2026-12-17",
-     "cards": [],
-     "airlines": [
-      "RS"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어서울 제주 초특가 프로모션",
-      "airlines": [
-       "에어서울"
-      ],
-      "name": "제주 초 특가 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/mindy7857/5592503|✈️ 나트랑 특가 프로모션 : 에어서울",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 나트랑 특가 프로모션 : 에어서울",
-     "desc": "flyairseoul.com/CM/ko/eventView.do?seq=2295&type=I 인천 나트랑 노선이 포함된 에어서울 프로모션입니다! 자세한 내용은 에어서울 홈페이지에서 확인해보세요! 이상 특가 알리미 숙취중이였습니다! *ㅁ*//.",
-     "summary": [
-      "flyairseoul.com/CM/ko/eventView.do?seq=2295&type=I 인천 나트랑 노선이 포함된 에어서울 프로모션입니다! 자세한 내용은 에어서울 홈페이지에서 확인해보세요! 이상 특가 알리미 숙취중이였습니다! …"
-     ],
-     "link": "https://cafe.naver.com/mindy7857/5592503",
-     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
-     "date": "2026-12-21T06:29:46.467Z",
-     "found": "2026-12-21",
-     "cards": [],
-     "airlines": [
-      "RS"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어서울 나트랑 노선 특가 프로모션",
-      "airlines": [
-       "에어서울"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-21",
       "model": "deepseek-v4-flash"
      }
     }
@@ -6147,45 +6264,6 @@
     "model": "deepseek-v4-flash"
    },
    "lastDate": "2026-12-21T03:01:12.604Z",
-   "lastFound": "2026-12-21"
-  },
-  {
-   "id": "c:https://cafe.naver.com/mindy7857/5591985|청주공항 에어로케이 항공 특가",
-   "kind": "airline",
-   "community": true,
-   "title": "청주공항 에어로케이 항공 특가",
-   "desc": "",
-   "link": "https://cafe.naver.com/mindy7857/5591985",
-   "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
-   "date": "2026-12-21T01:00:47.800Z",
-   "found": "2026-12-21",
-   "cards": [],
-   "airlines": [
-    "RF"
-   ],
-   "countries": [],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "베트남 항공권 특가",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "에어로케이 항공 특가 소식",
-    "airlines": [
-     "에어로케이"
-    ],
-    "name": null,
-    "book": null,
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": false,
-    "at": "2026-12-21",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-21T01:00:47.800Z",
    "lastFound": "2026-12-21"
   },
   {
@@ -63341,24 +63419,24 @@
    "lastFound": "2026-11-25"
   }
  ],
- "updated": "2026-12-21T09:00:48.175Z",
- "runs": 581,
+ "updated": "2026-12-21T11:00:57.744Z",
+ "runs": 582,
  "checked": {
-  "베트남": "2026-12-21T09:00:48.175Z",
-  "태국": "2026-12-21T09:00:48.175Z",
-  "필리핀": "2026-12-21T09:00:48.175Z",
-  "인도네시아": "2026-12-21T09:00:48.175Z",
-  "말레이시아": "2026-12-21T09:00:48.175Z",
-  "싱가포르": "2026-12-21T09:00:48.175Z",
-  "일본": "2026-12-21T09:00:48.175Z",
-  "대만": "2026-12-21T09:00:48.175Z",
-  "홍콩": "2026-12-21T09:00:48.175Z",
-  "마카오": "2026-12-21T09:00:48.175Z",
-  "중국": "2026-12-21T09:00:48.175Z",
-  "미국령": "2026-12-21T09:00:48.175Z",
-  "미국": "2026-12-21T09:00:48.175Z"
+  "베트남": "2026-12-21T11:00:57.744Z",
+  "태국": "2026-12-21T11:00:57.744Z",
+  "필리핀": "2026-12-21T11:00:57.744Z",
+  "인도네시아": "2026-12-21T11:00:57.744Z",
+  "말레이시아": "2026-12-21T11:00:57.744Z",
+  "싱가포르": "2026-12-21T11:00:57.744Z",
+  "일본": "2026-12-21T11:00:57.744Z",
+  "대만": "2026-12-21T11:00:57.744Z",
+  "홍콩": "2026-12-21T11:00:57.744Z",
+  "마카오": "2026-12-21T11:00:57.744Z",
+  "중국": "2026-12-21T11:00:57.744Z",
+  "미국령": "2026-12-21T11:00:57.744Z",
+  "미국": "2026-12-21T11:00:57.744Z"
  },
- "auto": "2026-12-21T09:00:48.175Z",
+ "auto": "2026-12-21T11:00:57.744Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -63571,61 +63649,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "tourconnect/1890",
-   "bluegrayrlp26/386",
-   "hotdealdaejangtravel/11",
-   "pilote/53720",
-   "pilote/53721",
-   "lafesv/3049",
-   "dgmom365/7463577",
-   "8282home/878672",
-   "8282home/878637",
-   "worldtravelcafe/1174422",
-   "worldtravelcafe/1174419",
-   "worldtravelcafe/1174418",
-   "ipfc/64132",
-   "ipfc/64111",
-   "worldtravelcafe/1174415",
-   "ipfc/64001",
-   "ipfc/63986",
-   "ipfc/63981",
-   "ipfc/63827",
-   "ipfc/63767",
-   "ipfc/63739",
-   "tourtoctoc/16",
-   "ipfc/63604",
-   "ipfc/63563",
-   "happyibook/6382331",
-   "mindy7857/5575102",
-   "chinagolfstory/35485",
-   "dgmom365/7463708",
-   "withwriter/7037",
-   "cafemakecafebest/105989",
-   "notj2/26430",
-   "dgmom365/7463725",
-   "dealcode/462",
-   "dgmom365/7463716",
-   "dgmom365/7463689",
-   "ipfc/63684",
-   "dgmom365/7463715",
-   "010freebaram/274565",
-   "ssdwe23/9194",
-   "010freebaram/274574",
-   "joonggonara/1139423524",
-   "joonggonara/1139422357",
-   "010freebaram/274547",
-   "09tellecom/1359080",
-   "joonggonara/1139420668",
-   "stayheritage/552",
-   "jpnstory/4468879",
-   "jpnstory/4469306",
-   "tourtoctoc/21",
-   "reslrlng/5317",
-   "luckyauto/64",
-   "skybluen0v9c/323",
-   "010freebaram/274530",
-   "notj2/26187",
-   "whiskycognac/977212",
    "dgmom365/7463687",
    "20daelee/956321",
    "dgmom365/7463594",
@@ -69570,7 +69593,62 @@
    "lamytravel/17383",
    "bebettergirls/2105335",
    "momsolleh/938201",
-   "momsolleh/938178"
+   "momsolleh/938178",
+   "notj2/120896",
+   "notj2/120891",
+   "worldtravelcafe/1177409",
+   "worldtravelcafe/1177402",
+   "worldtravelcafe/1177394",
+   "grownman/1207850",
+   "worldtravelcafe/1177392",
+   "busanzumma/469353",
+   "aitax/931",
+   "loyaltylife/378179",
+   "jpnstory/4478843",
+   "okinawago/619717",
+   "ssamter/269194",
+   "ssamter/269193",
+   "airplanetiket/1682",
+   "joonggonara/1139892818",
+   "youthphone/60155",
+   "joonggonara/1139891646",
+   "ungsangjang/893276",
+   "joonggonara/1139891184",
+   "010freebaram/280371",
+   "joonggonara/1139888687",
+   "rooting4u/130293",
+   "guamsaipanstory/78882",
+   "joonggonara/1139888842",
+   "dolphintour/9284",
+   "joonggonara/1139892288",
+   "joonggonara/1139891525",
+   "costco12/811854",
+   "dolphintour/9286",
+   "dolphintour/9283",
+   "loveloveloveovelove/1052245",
+   "joonggonara/1139888455",
+   "drawhangil/27604",
+   "bluefild/38186",
+   "fainsever1/68879",
+   "greenxmmjl/354",
+   "withuscrew/351",
+   "songtifragile/6225",
+   "whiskycognac/982961",
+   "rfskorea/33355",
+   "loyaltylife/368189",
+   "brown9xhgb/180",
+   "010freebaram/280367",
+   "greenxmmjl/356",
+   "sfpark/2150",
+   "joonggonara/1139890058",
+   "andersonkr/156655",
+   "notj2/120301",
+   "chakhanled/384",
+   "chakhanled/383",
+   "01075380047/18276",
+   "tempsvoyageur/63920",
+   "start336655/651",
+   "hexenyang/77632"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"

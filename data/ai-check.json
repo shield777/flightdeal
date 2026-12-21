@@ -1,6 +1,66 @@
 [
  {
   "at": "2026-12-21",
+  "title": "✈️에어로케이 항공 Winter Holiday 최대 97% 특가 정보",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어로케이 항공권 특가 프로모션",
+   "airlines": [
+    "에어로케이"
+   ],
+   "name": "Winter Holiday 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 97,
+   "seoul": null,
+   "at": "2026-12-21",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 - / AI 97"
+  ]
+ },
+ {
+  "at": "2026-12-21",
+  "title": "에어서울 특가",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어서울 특가 소식",
+   "airlines": [
+    "에어서울"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-21",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-21",
   "title": "✈️트립닷컴 X 대한항공 전노선 단독 특가 ! 놓치면 후회할 대박 찬스!",
   "community": true,
   "ai": {
@@ -9734,67 +9794,5 @@
    "price": 89200
   },
   "diff": []
- },
- {
-  "at": "2026-12-09",
-  "title": "✈️ [여행·핫딜] 에어프레미아 전 노선 최대 25% OFF! 나리타 27만·하와이 83....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어프레미아 전 노선 할인 특가",
-   "airlines": [
-    "에어프레미아"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": 270000,
-   "trip": null,
-   "pct": 25,
-   "seoul": true,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 25,
-   "price": null
-  },
-  "diff": [
-   "가격 규칙 - / AI 270000"
-  ]
- },
- {
-  "at": "2026-12-09",
-  "title": "[이스타 항공 ] 추운 겨울엔 베트남 ! 다낭·나트랑·푸꾸옥 항공권 특가 + 최대....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "이스타항공 베트남 항공권 특가",
-   "airlines": [
-    "이스타항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": 156000,
-   "trip": "편도",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "가격 규칙 - / AI 156000"
-  ]
  }
 ]
