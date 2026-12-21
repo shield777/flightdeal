@@ -1,6 +1,64 @@
 [
  {
   "at": "2026-12-21",
+  "title": "청주공항 에어로케이 항공 특가",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어로케이 항공 특가 소식",
+   "airlines": [
+    "에어로케이"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-21",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-21",
+  "title": "여기어때, 엔저 겨냥 오카야마 프로모션 …숙소 최대 6만4,000원 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "숙소 할인 중심, 항공권은 곁가지",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-21",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-21",
   "title": "\"오사카에서 오카야마로\"…여기어때, 소도시 여행 할인",
   "community": false,
   "ai": {
@@ -9745,67 +9803,6 @@
     "비엣젯"
    ],
    "name": "12.12 항공권 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-09",
-  "title": "인천-푸꾸옥 제주 항공 특가 정보 공유 (2027.3/14~19)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 인천-푸꾸옥 특가 공유",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": {
-    "from": "2027-03-14",
-    "to": "2027-03-19"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-09",
-  "title": "✈️ 이스타 항공 베트남 항공권 특가 ! 다낭·나트랑·푸꾸옥 할인 소식",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "이스타항공 베트남 노선 특가 소식",
-   "airlines": [
-    "이스타항공"
-   ],
-   "name": null,
    "book": null,
    "board": null,
    "price": null,
