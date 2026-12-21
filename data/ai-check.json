@@ -1,6 +1,70 @@
 [
  {
   "at": "2026-12-21",
+  "title": "제주 항공 최대 81% 할인 내일 17시 마감…국제선 9만 2,300원부터, 어디로 갈 ....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 국제선 특가 세일",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "연말 감사 세일",
+   "book": {
+    "from": null,
+    "to": "2026-12-22"
+   },
+   "board": null,
+   "price": 92300,
+   "trip": null,
+   "pct": 81,
+   "seoul": null,
+   "at": "2026-12-21",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 81,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-22",
+   "가격 규칙 - / AI 92300"
+  ]
+ },
+ {
+  "at": "2026-12-21",
+  "title": "✈️ 나트랑 특가 프로모션 : 에어서울",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어서울 나트랑 노선 특가 프로모션",
+   "airlines": [
+    "에어서울"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-21",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-21",
   "title": "✈️ 트리니티항공 2026 연말 감사제 국제선 특가 정보",
   "community": true,
   "ai": {
@@ -9738,76 +9802,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-09",
-  "title": "필리핀 항공권 진에어 로 예매시 프로모션 확인해 주세요.(~12.13)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 항공권 프로모션 안내",
-   "airlines": [
-    "진에어"
-   ],
-   "name": null,
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-13"
-  ]
- },
- {
-  "at": "2026-12-09",
-  "title": "트리니티항공, 13일까지 ‘트리니티랑 친한친구 할래?’ 이벤트",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "SNS 이벤트, 항공권 할인은 곁가지",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "트리니티랑 친한친구 할래?",
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
