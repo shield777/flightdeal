@@ -1,6 +1,138 @@
 [
  {
   "at": "2026-12-22",
+  "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 22일[화] ▶ 연말 장기....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 항공권 특가 소식",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": "항공 특가 브리핑",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-22",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-22",
+  "title": "이스타항공 특가 오늘까지 예약 2-3월 탑승",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 특가 예약 안내",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": null,
+   "book": {
+    "from": null,
+    "to": "2026-12-22"
+   },
+   "board": {
+    "from": "2027-02-01",
+    "to": "2027-03-31"
+   },
+   "price": null,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-22",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-22"
+  ]
+ },
+ {
+  "at": "2026-12-22",
+  "title": "여기어때 \"오카야마 숙소 예약하면 최대 6만4000원 할인 \"",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "숙소 할인 중심, 항공권은 곁가지",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-22",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-02-28"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "예약 마감 규칙 2027-02-28 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-22",
+  "title": "필리핀 항공, 인스타그램 팔로우 이벤트…경품으로 필리핀 왕복 항공권 ...",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "항공권은 경품, 인스타 이벤트",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-22",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-04",
+    "to": "2027-01-10"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "예약 마감 규칙 2027-01-10 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-22",
   "title": "카타르항공, 블랙프라이데이를 버건디로 물들이다…항공권 최대 20% 할인",
   "community": false,
   "ai": {
@@ -9660,132 +9792,6 @@
    "board": null,
    "pct": null,
    "price": 89200
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-09",
-  "title": "진에어, A321neo 첫 운항 개시...에어서울, ‘인천~다카마쓰’ 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어서울 인천~다카마쓰 특가 프로모션",
-   "airlines": [
-    "에어서울"
-   ],
-   "name": "인천~다카마쓰 특별 프로모션",
-   "book": null,
-   "board": null,
-   "price": 89200,
-   "trip": "편도",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 16,
-   "price": null
-  },
-  "diff": [
-   "할인율 규칙 16 / AI -",
-   "가격 규칙 - / AI 89200"
-  ]
- },
- {
-  "at": "2026-12-09",
-  "title": "또다시 찾아온 진에어 좌석팩 1만원 할 인쿠폰 이벤트",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "좌석팩 부가서비스 할인쿠폰",
-   "airlines": [
-    "진에어"
-   ],
-   "name": "좌석팩 1만원 할인쿠폰 이벤트",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-09",
-  "title": "2026 제주 항공 12월 앵콜특가 오늘 마감｜2027년 1~2월 일본 항공권 8만원대·할....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 항공권 앵콜특가",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "12월 앵콜특가",
-   "book": {
-    "from": "2026-12-07",
-    "to": "2026-12-09"
-   },
-   "board": null,
-   "price": 80000,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 80000
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-09"
-  ]
- },
- {
-  "at": "2026-12-09",
-  "title": "이스타항공 지바고 특가",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "이스타항공 특가 소식",
-   "airlines": [
-    "이스타항공"
-   ],
-   "name": "지바고 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-09",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
   },
   "diff": []
  }
