@@ -1,6 +1,76 @@
 [
  {
   "at": "2026-12-22",
+  "title": "에어서울 , 후쿠오카 93,200원부터! 크리스마스 선물 특가 (~12/25)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어서울 후쿠오카 특가 프로모션",
+   "airlines": [
+    "에어서울"
+   ],
+   "name": "크리스마스 선물 특가",
+   "book": {
+    "from": null,
+    "to": "2026-12-25"
+   },
+   "board": null,
+   "price": 93200,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-22",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-25"
+   },
+   "board": null,
+   "pct": null,
+   "price": 93200
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-22",
+  "title": "놀유니버스, '한 겹 더 깊은 싱가포르' 행사…항공권·숙소 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 1만원 할인 포함 행사",
+   "airlines": [],
+   "name": "한 겹 더 깊은 싱가포르",
+   "book": {
+    "from": null,
+    "to": "2027-02-01"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-22",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-02-01"
+   },
+   "board": null,
+   "pct": 50,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 50 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-22",
   "title": "이스타 항공 샤먼 특가 이벤트",
   "community": true,
   "ai": {
@@ -9740,71 +9810,6 @@
   "diff": [
    "AI: 특가 아님",
    "예약 마감 규칙 2027-01-10 / AI -"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "여기어때, 베이징 겨울 여행 할인 프로모션 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 3만원 즉시할인 포함",
-   "airlines": [],
-   "name": "베이징 겨울 여행 프로모션",
-   "book": {
-    "from": null,
-    "to": "2027-01-03"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2027-01-03"
-   },
-   "board": null,
-   "pct": 12,
-   "price": null
-  },
-  "diff": [
-   "할인율 규칙 12 / AI -"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "베이징 숙소 최대 13만원 할인 …여기어때, 겨울 여행 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "숙소 할인 중심 프로모션",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 7,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "할인율 규칙 7 / AI -"
   ]
  }
 ]
