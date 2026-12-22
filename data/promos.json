@@ -1,6 +1,394 @@
 {
  "items": [
   {
+   "id": "c:https://cafe.naver.com/bebettergirls/2105083|편도 219,900원부터! 에어부산 발리 항공권 특별 할인 프로모션 (~",
+   "kind": "airline",
+   "community": true,
+   "title": "편도 219,900원부터! 에어부산 발리 항공권 특별 할인 프로모션 (~12/21)",
+   "desc": "에어부산 발리 항공권 특별 할인 (~12/21) ▶이벤트기간 : 12/15(화) ~ 12/21(월) ▶탑승기간 : 12/15... 3/27(토) ▶대상노선 : 부산 - 발리 ▶편도총액 : 219,900원부터!",
+   "summary": [
+    "에어부산 발리 항공권 특별 할인 (~12/21) ▶이벤트기간 : 12/15(화) ~ 12/21(월) ▶탑승기간 : 12/15...",
+    "3/27(토) ▶대상노선 : 부산 - 발리 ▶편도총액 : 219,900원부터!…"
+   ],
+   "link": "https://cafe.naver.com/bebettergirls/2105083",
+   "source": "네이버 카페 · 체크인발리&싱가포르#발리여행,싱가폴여행,인도네시아여행 카페",
+   "date": "2026-12-15T05:01:00.395Z",
+   "found": "2026-12-15",
+   "cards": [],
+   "airlines": [
+    "BX"
+   ],
+   "countries": [
+    "인도네시아",
+    "일본",
+    "베트남"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": {
+    "amount": 219900,
+    "trip": "oneway"
+   },
+   "query": "에어부산 할인",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "에어부산 발리 항공권 특가 프로모션",
+    "airlines": [
+     "에어부산"
+    ],
+    "name": "에어부산 발리 항공권 특별 할인 프로모션",
+    "book": {
+     "from": "2026-12-15",
+     "to": "2026-12-21"
+    },
+    "board": {
+     "from": "2026-12-15",
+     "to": "2027-03-27"
+    },
+    "price": 219900,
+    "trip": "편도",
+    "pct": null,
+    "seoul": false,
+    "at": "2026-12-15",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-22T11:00:56.725Z",
+   "lastFound": "2026-12-22",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/tybwondergirl5/123140|에어부산 발리행 특가 1인 40만원대",
+     "kind": "airline",
+     "community": true,
+     "title": "에어부산 발리행 특가 1인 40만원대",
+     "desc": "꺄학~~!!! 대박대박 에어부산 발리행 특가 1인 40만원대 일하다가 갑자기 알림소리에 정신이 번뜩ㅎㅎ 1인 40중반이면 진짜 특가 인정이쥬~~ 내년초 잡으셔용ㅋㅋ.",
+     "summary": [
+      "꺄학~~!!! 대박대박 에어부산 발리행 특가 1인 40만원대 일하다가 갑자기 알림소리에 정신이 번뜩ㅎㅎ 1인 40중반이면 진짜 특가 인정이쥬~~ 내년초 잡으셔용ㅋㅋ."
+     ],
+     "link": "https://cafe.naver.com/tybwondergirl5/123140",
+     "source": "네이버 카페 · 베트남 디고-다낭나트랑자유여행,맛집,호텔,리조트,마사지,골프",
+     "date": "2026-12-15T08:02:08.889Z",
+     "found": "2026-12-15",
+     "cards": [],
+     "airlines": [
+      "BX"
+     ],
+     "countries": [
+      "인도네시아"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 400000,
+      "trip": "oneway?"
+     },
+     "query": "에어부산 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어부산 발리행 특가 공유",
+      "airlines": [
+       "에어부산"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": 400000,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-15",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/20daelee/957160|에어부산 , 올겨울 첫 온천여행, 마쓰야마 특가 (~12/21)",
+     "kind": "airline",
+     "community": true,
+     "title": "에어부산 , 올겨울 첫 온천여행, 마쓰야마 특가 (~12/21)",
+     "desc": "",
+     "link": "https://cafe.naver.com/20daelee/957160",
+     "source": "네이버 카페 · 체크인데이#일본여행,도쿄여행,후쿠오카여행,오사카,교토,삿포로",
+     "date": "2026-12-16T03:00:45.371Z",
+     "found": "2026-12-16",
+     "cards": [],
+     "airlines": [
+      "BX"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어부산 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어부산 마쓰야마 특가 프로모션",
+      "airlines": [
+       "에어부산"
+      ],
+      "name": "올겨울 첫 온천여행 마쓰야마 특가",
+      "book": {
+       "from": null,
+       "to": "2026-12-21"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1597|에어부산 다카마쓰 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "에어부산 다카마쓰 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1597",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-12-08T11:00:45.384Z",
+     "found": "2026-12-08",
+     "cards": [],
+     "airlines": [
+      "BX"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어부산 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어부산 다카마쓰 특가 소식",
+      "airlines": [
+       "에어부산"
+      ],
+      "name": "다카마쓰 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-08",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1199905|✈️ 에어부산 크리스마스 마켓 in 다카마쓰 프로모션 & 현지 혜택 모음",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 에어부산 크리스마스 마켓 in 다카마쓰 프로모션 & 현지 혜택 모음",
+     "desc": "에어부산 에서 부산 ~다카마쓰 노선 특가 와 함께 현지 크리스마스 마켓 및 다양한 여행 혜택을 진행한다고 합니다~ 겨울 다카마쓰 여행을 계획하시는 분들은 참고해 보세요! ✈️ 1.",
+     "summary": [
+      "에어부산 에서 부산 ~다카마쓰 노선 특가 와 함께 현지 크리스마스 마켓 및 다양한 여행 혜택을 진행한다고 합니다~ 겨울 다카마쓰 여행을 계획하시는 분들은 참고해 보세요! ✈️ 1."
+     ],
+     "link": "https://cafe.naver.com/grownman/1199905",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-09T03:00:45.693Z",
+     "found": "2026-12-09",
+     "cards": [],
+     "airlines": [
+      "BX"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어부산 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어부산 부산-다카마쓰 특가 프로모션",
+      "airlines": [
+       "에어부산"
+      ],
+      "name": "크리스마스 마켓 in 다카마쓰 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": false,
+      "at": "2026-12-09",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1201399|❤️❤️ 에어부산 굿바이 2026. 국내 프로모션❤️❤️",
+     "kind": "airline",
+     "community": true,
+     "title": "❤️❤️ 에어부산 굿바이 2026. 국내 프로모션❤️❤️",
+     "desc": "에어부산 에서 굿바이 2026 국내선 특가 프로모션이 떴어요 다낭 여행이후 잊고있었던 제주여행!!이런 특가 보면 제주를 오랫만에 가보고 싶으네요~ 방학다가오니.",
+     "summary": [
+      "에어부산 에서 굿바이 2026 국내선 특가 프로모션이 떴어요 다낭 여행이후 잊고있었던 제주여행!!이런 특가 보면 제주를 오랫만에 가보고 싶으네요~ 방학다가오니."
+     ],
+     "link": "https://cafe.naver.com/grownman/1201399",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-12T13:00:47.630Z",
+     "found": "2026-12-12",
+     "cards": [],
+     "airlines": [
+      "BX"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어부산 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어부산 국내선 특가 프로모션",
+      "airlines": [
+       "에어부산"
+      ],
+      "name": "굿바이 2026",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/promocode/60|에어부산 특가 항공권 12월 프로모션(마이리얼트립)",
+     "kind": "airline",
+     "community": true,
+     "title": "에어부산 특가 항공권 12월 프로모션(마이리얼트립)",
+     "desc": "에어부산 12월 특가 항공권 예약하기 (클릭!) 숙소와 렌터카 할인 , 그랩패스 및 일본 공항 면세점... 마이리얼트립 에어부산 특가 항공권 예약하기 (클릭!) 읽어 주셔서 감사합니다!",
+     "summary": [
+      "에어부산 12월 특가 항공권 예약하기 (클릭!) 숙소와 렌터카 할인 , 그랩패스 및 일본 공항 면세점...",
+      "마이리얼트립 에어부산 특가 항공권 예약하기 (클릭!) 읽어 주셔서 감사합니다!…"
+     ],
+     "link": "https://cafe.naver.com/promocode/60",
+     "source": "네이버 카페 · 코드의날",
+     "date": "2026-12-15T07:00:50.787Z",
+     "found": "2026-12-15",
+     "cards": [],
+     "airlines": [
+      "BX"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 할인코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어부산 12월 항공권 특가 프로모션",
+      "airlines": [
+       "에어부산"
+      ],
+      "name": "에어부산 12월 특가 항공권",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-15",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1691|에어부산 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "에어부산 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1691",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-12-22T11:00:56.725Z",
+     "found": "2026-12-22",
+     "cards": [],
+     "airlines": [
+      "BX"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어부산 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어부산 특가 소식",
+      "airlines": [
+       "에어부산"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-22",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/wjdrkrjqn/230188|부산 은행 에어부산 출석이벤트",
+     "kind": "airline",
+     "community": true,
+     "title": "부산 은행 에어부산 출석이벤트",
+     "desc": "[ 부산 은행] 에어부산 X 부산 은행 특별 프로모션 https://m.busanbank.co.kr/q/iqVEotfyeQjMOghcCDoQ.",
+     "summary": [
+      "[ 부산 은행] 에어부산 X 부산 은행 특별 프로모션 https://m.busanbank.co.kr/q/iqVEotfyeQjMOghcCDoQ."
+     ],
+     "link": "https://cafe.naver.com/wjdrkrjqn/230188",
+     "source": "네이버 카페 · 정가를 거부하는 사람들 (알뜰폰, 절약, 재테크)",
+     "date": "2026-12-14T03:00:44.525Z",
+     "found": "2026-12-14",
+     "cards": [],
+     "airlines": [
+      "BX"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어부산 프로모션",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "은행 출석이벤트, 항공권 운임할인 아님",
+      "airlines": [
+       "에어부산"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-14",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
    "id": "c:https://cafe.naver.com/grownman/1207421|✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 21일[월] ▶",
    "kind": "airline",
    "community": true,
@@ -22615,357 +23003,6 @@
       "pct": null,
       "seoul": null,
       "at": "2026-12-16",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
-   "id": "c:https://cafe.naver.com/bebettergirls/2105083|편도 219,900원부터! 에어부산 발리 항공권 특별 할인 프로모션 (~",
-   "kind": "airline",
-   "community": true,
-   "title": "편도 219,900원부터! 에어부산 발리 항공권 특별 할인 프로모션 (~12/21)",
-   "desc": "에어부산 발리 항공권 특별 할인 (~12/21) ▶이벤트기간 : 12/15(화) ~ 12/21(월) ▶탑승기간 : 12/15... 3/27(토) ▶대상노선 : 부산 - 발리 ▶편도총액 : 219,900원부터!",
-   "summary": [
-    "에어부산 발리 항공권 특별 할인 (~12/21) ▶이벤트기간 : 12/15(화) ~ 12/21(월) ▶탑승기간 : 12/15...",
-    "3/27(토) ▶대상노선 : 부산 - 발리 ▶편도총액 : 219,900원부터!…"
-   ],
-   "link": "https://cafe.naver.com/bebettergirls/2105083",
-   "source": "네이버 카페 · 체크인발리&싱가포르#발리여행,싱가폴여행,인도네시아여행 카페",
-   "date": "2026-12-15T05:01:00.395Z",
-   "found": "2026-12-15",
-   "cards": [],
-   "airlines": [
-    "BX"
-   ],
-   "countries": [
-    "인도네시아",
-    "일본",
-    "베트남"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": {
-    "amount": 219900,
-    "trip": "oneway"
-   },
-   "query": "에어부산 할인",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "에어부산 발리 항공권 특가 프로모션",
-    "airlines": [
-     "에어부산"
-    ],
-    "name": "에어부산 발리 항공권 특별 할인 프로모션",
-    "book": {
-     "from": "2026-12-15",
-     "to": "2026-12-21"
-    },
-    "board": {
-     "from": "2026-12-15",
-     "to": "2027-03-27"
-    },
-    "price": 219900,
-    "trip": "편도",
-    "pct": null,
-    "seoul": false,
-    "at": "2026-12-15",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-16T03:00:45.371Z",
-   "lastFound": "2026-12-16",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/tybwondergirl5/123140|에어부산 발리행 특가 1인 40만원대",
-     "kind": "airline",
-     "community": true,
-     "title": "에어부산 발리행 특가 1인 40만원대",
-     "desc": "꺄학~~!!! 대박대박 에어부산 발리행 특가 1인 40만원대 일하다가 갑자기 알림소리에 정신이 번뜩ㅎㅎ 1인 40중반이면 진짜 특가 인정이쥬~~ 내년초 잡으셔용ㅋㅋ.",
-     "summary": [
-      "꺄학~~!!! 대박대박 에어부산 발리행 특가 1인 40만원대 일하다가 갑자기 알림소리에 정신이 번뜩ㅎㅎ 1인 40중반이면 진짜 특가 인정이쥬~~ 내년초 잡으셔용ㅋㅋ."
-     ],
-     "link": "https://cafe.naver.com/tybwondergirl5/123140",
-     "source": "네이버 카페 · 베트남 디고-다낭나트랑자유여행,맛집,호텔,리조트,마사지,골프",
-     "date": "2026-12-15T08:02:08.889Z",
-     "found": "2026-12-15",
-     "cards": [],
-     "airlines": [
-      "BX"
-     ],
-     "countries": [
-      "인도네시아"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 400000,
-      "trip": "oneway?"
-     },
-     "query": "에어부산 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어부산 발리행 특가 공유",
-      "airlines": [
-       "에어부산"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": 400000,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-15",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/20daelee/957160|에어부산 , 올겨울 첫 온천여행, 마쓰야마 특가 (~12/21)",
-     "kind": "airline",
-     "community": true,
-     "title": "에어부산 , 올겨울 첫 온천여행, 마쓰야마 특가 (~12/21)",
-     "desc": "",
-     "link": "https://cafe.naver.com/20daelee/957160",
-     "source": "네이버 카페 · 체크인데이#일본여행,도쿄여행,후쿠오카여행,오사카,교토,삿포로",
-     "date": "2026-12-16T03:00:45.371Z",
-     "found": "2026-12-16",
-     "cards": [],
-     "airlines": [
-      "BX"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어부산 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어부산 마쓰야마 특가 프로모션",
-      "airlines": [
-       "에어부산"
-      ],
-      "name": "올겨울 첫 온천여행 마쓰야마 특가",
-      "book": {
-       "from": null,
-       "to": "2026-12-21"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1597|에어부산 다카마쓰 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "에어부산 다카마쓰 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1597",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-12-08T11:00:45.384Z",
-     "found": "2026-12-08",
-     "cards": [],
-     "airlines": [
-      "BX"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어부산 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어부산 다카마쓰 특가 소식",
-      "airlines": [
-       "에어부산"
-      ],
-      "name": "다카마쓰 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-08",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1199905|✈️ 에어부산 크리스마스 마켓 in 다카마쓰 프로모션 & 현지 혜택 모음",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 에어부산 크리스마스 마켓 in 다카마쓰 프로모션 & 현지 혜택 모음",
-     "desc": "에어부산 에서 부산 ~다카마쓰 노선 특가 와 함께 현지 크리스마스 마켓 및 다양한 여행 혜택을 진행한다고 합니다~ 겨울 다카마쓰 여행을 계획하시는 분들은 참고해 보세요! ✈️ 1.",
-     "summary": [
-      "에어부산 에서 부산 ~다카마쓰 노선 특가 와 함께 현지 크리스마스 마켓 및 다양한 여행 혜택을 진행한다고 합니다~ 겨울 다카마쓰 여행을 계획하시는 분들은 참고해 보세요! ✈️ 1."
-     ],
-     "link": "https://cafe.naver.com/grownman/1199905",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-09T03:00:45.693Z",
-     "found": "2026-12-09",
-     "cards": [],
-     "airlines": [
-      "BX"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어부산 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어부산 부산-다카마쓰 특가 프로모션",
-      "airlines": [
-       "에어부산"
-      ],
-      "name": "크리스마스 마켓 in 다카마쓰 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": false,
-      "at": "2026-12-09",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1201399|❤️❤️ 에어부산 굿바이 2026. 국내 프로모션❤️❤️",
-     "kind": "airline",
-     "community": true,
-     "title": "❤️❤️ 에어부산 굿바이 2026. 국내 프로모션❤️❤️",
-     "desc": "에어부산 에서 굿바이 2026 국내선 특가 프로모션이 떴어요 다낭 여행이후 잊고있었던 제주여행!!이런 특가 보면 제주를 오랫만에 가보고 싶으네요~ 방학다가오니.",
-     "summary": [
-      "에어부산 에서 굿바이 2026 국내선 특가 프로모션이 떴어요 다낭 여행이후 잊고있었던 제주여행!!이런 특가 보면 제주를 오랫만에 가보고 싶으네요~ 방학다가오니."
-     ],
-     "link": "https://cafe.naver.com/grownman/1201399",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-12T13:00:47.630Z",
-     "found": "2026-12-12",
-     "cards": [],
-     "airlines": [
-      "BX"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어부산 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어부산 국내선 특가 프로모션",
-      "airlines": [
-       "에어부산"
-      ],
-      "name": "굿바이 2026",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/promocode/60|에어부산 특가 항공권 12월 프로모션(마이리얼트립)",
-     "kind": "airline",
-     "community": true,
-     "title": "에어부산 특가 항공권 12월 프로모션(마이리얼트립)",
-     "desc": "에어부산 12월 특가 항공권 예약하기 (클릭!) 숙소와 렌터카 할인 , 그랩패스 및 일본 공항 면세점... 마이리얼트립 에어부산 특가 항공권 예약하기 (클릭!) 읽어 주셔서 감사합니다!",
-     "summary": [
-      "에어부산 12월 특가 항공권 예약하기 (클릭!) 숙소와 렌터카 할인 , 그랩패스 및 일본 공항 면세점...",
-      "마이리얼트립 에어부산 특가 항공권 예약하기 (클릭!) 읽어 주셔서 감사합니다!…"
-     ],
-     "link": "https://cafe.naver.com/promocode/60",
-     "source": "네이버 카페 · 코드의날",
-     "date": "2026-12-15T07:00:50.787Z",
-     "found": "2026-12-15",
-     "cards": [],
-     "airlines": [
-      "BX"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 할인코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "에어부산 12월 항공권 특가 프로모션",
-      "airlines": [
-       "에어부산"
-      ],
-      "name": "에어부산 12월 특가 항공권",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-15",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/wjdrkrjqn/230188|부산 은행 에어부산 출석이벤트",
-     "kind": "airline",
-     "community": true,
-     "title": "부산 은행 에어부산 출석이벤트",
-     "desc": "[ 부산 은행] 에어부산 X 부산 은행 특별 프로모션 https://m.busanbank.co.kr/q/iqVEotfyeQjMOghcCDoQ.",
-     "summary": [
-      "[ 부산 은행] 에어부산 X 부산 은행 특별 프로모션 https://m.busanbank.co.kr/q/iqVEotfyeQjMOghcCDoQ."
-     ],
-     "link": "https://cafe.naver.com/wjdrkrjqn/230188",
-     "source": "네이버 카페 · 정가를 거부하는 사람들 (알뜰폰, 절약, 재테크)",
-     "date": "2026-12-14T03:00:44.525Z",
-     "found": "2026-12-14",
-     "cards": [],
-     "airlines": [
-      "BX"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어부산 프로모션",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "은행 출석이벤트, 항공권 운임할인 아님",
-      "airlines": [
-       "에어부산"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-14",
       "model": "deepseek-v4-flash"
      }
     }
@@ -62143,24 +62180,24 @@
    "lastFound": "2026-11-26"
   }
  ],
- "updated": "2026-12-22T09:36:41.928Z",
- "runs": 593,
+ "updated": "2026-12-22T11:00:56.725Z",
+ "runs": 594,
  "checked": {
-  "베트남": "2026-12-22T09:36:41.928Z",
-  "태국": "2026-12-22T09:36:41.928Z",
-  "필리핀": "2026-12-22T09:36:41.928Z",
-  "인도네시아": "2026-12-22T09:36:41.928Z",
-  "말레이시아": "2026-12-22T09:36:41.928Z",
-  "싱가포르": "2026-12-22T09:36:41.928Z",
-  "일본": "2026-12-22T09:36:41.928Z",
-  "대만": "2026-12-22T09:36:41.928Z",
-  "홍콩": "2026-12-22T09:36:41.928Z",
-  "마카오": "2026-12-22T09:36:41.928Z",
-  "중국": "2026-12-22T09:36:41.928Z",
-  "미국령": "2026-12-22T09:36:41.928Z",
-  "미국": "2026-12-22T09:36:41.928Z"
+  "베트남": "2026-12-22T11:00:56.725Z",
+  "태국": "2026-12-22T11:00:56.725Z",
+  "필리핀": "2026-12-22T11:00:56.725Z",
+  "인도네시아": "2026-12-22T11:00:56.725Z",
+  "말레이시아": "2026-12-22T11:00:56.725Z",
+  "싱가포르": "2026-12-22T11:00:56.725Z",
+  "일본": "2026-12-22T11:00:56.725Z",
+  "대만": "2026-12-22T11:00:56.725Z",
+  "홍콩": "2026-12-22T11:00:56.725Z",
+  "마카오": "2026-12-22T11:00:56.725Z",
+  "중국": "2026-12-22T11:00:56.725Z",
+  "미국령": "2026-12-22T11:00:56.725Z",
+  "미국": "2026-12-22T11:00:56.725Z"
  },
- "auto": "2026-12-22T09:36:41.928Z",
+ "auto": "2026-12-22T11:00:56.725Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -62373,37 +62410,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "gedconsulting/34135",
-   "worldtravelcafe/1174609",
-   "antiphilippines/652978",
-   "vainwithzeus/43536",
-   "yamipapa/6510",
-   "browndcimj/3407",
-   "notj2/39199",
-   "notj2/39115",
-   "ipfc/77009",
-   "reslrlng/10847",
-   "notj2/38951",
-   "joonggonara/1139452839",
-   "notj2/38730",
-   "notj2/38655",
-   "notj2/38528",
-   "hello6grade3class/40418",
-   "redgx7zk/345",
-   "pilote/53725",
-   "ipfc/77026",
-   "notj2/39061",
-   "notj2/38961",
-   "ipfc/76813",
-   "reslrlng/10697",
-   "ipfc/76591",
-   "reslrlng/10566",
-   "ipfc/76988",
-   "worldtravelcafe/1174637",
-   "worldtravelcafe/1174638",
-   "worldtravelcafe/1174636",
-   "worldtravelcafe/1174633",
-   "tybwondergirl5/122473",
    "worldtravelcafe/1174623",
    "worldtravelcafe/1174622",
    "cafec/451104",
@@ -68372,7 +68378,38 @@
    "feelchina/10793",
    "dgmom365/7474054",
    "chinatripatoz/34606",
-   "loveald/2718"
+   "loveald/2718",
+   "yongchondown/192871",
+   "dgmom365/7474264",
+   "2266734/137324",
+   "worldtravelcafe/1177674",
+   "worldtravelcafe/1177672",
+   "smartravelapp/1684",
+   "worldtravelcafe/1177652",
+   "zmzm6506/98291",
+   "zzop/4401019",
+   "mindy7857/5594683",
+   "loyaltylife/378495",
+   "maldivesicon/11985",
+   "promocode/41",
+   "dealcode/463",
+   "linhr/62056",
+   "010freebaram/280908",
+   "jejusch/160167",
+   "airplanetiket/1691",
+   "steamindiegame/22308140",
+   "waateam/168297",
+   "jjambbongstory/122803",
+   "freestudytrip/25825",
+   "joonggonara/1139933768",
+   "howoncnc/5156",
+   "ystongtong/13940",
+   "imsanbu/80801621",
+   "qqqsign/116",
+   "joonggonara/1139933052",
+   "kat500/182784",
+   "forstocktraders/5832",
+   "songtifragile/6335"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"

@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-22",
+  "title": "에어부산 특가",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 특가 소식",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-22",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-22",
   "title": "이스타 항공 중국 샤먼 특가 이벤트",
   "community": true,
   "ai": {
@@ -9754,37 +9783,6 @@
    "trip": null,
    "pct": null,
    "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "필리핀 항공, 신년 맞아 SNS 참여형 'Tag & Go' 항공권 프로모션 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공권 추첨 경품 이벤트",
-   "airlines": [
-    "필리핀항공"
-   ],
-   "name": "Tag & Go",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
    "at": "2026-12-10",
    "model": "deepseek-v4-flash"
   },
