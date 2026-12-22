@@ -1,6 +1,70 @@
 {
  "items": [
   {
+   "id": "https://www.thebigdata.co.kr/view.php|NOL, 싱가포르 관광기관과 맞손... 항공권 ·현지 체험 등 할인",
+   "kind": "airline",
+   "title": "NOL, 싱가포르 관광기관과 맞손... 항공권 ·현지 체험 등 할인",
+   "desc": "깊은 싱가포르 ’ 프로모션 을 진행한다고 22일 밝혔다. 이번 프로모션 에서는 싱가포르 의 신규 관광시설부터... 항공권 과 숙박시설, 현지 관광 상품에 대한 할인 혜택도 마련했다. 싱가포르 노선 왕복 항공권 은 1만원, 현지...",
+   "summary": [
+    "깊은 싱가포르 ’ 프로모션 을 진행한다고 22일 밝혔다.",
+    "항공권 과 숙박시설, 현지 관광 상품에 대한 할인 혜택도 마련했다.",
+    "싱가포르 노선 왕복 항공권 은 1만원, 현지…"
+   ],
+   "link": "https://www.thebigdata.co.kr/view.php?ud=2026122208501816290a47484cf8_23",
+   "source": "네이버 뉴스",
+   "date": "2026-12-22T00:08:00.000Z",
+   "found": "2026-12-22",
+   "cards": [],
+   "airlines": [],
+   "countries": [
+    "싱가포르",
+    "홍콩",
+    "마카오"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": {
+    "amount": 10000,
+    "trip": "round"
+   },
+   "query": "싱가포르 항공권 {특가말}",
+   "bodyAt": "2026-12-22",
+   "body": [
+    "이번 프로모션에서는 싱가포르의 신규 관광시설부터 현지 생활과 문화를 체험할 수 있는 지역까지 다양한 여행지를 소개한다.",
+    "싱가포르 노선 왕복 항공권은 1만원, 현지 숙소는 최대 6만원 할인한다.",
+    "매주 화요일 오전 10시에는 만다이 야생동물 공원 전용 50% 할인 쿠폰을 선착순으로 발급한다.",
+    "만다이 야생동물 공원 7% 할인 쿠폰과 주요 관광 명소 입장권 5%, 현지 투어 프로그램 10% 할인 쿠폰도 제공한다.",
+    "이번 프로모션은 내년 2월 1일까지 진행된다.",
+    "항공권 할인 혜택은 내년 2월 28일까지 탑승하는 일정에 적용된다.",
+    "한편 NOL은 최근 홍콩관광청과도 손잡고 내년 3월 14일까지 마카오와 홍콩을 연계한 여행 프로모션을 진행한다.",
+    "NOL에서 한국발 마카오행 항공권과 홍콩 숙소를 1박 이상 예약한 대한민국 여권 소지 고객에게 마카오와 홍콩을 오가는 터보젯 이코노미 클래스 왕복 페리 티켓을 선착순으로 무료 제공한다는 방침이다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "항공권 1만원 할인 포함 프로모션",
+    "airlines": [],
+    "name": "깊은 싱가포르 프로모션",
+    "book": {
+     "from": null,
+     "to": "2027-02-01"
+    },
+    "board": {
+     "from": null,
+     "to": "2027-02-28"
+    },
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-22",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-22T00:08:00.000Z",
+   "lastFound": "2026-12-22",
+   "notified": "2026-12-22"
+  },
+  {
    "id": "c:https://cafe.naver.com/grownman/1207421|✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 21일[월] ▶",
    "kind": "airline",
    "community": true,
@@ -3855,6 +3919,905 @@
       "at": "2026-12-21",
       "model": "deepseek-v4-flash"
      }
+    }
+   ]
+  },
+  {
+   "id": "ZMcVRNZnAzMXBJVU9YeF9fTlhMN2NIWF9kZGFESlRrcjV1X290bFRHVEVuTnk0QTllVFA5VDQ1XzRUS0I1NjFISXI0T1hTZmtmbkhFcnh1YUJrdUtPaFAtYg|트리니티항공 동남아 이코노미 최대 12% 할인…국제선 3만원 쿠폰은 60",
+   "kind": "airline",
+   "title": "트리니티항공 동남아 이코노미 최대 12% 할인…국제선 3만원 쿠폰은 60만원부터",
+   "desc": "트리니티항공 동남아 이코노미 최대 12% 할인…국제선 3만원 쿠폰은 60만원부터 여행픽",
+   "summary": [
+    "트리니티항공 동남아 이코노미 최대 12% 할인…국제선 3만원 쿠폰은 60만원부터 여행픽…"
+   ],
+   "link": "https://www.thetrippick.com/news/articleView.html?idxno=4862",
+   "source": "여행픽",
+   "date": "2026-12-21T09:00:00.000Z",
+   "found": "2026-12-22",
+   "cards": [],
+   "airlines": [
+    "TW",
+    "YP",
+    "BX"
+   ],
+   "countries": [
+    "일본",
+    "필리핀",
+    "베트남",
+    "중국",
+    "인도네시아",
+    "싱가포르",
+    "대만",
+    "홍콩",
+    "미국"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 600000,
+    "trip": "oneway?"
+   },
+   "query": "트리니티항공 {특가말}",
+   "bodyAt": "2026-12-22",
+   "body": [
+    "트리니티항공 동남아 이코노미 최대 12% 할인…국제선 3만원 쿠폰은 60만원부터",
+    "2026.12.21 18:00",
+    "트리니티항공의 ‘2026년 연말 감사제’는 동남아 이코노미 운임을 최대 12% 할인하지만, 국제선 쿠폰에는 금액과 탑승일 조건이 따로 붙습니다.",
+    "예컨대 1월 4일 출발편은 결제액이 60만원을 넘더라도 이 행사의 3만원 쿠폰 대상이 아닙니다.",
+    "12월에 사고 2월까지 타는 겨울 항공권입니다",
+    "판매 기간은 2026년 12월 20~31일, 행사 탑승 기간은 12월 20일부터 2027년 2월 28일까지입니다.",
+    "트리니티항공 공식 홈페이지·모바일 웹·앱에서 진행되며, 행사 페이지의 ‘항공권 예매하기’로 들어가면 할인코드 DEC26이 적용된 검색 화면으로 연결됩니다.",
+    "동남아는 이코노미 12%, 비즈니스는 2%가 상한입니다",
+    "이코노미의 지역별 최대 할인율은 동남아 12%, 일본 8%, 호주·캐나다 7%, 동북아와 유럽이 각각 6%입니다.",
+    "비즈니스는 일본 최대 6%, 호주·캐나다 3%, 동남아와 유럽 2%로 다릅니다.",
+    "동남아 이코노미의 12%를 다른 등급이나 왕복 결제 총액 전체에 곱해서 예산을 잡으면 차이가 생깁니다.",
+    "30만원부터 1만5천원, 60만원부터 3만원입니다",
+    "국제선 30만원 이상 결제용 쿠폰은 1만5천원, 60만원 이상 결제용은 3만원입니다.",
+    "60만원 조건을 채웠다고 두 쿠폰을 더해 4만5천원을 할인받는 방식은 아닙니다.",
+    "쿠폰 제외일과 2월 말의 안내 차이를 확인합니다",
+    "행사 페이지에 명시된 쿠폰 제외 탑승일은 12월 24~25일, 12월 31일~2027년 1월 4일, 2월 5~10일입니다.",
+    "쿠폰 탑승 마감은 행사 본문에 2월 21일, 공식 쿠폰북의 두 쿠폰에는 2월 28일로 다르게 표시됩니다.",
+    "따라서 2월 22~28일에 탑승한다면 할인액을 예산에서 미리 빼지 말고 해당 여정의 결제 화면에서 적용 여부를 확인해야 합니다.",
+    "개인 사정으로 예약을 취소하면 사용한 쿠폰은 돌아오지 않으며, 취소 수수료도 발생할 수 있습니다.",
+    "출발 전에 취소하지 않고 탑승하지 않으면 국제선 노쇼 수수료는 성인·소아에게 동일하게 부과되고 유아는 제외됩니다.",
+    "공식 홈페이지·앱에서 12월 31일까지 판매하는 연말 감사제인지 확인합니다.",
+    "할인코드가 적용된 노선·좌석 등급별 운임과 최종 결제액을 봅니다.",
+    "국제선 30만원·60만원 결제 조건과 적용 가능한 쿠폰 한 장을 확인합니다.",
+    "12월 24~25일, 12월 31일~1월 4일, 2월 5~10일은 쿠폰 제외일입니다.",
+    "2월 22~28일 탑승분은 공식 안내가 달라 쿠폰 할인을 미리 확정하지 않습니다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "트리니티항공 연말 감사제 운임 할인",
+    "airlines": [
+     "트리니티항공"
+    ],
+    "name": "2026년 연말 감사제",
+    "book": {
+     "from": "2026-12-20",
+     "to": "2026-12-31"
+    },
+    "board": {
+     "from": "2026-12-20",
+     "to": "2027-02-28"
+    },
+    "price": null,
+    "trip": null,
+    "pct": 12,
+    "seoul": null,
+    "at": "2026-12-22",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-21T09:00:00.000Z",
+   "lastFound": "2026-12-22",
+   "more": [
+    {
+     "id": "https://www.todaymild.com/news/articleView.html|트리니티항공 '해외 노선 얼리버드 프로모션' 실시",
+     "kind": "airline",
+     "title": "트리니티항공 '해외 노선 얼리버드 프로모션' 실시",
+     "desc": "[마일드경제 문서영 기자] 트리니티항공이 오는 20일까지 공식 홈페이지 및 모바일 앱(웹)을 통해 해외 노선을 대상으로 ‘국제선 얼리버드 프로모션’을 실시한다고 12일 밝혔다.이번 프로모션은 다가오는 2027년 해외여행을 미리 준비하는 고객을 위해 마련됐다. 탑승 기간은 일부기간을 제 ...",
+     "summary": [
+      "트리니티항공이 오는 20일까지 공식 홈페이지 및 모바일 앱(웹)을 통해 해외 노선을 대상으로 ‘국제선 얼리버드 프로모션’을 실시한다고 12일 밝혔다.",
+      "이번 프로모션은 다가오는 2027년 해외여행을 미리 준비하는 고객을 위해 마련됐다.",
+      "탑승 기간은 일부기간을 제…"
+     ],
+     "link": "https://www.todaymild.com/news/articleView.html?idxno=42328",
+     "source": "마일드경제",
+     "date": "2026-12-12T07:59:00.000Z",
+     "found": "2026-12-13",
+     "cards": [],
+     "airlines": [
+      "TW",
+      "YP",
+      "BX"
+     ],
+     "countries": [
+      "일본",
+      "필리핀",
+      "베트남",
+      "중국",
+      "인도네시아",
+      "싱가포르",
+      "대만",
+      "홍콩",
+      "미국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-13",
+     "body": [
+      "[마일드경제 문서영 기자] 트리니티항공이 오는 20일까지 공식 홈페이지 및 모바일 앱(웹)을 통해 해외 노선을 대상으로 ‘국제선 얼리버드 프로모션’을 실시한다고 12일 밝혔다.",
+      "이번 프로모션은 다가오는 2027년 해외여행을 미리 준비하는 고객을 위해 마련됐다.",
+      "탑승 기간은 일부기간을 제외한 2027년 3월 1일~10월 30일까지이며, △일본 △동남아 △중화권 △호주 △유럽 △미주 등 트리니티항공이 운항하는 주요 해외 노선을 대상으로 진행된다.",
+      "트리니티항공은 이번 프로모션에서 예매 단계에서 즉시 적용 가능한 얼리버드 할인코드 ‘DEC26’을 제공한다.",
+      "항공권 예약 시 할인코드를 입력하면 노선과 탑승 기간, 운임 종류에 따라 최대 14% 까지 운임 할인을 받을 수 있으며, 해외 노선 결제 금액 구간별로 최대 4만 원의 얼리버드 쿠폰도 추가로 증정해 실질적인 구매 혜택을 더했다.",
+      "트리니티항공의 탑승객이라면 항공권 예매와 더불어 여행 전후로 활용할 수 있는 다양한 제휴 혜택을 누릴 수 있다.",
+      "이와 함께 소노트리니티그룹 트리니티항공은 홈페이지 신규 회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 △발권 수수료 면제 △특가 알림 서비스 △회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영하고 있다.",
+      "트리니티항공 관계자는 “미리 해외여행을 계획하시는 고객분들께 폭넓은 선택지와 합리적인 운임을 제공하고자 이번 프로모션을 기획했다”며 “앞으로도 철저한 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 다양한 혜택과 서비스를 지속적으로 선보이겠다”고 전했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 얼리버드 운임 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "국제선 얼리버드 프로모션",
+      "book": {
+       "from": "2026-12-12",
+       "to": "2026-12-20"
+      },
+      "board": {
+       "from": "2027-03-01",
+       "to": "2027-10-30"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 14,
+      "seoul": null,
+      "at": "2026-12-13",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "VHlhQWZsMk02NERtTVpGTmJjcW50TmZWQlNUOGJCTUZkVDJNR2dXU19USzhrYkMzaU13OTh6Yll3a2ZvTWtPeG9KemphTW9renFvTzNEdGQxU3B2dU15Vldf|트리니티항공, 부산 등 지방출발 항공편 할인 프로모션",
+     "kind": "airline",
+     "title": "트리니티항공, 부산 등 지방출발 항공편 할인 프로모션",
+     "desc": "트리니티항공, 부산 등 지방출발 항공편 할인 프로모션 부산일보",
+     "summary": [
+      "트리니티항공, 부산 등 지방출발 항공편 할인 프로모션 부산일보…"
+     ],
+     "link": "https://www.busan.com/view/busan/view.php?code=2026121509325919165",
+     "source": "부산일보",
+     "date": "2026-12-15T00:34:00.000Z",
+     "found": "2026-12-15",
+     "cards": [],
+     "airlines": [
+      "TW",
+      "YP",
+      "BX"
+     ],
+     "countries": [
+      "일본",
+      "필리핀",
+      "베트남",
+      "중국",
+      "인도네시아",
+      "싱가포르",
+      "대만",
+      "홍콩",
+      "미국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-15",
+     "body": [
+      "트리니티항공, 부산 등 지방출발 항공편 할인 프로모션",
+      "최대 2만 원 즉기 할인 혜택",
+      "트리니티항공이 지방출발 항공편 대상 할인 프로모션을 진행한다.",
+      "트리니티항공 제공.",
+      "트리니티항공이 부산 등 지방공항 출발 항공편을 이용하는 승객을 위한 ‘우리 동네 할인’ 프로모션을 선보인다.",
+      "트리니티항공은 오는 23일까지 자사 공식 홈페이지와 모바일 앱(웹)에서 우리 동네 할인을 진행한다고 15일 밝혔다.",
+      "탑승 기간은 내년 2월 28일까지고 성수기 등 일부 기간은 제외된다.",
+      "프로모션 기간 중 해당 노선 항공권을 예매하는 승객은 트리니티항공 이벤트 페이지에서 제공하는 노선별 전용 할인 쿠폰을 내려받아 결제 단계에서 사용할 수 있다.",
+      "각 지역 거점 공항에서 출발하는 국내선과 국제선 여정에 적용되며, 선택 노선과 결제 금액 구간에 따라 최대 2만 원까지 즉시 할인 혜택이 제공된다.",
+      "트리니티항공은 지방 공항을 중심으로 다변화된 노선망을 구축, 지역 주민의 이동 편의를 지속적으로 높이는 데 주력하고 있다고 강조했다.",
+      "트리니티항공 관계자는 “지역 공항을 이용하시는 고객분들을 위해 이번 프로모션을 준비했다”며 “앞으로도 안전 운항을 최우선으로 하여 다양한 부분에서 고객 만족도를 높일 수 있는 차별화된 서비스를 이어가겠다”고 전했다.",
+      "한편 트리니티항공은 오는 20일 해외 노선을 대상으로 ‘국제선 얼리버드 프로모션’도 진행한다.",
+      "내년 해외여행을 미리 준비하는 승객을 위한 얼리버드 프로모션의 탑승 기간은 내년 3월 1일부터 10월 30일까지(일부 기간 제외)다.",
+      "트리니티항공은 이번 프로모션에서 예매 단계에서 즉시 적용 가능한 얼리버드 할인코드 ‘DEC26’을 제공한다.",
+      "항공권 예약 시 할인코드를 입력하면 노선과 탑승 기간, 운임 종류에 따라 최대 14% 까지 운임 할인을 받을 수 있고 해외 노선 결제 금액 구간별로 최대 4만 원의 얼리버드 쿠폰도 추가로 증정한다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "지방출발 항공편 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "우리 동네 할인",
+      "book": {
+       "from": "2026-12-15",
+       "to": "2026-12-23"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": false,
+      "at": "2026-12-15",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://news.tf.co.kr/read/economy/2395826.htm|트리니티항공, 연말연초 해외여행객 대상 '항공권 할인' 나서",
+     "kind": "airline",
+     "title": "트리니티항공, 연말연초 해외여행객 대상 '항공권 할인' 나서",
+     "desc": "항공권 예매 단계에서 즉시 사용 가능한 할인코드 'DEC26'을 입력하면 최대 12% 할인 혜택을 받을 수 있다. 항공권 예매 시 해당 코드를 적용하면 운임 종류, 탑승 기간, 노선에 따라 할인 혜택이 적용된다. 일부 노선은 비즈니스석 할인까지 포함해 고객 선택의 폭을 한층 넓혔다.",
+     "summary": [
+      "항공권 예매 단계에서 즉시 사용 가능한 할인코드 'DEC26'을 입력하면 최대 12% 할인 혜택을 받을 수 있다.",
+      "항공권 예매 시 해당 코드를 적용하면 운임 종류, 탑승 기간, 노선에 따라 할인 혜택이 적용된다.",
+      "일부 노선은 비즈니스석 할인까지 포함해 고객 선택의 폭을 한층 넓혔다."
+     ],
+     "link": "https://news.tf.co.kr/read/economy/2395826.htm",
+     "source": "더팩트",
+     "date": "2026-12-01T11:39:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "항공권 예매 단계에서 즉시 사용 가능한 할인코드 'DEC26'을 입력하면 최대 12% 할인 혜택을 받을 수 있다.",
+      "항공권 예매 시 해당 코드를 적용하면 운임 종류, 탑승 기간, 노선에 따라 할인 혜택이 적용된다.",
+      "일부 노선은 비즈니스석 할인까지 포함해 고객 선택의 폭을 한층 넓혔다.",
+      "해외 노선 항공권 결제 시 금액 구간별로 최대 3만 원의 추가 할인 쿠폰을 증정하며 결제 단계에서 쿠폰을 내려받아 즉시 적용할 수 있다.",
+      "트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다\"고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "8-%EB%85%B8%EC%84%A0-%ED%95%AD%EA%B3%B5%EA%B6%8C-%ED%95%A0%EC%9D%B8-%EC%8F%9C%EB%8B%A4-%EC%B5%9C%EB%8C%80-12/ar-AA2iErke|트리니티항공, 해외 노선 항공권 할인 쏜다… 최대 12%",
+     "kind": "airline",
+     "title": "트리니티항공, 해외 노선 항공권 할인 쏜다… 최대 12%",
+     "desc": "트리니티항공이 13일까지 해외 노선을 대상으로 최대 12% 할인된 가격에 항공권을 제공한다. 2일 트리니티항공에 따르면 이번 프로모션은 탑승 기간은 내년 2월28일까지다. 항공권 예매 시 할인코드 DEC26을 입력하면 최대 12% 할인 혜택을 받을 수 있다. 결제 금액에 따라 추가로 사용할 수 있는 할인 쿠폰도 제공된다. 항공권 결제 시 금액 구간별로 최대 ...",
+     "summary": [
+      "트리니티항공이 13일까지 해외 노선을 대상으로 최대 12% 할인된 가격에 항공권을 제공한다.",
+      "2일 트리니티항공에 따르면 이번 프로모션은 탑승 기간은 내년 2월28일까지다.",
+      "항공권 예매 시 할인코드 DEC26을 입력하면 최대 12% 할인 혜택을 받을 수 있다."
+     ],
+     "link": "https://www.msn.com/ko-kr/travel/%ED%95%AD%EA%B3%B5-%EC%97%AC%ED%96%89/%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%ED%95%B4%EC%99%B8-%EB%85%B8%EC%84%A0-%ED%95%AD%EA%B3%B5%EA%B6%8C-%ED%95%A0%EC%9D%B8-%EC%8F%9C%EB%8B%A4-%EC%B5%9C%EB%8C%80-12/ar-AA2iErke",
+     "source": "뉴시스 on MSN",
+     "date": "2026-12-01T15:38:36.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW",
+      "YP",
+      "BX"
+     ],
+     "countries": [
+      "필리핀",
+      "베트남",
+      "일본",
+      "중국",
+      "인도네시아",
+      "싱가포르",
+      "대만",
+      "홍콩",
+      "미국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 해외노선 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "lpdGlkQWlpaTB2RkRRbUlyUktQMmpFMjJSSFdaQjBxRE1BMWhneU5MVTFLcGduVWZPVDdTczE4Q01zRERITXg4SUpsZEdfbmhhNzZkZkZZQWJNSkE3eEdfdg|트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\"",
+     "kind": "airline",
+     "title": "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\"",
+     "desc": "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\" 뉴시스",
+     "summary": [
+      "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\" 뉴시스…"
+     ],
+     "link": "https://www.newsis.com/view/NISX20261202_0003891734",
+     "source": "뉴시스",
+     "date": "2026-12-01T23:38:36.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW",
+      "YP",
+      "BX"
+     ],
+     "countries": [
+      "필리핀",
+      "베트남",
+      "일본",
+      "중국",
+      "인도네시아",
+      "싱가포르",
+      "대만",
+      "홍콩",
+      "미국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\"",
+      "등록 2026.12.02 08:38:36",
+      "*재판매 및 DB 금지",
+      "[대구=뉴시스] 박준 기자 = 트리니티항공이 13일까지 해외 노선을 대상으로 최대 12% 할인된 가격에 항공권을 제공한다.",
+      "2일 트리니티항공에 따르면 이번 프로모션은 탑승 기간은 내년 2월28일까지다.",
+      "항공권 예매 시 할인코드 DEC26을 입력하면 최대 12% 할인 혜택을 받을 수 있다.",
+      "항공권 결제 시 금액 구간별로 최대 3만원의 추가 할인 혜택을 받을 수 있다.",
+      "트리니티항공 탑승객는 유럽 기차 최대 8% 할인 및 빅버스 투어 20% 할인, 밀리의서재 with TRINITY 등의 혜택을 누릴 수 있다.",
+      "트리니티항공은 홈페이지 신규 회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영 중이다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "MzhWTF81VUJib1otRUhDaGR2QnhrQm9ENTZZcHRvMjNKWXZyZF8wRU9YLTdtNFZ2VkE4VEMtaHc1aTliY3hTZUpob09uNDZIbng1eF91aWhHcWNvN2Qtclo0|트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션",
+     "kind": "airline",
+     "title": "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션",
+     "desc": "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션 BBS불교방송",
+     "summary": [
+      "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션 BBS불교방송…"
+     ],
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122361",
+     "source": "BBS불교방송",
+     "date": "2026-12-02T01:19:19.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW",
+      "YP",
+      "BX"
+     ],
+     "countries": [
+      "필리핀",
+      "베트남",
+      "일본",
+      "중국",
+      "인도네시아",
+      "싱가포르",
+      "대만",
+      "홍콩",
+      "미국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션",
+      "13일까지 진행…내년 2월 28일까지 탑승 가능",
+      "결제 금액별 최대 3만 원 추가 할인…유럽 기차·빅버스 투어 제휴 혜택도",
+      "트리니티항공이 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행합니다.",
+      "트리니티항공은 오는 13일까지 항공권 예매 단계에서 즉시 사용할 수 있는 할인코드와 결제 금액별 추가 할인 쿠폰을 제공한다고 오늘 밝혔습니다.",
+      "이번 프로모션의 탑승 기간은 내년 2월 28일까지로 노선별로 다릅니다.",
+      "할인코드 ‘DEC26’을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인을 받을 수 있으며, 일부 노선은 비즈니스석에도 할인 혜택이 적용됩니다.",
+      "해외 노선 항공권 결제 금액에 따라 최대 3만 원의 추가 할인 쿠폰도 제공됩니다.",
+      "트리니티항공 탑승객은 유럽 기차 최대 8% 할인, 빅버스 투어 20% 할인, ‘밀리의서재 위드 트리니티’ 등의 혜택을 이용할 수 있습니다.",
+      "트리니티항공은 홈페이지 신규 회원에게 제공하는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택도 상시 운영하고 있습니다.",
+      "트리니티항공 관계자는 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 말했습니다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "https://www.e-science.co.kr/news/articleView.html|트리니티항공 , 국제선 항공 권 최대 12% 할인 프로모션 …유럽 현지 ",
+     "kind": "airline",
+     "title": "트리니티항공 , 국제선 항공 권 최대 12% 할인 프로모션 …유럽 현지 투어...",
+     "desc": "트리니티항공 은 신규 회원을 위한 웰컴 쿠폰팩과 발권 수수료 면제, 특가 알림, 회원 전용 할인 코드 등 상시 멤버십 혜택도 운영하고 있다. 이번 프로모션 과 함께 활용하면 항공 권 예약부터 현지 관광까지 여행 비용을...",
+     "summary": [
+      "트리니티항공 은 신규 회원을 위한 웰컴 쿠폰팩과 발권 수수료 면제, 특가 알림, 회원 전용 할인 코드 등 상시 멤버십 혜택도 운영하고 있다.",
+      "이번 프로모션 과 함께 활용하면 항공 권 예약부터 현지 관광까지 여행 비용을…"
+     ],
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141311",
+     "source": "네이버 뉴스",
+     "date": "2026-12-02T04:54:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공은 신규 회원을 위한 웰컴 쿠폰팩과 발권 수수료 면제, 특가 알림, 회원 전용 할인코드 등 상시 멤버십 혜택도 운영하고 있다.",
+      "이번 프로모션과 함께 활용하면 항공권 예약부터 현지 관광까지 여행 비용을 줄이는 데 도움이 될 수 있다.",
+      "프로모션의 노선별 할인 조건과 탑승 기간, 제휴 서비스 이용 방법은 트리니티항공 공식 홈페이지에서 확인할 수 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 운임 최대 12% 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "https://news.tf.co.kr/read/economy/2400285.htm|트리니티항공, 국제선 얼리버드 프로모션 실시…할인코드·쿠폰 등 혜택",
+     "kind": "airline",
+     "title": "트리니티항공, 국제선 얼리버드 프로모션 실시…할인코드·쿠폰 등 혜택",
+     "desc": "트리니티항공은 이번 프로모션에서 예매 단계에서 즉시 적용 가능한 얼리버드 할인코드 'DEC26'을 제공한다. 항공권 예약 시 할인코드를 입력하면 노선과 탑승 기간, 운임 종류에 따라 최대 14% 까지 운임 할인을 받을 수 있다, ...",
+     "summary": [
+      "트리니티항공은 이번 프로모션에서 예매 단계에서 즉시 적용 가능한 얼리버드 할인코드 'DEC26'을 제공한다.",
+      "항공권 예약 시 할인코드를 입력하면 노선과 탑승 기간, 운임 종류에 따라 최대 14% 까지 운임 할인을 받을 수 있다,…"
+     ],
+     "link": "https://news.tf.co.kr/read/economy/2400285.htm",
+     "source": "더팩트",
+     "date": "2026-12-11T13:24:00.000Z",
+     "found": "2026-12-12",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-12",
+     "body": [
+      "트리니티항공은 이번 프로모션에서 예매 단계에서 즉시 적용 가능한 얼리버드 할인코드 'DEC26'을 제공한다.",
+      "항공권 예약 시 할인코드를 입력하면 노선과 탑승 기간, 운임 종류에 따라 최대 14% 까지 운임 할인을 받을 수 있다,",
+      "트리니티항공의 탑승객이라면 항공권 예매와 더불어 여행 전후로 활용할 수 있는 다양한 제휴 혜택도 누릴 수 있다.",
+      "트리니티항공 관계자는 \"앞으로도 철저한 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 다양한 혜택과 서비스를 지속적으로 선보이겠다\"고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 얼리버드 운임 할인코드",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "얼리버드 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 14,
+      "seoul": null,
+      "at": "2026-12-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "http://www.enewstoday.co.kr/news/articleView.html|유럽 기차·투어 할인 혜택 더했다··· 트리니티항공 '연말연초' 항공 권",
+     "kind": "airline",
+     "title": "유럽 기차·투어 할인 혜택 더했다··· 트리니티항공 '연말연초' 항공 권...",
+     "desc": "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 멤버십 혜택을 상시 운영하고 있다. 트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션 을 마련했다\"며 \"앞으로도 안전 운항을...",
+     "summary": [
+      "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 멤버십 혜택을 상시 운영하고 있다.",
+      "트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션 을 마련했다\"며 \"앞으로도 안전 운항을…"
+     ],
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499825",
+     "source": "네이버 뉴스",
+     "date": "2026-12-02T06:50:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공은 신규 회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택을 상시 운영하고 있다.",
+      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 전했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 연말연초 항공권 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "연말연초 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "http://www.hansbiz.co.kr/news/articleView.html|트리니티항공 , 해외 노선 항공 권 할인 ...문화·제휴 할인 '활짝'",
+     "kind": "airline",
+     "title": "트리니티항공 , 해외 노선 항공 권 할인 ...문화·제휴 할인 '활짝'",
+     "desc": "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 멤버십 혜택을 상시 운영하고 있다. 회사 측은 이번 프로모션 과 함께 활용하면 더욱 실속 있는 여행을 즐길 수 있다고 덧붙였다. 트리니티항공 관계자는 \"연말연초...",
+     "summary": [
+      "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 멤버십 혜택을 상시 운영하고 있다.",
+      "회사 측은 이번 프로모션 과 함께 활용하면 더욱 실속 있는 여행을 즐길 수 있다고 덧붙였다.",
+      "트리니티항공 관계자는 \"연말연초…"
+     ],
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889609",
+     "source": "네이버 뉴스",
+     "date": "2026-12-02T08:46:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "아울러 트리니티항공은 홈페이지 신규 회원 가입 시 주는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택을 상시 운영하고 있다.",
+      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 전했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 해외노선 운임 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://news.bbsi.co.kr/news/articleView.html|트리니티항공 , 국제선 얼리버드 프로모션 진행",
+     "kind": "airline",
+     "title": "트리니티항공 , 국제선 얼리버드 프로모션 진행",
+     "desc": "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 다양한 멤버십 혜택을 상시 운영하고 있습니다. 이번 얼리버드 프로모션 과 상시 회원 혜택을 함께 활용하면 더욱 실속 있게 여행을 준비할 수 있습니다. 트리니티항공 ...",
+     "summary": [
+      "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 다양한 멤버십 혜택을 상시 운영하고 있습니다.",
+      "이번 얼리버드 프로모션 과 상시 회원 혜택을 함께 활용하면 더욱 실속 있게 여행을 준비할 수 있습니다."
+     ],
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124402",
+     "source": "네이버 뉴스",
+     "date": "2026-12-13T02:54:00.000Z",
+     "found": "2026-12-13",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-13",
+     "body": [
+      "이와 함께 소노트리니티그룹 트리니티항공은 홈페이지 신규 회원 가입 시 제공하는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영하고 있습니다.",
+      "트리니티항공 관계자는 “미리 해외여행을 계획하시는 고객분들께 폭넓은 선택지와 합리적인 운임을 제공하고자 이번 프로모션을 기획했다”며 “앞으로도 철저한 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 다양한 혜택과 서비스를 지속적으로 선보이겠다”고 말했습니다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "국제선 얼리버드 특가 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "국제선 얼리버드 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-13",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "iWEFVX3lxTE1UYl9fS1dxR0diZnR3NTg0dC1oaDNKdUdJVWZ6bFQ3a1EtemxGWEV1TXBVWUgxV05SeXJxTnI1VTdCUmpEb1E3NGlKcDhhcm1kVlRxLVd0dUg|트리니티항공, 12월 국제선 항공권 결제 할인",
+     "kind": "airline",
+     "title": "트리니티항공, 12월 국제선 항공권 결제 할인",
+     "desc": "트리니티항공, 12월 국제선 항공권 결제 할인 경북신문",
+     "summary": [
+      "트리니티항공, 12월 국제선 항공권 결제 할인 경북신문…"
+     ],
+     "link": "https://www.kbsm.net/news/view.php?idx=544740",
+     "source": "경북신문",
+     "date": "2026-12-06T02:47:15.000Z",
+     "found": "2026-12-06",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-06",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 결제 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "12월 국제선 항공권 결제 할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-06",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "sM3EyZ1BISFFaM0RxSFUwSXo4amRtX2JOeElfSVVXaGdTNmVGMmo1OEZieTh3LUFlUW5lVk1wMFVEZG5Va05raUhnVGVqOEpjNG1yZnNCaU9YdW4zRmkyNVY|트리니티항공, ‘우리 동네 할인’ 프로모션 실시",
+     "kind": "airline",
+     "title": "트리니티항공, ‘우리 동네 할인’ 프로모션 실시",
+     "desc": "트리니티항공, ‘우리 동네 할인’ 프로모션 실시 서울경제TV",
+     "summary": [
+      "트리니티항공, ‘우리 동네 할인’ 프로모션 실시 서울경제TV…"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VOTdsM3EyZ1BISFFaM0RxSFUwSXo4amRtX2JOeElfSVVXaGdTNmVGMmo1OEZieTh3LUFlUW5lVk1wMFVEZG5Va05raUhnVGVqOEpjNG1yZnNCaU9YdW4zRmkyNVY?oc=5",
+     "source": "서울경제TV",
+     "date": "2026-12-15T01:07:46.000Z",
+     "found": "2026-12-15",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-15",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 할인 프로모션 소식",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "우리 동네 할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-15",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "%8C%80%EC%83%81-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98-%EC%BF%A0%ED%8F%B0-%EC%A0%9C%EA%B3%B5%EA%B9%8C%EC%A7%80/ar-AA2ik4HK|트리니티항공, 방한 외국인 대상 프로모션…쿠폰 제공까지",
+     "kind": "airline",
+     "title": "트리니티항공, 방한 외국인 대상 프로모션…쿠폰 제공까지",
+     "desc": "트리니티항공이 방한 외국인 고객을 대상으로 제휴 혜택을 마련하고 여행객 유치에 나선다. [트리니티항공] 트리니티항공이 방한 외국인 고객을 대상으로 제휴 혜택을 마련하고 여행객 유치에 나선다. 소노트리니티그룹 트리니티항공은 일본·대만·싱가포르·인도네시아·호주·미국·캐나다·유럽·홍콩 등 국가별 현지 홈페이지에서 쿠폰 제공과 결제 제휴 프로모션을 진행 중이라고 ...",
+     "summary": [
+      "트리니티항공이 방한 외국인 고객을 대상으로 제휴 혜택을 마련하고 여행객 유치에 나선다.",
+      "[트리니티항공] 트리니티항공이 방한 외국인 고객을 대상으로 제휴 혜택을 마련하고 여행객 유치에 나선다.",
+      "소노트리니티그룹 트리니티항공은 일본·대만·싱가포르·인도네시아·호주·미국·캐나다·유럽·홍콩 등 국가별 현지 홈페이지에서 쿠폰 제공과 결제 제휴 프로모션을 진행 중이라고…"
+     ],
+     "link": "https://www.msn.com/ko-kr/news/other/%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%EB%B0%A9%ED%95%9C-%EC%99%B8%EA%B5%AD%EC%9D%B8-%EB%8C%80%EC%83%81-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98-%EC%BF%A0%ED%8F%B0-%EC%A0%9C%EA%B3%B5%EA%B9%8C%EC%A7%80/ar-AA2ik4HK",
+     "source": "매일경제 on MSN",
+     "date": "2026-11-26T18:25:05.000Z",
+     "found": "2026-11-27",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "인도네시아",
+      "싱가포르",
+      "일본",
+      "대만",
+      "홍콩",
+      "미국"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-11-27",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "방한 외국인 대상 쿠폰·결제 제휴 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-27",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "pQS0hrOUtWS2N2YkNDU2ROQWJucGhKTTFsTk5vMnN5dGVCMG5LU0dxcm5lLUVBZmtiTENzYzBDT2NOT2NGTmdaV0VsZXJMX3VuMXlXVE9jd1BYNEZpOVJuUw|트리니티항공, 방한 외국인 대상 프로모션 진행",
+     "kind": "airline",
+     "title": "트리니티항공, 방한 외국인 대상 프로모션 진행",
+     "desc": "트리니티항공, 방한 외국인 대상 프로모션 진행 뷰티트래블뉴스",
+     "summary": [
+      "트리니티항공, 방한 외국인 대상 프로모션 진행 뷰티트래블뉴스…"
+     ],
+     "link": "https://www.beautytravelnews.com/news/view.html?section=1&category=124&no=13076",
+     "source": "뷰티트래블뉴스",
+     "date": "2026-11-27T08:50:47.000Z",
+     "found": "2026-11-27",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-11-27",
+     "body": [
+      "트리니티항공, 방한 외국인 대상 프로모션 진행",
+      "김지후 기자 | 2026.11.27 17:49 입력",
+      "[뷰티트래블뉴스] 트리니티항공이 방한 외국인 관광객을 대상으로 다양한 제휴 혜택을 선보이며 한국 여행 수요 확대에 나선다.",
+      "트리니티항공 관계자는 “방한 외국인 고객들이 항공권 구매부터 한국 여행까지 보다 편리하고 합리적으로 이용할 수 있도록 다양한 제휴 혜택을 준비했다”며 “국가별 여행 수요와 고객 특성을 반영한 마케팅 활동을 통해 외국인 고객의 이용 편의를 높이고 방한 수요 확대에도 적극 나서겠다”고 말했다.",
+      "한편 트리니티항공은 최근 16년간 사용해 온 ‘티웨이항공’에서 사명을 변경하고, 선택적 서비스 항공사(SSC·Selective Service Carrier)로의 도약을 추진하고 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "방한 외국인 제휴 혜택, 운임 할인 아님",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-27",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
     }
    ]
   },
@@ -23017,6 +23980,166 @@
    "lastFound": "2026-12-16",
    "more": [
     {
+     "id": "hMUDVfMk5OemdUNmNLWXlmeVJiWmpFNk9iNE8xRHBuWDY5ZmFmTmNiaHY4b0dsWkhHZjdybHRMZ2FfUXJ3Y015U2Frd0tYT3ZiM3V4dGZPMlBsdS02UE9mVQ|트리니티항공, '우리 동네 할인' 진행…지역 공항 이용객 항공권 부담 낮",
+     "kind": "airline",
+     "title": "트리니티항공, '우리 동네 할인' 진행…지역 공항 이용객 항공권 부담 낮춘다",
+     "desc": "트리니티항공, '우리 동네 할인' 진행…지역 공항 이용객 항공권 부담 낮춘다 이코노미사이언스",
+     "summary": [
+      "트리니티항공, '우리 동네 할인' 진행…지역 공항 이용객 항공권 부담 낮춘다 이코노미사이언스…"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90aGxjUUJQSU82dkUxLXhMUDVfMk5OemdUNmNLWXlmeVJiWmpFNk9iNE8xRHBuWDY5ZmFmTmNiaHY4b0dsWkhHZjdybHRMZ2FfUXJ3Y015U2Frd0tYT3ZiM3V4dGZPMlBsdS02UE9mVQ?oc=5",
+     "source": "이코노미사이언스",
+     "date": "2026-12-15T01:10:11.000Z",
+     "found": "2026-12-15",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-15",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "지역 공항 출발 항공권 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "우리 동네 할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": false,
+      "at": "2026-12-15",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "RrYjNIYXk1VEJZeFJ0WVVIYy1KQmpvaHdDS0JpUnA2TWxiUVBzQTZZWm5CT0N2WUtueTEyVVNFVmxTR0lVQkE1M29nX3JBN29TLWVWcDllSktodjZjVHQtdA|“우리 동네에서 떠나자” 트리니티항공, 지역 공항 출발편 할인",
+     "kind": "airline",
+     "title": "“우리 동네에서 떠나자” 트리니티항공, 지역 공항 출발편 할인",
+     "desc": "“우리 동네에서 떠나자” 트리니티항공, 지역 공항 출발편 할인 ER 이코노믹리뷰",
+     "summary": [
+      "“우리 동네에서 떠나자” 트리니티항공, 지역 공항 출발편 할인 ER 이코노믹리뷰…"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xZ09fVEZwWmhqYlRrYjNIYXk1VEJZeFJ0WVVIYy1KQmpvaHdDS0JpUnA2TWxiUVBzQTZZWm5CT0N2WUtueTEyVVNFVmxTR0lVQkE1M29nX3JBN29TLWVWcDllSktodjZjVHQtdA?oc=5",
+     "source": "ER 이코노믹리뷰",
+     "date": "2026-12-15T01:12:01.000Z",
+     "found": "2026-12-15",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-15",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "지역 공항 출발 항공권 할인 특가",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "우리 동네에서 떠나자",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": false,
+      "at": "2026-12-15",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "JGVWZCYkpWTnlnOGxJUmp4Uzd5alBrM0EyUDJMLUptOTJaejllQk9jcTlmMHNidC1tZWU3N2NwSlhVNk5OWUd2elVxbk9YdFVjYWxUcG1GWGVfZ3JqcXhyaw|트리니티항공, 지역 공항 수요 확보 나서···5개 공항 출발 노선 할인",
+     "kind": "airline",
+     "title": "트리니티항공, 지역 공항 수요 확보 나서···5개 공항 출발 노선 할인",
+     "desc": "트리니티항공, 지역 공항 수요 확보 나서···5개 공항 출발 노선 할인 뉴스프리존",
+     "summary": [
+      "트리니티항공, 지역 공항 수요 확보 나서···5개 공항 출발 노선 할인 뉴스프리존…"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KN3FSdF9jb1Y0dTRVeUNPMEF2RGd5YnYzcVVXQ3BmTzV3bWUxWmZ1WURYS2RCVUp5alY1OXpJNkFEREVmYWRPNnBILS1DekR1amZHbmg1M1JOLTRYVWNoc3NKcUZIZ01Ya0VpNEd2M0JLeFnSAXdBVV95cUxNSXR4YWpuUzdxUmdPVEUwNWU0VlIwZTJGVWZCYkpWTnlnOGxJUmp4Uzd5alBrM0EyUDJMLUptOTJaejllQk9jcTlmMHNidC1tZWU3N2NwSlhVNk5OWUd2elVxbk9YdFVjYWxUcG1GWGVfZ3JqcXhyaw?oc=5",
+     "source": "뉴스프리존",
+     "date": "2026-12-15T01:31:17.000Z",
+     "found": "2026-12-15",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-15",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "지역 공항 출발 노선 운임 할인",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": false,
+      "at": "2026-12-15",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "NVozT2I5TG1hMVpDWlRiNS1WWDFJNUhVS01NdDhRMUdKVUM0MWxpSTBvVnJQVUFKNjBQaC1rdU9Xdm1KUTh2ZTBOZW52T3pENnlqZlgxWGlYWTFlcHprc2hB|트리니티항공, 지역 공항 출발 항공편 할인 프로모션",
+     "kind": "airline",
+     "title": "트리니티항공, 지역 공항 출발 항공편 할인 프로모션",
+     "desc": "트리니티항공, 지역 공항 출발 항공편 할인 프로모션 BBS",
+     "summary": [
+      "트리니티항공, 지역 공항 출발 항공편 할인 프로모션 BBS…"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83VVEtWFlCXzlsNVozT2I5TG1hMVpDWlRiNS1WWDFJNUhVS01NdDhRMUdKVUM0MWxpSTBvVnJQVUFKNjBQaC1rdU9Xdm1KUTh2ZTBOZW52T3pENnlqZlgxWGlYWTFlcHprc2hB?oc=5",
+     "source": "BBS",
+     "date": "2026-12-15T02:23:08.000Z",
+     "found": "2026-12-15",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-15",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "지역공항 출발 항공편 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": false,
+      "at": "2026-12-15",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
      "id": "%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%ED%88%AC%ED%8A%B8%EB%9E%99-%ED%8A%B9%EA%B0%80-%EA%B3%B5%EC%84%B8/ar-AA2jCQFU|올겨울 지방발부터 내년 가을 장거리까지…트리니티항공, '투트랙' 특가 공",
      "kind": "airline",
      "title": "올겨울 지방발부터 내년 가을 장거리까지…트리니티항공, '투트랙' 특가 공세",
@@ -23429,2001 +24552,6 @@
       "trip": null,
       "pct": null,
       "seoul": null,
-      "at": "2026-12-15",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
-   "id": "HY2JXSDJ1S0V6Q0xIR2tpc0dETjMtNFZiNDJNMGhIVWpIS2o3Qm1SYzV3QkhuaFhsQ0R0MUpaMEs5U3M5U3g5X3FkbUtMTDhVTk9XeVliQlI4a3lta0twYzQ|트리니티항공, 연말 해외여행객 대상 항공권 할인 행사",
-   "kind": "airline",
-   "title": "트리니티항공, 연말 해외여행객 대상 항공권 할인 행사",
-   "desc": "트리니티항공, 연말 해외여행객 대상 항공권 할인 행사 인사이트코리아",
-   "summary": [
-    "트리니티항공, 연말 해외여행객 대상 항공권 할인 행사 인사이트코리아…"
-   ],
-   "link": "https://www.insightkorea.co.kr/news/articleViewAmp.html?idxno=260241",
-   "source": "인사이트코리아",
-   "date": "2026-12-02T05:24:59.000Z",
-   "found": "2026-12-02",
-   "cards": [],
-   "airlines": [
-    "TW",
-    "YP",
-    "BX"
-   ],
-   "countries": [
-    "필리핀",
-    "베트남",
-    "일본",
-    "중국",
-    "인도네시아",
-    "싱가포르",
-    "대만",
-    "홍콩",
-    "미국"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": null,
-   "query": "트리니티항공 {특가말}",
-   "bodyAt": "2026-12-02",
-   "body": [
-    "[인사이트코리아 = 김호진 기자] 트리니티항공이 연말연초 해외여행을 준비하는 고객을 대상으로 국제선 항공권 할인 행사를 마련했다.",
-    "트리니티항공은 오는 13일까지 해외 노선 할인 프로모션을 진행한다고 2일 밝혔다.",
-    "대상 항공권의 탑승 기간은 2027년 2월 28일까지이며 세부 일정은 노선별로 다르다.",
-    "고객은 항공권 예약 과정에서 할인코드 입력하면 최대 12% 할인받을 수 있다.",
-    "할인율은 운임 종류와 탑승 일정 등에 따라 달라진다.",
-    "국제선 항공권 결제 금액에 따른 추가 할인 혜택은 최대 3만원이다.",
-    "트리니티항공 탑승객은 유럽 기차 승차권을 최대 8% 할인된 가격에 구매할 수 있다.",
-    "관광버스 서비스인 빅버스 투어에는 20% 할인이 적용된다.",
-    "트리니티항공은 신규 회원에게 웰컴 쿠폰팩을 지급하는 등 상시 멤버십 혜택을 운영하고 있다.",
-    "회원은 발권 수수료 면제와 전용 할인코드 및 특가 알림 서비스 등을 이용할 수 있다.",
-    "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 말했다."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "항공권 할인코드 프로모션",
-    "airlines": [
-     "트리니티항공"
-    ],
-    "name": "연말 해외여행객 대상 항공권 할인 행사",
-    "book": {
-     "from": null,
-     "to": "2026-12-13"
-    },
-    "board": {
-     "from": null,
-     "to": "2027-02-28"
-    },
-    "price": null,
-    "trip": null,
-    "pct": 12,
-    "seoul": null,
-    "at": "2026-12-02",
-    "model": "deepseek-v4-flash"
-   },
-   "notified": "2026-12-02",
-   "lastDate": "2026-12-15T02:23:08.000Z",
-   "lastFound": "2026-12-15",
-   "more": [
-    {
-     "id": "/rss/articles/CBMiS0FVX3lxTE4xWUNNVHFCZk81ckxlRHZ4RGEzOWVlbWlxMFo3b1gxTXFWbU15bTlTbzRJMFVhNUxndmdhMENvSlI5R2E5X2tUY0VPdw|트리니티항공, 해외 노선 항공권 할인⋯최대 12%",
-     "kind": "airline",
-     "title": "트리니티항공, 해외 노선 항공권 할인⋯최대 12%",
-     "desc": "트리니티항공, 해외 노선 항공권 할인⋯최대 12% 아이뉴스24",
-     "summary": [
-      "트리니티항공, 해외 노선 항공권 할인⋯최대 12% 아이뉴스24…"
-     ],
-     "link": "http://www.inews24.com/view/2032843",
-     "source": "아이뉴스24",
-     "date": "2026-12-02T05:30:00.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "[아이뉴스24 최란 기자] 트리니티항공이 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다.",
-      "트리니티항공은 오는 13일까지 해외 노선을 대상으로 최대 12% 할인된 가격에 항공권을 제공한다고 2일 밝혔다.",
-      "탑승 기간은 내년 2월 28일까지다.",
-      "항공권 예매시 할인코드 DEC26을 입력하면 최대 12% 할인 혜택을 받을 수 있다.",
-      "항공권 결제 시 금액 구간별로 최대 3만원의 추가 할인을 받을 수 있다.",
-      "유럽 기차 최대 8% 할인, 빅버스 투어 20% 할인, 밀리의서재 with 트리니티 등이다.",
-      "한편, 트리니티항공은 홈페이지 신규 회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영하고 있다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "ZELU9qcWZHTHV5MC1lQ0pDekJLTXR5OVFBWERvLWt3QmtrQlVBaC1HaUMxRXBRRzc5TUhOZ1Y4LW1wbEw5bUpybXhhd2dJSkJydkhaMTIzbHFKWXNJYUthaw|유럽 기차·투어 할인 혜택 더했다···트리니티항공 ‘연말연초’ 항공권 할",
-     "kind": "airline",
-     "title": "유럽 기차·투어 할인 혜택 더했다···트리니티항공 ‘연말연초’ 항공권 할인",
-     "desc": "유럽 기차·투어 할인 혜택 더했다···트리니티항공 ‘연말연초’ 항공권 할인 이뉴스투데이",
-     "summary": [
-      "유럽 기차·투어 할인 혜택 더했다···트리니티항공 ‘연말연초’ 항공권 할인 이뉴스투데이…"
-     ],
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499825",
-     "source": "이뉴스투데이",
-     "date": "2026-12-02T06:50:46.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "이달 13일까지 진행·내년 2월 28일까지 탑승",
-      "유럽기차 8%·빅버스 투어 20% 제휴 혜택 제공",
-      "[이뉴스투데이 김재한 기자] 트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 운임 할인과 결제 쿠폰, 현지 관광·문화 제휴 혜택을 묶은 통합 프로모션을 운영한다.",
-      "트리니티항공은 2일 해외 노선 이용객을 대상으로 이달 13일까지 항공권 할인 프로모션을 진행한다고 밝혔다.",
-      "이번 행사의 탑승 기간은 내년 2월 28일까지이며, 노선별로 상이하게 적용된다.",
-      "예매 단계에서 할인코드 ‘DEC26’을 입력하면 운임 종류, 탑승 기간, 노선에 따라 최대 12% 할인 혜택이 제공되고, 일부 노선은 비즈니스석까지 할인 대상에 포함된다.",
-      "트리니티항공 탑승객에게는 △유럽 기차 최대 8% 할인 △빅버스 투어 20% 할인 △밀리의서재 위드 트리니티(with TRINITY) 이용 혜택이 제공된다.",
-      "트리니티항공은 신규 회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택을 상시 운영하고 있다.",
-      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 전했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 운임 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "연말연초 항공권 할인",
-      "book": {
-       "from": "2026-12-02",
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "UGtPbUZhYWlmUHMxOGE4VzNhWkM4dmhvWVJtRkZBWjhRVXJ4VW53dzdZSUladlVOeVNoRXdTWnQyQ2JaRUhldVhQdDM4Y1NPQnFEZ0dqZVNyX3RqUjBydUpZ|트리니티항공, 13일까지 해외 노선 항공권 할인 프로모션… 최대 12% ",
-     "kind": "airline",
-     "title": "트리니티항공, 13일까지 해외 노선 항공권 할인 프로모션… 최대 12% 혜택",
-     "desc": "트리니티항공, 13일까지 해외 노선 항공권 할인 프로모션… 최대 12% 혜택 내외경제TV",
-     "summary": [
-      "트리니티항공, 13일까지 해외 노선 항공권 할인 프로모션… 최대 12% 혜택 내외경제TV…"
-     ],
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028312",
-     "source": "내외경제TV",
-     "date": "2026-12-02T07:56:38.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "트리니티항공, 13일까지 해외 노선 항공권 할인 프로모션… 최대 12% 혜택",
-      "| 내외경제TV=김민호 기자 | 트리니티항공은 해외 노선 이용객을 대상으로 오는 13일까지 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
-      "탑승 기간은 내년 2월 28일까지로 노선별로 다르다.",
-      "먼저 항공권 예매 단계에서 할인코드 ‘DEC26’을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인 혜택이 적용된다.",
-      "일부 노선은 비즈니스석까지 할인 대상에 포함해 고객 선택의 폭을 넓혔다.",
-      "해외 노선 항공권 결제 시에는 금액 구간별로 최대 3만 원의 추가 할인 쿠폰을 내려받아 즉시 사용할 수 있다.",
-      "탑승객은 유럽 기차 최대 8% 할인, 빅버스 투어 20% 할인, ‘밀리의서재 with TRINITY’ 등의 혜택을 누릴 수 있다.",
-      "아울러 신규 회원 가입 시 제공되는 웰컴 쿠폰팩과 발권 수수료 면제, 특가 알림, 회원 전용 할인코드 등 상시 멤버십 혜택과 연계하면 한층 실속 있는 여행이 가능하다.",
-      "트리니티항공 관계자는 “연말연초 해외여행을 준비하는 고객을 위해 마련한 행사”라며 “안전 운항을 최우선 가치로 삼아 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "t2MXdCdjY2VUpjVjhrNTNNWnZRS0FiemVRblV6b2ZEMmtjTzc2cy1PcVl3dl90eDcyNHAzZ2xKV3RyZHBUQV9ET1pCY1J3ZjVGLUVOM2V0aGRiNmxMTXR4OA|트리니티항공, 해외 노선 항공권 할인...문화·제휴 할인 ‘활짝’",
-     "kind": "airline",
-     "title": "트리니티항공, 해외 노선 항공권 할인...문화·제휴 할인 ‘활짝’",
-     "desc": "트리니티항공, 해외 노선 항공권 할인...문화·제휴 할인 ‘활짝’ 한스경제",
-     "summary": [
-      "트리니티항공, 해외 노선 항공권 할인...문화·제휴 할인 ‘활짝’ 한스경제…"
-     ],
-     "link": "http://www.hansbiz.co.kr/news/articleViewAmp.html?idxno=889609",
-     "source": "한스경제",
-     "date": "2026-12-02T08:46:54.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "이번 행사는 오는 13일까지 열리며, 탑승 기간은 내년 2월 28일까지로 노선별로 다르다.",
-      "먼저 예매 단계에서 즉시 쓸 수 있는 할인코드 ‘DEC26’을 제공한다.",
-      "항공권 예매 시 해당 코드를 입력하면 최대 12%까지 할인받을 수 있으며, 혜택은 운임 종류와 탑승 기간, 노선에 따라 다르게 적용된다.",
-      "해외 노선 항공권을 결제할 때 금액 구간별로 최대 3만원의 추가 할인 쿠폰을 증정하며, 결제 단계에서 쿠폰을 내려받아 바로 적용할 수 있다.",
-      "탑승객을 위한 현지·문화 제휴 혜택도 함께 마련했다.",
-      "트리니티항공 탑승객은 유럽 기차 최대 8% 할인, 빅버스 투어 20% 할인, 밀리의서재 with TRINITY 등의 혜택을 이용할 수 있다.",
-      "아울러 트리니티항공은 홈페이지 신규 회원 가입 시 주는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택을 상시 운영하고 있다.",
-      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 전했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 할인코드·쿠폰 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "l4SlFCSFZuZ0pDYnNYNTVqTVQ4VHNEVXlWbEh3dHowQUdYX2x1Q1R4SDN2b2JRMXFXZUQzclVFMFY1aXhVeGk2YWhLSnFUUWR1NDhRbHRpNmdUZzVEcGxOUQ|트리니티항공, 겨울 해외여행 항공권 특가…최대 12% 할인",
-     "kind": "airline",
-     "title": "트리니티항공, 겨울 해외여행 항공권 특가…최대 12% 할인",
-     "desc": "트리니티항공, 겨울 해외여행 항공권 특가…최대 12% 할인 뷰티트래블뉴스",
-     "summary": [
-      "트리니티항공, 겨울 해외여행 항공권 특가…최대 12% 할인 뷰티트래블뉴스…"
-     ],
-     "link": "https://www.beautytravelnews.com/news/view.html?section=1&category=124&no=13094",
-     "source": "뷰티트래블뉴스",
-     "date": "2026-12-02T11:01:32.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "트리니티항공, 겨울 해외여행 항공권 특가…최대 12% 할인",
-      "김지후 기자 | 2026.12.02 20:00 입력",
-      "[뷰티트래블뉴스] 트리니티항공이 연말과 겨울 여행 시즌을 맞아 해외여행을 준비하는 고객들을 대상으로 항공권 할인 프로모션을 진행한다.",
-      "트리니티항공은 오는 12월 13일까지 해외 노선 항공권을 최대 12% 할인된 가격에 판매한다고 2일 밝혔다.",
-      "이번 프로모션의 탑승 기간은 2027년 2월 28일까지다.",
-      "항공권 예약 시 할인코드 ‘DEC26’을 입력하면 최대 12%의 운임 할인 혜택을 받을 수 있다.",
-      "여기에 결제 금액 구간에 따라 최대 3만원의 추가 할인 쿠폰도 제공해 여행객들의 비용 부담을 낮췄다.",
-      "탑승객을 위한 다양한 제휴 혜택도 마련했다.",
-      "트리니티항공 이용 고객은 유럽 기차 예약 시 최대 8% 할인과 빅버스 투어 20% 할인을 비롯해 ‘밀리의서재 with TRINITY’ 등의 서비스를 이용할 수 있다.",
-      "이와 함께 트리니티항공은 공식 홈페이지 신규 가입 고객에게 웰컴 쿠폰팩을 제공하고 있다.",
-      "발권 수수료 면제, 항공권 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택도 상시 운영하고 있다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 운임 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "겨울 해외여행 항공권 특가",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.hidomin.com/news/articleView.html|트리니티항공, 13일까지 ‘해외 노선 항공권 할인 프로모션’…국제선 최대",
-     "kind": "airline",
-     "title": "트리니티항공, 13일까지 ‘해외 노선 항공권 할인 프로모션’…국제선 최대 12% 할인 및 결제액별 최대 3만원 쿠폰 제공",
-     "desc": "트리니티항공이 국제선 항공권 할인에 유럽 현지 교통·관광 혜택을 더한 겨울 여행 프로모션을 마련했다. 6일 트리니티항공에 따르면 오는 13일까지 ‘해외 노선 항공권 할인 프로모션’을 펼친다. 항공권 탑승 기간은 내년 2월 28일까지다. 노선별로 적용 기간은 다르다. 우선 항공권 예매 때 할인코드 ‘DEC26’을 입력하면 운임과 노선, 탑승 기간에 따라 최대 ...",
-     "summary": [
-      "6일 트리니티항공에 따르면 오는 13일까지 ‘해외 노선 항공권 할인 프로모션’을 펼친다.",
-      "항공권 탑승 기간은 내년 2월 28일까지다.",
-      "우선 항공권 예매 때 할인코드 ‘DEC26’을 입력하면 운임과 노선, 탑승 기간에 따라 최대…"
-     ],
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732510",
-     "source": "경북도민일보",
-     "date": "2026-12-05T17:24:00.000Z",
-     "found": "2026-12-06",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-06",
-     "body": [
-      "트리니티항공이 국제선 항공권 할인에 유럽 현지 교통·관광 혜택을 더한 겨울 여행 프로모션을 마련했다.",
-      "6일 트리니티항공에 따르면 오는 13일까지 ‘해외 노선 항공권 할인 프로모션’을 펼친다.",
-      "항공권 탑승 기간은 내년 2월 28일까지다.",
-      "노선별로 적용 기간은 다르다.",
-      "우선 항공권 예매 때 할인코드 ‘DEC26’을 입력하면 운임과 노선, 탑승 기간에 따라 최대 12% 할인받을 수 있다.",
-      "결제 금액에 따라 최대 3만원의 추가 할인 쿠폰도 제공한다.",
-      "트리니티항공 탑승객은 유럽 기차 최대 8%, 빅버스 투어 20% 할인 혜택을 각각 받을 수 있다.",
-      "트리니티항공 관계자는 “연말연초 해외여행을 준비하는 고객들을 위해 이번 프로모션을 마련했다”며 “안전 운항을 최우선으로 실속 있는 혜택과 차별화된 서비스를 꾸준히 선보이겠다”고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "해외 노선 항공권 할인 프로모션",
-      "book": {
-       "from": "2026-12-06",
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-06",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.shinailbo.co.kr/news/articleView.html|트리니티항공, 연말 해외여행 수요 공략…국제선 최대 12% 할인",
-     "kind": "airline",
-     "title": "트리니티항공, 연말 해외여행 수요 공략…국제선 최대 12% 할인",
-     "desc": "트리니티항공이 연말연시 해외여행 수요를 겨냥해 국제선 항공권 할인에 나선다. 트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다. 탑승 기간은 내년 2월28일까지로 노선별로 상이하다. 항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인 혜택을 받을 수 ...",
-     "summary": [
-      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
-      "탑승 기간은 내년 2월28일까지로 노선별로 상이하다.",
-      "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인 혜택을 받을 수…"
-     ],
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090203",
-     "source": "신아일보",
-     "date": "2026-12-01T10:15:00.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW",
-      "YP",
-      "BX"
-     ],
-     "countries": [
-      "필리핀",
-      "베트남",
-      "일본",
-      "중국",
-      "인도네시아",
-      "싱가포르",
-      "대만",
-      "홍콩",
-      "미국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "트리니티항공이 연말연시 해외여행 수요를 겨냥해 국제선 항공권 할인에 나선다.",
-      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
-      "탑승 기간은 내년 2월28일까지로 노선별로 상이하다.",
-      "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인 혜택을 받을 수 있다.",
-      "해외 노선 항공권 결제금액에 따라 최대 3만원의 추가 할인 쿠폰도 제공한다.",
-      "트리니티항공 탑승객은 유럽 기차 최대 8% 할인과 빅버스 투어 20% 할인, 밀리의서재 제휴 서비스 등을 이용할 수 있다.",
-      "트리니티항공은 신규 회원 대상 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택도 상시 운영하고 있다.",
-      "트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다\"며 \"앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다\"고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 국제선 운임 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "연말 해외여행 프로모션",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "https://www.newsfreezone.co.kr/news/articleView.html|트리니티항공, 해외여행 수요 공략···국제선 최대 12% 할인",
-     "kind": "airline",
-     "title": "트리니티항공, 해외여행 수요 공략···국제선 최대 12% 할인",
-     "desc": "트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 국제선 항공권 할인 행사를 진행한다고 2일 밝혔다.탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%의 할인 혜택 ...",
-     "summary": [
-      "트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 국제선 항공권 할인 행사를 진행한다고 2일 밝혔다.",
-      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
-      "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%의 할인 혜택…"
-     ],
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722377",
-     "source": "뉴스프리존",
-     "date": "2026-12-01T10:29:00.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW",
-      "YP",
-      "BX"
-     ],
-     "countries": [
-      "필리핀",
-      "베트남",
-      "일본",
-      "중국",
-      "인도네시아",
-      "싱가포르",
-      "대만",
-      "홍콩",
-      "미국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 국제선 항공권 할인 행사를 진행한다고 2일 밝혔다.",
-      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
-      "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%의 할인 혜택을 받을 수 있다.",
-      "국제선 항공권 결제 금액에 따라 최대 3만원의 추가 할인 쿠폰도 제공한다.",
-      "트리니티항공 탑승객을 대상으로 유럽 철도 이용권 최대 8% 할인, 빅버스 투어 20% 할인 등을 제공한다.",
-      "트리니티항공은 홈페이지 회원을 대상으로 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등의 멤버십 제도도 운영하고 있다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "국제선 항공권 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "https://www.cstimes.com/news/articleView.html|트리니티항공, 오는 13일까지 해외 노선 항공권 혜택… 최대 12% 할인",
-     "kind": "airline",
-     "title": "트리니티항공, 오는 13일까지 해외 노선 항공권 혜택… 최대 12% 할인",
-     "desc": "컨슈머타임스=이정화 기자 | 트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다. 탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다. 우선 항공권 예매 단계에서 즉시 활용할 수 있는 전용 할인코드를 제공한다. 예매창에 할인코드 'DEC26'을 입력하면 운임 종류 ...",
-     "summary": [
-      "컨슈머타임스=이정화 기자 | 트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
-      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
-      "예매창에 할인코드 'DEC26'을 입력하면 운임 종류…"
-     ],
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730270",
-     "source": "컨슈머타임스",
-     "date": "2026-12-01T14:02:00.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW",
-      "YP",
-      "BX"
-     ],
-     "countries": [
-      "필리핀",
-      "베트남",
-      "일본",
-      "중국",
-      "인도네시아",
-      "싱가포르",
-      "대만",
-      "홍콩",
-      "미국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "컨슈머타임스=이정화 기자 | 트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
-      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
-      "우선 항공권 예매 단계에서 즉시 활용할 수 있는 전용 할인코드를 제공한다.",
-      "예매창에 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%까지 운임 할인을 받을 수 있다.",
-      "특히 일부 노선의 경우 비즈니스석에도 할인코드가 적용돼 합리적인 가격에 프리미엄 좌석을 이용하려는 고객의 선택 폭을 넓혔다.",
-      "국제선 항공권 결제 시 금액 구간별로 최대 3만 원의 추가 할인 쿠폰이 지급되며, 결제 단계에서 쿠폰을 내려받아 즉시 사용할 수 있다.",
-      "트리니티항공 탑승객은 유럽 주요 노선 기차 이용권 최대 8% 할인과 글로벌 시티투어 '빅버스 투어' 20% 할인, 독서 플랫폼 제휴 서비스인 '밀리의서재 with TRINITY' 등의 혜택을 누릴 수 있다.",
-      "트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다\"며 \"앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다\"고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "AD%EC%A0%9C%EC%84%A0-%ED%95%A0%EC%9D%B8-%ED%95%AD%EA%B3%B5%EA%B6%8C-%EC%B5%9C%EB%8C%80-12-%ED%95%A0%EC%9D%B8/ar-AA2iFXql|트리니티항공, 연말연초 국제선 할인… 항공권 최대 12% 할인",
-     "kind": "airline",
-     "title": "트리니티항공, 연말연초 국제선 할인… 항공권 최대 12% 할인",
-     "desc": "트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 할인과 현지 여행 제휴 혜택을 제공한다. 트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 할인 프로모션을 진행한다고 밝혔다. 탑승 기간은 내년 2월 28일까지로 노선별로 다르다. 항공권 예매 시 할인코드 ‘DEC26’을 입력하면 운임과 노선, 탑승 일정에 따라 최대 12% 할인받을 수 ...",
-     "summary": [
-      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 할인 프로모션을 진행한다고 밝혔다.",
-      "탑승 기간은 내년 2월 28일까지로 노선별로 다르다.",
-      "항공권 예매 시 할인코드 ‘DEC26’을 입력하면 운임과 노선, 탑승 일정에 따라 최대 12% 할인받을 수…"
-     ],
-     "link": "https://www.msn.com/ko-kr/news/other/%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%EC%97%B0%EB%A7%90%EC%97%B0%EC%B4%88-%EA%B5%AD%EC%A0%9C%EC%84%A0-%ED%95%A0%EC%9D%B8-%ED%95%AD%EA%B3%B5%EA%B6%8C-%EC%B5%9C%EB%8C%80-12-%ED%95%A0%EC%9D%B8/ar-AA2iFXql",
-     "source": "브릿지경제 on MSN",
-     "date": "2026-12-01T23:10:30.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW",
-      "YP",
-      "BX"
-     ],
-     "countries": [
-      "필리핀",
-      "베트남",
-      "일본",
-      "중국",
-      "인도네시아",
-      "싱가포르",
-      "대만",
-      "홍콩",
-      "미국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 국제선 운임 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "연말연초 국제선 할인",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "JnZmpiYXJjYVVSQXFTZHQ1ckYxRXFvcmtnYzFVZGRPQ1lUX3BVVWdDYXNRZW42b1lqbXRycWhwWlhXeG9ub3lQWFljdm1rLVl3UlJoTHFPWkE3MmlTUk1YUQ|트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택",
-     "kind": "airline",
-     "title": "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택",
-     "desc": "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택 싱글리스트",
-     "summary": [
-      "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택 싱글리스트…"
-     ],
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786430",
-     "source": "싱글리스트",
-     "date": "2026-12-01T23:58:05.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW",
-      "YP",
-      "BX"
-     ],
-     "countries": [
-      "필리핀",
-      "베트남",
-      "일본",
-      "중국",
-      "인도네시아",
-      "싱가포르",
-      "대만",
-      "홍콩",
-      "미국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택",
-      "연말연시를 맞아 해외여행을 계획하는 이들이 늘어나는 가운데 트리니티항공이 해외 노선 항공권 할인 프로모션을 오는 13일까지 진행한다.",
-      "탑승 기간은 내년 2월 28일까지로 노선별 상이하다.",
-      "먼저 항공권 예매 단계에서 즉시 사용 가능한 할인코드를 제공하며 ‘DEC26’을 입력하면 최대 12% 할인 혜택을 받을 수 있다.",
-      "항공권 예매 시 해당 코드를 적용하면 운임 종류, 탑승 기간, 노선에 따라 할인 혜택이 적용되며 일부 노선의 경우 비즈니스석 할인까지 포함해 고객 선택의 폭을 한층 넓혔다.",
-      "해외 노선 항공권 결제 시 금액 구간별로 최대 3만원의 추가 할인 쿠폰을 증정하며 결제 단계에서 쿠폰을 내려받아 즉시 적용할 수 있다.",
-      "트리니티항공 탑승객이라면 △유럽 기차 최대 8% 할인 △빅버스 투어 20% 할인 △밀리의서재 with TRINITY 등의 혜택을 누릴 수 있으며 프로모션 관련 자세한 내용은 트리니티항공 공식 홈페이지에서 확인 가능하다.",
-      "이와 함께 홈페이지 신규회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영하고 있어 이번 프로모션과 시너지를 더해 더욱 실속 있는 여행을 즐길 수 있다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "tN05YbTJ1UHZuQ1hjUEJpblV1enNqRkgwNk8tVmN4dTBiRTdnc2pQcUhCenU4UDdBWjhyZ19Hc0hTaVZvV29hNWRFekROS25iUjFiZzVqSWhkVkhRZllLVG4|“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션",
-     "kind": "airline",
-     "title": "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션",
-     "desc": "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션 서울경제TV",
-     "summary": [
-      "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션 서울경제TV…"
-     ],
-     "link": "https://www.sentv.co.kr/article/view/sentv202612020046",
-     "source": "서울경제TV",
-     "date": "2026-12-02T00:32:13.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW",
-      "YP",
-      "BX"
-     ],
-     "countries": [
-      "필리핀",
-      "베트남",
-      "일본",
-      "중국",
-      "인도네시아",
-      "싱가포르",
-      "대만",
-      "홍콩",
-      "미국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션",
-      "할인코드 DEC26 입력 시 최대 12% 할인",
-      "일부 국제선 비즈니스석까지 할인 혜택 적용",
-      "[서울경제TV=김지송 인턴기자] 트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 운임 할인과 현지 교통수단 제휴 혜택을 제공한다.",
-      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다.",
-      "탑승 가능 기간은 노선별로 상이하며 최대 2027년 2월 28일까지다.",
-      "연말연초 해외여행 수요는 국제선 항공권 판매에도 영향을 미치는 주요 요인이다.",
-      "항공권 예매 시 할인코드 ‘DEC26’을 입력하면 최대 12%의 운임 할인을 받을 수 있다.",
-      "할인율은 운임 종류와 탑승 기간, 노선에 따라 달라지며 일부 노선에서는 비즈니스석에도 할인 혜택이 적용된다.",
-      "항공권 결제 금액에 따라 최대 3만 원의 추가 할인 쿠폰도 제공한다.",
-      "트리니티항공 탑승객은 △유럽 기차 최대 8% 할인 △빅버스 투어 20% 할인 △밀리의서재 제휴 서비스 등을 이용할 수 있다.",
-      "트리니티항공은 공식 홈페이지 신규 가입 회원을 대상으로 웰컴 쿠폰팩도 제공하고 있다.",
-      "발권 수수료 면제와 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택도 상시 운영 중이다.",
-      "노선별 할인율과 탑승 가능 기간, 세부 제휴 혜택은 트리니티항공 공식 홈페이지에서 확인할 수 있다.",
-      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 운임 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "연말 프로모션",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "B3%B5%EA%B6%8C-%ED%95%A0%EC%9D%B8%EB%AC%B8%ED%99%94-%EC%A0%9C%ED%9C%B4-%ED%95%A0%EC%9D%B8-%ED%99%9C%EC%A7%9D/ar-AA2iGER4|트리니티항공, 해외 노선 항공권 할인... 문화·제휴 할인 활짝",
-     "kind": "airline",
-     "title": "트리니티항공, 해외 노선 항공권 할인... 문화·제휴 할인 활짝",
-     "desc": "| 서울=한스경제 이경진 기자 | 트리니티항공이 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다. 이번 행사는 오는 13일까지 열리며, 탑승 기간은 내년 2월 28일까지로 노선별로 다르다.먼저 예매 단계에서 즉시 쓸 수 있는 할인코드 ‘DEC26’을 제공한다. 항공권 예매 시 해당 코드를 입력하면 최대 12%까지 할인받을 수 있으며, 혜택은 운 ...",
-     "summary": [
-      "이번 행사는 오는 13일까지 열리며, 탑승 기간은 내년 2월 28일까지로 노선별로 다르다.",
-      "먼저 예매 단계에서 즉시 쓸 수 있는 할인코드 ‘DEC26’을 제공한다.",
-      "항공권 예매 시 해당 코드를 입력하면 최대 12%까지 할인받을 수 있으며, 혜택은 운…"
-     ],
-     "link": "https://www.msn.com/ko-kr/news/other/%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%ED%95%B4%EC%99%B8-%EB%85%B8%EC%84%A0-%ED%95%AD%EA%B3%B5%EA%B6%8C-%ED%95%A0%EC%9D%B8%EB%AC%B8%ED%99%94-%EC%A0%9C%ED%9C%B4-%ED%95%A0%EC%9D%B8-%ED%99%9C%EC%A7%9D/ar-AA2iGER4",
-     "source": "한스경제 on MSN",
-     "date": "2026-12-02T00:45:00.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW",
-      "YP",
-      "BX"
-     ],
-     "countries": [
-      "필리핀",
-      "베트남",
-      "일본",
-      "중국",
-      "인도네시아",
-      "싱가포르",
-      "대만",
-      "홍콩",
-      "미국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.discoverynews.kr/news/articleView.html|트리니티항공 , 국제선 운임·제휴 연계 연말연초 이용객 대상 기획전 운.",
-     "kind": "airline",
-     "title": "트리니티항공 , 국제선 운임·제휴 연계 연말연초 이용객 대상 기획전 운...",
-     "desc": "트리니티항공 은 국제선 노선 이용객을 대상으로 항공 권 운임 조정 및 제휴 프로그램을 연계한 기획전을... ■ 예매 단계 할인 코드·결제 구간별 쿠폰 운영… 일부 노선 비즈니스석 포함 예매 과정에서는 전용 코드 입력...",
-     "summary": [
-      "트리니티항공 은 국제선 노선 이용객을 대상으로 항공 권 운임 조정 및 제휴 프로그램을 연계한 기획전을...",
-      "■ 예매 단계 할인 코드·결제 구간별 쿠폰 운영… 일부 노선 비즈니스석 포함 예매 과정에서는 전용 코드 입력…"
-     ],
-     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1108485",
-     "source": "네이버 뉴스",
-     "date": "2026-12-02T00:52:00.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "트리니티항공은 국제선 노선 이용객을 대상으로 항공권 운임 조정 및 제휴 프로그램을 연계한 기획전을 오는 13일까지 진행한다.",
-      "이번 기획전의 대상 탑승 기간은 내년 2월 28일까지로, 세부 적용 시기는 취항 노선별로 다르게 운영된다.",
-      "예매 단계 할인코드·결제 구간별 쿠폰 운영… 일부 노선 비즈니스석 포함",
-      "예매 과정에서는 전용 코드 입력 방식이 적용된다.",
-      "항공권 예약 단계에서 할인코드 ‘DEC26’을 입력하면 운임 종류와 탑승 기간, 노선 조건에 따라 운임 조정이 반영되며, 일부 노선의 경우 비즈니스석 운임에도 해당 조건이 포함된다.",
-      "항공권 외에 현지 이동과 문화 콘텐츠를 연계한 탑승객 대상 제휴 프로그램도 함께 마련됐다.",
-      "트리니티항공 탑승객을 대상으로",
-      "아울러 트리니티항공은 신규 회원 가입 시 제공되는 쿠폰팩과 발권 수수료 면제, 운임 알림 서비스, 회원 전용 코드 등 상시 멤버십 제도를 함께 운영하고 있다.",
-      "트리니티항공 관계자는 “연말연초 해외 이동을 계획하는 이용객들을 위해 노선별 운임 조건과 제휴 프로그램을 구성했다”며 “앞으로도 안전 운항을 최우선 과제로 두고 이용객 편의를 높이는 노선 운영과 제휴 서비스를 이어가겠다”고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 운임 할인코드 기획전",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "연말연초 기획전",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "ZlVy1YaGNmcG9qWk1VZk9ZbTFFbVVBY2w3T3NXY1RIYzFzNDdqTzdLc2swZHA4b0ptdFg5NS1uSF9iWVJmVE9sakZGbEt6eGl2MjI3OXR3U3BIa2xjUnRKZw|트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행",
-     "kind": "airline",
-     "title": "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행",
-     "desc": "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행 중앙이코노미뉴스",
-     "summary": [
-      "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행 중앙이코노미뉴스…"
-     ],
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568056",
-     "source": "중앙이코노미뉴스",
-     "date": "2026-12-02T02:35:00.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW",
-      "YP",
-      "BX"
-     ],
-     "countries": [
-      "필리핀",
-      "베트남",
-      "일본",
-      "중국",
-      "인도네시아",
-      "싱가포르",
-      "대만",
-      "홍콩",
-      "미국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행",
-      "오는 13일까지 진행...탑승 기간 내년 2월 28일까지",
-      "결제 금액별 최대 3만원 추가 할인 및 제휴 혜택 제공",
-      "[중앙이코노미뉴스 송태원] 트리니티항공이 연말연초 해외여행 수요에 맞춰 항공권 할인과 현지 관광 서비스 제휴 혜택을 마련했다.",
-      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
-      "탑승 기간은 내년 2월 28일까지로 노선별로 상이하다.",
-      "고객은 항공권 예매 시 할인코드를 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%의 할인 혜택을 받을 수 있다.",
-      "항공권 결제 금액에 따라 최대 3만원의 추가 할인 쿠폰도 제공한다.",
-      "트리니티항공 탑승객은 유럽 기차 최대 8% 할인, 빅버스 투어 20% 할인, 밀리의서재 제휴 서비스 등을 이용할 수 있다.",
-      "트리니티항공은 이와 별도로 홈페이지 신규 가입 회원을 대상으로 웰컴 쿠폰팩을 제공하고 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영하고 있다.",
-      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "연말연초 해외여행객 대상 할인 프로모션",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "https://www.todaymild.com/news/articleView.html|트리니티항공 '해외 노선 얼리버드 프로모션' 실시",
-     "kind": "airline",
-     "title": "트리니티항공 '해외 노선 얼리버드 프로모션' 실시",
-     "desc": "[마일드경제 문서영 기자] 트리니티항공이 오는 20일까지 공식 홈페이지 및 모바일 앱(웹)을 통해 해외 노선을 대상으로 ‘국제선 얼리버드 프로모션’을 실시한다고 12일 밝혔다.이번 프로모션은 다가오는 2027년 해외여행을 미리 준비하는 고객을 위해 마련됐다. 탑승 기간은 일부기간을 제 ...",
-     "summary": [
-      "트리니티항공이 오는 20일까지 공식 홈페이지 및 모바일 앱(웹)을 통해 해외 노선을 대상으로 ‘국제선 얼리버드 프로모션’을 실시한다고 12일 밝혔다.",
-      "이번 프로모션은 다가오는 2027년 해외여행을 미리 준비하는 고객을 위해 마련됐다.",
-      "탑승 기간은 일부기간을 제…"
-     ],
-     "link": "https://www.todaymild.com/news/articleView.html?idxno=42328",
-     "source": "마일드경제",
-     "date": "2026-12-12T07:59:00.000Z",
-     "found": "2026-12-13",
-     "cards": [],
-     "airlines": [
-      "TW",
-      "YP",
-      "BX"
-     ],
-     "countries": [
-      "일본",
-      "필리핀",
-      "베트남",
-      "중국",
-      "인도네시아",
-      "싱가포르",
-      "대만",
-      "홍콩",
-      "미국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-13",
-     "body": [
-      "[마일드경제 문서영 기자] 트리니티항공이 오는 20일까지 공식 홈페이지 및 모바일 앱(웹)을 통해 해외 노선을 대상으로 ‘국제선 얼리버드 프로모션’을 실시한다고 12일 밝혔다.",
-      "이번 프로모션은 다가오는 2027년 해외여행을 미리 준비하는 고객을 위해 마련됐다.",
-      "탑승 기간은 일부기간을 제외한 2027년 3월 1일~10월 30일까지이며, △일본 △동남아 △중화권 △호주 △유럽 △미주 등 트리니티항공이 운항하는 주요 해외 노선을 대상으로 진행된다.",
-      "트리니티항공은 이번 프로모션에서 예매 단계에서 즉시 적용 가능한 얼리버드 할인코드 ‘DEC26’을 제공한다.",
-      "항공권 예약 시 할인코드를 입력하면 노선과 탑승 기간, 운임 종류에 따라 최대 14% 까지 운임 할인을 받을 수 있으며, 해외 노선 결제 금액 구간별로 최대 4만 원의 얼리버드 쿠폰도 추가로 증정해 실질적인 구매 혜택을 더했다.",
-      "트리니티항공의 탑승객이라면 항공권 예매와 더불어 여행 전후로 활용할 수 있는 다양한 제휴 혜택을 누릴 수 있다.",
-      "이와 함께 소노트리니티그룹 트리니티항공은 홈페이지 신규 회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 △발권 수수료 면제 △특가 알림 서비스 △회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영하고 있다.",
-      "트리니티항공 관계자는 “미리 해외여행을 계획하시는 고객분들께 폭넓은 선택지와 합리적인 운임을 제공하고자 이번 프로모션을 기획했다”며 “앞으로도 철저한 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 다양한 혜택과 서비스를 지속적으로 선보이겠다”고 전했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 얼리버드 운임 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "국제선 얼리버드 프로모션",
-      "book": {
-       "from": "2026-12-12",
-       "to": "2026-12-20"
-      },
-      "board": {
-       "from": "2027-03-01",
-       "to": "2027-10-30"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 14,
-      "seoul": null,
-      "at": "2026-12-13",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "VHlhQWZsMk02NERtTVpGTmJjcW50TmZWQlNUOGJCTUZkVDJNR2dXU19USzhrYkMzaU13OTh6Yll3a2ZvTWtPeG9KemphTW9renFvTzNEdGQxU3B2dU15Vldf|트리니티항공, 부산 등 지방출발 항공편 할인 프로모션",
-     "kind": "airline",
-     "title": "트리니티항공, 부산 등 지방출발 항공편 할인 프로모션",
-     "desc": "트리니티항공, 부산 등 지방출발 항공편 할인 프로모션 부산일보",
-     "summary": [
-      "트리니티항공, 부산 등 지방출발 항공편 할인 프로모션 부산일보…"
-     ],
-     "link": "https://www.busan.com/view/busan/view.php?code=2026121509325919165",
-     "source": "부산일보",
-     "date": "2026-12-15T00:34:00.000Z",
-     "found": "2026-12-15",
-     "cards": [],
-     "airlines": [
-      "TW",
-      "YP",
-      "BX"
-     ],
-     "countries": [
-      "일본",
-      "필리핀",
-      "베트남",
-      "중국",
-      "인도네시아",
-      "싱가포르",
-      "대만",
-      "홍콩",
-      "미국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-15",
-     "body": [
-      "트리니티항공, 부산 등 지방출발 항공편 할인 프로모션",
-      "최대 2만 원 즉기 할인 혜택",
-      "트리니티항공이 지방출발 항공편 대상 할인 프로모션을 진행한다.",
-      "트리니티항공 제공.",
-      "트리니티항공이 부산 등 지방공항 출발 항공편을 이용하는 승객을 위한 ‘우리 동네 할인’ 프로모션을 선보인다.",
-      "트리니티항공은 오는 23일까지 자사 공식 홈페이지와 모바일 앱(웹)에서 우리 동네 할인을 진행한다고 15일 밝혔다.",
-      "탑승 기간은 내년 2월 28일까지고 성수기 등 일부 기간은 제외된다.",
-      "프로모션 기간 중 해당 노선 항공권을 예매하는 승객은 트리니티항공 이벤트 페이지에서 제공하는 노선별 전용 할인 쿠폰을 내려받아 결제 단계에서 사용할 수 있다.",
-      "각 지역 거점 공항에서 출발하는 국내선과 국제선 여정에 적용되며, 선택 노선과 결제 금액 구간에 따라 최대 2만 원까지 즉시 할인 혜택이 제공된다.",
-      "트리니티항공은 지방 공항을 중심으로 다변화된 노선망을 구축, 지역 주민의 이동 편의를 지속적으로 높이는 데 주력하고 있다고 강조했다.",
-      "트리니티항공 관계자는 “지역 공항을 이용하시는 고객분들을 위해 이번 프로모션을 준비했다”며 “앞으로도 안전 운항을 최우선으로 하여 다양한 부분에서 고객 만족도를 높일 수 있는 차별화된 서비스를 이어가겠다”고 전했다.",
-      "한편 트리니티항공은 오는 20일 해외 노선을 대상으로 ‘국제선 얼리버드 프로모션’도 진행한다.",
-      "내년 해외여행을 미리 준비하는 승객을 위한 얼리버드 프로모션의 탑승 기간은 내년 3월 1일부터 10월 30일까지(일부 기간 제외)다.",
-      "트리니티항공은 이번 프로모션에서 예매 단계에서 즉시 적용 가능한 얼리버드 할인코드 ‘DEC26’을 제공한다.",
-      "항공권 예약 시 할인코드를 입력하면 노선과 탑승 기간, 운임 종류에 따라 최대 14% 까지 운임 할인을 받을 수 있고 해외 노선 결제 금액 구간별로 최대 4만 원의 얼리버드 쿠폰도 추가로 증정한다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "지방출발 항공편 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "우리 동네 할인",
-      "book": {
-       "from": "2026-12-15",
-       "to": "2026-12-23"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": false,
-      "at": "2026-12-15",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://news.tf.co.kr/read/economy/2395826.htm|트리니티항공, 연말연초 해외여행객 대상 '항공권 할인' 나서",
-     "kind": "airline",
-     "title": "트리니티항공, 연말연초 해외여행객 대상 '항공권 할인' 나서",
-     "desc": "항공권 예매 단계에서 즉시 사용 가능한 할인코드 'DEC26'을 입력하면 최대 12% 할인 혜택을 받을 수 있다. 항공권 예매 시 해당 코드를 적용하면 운임 종류, 탑승 기간, 노선에 따라 할인 혜택이 적용된다. 일부 노선은 비즈니스석 할인까지 포함해 고객 선택의 폭을 한층 넓혔다.",
-     "summary": [
-      "항공권 예매 단계에서 즉시 사용 가능한 할인코드 'DEC26'을 입력하면 최대 12% 할인 혜택을 받을 수 있다.",
-      "항공권 예매 시 해당 코드를 적용하면 운임 종류, 탑승 기간, 노선에 따라 할인 혜택이 적용된다.",
-      "일부 노선은 비즈니스석 할인까지 포함해 고객 선택의 폭을 한층 넓혔다."
-     ],
-     "link": "https://news.tf.co.kr/read/economy/2395826.htm",
-     "source": "더팩트",
-     "date": "2026-12-01T11:39:00.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "항공권 예매 단계에서 즉시 사용 가능한 할인코드 'DEC26'을 입력하면 최대 12% 할인 혜택을 받을 수 있다.",
-      "항공권 예매 시 해당 코드를 적용하면 운임 종류, 탑승 기간, 노선에 따라 할인 혜택이 적용된다.",
-      "일부 노선은 비즈니스석 할인까지 포함해 고객 선택의 폭을 한층 넓혔다.",
-      "해외 노선 항공권 결제 시 금액 구간별로 최대 3만 원의 추가 할인 쿠폰을 증정하며 결제 단계에서 쿠폰을 내려받아 즉시 적용할 수 있다.",
-      "트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다\"고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "8-%EB%85%B8%EC%84%A0-%ED%95%AD%EA%B3%B5%EA%B6%8C-%ED%95%A0%EC%9D%B8-%EC%8F%9C%EB%8B%A4-%EC%B5%9C%EB%8C%80-12/ar-AA2iErke|트리니티항공, 해외 노선 항공권 할인 쏜다… 최대 12%",
-     "kind": "airline",
-     "title": "트리니티항공, 해외 노선 항공권 할인 쏜다… 최대 12%",
-     "desc": "트리니티항공이 13일까지 해외 노선을 대상으로 최대 12% 할인된 가격에 항공권을 제공한다. 2일 트리니티항공에 따르면 이번 프로모션은 탑승 기간은 내년 2월28일까지다. 항공권 예매 시 할인코드 DEC26을 입력하면 최대 12% 할인 혜택을 받을 수 있다. 결제 금액에 따라 추가로 사용할 수 있는 할인 쿠폰도 제공된다. 항공권 결제 시 금액 구간별로 최대 ...",
-     "summary": [
-      "트리니티항공이 13일까지 해외 노선을 대상으로 최대 12% 할인된 가격에 항공권을 제공한다.",
-      "2일 트리니티항공에 따르면 이번 프로모션은 탑승 기간은 내년 2월28일까지다.",
-      "항공권 예매 시 할인코드 DEC26을 입력하면 최대 12% 할인 혜택을 받을 수 있다."
-     ],
-     "link": "https://www.msn.com/ko-kr/travel/%ED%95%AD%EA%B3%B5-%EC%97%AC%ED%96%89/%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%ED%95%B4%EC%99%B8-%EB%85%B8%EC%84%A0-%ED%95%AD%EA%B3%B5%EA%B6%8C-%ED%95%A0%EC%9D%B8-%EC%8F%9C%EB%8B%A4-%EC%B5%9C%EB%8C%80-12/ar-AA2iErke",
-     "source": "뉴시스 on MSN",
-     "date": "2026-12-01T15:38:36.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW",
-      "YP",
-      "BX"
-     ],
-     "countries": [
-      "필리핀",
-      "베트남",
-      "일본",
-      "중국",
-      "인도네시아",
-      "싱가포르",
-      "대만",
-      "홍콩",
-      "미국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 해외노선 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "D%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%EC%97%B0%EB%A7%90-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98/ar-AA2iETAX|항공권부터 현지 교통까지... 트리니티항공, 연말 프로모션",
-     "kind": "airline",
-     "title": "항공권부터 현지 교통까지... 트리니티항공, 연말 프로모션",
-     "desc": "[서울경제TV=김지송 인턴기자] 트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 운임 할인과 현지 교통수단 제휴 혜택을 제공한다.트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다. 탑승 가능 기간은 노선별로 상이하며 최대 2027년 2월 28일까지다.연말연초 해외여행 수요는 국제선 항공권 판매에도 영향을 ...",
-     "summary": [
-      "트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 운임 할인과 현지 교통수단 제휴 혜택을 제공한다.",
-      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다.",
-      "탑승 가능 기간은 노선별로 상이하며 최대 2027년 2월 28일까지다."
-     ],
-     "link": "https://www.msn.com/ko-kr/news/other/%ED%95%AD%EA%B3%B5%EA%B6%8C%EB%B6%80%ED%84%B0-%ED%98%84%EC%A7%80-%EA%B5%90%ED%86%B5%EA%B9%8C%EC%A7%80-%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%EC%97%B0%EB%A7%90-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98/ar-AA2iETAX",
-     "source": "서울경제TV SEN on MSN",
-     "date": "2026-12-01T16:32:13.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 운임 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "연말 프로모션",
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "94%84%EB%A1%9C%EB%AA%A8%EC%85%98-%EC%97%AC%ED%96%89-%EC%88%98%EC%9A%94-%EA%B3%B5%EB%9E%B5-%EB%82%98%EC%84%9C/ar-AA2iGj02|트리니티항공, 해외 노선 할인 프로모션…여행 수요 공략 나서",
-     "kind": "airline",
-     "title": "트리니티항공, 해외 노선 할인 프로모션…여행 수요 공략 나서",
-     "desc": "[메가경제=심영범 기자]트리니티항공이 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행하며 여행 수요 확보에 나선다. 항 이번 프로모션은 오는 13일까지 진행된다. 탑승 기간은 노선별로 다르며 내년 2월 28일까지다. 항공권 예매 단계에서 할 ...",
-     "summary": [
-      "트리니티항공이 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행하며 여행 수요 확보에 나선다.",
-      "항 이번 프로모션은 오는 13일까지 진행된다.",
-      "탑승 기간은 노선별로 다르며 내년 2월 28일까지다."
-     ],
-     "link": "https://www.msn.com/ko-kr/news/other/%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%ED%95%B4%EC%99%B8-%EB%85%B8%EC%84%A0-%ED%95%A0%EC%9D%B8-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98-%EC%97%AC%ED%96%89-%EC%88%98%EC%9A%94-%EA%B3%B5%EB%9E%B5-%EB%82%98%EC%84%9C/ar-AA2iGj02",
-     "source": "메가경제 on MSN",
-     "date": "2026-12-01T22:32:16.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 해외노선 항공권 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "lpdGlkQWlpaTB2RkRRbUlyUktQMmpFMjJSSFdaQjBxRE1BMWhneU5MVTFLcGduVWZPVDdTczE4Q01zRERITXg4SUpsZEdfbmhhNzZkZkZZQWJNSkE3eEdfdg|트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\"",
-     "kind": "airline",
-     "title": "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\"",
-     "desc": "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\" 뉴시스",
-     "summary": [
-      "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\" 뉴시스…"
-     ],
-     "link": "https://www.newsis.com/view/NISX20261202_0003891734",
-     "source": "뉴시스",
-     "date": "2026-12-01T23:38:36.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW",
-      "YP",
-      "BX"
-     ],
-     "countries": [
-      "필리핀",
-      "베트남",
-      "일본",
-      "중국",
-      "인도네시아",
-      "싱가포르",
-      "대만",
-      "홍콩",
-      "미국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\"",
-      "등록 2026.12.02 08:38:36",
-      "*재판매 및 DB 금지",
-      "[대구=뉴시스] 박준 기자 = 트리니티항공이 13일까지 해외 노선을 대상으로 최대 12% 할인된 가격에 항공권을 제공한다.",
-      "2일 트리니티항공에 따르면 이번 프로모션은 탑승 기간은 내년 2월28일까지다.",
-      "항공권 예매 시 할인코드 DEC26을 입력하면 최대 12% 할인 혜택을 받을 수 있다.",
-      "항공권 결제 시 금액 구간별로 최대 3만원의 추가 할인 혜택을 받을 수 있다.",
-      "트리니티항공 탑승객는 유럽 기차 최대 8% 할인 및 빅버스 투어 20% 할인, 밀리의서재 with TRINITY 등의 혜택을 누릴 수 있다.",
-      "트리니티항공은 홈페이지 신규 회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영 중이다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "MzhWTF81VUJib1otRUhDaGR2QnhrQm9ENTZZcHRvMjNKWXZyZF8wRU9YLTdtNFZ2VkE4VEMtaHc1aTliY3hTZUpob09uNDZIbng1eF91aWhHcWNvN2Qtclo0|트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션",
-     "kind": "airline",
-     "title": "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션",
-     "desc": "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션 BBS불교방송",
-     "summary": [
-      "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션 BBS불교방송…"
-     ],
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122361",
-     "source": "BBS불교방송",
-     "date": "2026-12-02T01:19:19.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW",
-      "YP",
-      "BX"
-     ],
-     "countries": [
-      "필리핀",
-      "베트남",
-      "일본",
-      "중국",
-      "인도네시아",
-      "싱가포르",
-      "대만",
-      "홍콩",
-      "미국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션",
-      "13일까지 진행…내년 2월 28일까지 탑승 가능",
-      "결제 금액별 최대 3만 원 추가 할인…유럽 기차·빅버스 투어 제휴 혜택도",
-      "트리니티항공이 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행합니다.",
-      "트리니티항공은 오는 13일까지 항공권 예매 단계에서 즉시 사용할 수 있는 할인코드와 결제 금액별 추가 할인 쿠폰을 제공한다고 오늘 밝혔습니다.",
-      "이번 프로모션의 탑승 기간은 내년 2월 28일까지로 노선별로 다릅니다.",
-      "할인코드 ‘DEC26’을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인을 받을 수 있으며, 일부 노선은 비즈니스석에도 할인 혜택이 적용됩니다.",
-      "해외 노선 항공권 결제 금액에 따라 최대 3만 원의 추가 할인 쿠폰도 제공됩니다.",
-      "트리니티항공 탑승객은 유럽 기차 최대 8% 할인, 빅버스 투어 20% 할인, ‘밀리의서재 위드 트리니티’ 등의 혜택을 이용할 수 있습니다.",
-      "트리니티항공은 홈페이지 신규 회원에게 제공하는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택도 상시 운영하고 있습니다.",
-      "트리니티항공 관계자는 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 말했습니다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 할인코드 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": {
-       "from": null,
-       "to": "2026-12-13"
-      },
-      "board": {
-       "from": null,
-       "to": "2027-02-28"
-      },
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "https://www.e-science.co.kr/news/articleView.html|트리니티항공 , 국제선 항공 권 최대 12% 할인 프로모션 …유럽 현지 ",
-     "kind": "airline",
-     "title": "트리니티항공 , 국제선 항공 권 최대 12% 할인 프로모션 …유럽 현지 투어...",
-     "desc": "트리니티항공 은 신규 회원을 위한 웰컴 쿠폰팩과 발권 수수료 면제, 특가 알림, 회원 전용 할인 코드 등 상시 멤버십 혜택도 운영하고 있다. 이번 프로모션 과 함께 활용하면 항공 권 예약부터 현지 관광까지 여행 비용을...",
-     "summary": [
-      "트리니티항공 은 신규 회원을 위한 웰컴 쿠폰팩과 발권 수수료 면제, 특가 알림, 회원 전용 할인 코드 등 상시 멤버십 혜택도 운영하고 있다.",
-      "이번 프로모션 과 함께 활용하면 항공 권 예약부터 현지 관광까지 여행 비용을…"
-     ],
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141311",
-     "source": "네이버 뉴스",
-     "date": "2026-12-02T04:54:00.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "트리니티항공은 신규 회원을 위한 웰컴 쿠폰팩과 발권 수수료 면제, 특가 알림, 회원 전용 할인코드 등 상시 멤버십 혜택도 운영하고 있다.",
-      "이번 프로모션과 함께 활용하면 항공권 예약부터 현지 관광까지 여행 비용을 줄이는 데 도움이 될 수 있다.",
-      "프로모션의 노선별 할인 조건과 탑승 기간, 제휴 서비스 이용 방법은 트리니티항공 공식 홈페이지에서 확인할 수 있다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 운임 최대 12% 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 12,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "https://news.tf.co.kr/read/economy/2400285.htm|트리니티항공, 국제선 얼리버드 프로모션 실시…할인코드·쿠폰 등 혜택",
-     "kind": "airline",
-     "title": "트리니티항공, 국제선 얼리버드 프로모션 실시…할인코드·쿠폰 등 혜택",
-     "desc": "트리니티항공은 이번 프로모션에서 예매 단계에서 즉시 적용 가능한 얼리버드 할인코드 'DEC26'을 제공한다. 항공권 예약 시 할인코드를 입력하면 노선과 탑승 기간, 운임 종류에 따라 최대 14% 까지 운임 할인을 받을 수 있다, ...",
-     "summary": [
-      "트리니티항공은 이번 프로모션에서 예매 단계에서 즉시 적용 가능한 얼리버드 할인코드 'DEC26'을 제공한다.",
-      "항공권 예약 시 할인코드를 입력하면 노선과 탑승 기간, 운임 종류에 따라 최대 14% 까지 운임 할인을 받을 수 있다,…"
-     ],
-     "link": "https://news.tf.co.kr/read/economy/2400285.htm",
-     "source": "더팩트",
-     "date": "2026-12-11T13:24:00.000Z",
-     "found": "2026-12-12",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-12",
-     "body": [
-      "트리니티항공은 이번 프로모션에서 예매 단계에서 즉시 적용 가능한 얼리버드 할인코드 'DEC26'을 제공한다.",
-      "항공권 예약 시 할인코드를 입력하면 노선과 탑승 기간, 운임 종류에 따라 최대 14% 까지 운임 할인을 받을 수 있다,",
-      "트리니티항공의 탑승객이라면 항공권 예매와 더불어 여행 전후로 활용할 수 있는 다양한 제휴 혜택도 누릴 수 있다.",
-      "트리니티항공 관계자는 \"앞으로도 철저한 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 다양한 혜택과 서비스를 지속적으로 선보이겠다\"고 말했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 얼리버드 운임 할인코드",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "얼리버드 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 14,
-      "seoul": null,
-      "at": "2026-12-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://www.econovill.com/news/articleView.html|트리니티항공 , 항공 권 할인 에 현지 관광 혜택까지…겨울 특가 진행",
-     "kind": "airline",
-     "title": "트리니티항공 , 항공 권 할인 에 현지 관광 혜택까지…겨울 특가 진행",
-     "desc": "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 다양한 멤버십 혜택을 상시 운영하고 있다. 트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션 을 마련했다\"며 \"앞으로도 안전...",
-     "summary": [
-      "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 다양한 멤버십 혜택을 상시 운영하고 있다.",
-      "트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션 을 마련했다\"며 \"앞으로도 안전…"
-     ],
-     "link": "https://www.econovill.com/news/articleView.html?idxno=759220",
-     "source": "네이버 뉴스",
-     "date": "2026-12-02T00:58:00.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "이와 함께 트리니티항공은 홈페이지 신규 가입 회원에게 제공하는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영하고 있다.",
-      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 전했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 겨울 특가 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "겨울 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "http://www.enewstoday.co.kr/news/articleView.html|유럽 기차·투어 할인 혜택 더했다··· 트리니티항공 '연말연초' 항공 권",
-     "kind": "airline",
-     "title": "유럽 기차·투어 할인 혜택 더했다··· 트리니티항공 '연말연초' 항공 권...",
-     "desc": "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 멤버십 혜택을 상시 운영하고 있다. 트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션 을 마련했다\"며 \"앞으로도 안전 운항을...",
-     "summary": [
-      "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 멤버십 혜택을 상시 운영하고 있다.",
-      "트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션 을 마련했다\"며 \"앞으로도 안전 운항을…"
-     ],
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499825",
-     "source": "네이버 뉴스",
-     "date": "2026-12-02T06:50:00.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "트리니티항공은 신규 회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택을 상시 운영하고 있다.",
-      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 전했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 연말연초 항공권 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "연말연초 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "http://www.hansbiz.co.kr/news/articleView.html|트리니티항공 , 해외 노선 항공 권 할인 ...문화·제휴 할인 '활짝'",
-     "kind": "airline",
-     "title": "트리니티항공 , 해외 노선 항공 권 할인 ...문화·제휴 할인 '활짝'",
-     "desc": "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 멤버십 혜택을 상시 운영하고 있다. 회사 측은 이번 프로모션 과 함께 활용하면 더욱 실속 있는 여행을 즐길 수 있다고 덧붙였다. 트리니티항공 관계자는 \"연말연초...",
-     "summary": [
-      "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 멤버십 혜택을 상시 운영하고 있다.",
-      "회사 측은 이번 프로모션 과 함께 활용하면 더욱 실속 있는 여행을 즐길 수 있다고 덧붙였다.",
-      "트리니티항공 관계자는 \"연말연초…"
-     ],
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889609",
-     "source": "네이버 뉴스",
-     "date": "2026-12-02T08:46:00.000Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-02",
-     "body": [
-      "아울러 트리니티항공은 홈페이지 신규 회원 가입 시 주는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택을 상시 운영하고 있다.",
-      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 전했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 해외노선 운임 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "https://news.bbsi.co.kr/news/articleView.html|트리니티항공 , 국제선 얼리버드 프로모션 진행",
-     "kind": "airline",
-     "title": "트리니티항공 , 국제선 얼리버드 프로모션 진행",
-     "desc": "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 다양한 멤버십 혜택을 상시 운영하고 있습니다. 이번 얼리버드 프로모션 과 상시 회원 혜택을 함께 활용하면 더욱 실속 있게 여행을 준비할 수 있습니다. 트리니티항공 ...",
-     "summary": [
-      "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 다양한 멤버십 혜택을 상시 운영하고 있습니다.",
-      "이번 얼리버드 프로모션 과 상시 회원 혜택을 함께 활용하면 더욱 실속 있게 여행을 준비할 수 있습니다."
-     ],
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124402",
-     "source": "네이버 뉴스",
-     "date": "2026-12-13T02:54:00.000Z",
-     "found": "2026-12-13",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-13",
-     "body": [
-      "이와 함께 소노트리니티그룹 트리니티항공은 홈페이지 신규 회원 가입 시 제공하는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영하고 있습니다.",
-      "트리니티항공 관계자는 “미리 해외여행을 계획하시는 고객분들께 폭넓은 선택지와 합리적인 운임을 제공하고자 이번 프로모션을 기획했다”며 “앞으로도 철저한 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 다양한 혜택과 서비스를 지속적으로 선보이겠다”고 말했습니다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "국제선 얼리버드 특가 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "국제선 얼리버드 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-13",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "sM3EyZ1BISFFaM0RxSFUwSXo4amRtX2JOeElfSVVXaGdTNmVGMmo1OEZieTh3LUFlUW5lVk1wMFVEZG5Va05raUhnVGVqOEpjNG1yZnNCaU9YdW4zRmkyNVY|트리니티항공, ‘우리 동네 할인’ 프로모션 실시",
-     "kind": "airline",
-     "title": "트리니티항공, ‘우리 동네 할인’ 프로모션 실시",
-     "desc": "트리니티항공, ‘우리 동네 할인’ 프로모션 실시 서울경제TV",
-     "summary": [
-      "트리니티항공, ‘우리 동네 할인’ 프로모션 실시 서울경제TV…"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VOTdsM3EyZ1BISFFaM0RxSFUwSXo4amRtX2JOeElfSVVXaGdTNmVGMmo1OEZieTh3LUFlUW5lVk1wMFVEZG5Va05raUhnVGVqOEpjNG1yZnNCaU9YdW4zRmkyNVY?oc=5",
-     "source": "서울경제TV",
-     "date": "2026-12-15T01:07:46.000Z",
-     "found": "2026-12-15",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-15",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 할인 프로모션 소식",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "우리 동네 할인",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-15",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "hMUDVfMk5OemdUNmNLWXlmeVJiWmpFNk9iNE8xRHBuWDY5ZmFmTmNiaHY4b0dsWkhHZjdybHRMZ2FfUXJ3Y015U2Frd0tYT3ZiM3V4dGZPMlBsdS02UE9mVQ|트리니티항공, '우리 동네 할인' 진행…지역 공항 이용객 항공권 부담 낮",
-     "kind": "airline",
-     "title": "트리니티항공, '우리 동네 할인' 진행…지역 공항 이용객 항공권 부담 낮춘다",
-     "desc": "트리니티항공, '우리 동네 할인' 진행…지역 공항 이용객 항공권 부담 낮춘다 이코노미사이언스",
-     "summary": [
-      "트리니티항공, '우리 동네 할인' 진행…지역 공항 이용객 항공권 부담 낮춘다 이코노미사이언스…"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90aGxjUUJQSU82dkUxLXhMUDVfMk5OemdUNmNLWXlmeVJiWmpFNk9iNE8xRHBuWDY5ZmFmTmNiaHY4b0dsWkhHZjdybHRMZ2FfUXJ3Y015U2Frd0tYT3ZiM3V4dGZPMlBsdS02UE9mVQ?oc=5",
-     "source": "이코노미사이언스",
-     "date": "2026-12-15T01:10:11.000Z",
-     "found": "2026-12-15",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-15",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "지역 공항 출발 항공권 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "우리 동네 할인",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": false,
-      "at": "2026-12-15",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "RrYjNIYXk1VEJZeFJ0WVVIYy1KQmpvaHdDS0JpUnA2TWxiUVBzQTZZWm5CT0N2WUtueTEyVVNFVmxTR0lVQkE1M29nX3JBN29TLWVWcDllSktodjZjVHQtdA|“우리 동네에서 떠나자” 트리니티항공, 지역 공항 출발편 할인",
-     "kind": "airline",
-     "title": "“우리 동네에서 떠나자” 트리니티항공, 지역 공항 출발편 할인",
-     "desc": "“우리 동네에서 떠나자” 트리니티항공, 지역 공항 출발편 할인 ER 이코노믹리뷰",
-     "summary": [
-      "“우리 동네에서 떠나자” 트리니티항공, 지역 공항 출발편 할인 ER 이코노믹리뷰…"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xZ09fVEZwWmhqYlRrYjNIYXk1VEJZeFJ0WVVIYy1KQmpvaHdDS0JpUnA2TWxiUVBzQTZZWm5CT0N2WUtueTEyVVNFVmxTR0lVQkE1M29nX3JBN29TLWVWcDllSktodjZjVHQtdA?oc=5",
-     "source": "ER 이코노믹리뷰",
-     "date": "2026-12-15T01:12:01.000Z",
-     "found": "2026-12-15",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-15",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "지역 공항 출발 항공권 할인 특가",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "우리 동네에서 떠나자",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": false,
-      "at": "2026-12-15",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "JGVWZCYkpWTnlnOGxJUmp4Uzd5alBrM0EyUDJMLUptOTJaejllQk9jcTlmMHNidC1tZWU3N2NwSlhVNk5OWUd2elVxbk9YdFVjYWxUcG1GWGVfZ3JqcXhyaw|트리니티항공, 지역 공항 수요 확보 나서···5개 공항 출발 노선 할인",
-     "kind": "airline",
-     "title": "트리니티항공, 지역 공항 수요 확보 나서···5개 공항 출발 노선 할인",
-     "desc": "트리니티항공, 지역 공항 수요 확보 나서···5개 공항 출발 노선 할인 뉴스프리존",
-     "summary": [
-      "트리니티항공, 지역 공항 수요 확보 나서···5개 공항 출발 노선 할인 뉴스프리존…"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KN3FSdF9jb1Y0dTRVeUNPMEF2RGd5YnYzcVVXQ3BmTzV3bWUxWmZ1WURYS2RCVUp5alY1OXpJNkFEREVmYWRPNnBILS1DekR1amZHbmg1M1JOLTRYVWNoc3NKcUZIZ01Ya0VpNEd2M0JLeFnSAXdBVV95cUxNSXR4YWpuUzdxUmdPVEUwNWU0VlIwZTJGVWZCYkpWTnlnOGxJUmp4Uzd5alBrM0EyUDJMLUptOTJaejllQk9jcTlmMHNidC1tZWU3N2NwSlhVNk5OWUd2elVxbk9YdFVjYWxUcG1GWGVfZ3JqcXhyaw?oc=5",
-     "source": "뉴스프리존",
-     "date": "2026-12-15T01:31:17.000Z",
-     "found": "2026-12-15",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-15",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "지역 공항 출발 노선 운임 할인",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": false,
-      "at": "2026-12-15",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "NVozT2I5TG1hMVpDWlRiNS1WWDFJNUhVS01NdDhRMUdKVUM0MWxpSTBvVnJQVUFKNjBQaC1rdU9Xdm1KUTh2ZTBOZW52T3pENnlqZlgxWGlYWTFlcHprc2hB|트리니티항공, 지역 공항 출발 항공편 할인 프로모션",
-     "kind": "airline",
-     "title": "트리니티항공, 지역 공항 출발 항공편 할인 프로모션",
-     "desc": "트리니티항공, 지역 공항 출발 항공편 할인 프로모션 BBS",
-     "summary": [
-      "트리니티항공, 지역 공항 출발 항공편 할인 프로모션 BBS…"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83VVEtWFlCXzlsNVozT2I5TG1hMVpDWlRiNS1WWDFJNUhVS01NdDhRMUdKVUM0MWxpSTBvVnJQVUFKNjBQaC1rdU9Xdm1KUTh2ZTBOZW52T3pENnlqZlgxWGlYWTFlcHprc2hB?oc=5",
-     "source": "BBS",
-     "date": "2026-12-15T02:23:08.000Z",
-     "found": "2026-12-15",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-15",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "지역공항 출발 항공편 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": false,
       "at": "2026-12-15",
       "model": "deepseek-v4-flash"
      }
@@ -36770,145 +35898,6 @@
      "notified": "2026-12-02"
     },
     {
-     "id": "%8C%80%EC%83%81-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98-%EC%BF%A0%ED%8F%B0-%EC%A0%9C%EA%B3%B5%EA%B9%8C%EC%A7%80/ar-AA2ik4HK|트리니티항공, 방한 외국인 대상 프로모션…쿠폰 제공까지",
-     "kind": "airline",
-     "title": "트리니티항공, 방한 외국인 대상 프로모션…쿠폰 제공까지",
-     "desc": "트리니티항공이 방한 외국인 고객을 대상으로 제휴 혜택을 마련하고 여행객 유치에 나선다. [트리니티항공] 트리니티항공이 방한 외국인 고객을 대상으로 제휴 혜택을 마련하고 여행객 유치에 나선다. 소노트리니티그룹 트리니티항공은 일본·대만·싱가포르·인도네시아·호주·미국·캐나다·유럽·홍콩 등 국가별 현지 홈페이지에서 쿠폰 제공과 결제 제휴 프로모션을 진행 중이라고 ...",
-     "summary": [
-      "트리니티항공이 방한 외국인 고객을 대상으로 제휴 혜택을 마련하고 여행객 유치에 나선다.",
-      "[트리니티항공] 트리니티항공이 방한 외국인 고객을 대상으로 제휴 혜택을 마련하고 여행객 유치에 나선다.",
-      "소노트리니티그룹 트리니티항공은 일본·대만·싱가포르·인도네시아·호주·미국·캐나다·유럽·홍콩 등 국가별 현지 홈페이지에서 쿠폰 제공과 결제 제휴 프로모션을 진행 중이라고…"
-     ],
-     "link": "https://www.msn.com/ko-kr/news/other/%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%EB%B0%A9%ED%95%9C-%EC%99%B8%EA%B5%AD%EC%9D%B8-%EB%8C%80%EC%83%81-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98-%EC%BF%A0%ED%8F%B0-%EC%A0%9C%EA%B3%B5%EA%B9%8C%EC%A7%80/ar-AA2ik4HK",
-     "source": "매일경제 on MSN",
-     "date": "2026-11-26T18:25:05.000Z",
-     "found": "2026-11-27",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [
-      "인도네시아",
-      "싱가포르",
-      "일본",
-      "대만",
-      "홍콩",
-      "미국"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-11-27",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "방한 외국인 대상 쿠폰·결제 제휴 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-27",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "4bDg2VHNRdFl3cl94TGZMcGZmRDRaS3o0Z2k5MWZJd0RpZXg4Q3JSS09WVmR3MFNUNGpNUEJSQzRBLV8zZGVuNjlPMjZpTDVaNkpqdVJsVTFXUGM1MWFYMk4|“항공권 결제부터 쇼핑 할인까지”…트리니티항공, 외국인 혜택 확대",
-     "kind": "airline",
-     "title": "“항공권 결제부터 쇼핑 할인까지”…트리니티항공, 외국인 혜택 확대",
-     "desc": "“항공권 결제부터 쇼핑 할인까지”…트리니티항공, 외국인 혜택 확대 서울경제TV",
-     "summary": [
-      "“항공권 결제부터 쇼핑 할인까지”…트리니티항공, 외국인 혜택 확대 서울경제TV…"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMNVY4bDg2VHNRdFl3cl94TGZMcGZmRDRaS3o0Z2k5MWZJd0RpZXg4Q3JSS09WVmR3MFNUNGpNUEJSQzRBLV8zZGVuNjlPMjZpTDVaNkpqdVJsVTFXUGM1MWFYMk4?oc=5",
-     "source": "서울경제TV",
-     "date": "2026-11-27T00:53:41.000Z",
-     "found": "2026-11-27",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-11-27",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "외국인 대상 혜택 확대 소식",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-27",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
-     "id": "pQS0hrOUtWS2N2YkNDU2ROQWJucGhKTTFsTk5vMnN5dGVCMG5LU0dxcm5lLUVBZmtiTENzYzBDT2NOT2NGTmdaV0VsZXJMX3VuMXlXVE9jd1BYNEZpOVJuUw|트리니티항공, 방한 외국인 대상 프로모션 진행",
-     "kind": "airline",
-     "title": "트리니티항공, 방한 외국인 대상 프로모션 진행",
-     "desc": "트리니티항공, 방한 외국인 대상 프로모션 진행 뷰티트래블뉴스",
-     "summary": [
-      "트리니티항공, 방한 외국인 대상 프로모션 진행 뷰티트래블뉴스…"
-     ],
-     "link": "https://www.beautytravelnews.com/news/view.html?section=1&category=124&no=13076",
-     "source": "뷰티트래블뉴스",
-     "date": "2026-11-27T08:50:47.000Z",
-     "found": "2026-11-27",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-11-27",
-     "body": [
-      "트리니티항공, 방한 외국인 대상 프로모션 진행",
-      "김지후 기자 | 2026.11.27 17:49 입력",
-      "[뷰티트래블뉴스] 트리니티항공이 방한 외국인 관광객을 대상으로 다양한 제휴 혜택을 선보이며 한국 여행 수요 확대에 나선다.",
-      "트리니티항공 관계자는 “방한 외국인 고객들이 항공권 구매부터 한국 여행까지 보다 편리하고 합리적으로 이용할 수 있도록 다양한 제휴 혜택을 준비했다”며 “국가별 여행 수요와 고객 특성을 반영한 마케팅 활동을 통해 외국인 고객의 이용 편의를 높이고 방한 수요 확대에도 적극 나서겠다”고 말했다.",
-      "한편 트리니티항공은 최근 16년간 사용해 온 ‘티웨이항공’에서 사명을 변경하고, 선택적 서비스 항공사(SSC·Selective Service Carrier)로의 도약을 추진하고 있다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "방한 외국인 제휴 혜택, 운임 할인 아님",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-27",
-      "model": "deepseek-v4-flash"
-     },
-     "notified": "2026-12-02"
-    },
-    {
      "id": "8A%B9%EA%B0%80-%EA%B5%AD%EC%A0%9C%EC%84%A0-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%98%9C%ED%83%9D-%ED%99%95%EB%8C%80/ar-AA2iBk2o|진에어, 겨울 국내선 수요 공략…국내 여행 특가·국제선 서비스 혜택 확대",
      "kind": "airline",
      "title": "진에어, 겨울 국내선 수요 공략…국내 여행 특가·국제선 서비스 혜택 확대",
@@ -41450,44 +40439,45 @@
      }
     },
     {
-     "id": "iWEFVX3lxTE1UYl9fS1dxR0diZnR3NTg0dC1oaDNKdUdJVWZ6bFQ3a1EtemxGWEV1TXBVWUgxV05SeXJxTnI1VTdCUmpEb1E3NGlKcDhhcm1kVlRxLVd0dUg|트리니티항공, 12월 국제선 항공권 결제 할인",
+     "id": "4bDg2VHNRdFl3cl94TGZMcGZmRDRaS3o0Z2k5MWZJd0RpZXg4Q3JSS09WVmR3MFNUNGpNUEJSQzRBLV8zZGVuNjlPMjZpTDVaNkpqdVJsVTFXUGM1MWFYMk4|“항공권 결제부터 쇼핑 할인까지”…트리니티항공, 외국인 혜택 확대",
      "kind": "airline",
-     "title": "트리니티항공, 12월 국제선 항공권 결제 할인",
-     "desc": "트리니티항공, 12월 국제선 항공권 결제 할인 경북신문",
+     "title": "“항공권 결제부터 쇼핑 할인까지”…트리니티항공, 외국인 혜택 확대",
+     "desc": "“항공권 결제부터 쇼핑 할인까지”…트리니티항공, 외국인 혜택 확대 서울경제TV",
      "summary": [
-      "트리니티항공, 12월 국제선 항공권 결제 할인 경북신문…"
+      "“항공권 결제부터 쇼핑 할인까지”…트리니티항공, 외국인 혜택 확대 서울경제TV…"
      ],
-     "link": "https://www.kbsm.net/news/view.php?idx=544740",
-     "source": "경북신문",
-     "date": "2026-12-06T02:47:15.000Z",
-     "found": "2026-12-06",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMNVY4bDg2VHNRdFl3cl94TGZMcGZmRDRaS3o0Z2k5MWZJd0RpZXg4Q3JSS09WVmR3MFNUNGpNUEJSQzRBLV8zZGVuNjlPMjZpTDVaNkpqdVJsVTFXUGM1MWFYMk4?oc=5",
+     "source": "서울경제TV",
+     "date": "2026-11-27T00:53:41.000Z",
+     "found": "2026-11-27",
      "cards": [],
      "airlines": [
       "TW"
      ],
      "countries": [],
-     "allRoutes": true,
+     "allRoutes": false,
      "routes": [],
      "price": null,
      "query": "트리니티항공 {특가말}",
-     "bodyAt": "2026-12-06",
+     "bodyAt": "2026-11-27",
      "ai": {
       "v": 2,
-      "promo": true,
-      "why": "항공권 결제 할인 프로모션",
+      "promo": false,
+      "why": "외국인 대상 혜택 확대 소식",
       "airlines": [
        "트리니티항공"
       ],
-      "name": "12월 국제선 항공권 결제 할인",
+      "name": null,
       "book": null,
       "board": null,
       "price": null,
       "trip": null,
       "pct": null,
       "seoul": null,
-      "at": "2026-12-06",
+      "at": "2026-11-27",
       "model": "deepseek-v4-flash"
-     }
+     },
+     "notified": "2026-12-02"
     },
     {
      "id": "UQmd2T3JxSllheVNnMjYzTlNQWmx5aE5fc1NQN2Fha2F1NlhDVzRjQmhVVTFsUzhrSXI5RDEteGhITjAwWUNXaTd0NDE5VkRSVUx4YUI2R1JMRDdnZFpkb3c|트리니티항공, 일본·대만·싱가포르 등 주요 국가 현지서 할인 쿠폰·결제 ",
@@ -45146,6 +44136,1172 @@
       "at": "2026-12-06",
       "model": "deepseek-v4-flash"
      }
+    }
+   ]
+  },
+  {
+   "id": "HY2JXSDJ1S0V6Q0xIR2tpc0dETjMtNFZiNDJNMGhIVWpIS2o3Qm1SYzV3QkhuaFhsQ0R0MUpaMEs5U3M5U3g5X3FkbUtMTDhVTk9XeVliQlI4a3lta0twYzQ|트리니티항공, 연말 해외여행객 대상 항공권 할인 행사",
+   "kind": "airline",
+   "title": "트리니티항공, 연말 해외여행객 대상 항공권 할인 행사",
+   "desc": "트리니티항공, 연말 해외여행객 대상 항공권 할인 행사 인사이트코리아",
+   "summary": [
+    "트리니티항공, 연말 해외여행객 대상 항공권 할인 행사 인사이트코리아…"
+   ],
+   "link": "https://www.insightkorea.co.kr/news/articleViewAmp.html?idxno=260241",
+   "source": "인사이트코리아",
+   "date": "2026-12-02T05:24:59.000Z",
+   "found": "2026-12-02",
+   "cards": [],
+   "airlines": [
+    "TW",
+    "YP",
+    "BX"
+   ],
+   "countries": [
+    "필리핀",
+    "베트남",
+    "일본",
+    "중국",
+    "인도네시아",
+    "싱가포르",
+    "대만",
+    "홍콩",
+    "미국"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": null,
+   "query": "트리니티항공 {특가말}",
+   "bodyAt": "2026-12-02",
+   "body": [
+    "[인사이트코리아 = 김호진 기자] 트리니티항공이 연말연초 해외여행을 준비하는 고객을 대상으로 국제선 항공권 할인 행사를 마련했다.",
+    "트리니티항공은 오는 13일까지 해외 노선 할인 프로모션을 진행한다고 2일 밝혔다.",
+    "대상 항공권의 탑승 기간은 2027년 2월 28일까지이며 세부 일정은 노선별로 다르다.",
+    "고객은 항공권 예약 과정에서 할인코드 입력하면 최대 12% 할인받을 수 있다.",
+    "할인율은 운임 종류와 탑승 일정 등에 따라 달라진다.",
+    "국제선 항공권 결제 금액에 따른 추가 할인 혜택은 최대 3만원이다.",
+    "트리니티항공 탑승객은 유럽 기차 승차권을 최대 8% 할인된 가격에 구매할 수 있다.",
+    "관광버스 서비스인 빅버스 투어에는 20% 할인이 적용된다.",
+    "트리니티항공은 신규 회원에게 웰컴 쿠폰팩을 지급하는 등 상시 멤버십 혜택을 운영하고 있다.",
+    "회원은 발권 수수료 면제와 전용 할인코드 및 특가 알림 서비스 등을 이용할 수 있다.",
+    "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 말했다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "항공권 할인코드 프로모션",
+    "airlines": [
+     "트리니티항공"
+    ],
+    "name": "연말 해외여행객 대상 항공권 할인 행사",
+    "book": {
+     "from": null,
+     "to": "2026-12-13"
+    },
+    "board": {
+     "from": null,
+     "to": "2027-02-28"
+    },
+    "price": null,
+    "trip": null,
+    "pct": 12,
+    "seoul": null,
+    "at": "2026-12-02",
+    "model": "deepseek-v4-flash"
+   },
+   "notified": "2026-12-02",
+   "lastDate": "2026-12-05T17:24:00.000Z",
+   "lastFound": "2026-12-06",
+   "more": [
+    {
+     "id": "/rss/articles/CBMiS0FVX3lxTE4xWUNNVHFCZk81ckxlRHZ4RGEzOWVlbWlxMFo3b1gxTXFWbU15bTlTbzRJMFVhNUxndmdhMENvSlI5R2E5X2tUY0VPdw|트리니티항공, 해외 노선 항공권 할인⋯최대 12%",
+     "kind": "airline",
+     "title": "트리니티항공, 해외 노선 항공권 할인⋯최대 12%",
+     "desc": "트리니티항공, 해외 노선 항공권 할인⋯최대 12% 아이뉴스24",
+     "summary": [
+      "트리니티항공, 해외 노선 항공권 할인⋯최대 12% 아이뉴스24…"
+     ],
+     "link": "http://www.inews24.com/view/2032843",
+     "source": "아이뉴스24",
+     "date": "2026-12-02T05:30:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "[아이뉴스24 최란 기자] 트리니티항공이 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다.",
+      "트리니티항공은 오는 13일까지 해외 노선을 대상으로 최대 12% 할인된 가격에 항공권을 제공한다고 2일 밝혔다.",
+      "탑승 기간은 내년 2월 28일까지다.",
+      "항공권 예매시 할인코드 DEC26을 입력하면 최대 12% 할인 혜택을 받을 수 있다.",
+      "항공권 결제 시 금액 구간별로 최대 3만원의 추가 할인을 받을 수 있다.",
+      "유럽 기차 최대 8% 할인, 빅버스 투어 20% 할인, 밀리의서재 with 트리니티 등이다.",
+      "한편, 트리니티항공은 홈페이지 신규 회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영하고 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "ZELU9qcWZHTHV5MC1lQ0pDekJLTXR5OVFBWERvLWt3QmtrQlVBaC1HaUMxRXBRRzc5TUhOZ1Y4LW1wbEw5bUpybXhhd2dJSkJydkhaMTIzbHFKWXNJYUthaw|유럽 기차·투어 할인 혜택 더했다···트리니티항공 ‘연말연초’ 항공권 할",
+     "kind": "airline",
+     "title": "유럽 기차·투어 할인 혜택 더했다···트리니티항공 ‘연말연초’ 항공권 할인",
+     "desc": "유럽 기차·투어 할인 혜택 더했다···트리니티항공 ‘연말연초’ 항공권 할인 이뉴스투데이",
+     "summary": [
+      "유럽 기차·투어 할인 혜택 더했다···트리니티항공 ‘연말연초’ 항공권 할인 이뉴스투데이…"
+     ],
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499825",
+     "source": "이뉴스투데이",
+     "date": "2026-12-02T06:50:46.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "이달 13일까지 진행·내년 2월 28일까지 탑승",
+      "유럽기차 8%·빅버스 투어 20% 제휴 혜택 제공",
+      "[이뉴스투데이 김재한 기자] 트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 운임 할인과 결제 쿠폰, 현지 관광·문화 제휴 혜택을 묶은 통합 프로모션을 운영한다.",
+      "트리니티항공은 2일 해외 노선 이용객을 대상으로 이달 13일까지 항공권 할인 프로모션을 진행한다고 밝혔다.",
+      "이번 행사의 탑승 기간은 내년 2월 28일까지이며, 노선별로 상이하게 적용된다.",
+      "예매 단계에서 할인코드 ‘DEC26’을 입력하면 운임 종류, 탑승 기간, 노선에 따라 최대 12% 할인 혜택이 제공되고, 일부 노선은 비즈니스석까지 할인 대상에 포함된다.",
+      "트리니티항공 탑승객에게는 △유럽 기차 최대 8% 할인 △빅버스 투어 20% 할인 △밀리의서재 위드 트리니티(with TRINITY) 이용 혜택이 제공된다.",
+      "트리니티항공은 신규 회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택을 상시 운영하고 있다.",
+      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 전했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 운임 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "연말연초 항공권 할인",
+      "book": {
+       "from": "2026-12-02",
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "UGtPbUZhYWlmUHMxOGE4VzNhWkM4dmhvWVJtRkZBWjhRVXJ4VW53dzdZSUladlVOeVNoRXdTWnQyQ2JaRUhldVhQdDM4Y1NPQnFEZ0dqZVNyX3RqUjBydUpZ|트리니티항공, 13일까지 해외 노선 항공권 할인 프로모션… 최대 12% ",
+     "kind": "airline",
+     "title": "트리니티항공, 13일까지 해외 노선 항공권 할인 프로모션… 최대 12% 혜택",
+     "desc": "트리니티항공, 13일까지 해외 노선 항공권 할인 프로모션… 최대 12% 혜택 내외경제TV",
+     "summary": [
+      "트리니티항공, 13일까지 해외 노선 항공권 할인 프로모션… 최대 12% 혜택 내외경제TV…"
+     ],
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028312",
+     "source": "내외경제TV",
+     "date": "2026-12-02T07:56:38.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공, 13일까지 해외 노선 항공권 할인 프로모션… 최대 12% 혜택",
+      "| 내외경제TV=김민호 기자 | 트리니티항공은 해외 노선 이용객을 대상으로 오는 13일까지 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
+      "탑승 기간은 내년 2월 28일까지로 노선별로 다르다.",
+      "먼저 항공권 예매 단계에서 할인코드 ‘DEC26’을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인 혜택이 적용된다.",
+      "일부 노선은 비즈니스석까지 할인 대상에 포함해 고객 선택의 폭을 넓혔다.",
+      "해외 노선 항공권 결제 시에는 금액 구간별로 최대 3만 원의 추가 할인 쿠폰을 내려받아 즉시 사용할 수 있다.",
+      "탑승객은 유럽 기차 최대 8% 할인, 빅버스 투어 20% 할인, ‘밀리의서재 with TRINITY’ 등의 혜택을 누릴 수 있다.",
+      "아울러 신규 회원 가입 시 제공되는 웰컴 쿠폰팩과 발권 수수료 면제, 특가 알림, 회원 전용 할인코드 등 상시 멤버십 혜택과 연계하면 한층 실속 있는 여행이 가능하다.",
+      "트리니티항공 관계자는 “연말연초 해외여행을 준비하는 고객을 위해 마련한 행사”라며 “안전 운항을 최우선 가치로 삼아 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "t2MXdCdjY2VUpjVjhrNTNNWnZRS0FiemVRblV6b2ZEMmtjTzc2cy1PcVl3dl90eDcyNHAzZ2xKV3RyZHBUQV9ET1pCY1J3ZjVGLUVOM2V0aGRiNmxMTXR4OA|트리니티항공, 해외 노선 항공권 할인...문화·제휴 할인 ‘활짝’",
+     "kind": "airline",
+     "title": "트리니티항공, 해외 노선 항공권 할인...문화·제휴 할인 ‘활짝’",
+     "desc": "트리니티항공, 해외 노선 항공권 할인...문화·제휴 할인 ‘활짝’ 한스경제",
+     "summary": [
+      "트리니티항공, 해외 노선 항공권 할인...문화·제휴 할인 ‘활짝’ 한스경제…"
+     ],
+     "link": "http://www.hansbiz.co.kr/news/articleViewAmp.html?idxno=889609",
+     "source": "한스경제",
+     "date": "2026-12-02T08:46:54.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "이번 행사는 오는 13일까지 열리며, 탑승 기간은 내년 2월 28일까지로 노선별로 다르다.",
+      "먼저 예매 단계에서 즉시 쓸 수 있는 할인코드 ‘DEC26’을 제공한다.",
+      "항공권 예매 시 해당 코드를 입력하면 최대 12%까지 할인받을 수 있으며, 혜택은 운임 종류와 탑승 기간, 노선에 따라 다르게 적용된다.",
+      "해외 노선 항공권을 결제할 때 금액 구간별로 최대 3만원의 추가 할인 쿠폰을 증정하며, 결제 단계에서 쿠폰을 내려받아 바로 적용할 수 있다.",
+      "탑승객을 위한 현지·문화 제휴 혜택도 함께 마련했다.",
+      "트리니티항공 탑승객은 유럽 기차 최대 8% 할인, 빅버스 투어 20% 할인, 밀리의서재 with TRINITY 등의 혜택을 이용할 수 있다.",
+      "아울러 트리니티항공은 홈페이지 신규 회원 가입 시 주는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택을 상시 운영하고 있다.",
+      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 전했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드·쿠폰 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "l4SlFCSFZuZ0pDYnNYNTVqTVQ4VHNEVXlWbEh3dHowQUdYX2x1Q1R4SDN2b2JRMXFXZUQzclVFMFY1aXhVeGk2YWhLSnFUUWR1NDhRbHRpNmdUZzVEcGxOUQ|트리니티항공, 겨울 해외여행 항공권 특가…최대 12% 할인",
+     "kind": "airline",
+     "title": "트리니티항공, 겨울 해외여행 항공권 특가…최대 12% 할인",
+     "desc": "트리니티항공, 겨울 해외여행 항공권 특가…최대 12% 할인 뷰티트래블뉴스",
+     "summary": [
+      "트리니티항공, 겨울 해외여행 항공권 특가…최대 12% 할인 뷰티트래블뉴스…"
+     ],
+     "link": "https://www.beautytravelnews.com/news/view.html?section=1&category=124&no=13094",
+     "source": "뷰티트래블뉴스",
+     "date": "2026-12-02T11:01:32.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공, 겨울 해외여행 항공권 특가…최대 12% 할인",
+      "김지후 기자 | 2026.12.02 20:00 입력",
+      "[뷰티트래블뉴스] 트리니티항공이 연말과 겨울 여행 시즌을 맞아 해외여행을 준비하는 고객들을 대상으로 항공권 할인 프로모션을 진행한다.",
+      "트리니티항공은 오는 12월 13일까지 해외 노선 항공권을 최대 12% 할인된 가격에 판매한다고 2일 밝혔다.",
+      "이번 프로모션의 탑승 기간은 2027년 2월 28일까지다.",
+      "항공권 예약 시 할인코드 ‘DEC26’을 입력하면 최대 12%의 운임 할인 혜택을 받을 수 있다.",
+      "여기에 결제 금액 구간에 따라 최대 3만원의 추가 할인 쿠폰도 제공해 여행객들의 비용 부담을 낮췄다.",
+      "탑승객을 위한 다양한 제휴 혜택도 마련했다.",
+      "트리니티항공 이용 고객은 유럽 기차 예약 시 최대 8% 할인과 빅버스 투어 20% 할인을 비롯해 ‘밀리의서재 with TRINITY’ 등의 서비스를 이용할 수 있다.",
+      "이와 함께 트리니티항공은 공식 홈페이지 신규 가입 고객에게 웰컴 쿠폰팩을 제공하고 있다.",
+      "발권 수수료 면제, 항공권 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택도 상시 운영하고 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 운임 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "겨울 해외여행 항공권 특가",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.hidomin.com/news/articleView.html|트리니티항공, 13일까지 ‘해외 노선 항공권 할인 프로모션’…국제선 최대",
+     "kind": "airline",
+     "title": "트리니티항공, 13일까지 ‘해외 노선 항공권 할인 프로모션’…국제선 최대 12% 할인 및 결제액별 최대 3만원 쿠폰 제공",
+     "desc": "트리니티항공이 국제선 항공권 할인에 유럽 현지 교통·관광 혜택을 더한 겨울 여행 프로모션을 마련했다. 6일 트리니티항공에 따르면 오는 13일까지 ‘해외 노선 항공권 할인 프로모션’을 펼친다. 항공권 탑승 기간은 내년 2월 28일까지다. 노선별로 적용 기간은 다르다. 우선 항공권 예매 때 할인코드 ‘DEC26’을 입력하면 운임과 노선, 탑승 기간에 따라 최대 ...",
+     "summary": [
+      "6일 트리니티항공에 따르면 오는 13일까지 ‘해외 노선 항공권 할인 프로모션’을 펼친다.",
+      "항공권 탑승 기간은 내년 2월 28일까지다.",
+      "우선 항공권 예매 때 할인코드 ‘DEC26’을 입력하면 운임과 노선, 탑승 기간에 따라 최대…"
+     ],
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732510",
+     "source": "경북도민일보",
+     "date": "2026-12-05T17:24:00.000Z",
+     "found": "2026-12-06",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-06",
+     "body": [
+      "트리니티항공이 국제선 항공권 할인에 유럽 현지 교통·관광 혜택을 더한 겨울 여행 프로모션을 마련했다.",
+      "6일 트리니티항공에 따르면 오는 13일까지 ‘해외 노선 항공권 할인 프로모션’을 펼친다.",
+      "항공권 탑승 기간은 내년 2월 28일까지다.",
+      "노선별로 적용 기간은 다르다.",
+      "우선 항공권 예매 때 할인코드 ‘DEC26’을 입력하면 운임과 노선, 탑승 기간에 따라 최대 12% 할인받을 수 있다.",
+      "결제 금액에 따라 최대 3만원의 추가 할인 쿠폰도 제공한다.",
+      "트리니티항공 탑승객은 유럽 기차 최대 8%, 빅버스 투어 20% 할인 혜택을 각각 받을 수 있다.",
+      "트리니티항공 관계자는 “연말연초 해외여행을 준비하는 고객들을 위해 이번 프로모션을 마련했다”며 “안전 운항을 최우선으로 실속 있는 혜택과 차별화된 서비스를 꾸준히 선보이겠다”고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "해외 노선 항공권 할인 프로모션",
+      "book": {
+       "from": "2026-12-06",
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-06",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.shinailbo.co.kr/news/articleView.html|트리니티항공, 연말 해외여행 수요 공략…국제선 최대 12% 할인",
+     "kind": "airline",
+     "title": "트리니티항공, 연말 해외여행 수요 공략…국제선 최대 12% 할인",
+     "desc": "트리니티항공이 연말연시 해외여행 수요를 겨냥해 국제선 항공권 할인에 나선다. 트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다. 탑승 기간은 내년 2월28일까지로 노선별로 상이하다. 항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인 혜택을 받을 수 ...",
+     "summary": [
+      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
+      "탑승 기간은 내년 2월28일까지로 노선별로 상이하다.",
+      "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인 혜택을 받을 수…"
+     ],
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090203",
+     "source": "신아일보",
+     "date": "2026-12-01T10:15:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW",
+      "YP",
+      "BX"
+     ],
+     "countries": [
+      "필리핀",
+      "베트남",
+      "일본",
+      "중국",
+      "인도네시아",
+      "싱가포르",
+      "대만",
+      "홍콩",
+      "미국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공이 연말연시 해외여행 수요를 겨냥해 국제선 항공권 할인에 나선다.",
+      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
+      "탑승 기간은 내년 2월28일까지로 노선별로 상이하다.",
+      "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12% 할인 혜택을 받을 수 있다.",
+      "해외 노선 항공권 결제금액에 따라 최대 3만원의 추가 할인 쿠폰도 제공한다.",
+      "트리니티항공 탑승객은 유럽 기차 최대 8% 할인과 빅버스 투어 20% 할인, 밀리의서재 제휴 서비스 등을 이용할 수 있다.",
+      "트리니티항공은 신규 회원 대상 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택도 상시 운영하고 있다.",
+      "트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다\"며 \"앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다\"고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 국제선 운임 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "연말 해외여행 프로모션",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "https://www.newsfreezone.co.kr/news/articleView.html|트리니티항공, 해외여행 수요 공략···국제선 최대 12% 할인",
+     "kind": "airline",
+     "title": "트리니티항공, 해외여행 수요 공략···국제선 최대 12% 할인",
+     "desc": "트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 국제선 항공권 할인 행사를 진행한다고 2일 밝혔다.탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%의 할인 혜택 ...",
+     "summary": [
+      "트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 국제선 항공권 할인 행사를 진행한다고 2일 밝혔다.",
+      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
+      "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%의 할인 혜택…"
+     ],
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722377",
+     "source": "뉴스프리존",
+     "date": "2026-12-01T10:29:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW",
+      "YP",
+      "BX"
+     ],
+     "countries": [
+      "필리핀",
+      "베트남",
+      "일본",
+      "중국",
+      "인도네시아",
+      "싱가포르",
+      "대만",
+      "홍콩",
+      "미국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 국제선 항공권 할인 행사를 진행한다고 2일 밝혔다.",
+      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
+      "항공권 예매 시 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%의 할인 혜택을 받을 수 있다.",
+      "국제선 항공권 결제 금액에 따라 최대 3만원의 추가 할인 쿠폰도 제공한다.",
+      "트리니티항공 탑승객을 대상으로 유럽 철도 이용권 최대 8% 할인, 빅버스 투어 20% 할인 등을 제공한다.",
+      "트리니티항공은 홈페이지 회원을 대상으로 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등의 멤버십 제도도 운영하고 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "국제선 항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "https://www.cstimes.com/news/articleView.html|트리니티항공, 오는 13일까지 해외 노선 항공권 혜택… 최대 12% 할인",
+     "kind": "airline",
+     "title": "트리니티항공, 오는 13일까지 해외 노선 항공권 혜택… 최대 12% 할인",
+     "desc": "컨슈머타임스=이정화 기자 | 트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다. 탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다. 우선 항공권 예매 단계에서 즉시 활용할 수 있는 전용 할인코드를 제공한다. 예매창에 할인코드 'DEC26'을 입력하면 운임 종류 ...",
+     "summary": [
+      "컨슈머타임스=이정화 기자 | 트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
+      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
+      "예매창에 할인코드 'DEC26'을 입력하면 운임 종류…"
+     ],
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730270",
+     "source": "컨슈머타임스",
+     "date": "2026-12-01T14:02:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW",
+      "YP",
+      "BX"
+     ],
+     "countries": [
+      "필리핀",
+      "베트남",
+      "일본",
+      "중국",
+      "인도네시아",
+      "싱가포르",
+      "대만",
+      "홍콩",
+      "미국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "컨슈머타임스=이정화 기자 | 트리니티항공이 연말연초 해외여행 수요를 겨냥해 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
+      "탑승 기간은 내년 2월 28일까지로 노선별로 다르게 적용된다.",
+      "우선 항공권 예매 단계에서 즉시 활용할 수 있는 전용 할인코드를 제공한다.",
+      "예매창에 할인코드 'DEC26'을 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%까지 운임 할인을 받을 수 있다.",
+      "특히 일부 노선의 경우 비즈니스석에도 할인코드가 적용돼 합리적인 가격에 프리미엄 좌석을 이용하려는 고객의 선택 폭을 넓혔다.",
+      "국제선 항공권 결제 시 금액 구간별로 최대 3만 원의 추가 할인 쿠폰이 지급되며, 결제 단계에서 쿠폰을 내려받아 즉시 사용할 수 있다.",
+      "트리니티항공 탑승객은 유럽 주요 노선 기차 이용권 최대 8% 할인과 글로벌 시티투어 '빅버스 투어' 20% 할인, 독서 플랫폼 제휴 서비스인 '밀리의서재 with TRINITY' 등의 혜택을 누릴 수 있다.",
+      "트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다\"며 \"앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다\"고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "AD%EC%A0%9C%EC%84%A0-%ED%95%A0%EC%9D%B8-%ED%95%AD%EA%B3%B5%EA%B6%8C-%EC%B5%9C%EB%8C%80-12-%ED%95%A0%EC%9D%B8/ar-AA2iFXql|트리니티항공, 연말연초 국제선 할인… 항공권 최대 12% 할인",
+     "kind": "airline",
+     "title": "트리니티항공, 연말연초 국제선 할인… 항공권 최대 12% 할인",
+     "desc": "트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 할인과 현지 여행 제휴 혜택을 제공한다. 트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 할인 프로모션을 진행한다고 밝혔다. 탑승 기간은 내년 2월 28일까지로 노선별로 다르다. 항공권 예매 시 할인코드 ‘DEC26’을 입력하면 운임과 노선, 탑승 일정에 따라 최대 12% 할인받을 수 ...",
+     "summary": [
+      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 할인 프로모션을 진행한다고 밝혔다.",
+      "탑승 기간은 내년 2월 28일까지로 노선별로 다르다.",
+      "항공권 예매 시 할인코드 ‘DEC26’을 입력하면 운임과 노선, 탑승 일정에 따라 최대 12% 할인받을 수…"
+     ],
+     "link": "https://www.msn.com/ko-kr/news/other/%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%EC%97%B0%EB%A7%90%EC%97%B0%EC%B4%88-%EA%B5%AD%EC%A0%9C%EC%84%A0-%ED%95%A0%EC%9D%B8-%ED%95%AD%EA%B3%B5%EA%B6%8C-%EC%B5%9C%EB%8C%80-12-%ED%95%A0%EC%9D%B8/ar-AA2iFXql",
+     "source": "브릿지경제 on MSN",
+     "date": "2026-12-01T23:10:30.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW",
+      "YP",
+      "BX"
+     ],
+     "countries": [
+      "필리핀",
+      "베트남",
+      "일본",
+      "중국",
+      "인도네시아",
+      "싱가포르",
+      "대만",
+      "홍콩",
+      "미국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 국제선 운임 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "연말연초 국제선 할인",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "JnZmpiYXJjYVVSQXFTZHQ1ckYxRXFvcmtnYzFVZGRPQ1lUX3BVVWdDYXNRZW42b1lqbXRycWhwWlhXeG9ub3lQWFljdm1rLVl3UlJoTHFPWkE3MmlTUk1YUQ|트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택",
+     "kind": "airline",
+     "title": "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택",
+     "desc": "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택 싱글리스트",
+     "summary": [
+      "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택 싱글리스트…"
+     ],
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786430",
+     "source": "싱글리스트",
+     "date": "2026-12-01T23:58:05.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW",
+      "YP",
+      "BX"
+     ],
+     "countries": [
+      "필리핀",
+      "베트남",
+      "일본",
+      "중국",
+      "인도네시아",
+      "싱가포르",
+      "대만",
+      "홍콩",
+      "미국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택",
+      "연말연시를 맞아 해외여행을 계획하는 이들이 늘어나는 가운데 트리니티항공이 해외 노선 항공권 할인 프로모션을 오는 13일까지 진행한다.",
+      "탑승 기간은 내년 2월 28일까지로 노선별 상이하다.",
+      "먼저 항공권 예매 단계에서 즉시 사용 가능한 할인코드를 제공하며 ‘DEC26’을 입력하면 최대 12% 할인 혜택을 받을 수 있다.",
+      "항공권 예매 시 해당 코드를 적용하면 운임 종류, 탑승 기간, 노선에 따라 할인 혜택이 적용되며 일부 노선의 경우 비즈니스석 할인까지 포함해 고객 선택의 폭을 한층 넓혔다.",
+      "해외 노선 항공권 결제 시 금액 구간별로 최대 3만원의 추가 할인 쿠폰을 증정하며 결제 단계에서 쿠폰을 내려받아 즉시 적용할 수 있다.",
+      "트리니티항공 탑승객이라면 △유럽 기차 최대 8% 할인 △빅버스 투어 20% 할인 △밀리의서재 with TRINITY 등의 혜택을 누릴 수 있으며 프로모션 관련 자세한 내용은 트리니티항공 공식 홈페이지에서 확인 가능하다.",
+      "이와 함께 홈페이지 신규회원 가입 시 제공되는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영하고 있어 이번 프로모션과 시너지를 더해 더욱 실속 있는 여행을 즐길 수 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "tN05YbTJ1UHZuQ1hjUEJpblV1enNqRkgwNk8tVmN4dTBiRTdnc2pQcUhCenU4UDdBWjhyZ19Hc0hTaVZvV29hNWRFekROS25iUjFiZzVqSWhkVkhRZllLVG4|“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션",
+     "kind": "airline",
+     "title": "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션",
+     "desc": "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션 서울경제TV",
+     "summary": [
+      "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션 서울경제TV…"
+     ],
+     "link": "https://www.sentv.co.kr/article/view/sentv202612020046",
+     "source": "서울경제TV",
+     "date": "2026-12-02T00:32:13.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW",
+      "YP",
+      "BX"
+     ],
+     "countries": [
+      "필리핀",
+      "베트남",
+      "일본",
+      "중국",
+      "인도네시아",
+      "싱가포르",
+      "대만",
+      "홍콩",
+      "미국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션",
+      "할인코드 DEC26 입력 시 최대 12% 할인",
+      "일부 국제선 비즈니스석까지 할인 혜택 적용",
+      "[서울경제TV=김지송 인턴기자] 트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 운임 할인과 현지 교통수단 제휴 혜택을 제공한다.",
+      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다.",
+      "탑승 가능 기간은 노선별로 상이하며 최대 2027년 2월 28일까지다.",
+      "연말연초 해외여행 수요는 국제선 항공권 판매에도 영향을 미치는 주요 요인이다.",
+      "항공권 예매 시 할인코드 ‘DEC26’을 입력하면 최대 12%의 운임 할인을 받을 수 있다.",
+      "할인율은 운임 종류와 탑승 기간, 노선에 따라 달라지며 일부 노선에서는 비즈니스석에도 할인 혜택이 적용된다.",
+      "항공권 결제 금액에 따라 최대 3만 원의 추가 할인 쿠폰도 제공한다.",
+      "트리니티항공 탑승객은 △유럽 기차 최대 8% 할인 △빅버스 투어 20% 할인 △밀리의서재 제휴 서비스 등을 이용할 수 있다.",
+      "트리니티항공은 공식 홈페이지 신규 가입 회원을 대상으로 웰컴 쿠폰팩도 제공하고 있다.",
+      "발권 수수료 면제와 특가 알림 서비스, 회원 전용 할인코드 등 멤버십 혜택도 상시 운영 중이다.",
+      "노선별 할인율과 탑승 가능 기간, 세부 제휴 혜택은 트리니티항공 공식 홈페이지에서 확인할 수 있다.",
+      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 운임 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "연말 프로모션",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "B3%B5%EA%B6%8C-%ED%95%A0%EC%9D%B8%EB%AC%B8%ED%99%94-%EC%A0%9C%ED%9C%B4-%ED%95%A0%EC%9D%B8-%ED%99%9C%EC%A7%9D/ar-AA2iGER4|트리니티항공, 해외 노선 항공권 할인... 문화·제휴 할인 활짝",
+     "kind": "airline",
+     "title": "트리니티항공, 해외 노선 항공권 할인... 문화·제휴 할인 활짝",
+     "desc": "| 서울=한스경제 이경진 기자 | 트리니티항공이 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다. 이번 행사는 오는 13일까지 열리며, 탑승 기간은 내년 2월 28일까지로 노선별로 다르다.먼저 예매 단계에서 즉시 쓸 수 있는 할인코드 ‘DEC26’을 제공한다. 항공권 예매 시 해당 코드를 입력하면 최대 12%까지 할인받을 수 있으며, 혜택은 운 ...",
+     "summary": [
+      "이번 행사는 오는 13일까지 열리며, 탑승 기간은 내년 2월 28일까지로 노선별로 다르다.",
+      "먼저 예매 단계에서 즉시 쓸 수 있는 할인코드 ‘DEC26’을 제공한다.",
+      "항공권 예매 시 해당 코드를 입력하면 최대 12%까지 할인받을 수 있으며, 혜택은 운…"
+     ],
+     "link": "https://www.msn.com/ko-kr/news/other/%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%ED%95%B4%EC%99%B8-%EB%85%B8%EC%84%A0-%ED%95%AD%EA%B3%B5%EA%B6%8C-%ED%95%A0%EC%9D%B8%EB%AC%B8%ED%99%94-%EC%A0%9C%ED%9C%B4-%ED%95%A0%EC%9D%B8-%ED%99%9C%EC%A7%9D/ar-AA2iGER4",
+     "source": "한스경제 on MSN",
+     "date": "2026-12-02T00:45:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW",
+      "YP",
+      "BX"
+     ],
+     "countries": [
+      "필리핀",
+      "베트남",
+      "일본",
+      "중국",
+      "인도네시아",
+      "싱가포르",
+      "대만",
+      "홍콩",
+      "미국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.discoverynews.kr/news/articleView.html|트리니티항공 , 국제선 운임·제휴 연계 연말연초 이용객 대상 기획전 운.",
+     "kind": "airline",
+     "title": "트리니티항공 , 국제선 운임·제휴 연계 연말연초 이용객 대상 기획전 운...",
+     "desc": "트리니티항공 은 국제선 노선 이용객을 대상으로 항공 권 운임 조정 및 제휴 프로그램을 연계한 기획전을... ■ 예매 단계 할인 코드·결제 구간별 쿠폰 운영… 일부 노선 비즈니스석 포함 예매 과정에서는 전용 코드 입력...",
+     "summary": [
+      "트리니티항공 은 국제선 노선 이용객을 대상으로 항공 권 운임 조정 및 제휴 프로그램을 연계한 기획전을...",
+      "■ 예매 단계 할인 코드·결제 구간별 쿠폰 운영… 일부 노선 비즈니스석 포함 예매 과정에서는 전용 코드 입력…"
+     ],
+     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1108485",
+     "source": "네이버 뉴스",
+     "date": "2026-12-02T00:52:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공은 국제선 노선 이용객을 대상으로 항공권 운임 조정 및 제휴 프로그램을 연계한 기획전을 오는 13일까지 진행한다.",
+      "이번 기획전의 대상 탑승 기간은 내년 2월 28일까지로, 세부 적용 시기는 취항 노선별로 다르게 운영된다.",
+      "예매 단계 할인코드·결제 구간별 쿠폰 운영… 일부 노선 비즈니스석 포함",
+      "예매 과정에서는 전용 코드 입력 방식이 적용된다.",
+      "항공권 예약 단계에서 할인코드 ‘DEC26’을 입력하면 운임 종류와 탑승 기간, 노선 조건에 따라 운임 조정이 반영되며, 일부 노선의 경우 비즈니스석 운임에도 해당 조건이 포함된다.",
+      "항공권 외에 현지 이동과 문화 콘텐츠를 연계한 탑승객 대상 제휴 프로그램도 함께 마련됐다.",
+      "트리니티항공 탑승객을 대상으로",
+      "아울러 트리니티항공은 신규 회원 가입 시 제공되는 쿠폰팩과 발권 수수료 면제, 운임 알림 서비스, 회원 전용 코드 등 상시 멤버십 제도를 함께 운영하고 있다.",
+      "트리니티항공 관계자는 “연말연초 해외 이동을 계획하는 이용객들을 위해 노선별 운임 조건과 제휴 프로그램을 구성했다”며 “앞으로도 안전 운항을 최우선 과제로 두고 이용객 편의를 높이는 노선 운영과 제휴 서비스를 이어가겠다”고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 운임 할인코드 기획전",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "연말연초 기획전",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "ZlVy1YaGNmcG9qWk1VZk9ZbTFFbVVBY2w3T3NXY1RIYzFzNDdqTzdLc2swZHA4b0ptdFg5NS1uSF9iWVJmVE9sakZGbEt6eGl2MjI3OXR3U3BIa2xjUnRKZw|트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행",
+     "kind": "airline",
+     "title": "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행",
+     "desc": "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행 중앙이코노미뉴스",
+     "summary": [
+      "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행 중앙이코노미뉴스…"
+     ],
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568056",
+     "source": "중앙이코노미뉴스",
+     "date": "2026-12-02T02:35:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW",
+      "YP",
+      "BX"
+     ],
+     "countries": [
+      "필리핀",
+      "베트남",
+      "일본",
+      "중국",
+      "인도네시아",
+      "싱가포르",
+      "대만",
+      "홍콩",
+      "미국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행",
+      "오는 13일까지 진행...탑승 기간 내년 2월 28일까지",
+      "결제 금액별 최대 3만원 추가 할인 및 제휴 혜택 제공",
+      "[중앙이코노미뉴스 송태원] 트리니티항공이 연말연초 해외여행 수요에 맞춰 항공권 할인과 현지 관광 서비스 제휴 혜택을 마련했다.",
+      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다고 2일 밝혔다.",
+      "탑승 기간은 내년 2월 28일까지로 노선별로 상이하다.",
+      "고객은 항공권 예매 시 할인코드를 입력하면 운임 종류와 탑승 기간, 노선에 따라 최대 12%의 할인 혜택을 받을 수 있다.",
+      "항공권 결제 금액에 따라 최대 3만원의 추가 할인 쿠폰도 제공한다.",
+      "트리니티항공 탑승객은 유럽 기차 최대 8% 할인, 빅버스 투어 20% 할인, 밀리의서재 제휴 서비스 등을 이용할 수 있다.",
+      "트리니티항공은 이와 별도로 홈페이지 신규 가입 회원을 대상으로 웰컴 쿠폰팩을 제공하고 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영하고 있다.",
+      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 말했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 할인코드 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "연말연초 해외여행객 대상 할인 프로모션",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": 12,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "D%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%EC%97%B0%EB%A7%90-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98/ar-AA2iETAX|항공권부터 현지 교통까지... 트리니티항공, 연말 프로모션",
+     "kind": "airline",
+     "title": "항공권부터 현지 교통까지... 트리니티항공, 연말 프로모션",
+     "desc": "[서울경제TV=김지송 인턴기자] 트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 운임 할인과 현지 교통수단 제휴 혜택을 제공한다.트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다. 탑승 가능 기간은 노선별로 상이하며 최대 2027년 2월 28일까지다.연말연초 해외여행 수요는 국제선 항공권 판매에도 영향을 ...",
+     "summary": [
+      "트리니티항공이 연말연초 해외여행 수요를 겨냥해 국제선 항공권 운임 할인과 현지 교통수단 제휴 혜택을 제공한다.",
+      "트리니티항공은 오는 13일까지 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행한다.",
+      "탑승 가능 기간은 노선별로 상이하며 최대 2027년 2월 28일까지다."
+     ],
+     "link": "https://www.msn.com/ko-kr/news/other/%ED%95%AD%EA%B3%B5%EA%B6%8C%EB%B6%80%ED%84%B0-%ED%98%84%EC%A7%80-%EA%B5%90%ED%86%B5%EA%B9%8C%EC%A7%80-%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%EC%97%B0%EB%A7%90-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98/ar-AA2iETAX",
+     "source": "서울경제TV SEN on MSN",
+     "date": "2026-12-01T16:32:13.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 운임 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "연말 프로모션",
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "94%84%EB%A1%9C%EB%AA%A8%EC%85%98-%EC%97%AC%ED%96%89-%EC%88%98%EC%9A%94-%EA%B3%B5%EB%9E%B5-%EB%82%98%EC%84%9C/ar-AA2iGj02|트리니티항공, 해외 노선 할인 프로모션…여행 수요 공략 나서",
+     "kind": "airline",
+     "title": "트리니티항공, 해외 노선 할인 프로모션…여행 수요 공략 나서",
+     "desc": "[메가경제=심영범 기자]트리니티항공이 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행하며 여행 수요 확보에 나선다. 항 이번 프로모션은 오는 13일까지 진행된다. 탑승 기간은 노선별로 다르며 내년 2월 28일까지다. 항공권 예매 단계에서 할 ...",
+     "summary": [
+      "트리니티항공이 해외 노선 이용객을 대상으로 항공권 할인 프로모션을 진행하며 여행 수요 확보에 나선다.",
+      "항 이번 프로모션은 오는 13일까지 진행된다.",
+      "탑승 기간은 노선별로 다르며 내년 2월 28일까지다."
+     ],
+     "link": "https://www.msn.com/ko-kr/news/other/%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5-%ED%95%B4%EC%99%B8-%EB%85%B8%EC%84%A0-%ED%95%A0%EC%9D%B8-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98-%EC%97%AC%ED%96%89-%EC%88%98%EC%9A%94-%EA%B3%B5%EB%9E%B5-%EB%82%98%EC%84%9C/ar-AA2iGj02",
+     "source": "메가경제 on MSN",
+     "date": "2026-12-01T22:32:16.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 해외노선 항공권 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": {
+       "from": null,
+       "to": "2026-12-13"
+      },
+      "board": {
+       "from": null,
+       "to": "2027-02-28"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
+    },
+    {
+     "id": "https://www.econovill.com/news/articleView.html|트리니티항공 , 항공 권 할인 에 현지 관광 혜택까지…겨울 특가 진행",
+     "kind": "airline",
+     "title": "트리니티항공 , 항공 권 할인 에 현지 관광 혜택까지…겨울 특가 진행",
+     "desc": "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 다양한 멤버십 혜택을 상시 운영하고 있다. 트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션 을 마련했다\"며 \"앞으로도 안전...",
+     "summary": [
+      "면제, 특가 알림 서비스, 회원 전용 할인 코드 등 다양한 멤버십 혜택을 상시 운영하고 있다.",
+      "트리니티항공 관계자는 \"연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션 을 마련했다\"며 \"앞으로도 안전…"
+     ],
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759220",
+     "source": "네이버 뉴스",
+     "date": "2026-12-02T00:58:00.000Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 {특가말}",
+     "bodyAt": "2026-12-02",
+     "body": [
+      "이와 함께 트리니티항공은 홈페이지 신규 가입 회원에게 제공하는 웰컴 쿠폰팩을 비롯해 발권 수수료 면제, 특가 알림 서비스, 회원 전용 할인코드 등 다양한 멤버십 혜택을 상시 운영하고 있다.",
+      "트리니티항공 관계자는 “연말연초 해외여행을 준비하시는 고객분들을 위해 이번 프로모션을 마련했다”며 “앞으로도 안전 운항을 최우선 가치로 삼아 고객 만족도를 높일 수 있는 실속 있는 프로모션과 차별화된 서비스를 지속 선보이겠다”고 전했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 겨울 특가 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "겨울 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     },
+     "notified": "2026-12-02"
     }
    ]
   },
@@ -63433,135 +63589,26 @@
      }
     }
    ]
-  },
-  {
-   "id": "c:https://cafe.naver.com/waateam/81328|에어마카오 (NX) 탑승시 보딩패스 프로모션 정보와 SIN 신규 취항 정",
-   "kind": "airline",
-   "community": true,
-   "title": "에어마카오 (NX) 탑승시 보딩패스 프로모션 정보와 SIN 신규 취항 정보",
-   "desc": "",
-   "link": "https://cafe.naver.com/waateam/81328",
-   "source": "네이버 카페 · Flighters 항공우주 커뮤니티",
-   "date": "2026-11-25T07:00:45.156Z",
-   "found": "2026-11-25",
-   "cards": [],
-   "airlines": [],
-   "countries": [
-    "마카오"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "Air Macau 프로모션",
-   "ai": {
-    "v": 2,
-    "promo": false,
-    "why": "보딩패스 프로모션·신규취항 정보",
-    "airlines": [
-     "에어마카오"
-    ],
-    "name": null,
-    "book": null,
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-11-25",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-25T07:00:45.156Z",
-   "lastFound": "2026-11-25"
-  },
-  {
-   "id": "kcVFLWHA2c1diZ2tQTE9CTUlHUUxUOHIyNnRSTWxkNW9ncWIyWmphVjg2eHJTUEkwSEVUa012YzlNTVVLcmlvOEQtbnFocF9zam9mX29PUjU4U09VM2ZGcXc|에어서울, 일본 쇼핑 혜택 확대…해외발 인천행 항공권 최대 97% 할인",
-   "kind": "airline",
-   "title": "에어서울, 일본 쇼핑 혜택 확대…해외발 인천행 항공권 최대 97% 할인",
-   "desc": "에어서울, 일본 쇼핑 혜택 확대…해외발 인천행 항공권 최대 97% 할인 여행레저신문",
-   "summary": [
-    "에어서울, 일본 쇼핑 혜택 확대…해외발 인천행 항공권 최대 97% 할인 여행레저신문…"
-   ],
-   "link": "https://thetravelnews.co.kr/2026/11/air-seoul-winter-promotion-korea-grand-sale/",
-   "source": "여행레저신문",
-   "date": "2026-11-25T04:15:12.000Z",
-   "found": "2026-11-25",
-   "cards": [],
-   "airlines": [
-    "RS"
-   ],
-   "countries": [
-    "일본"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": null,
-   "query": "에어서울 {특가말}",
-   "bodyAt": "2026-11-25",
-   "body": [
-    "에어서울, 일본 쇼핑 혜택 확대…해외발 인천행 항공권 최대 97% 할인",
-    "에어서울이 일본으로 떠나는 한국인 여행객뿐 아니라 한국을 찾는 외국인 관광객까지 겨냥하며 동계 여객 수요 확보에 나섰다.",
-    "에어서울은 24일 일본 대형 쇼핑시설 운영사 미쓰이와의 제휴 확대 및 코리아그랜드세일 참여를 골자로 하는 동계 시즌 프로모션 계획을 발표했다.",
-    "에어서울은 2026년 12월 1일부터 2027년 2월 28일까지 인천에서 출발하는 도쿄·오사카·후쿠오카 노선 탑승객에게 미쓰이 쇼핑시설 이용 혜택을 제공한다.",
-    "여행객은 현지 종합안내소에서 에어서울 홈페이지 프로모션 페이지의 QR코드와 탑승권을 제시하면 최대 10% 할인 쿠폰북과 500엔 쇼핑권 2매, 발 휴식용 제품인 휴족시간 1개를 받을 수 있다.",
-    "항공권 구매 이후에도 탑승객에게 현지 소비 혜택을 제공함으로써 일본 여행을 준비하는 고객의 항공사 선택에 영향을 미치겠다는 전략이다.",
-    "1월에는 인천공항에서 500엔 쇼핑권 추가 제공",
-    "2027년 1월에는 추가 혜택도 마련된다.",
-    "에어서울은 1월 1일부터 31일까지 인천국제공항 제2여객터미널 체크인 카운터에서 해당 일본 노선 탑승객에게 500엔 쇼핑권 교환권을 선착순으로 배포한다.",
-    "교환권을 받은 여행객은 일본 현지 대상 쇼핑시설의 종합안내소에 탑승권과 함께 제시하면 500엔 쇼핑권 1매를 추가로 받을 수 있다.",
-    "프로모션 쿠폰의 사용 기한은 2027년 3월 15일까지다.",
-    "해외발 인천행 항공권 최대 97% 할인",
-    "에어서울은 2026년 12월 23일부터 2027년 2월 13일까지 개최되는 외국인 대상 쇼핑·문화·관광 축제인 코리아그랜드세일에 참여한다.",
-    "에어서울은 행사와 연계해 일본을 비롯한 해외 출발 인천행 국제선 전 노선에서 최대 97% 항공권 할인 혜택을 제공할 예정이다.",
-    "항공사 입장에서는 출국 수요뿐 아니라 해외에서 한국으로 들어오는 수요까지 확보해야 동계 시즌의 양방향 좌석 판매를 확대할 수 있다.",
-    "에어서울 관계자는 국내외 여행객의 다양한 수요에 대응하기 위해 제휴와 프로모션을 지속적으로 확대할 계획이라고 밝혔다.",
-    "“포항 스페이스워크 넘는다”… 해발 473m 광양 구봉산 300m 은빛 하늘길 10월...",
-    "화성 무봉산자연휴양림, 동탄신도시 곁 9만6000평의 숲…산책부터 캠핑·숙박까지",
-    "창녕 교동·송현동 고분군, 1500년 비화가야의 역사…세계유산 사이로 걷는 구릉길",
-    "봉화 청량사, 기암절벽에 안긴 천년고찰…2.3km 숲길에서 90m 하늘다리까지"
-   ],
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "해외발 인천행 항공권 할인 프로모션",
-    "airlines": [
-     "에어서울"
-    ],
-    "name": "코리아그랜드세일",
-    "book": null,
-    "board": {
-     "from": "2026-12-23",
-     "to": "2027-02-13"
-    },
-    "price": null,
-    "trip": null,
-    "pct": 97,
-    "seoul": null,
-    "at": "2026-11-25",
-    "model": "deepseek-v4-flash"
-   },
-   "notified": "2026-11-25",
-   "lastDate": "2026-11-25T04:15:12.000Z",
-   "lastFound": "2026-11-25"
   }
  ],
- "updated": "2026-12-21T23:00:55.544Z",
- "runs": 586,
+ "updated": "2026-12-22T01:00:50.633Z",
+ "runs": 587,
  "checked": {
-  "베트남": "2026-12-21T23:00:55.544Z",
-  "태국": "2026-12-21T23:00:55.544Z",
-  "필리핀": "2026-12-21T23:00:55.544Z",
-  "인도네시아": "2026-12-21T23:00:55.544Z",
-  "말레이시아": "2026-12-21T23:00:55.544Z",
-  "싱가포르": "2026-12-21T23:00:55.544Z",
-  "일본": "2026-12-21T23:00:55.544Z",
-  "대만": "2026-12-21T23:00:55.544Z",
-  "홍콩": "2026-12-21T23:00:55.544Z",
-  "마카오": "2026-12-21T23:00:55.544Z",
-  "중국": "2026-12-21T23:00:55.544Z",
-  "미국령": "2026-12-21T23:00:55.544Z",
-  "미국": "2026-12-21T23:00:55.544Z"
+  "베트남": "2026-12-22T01:00:50.633Z",
+  "태국": "2026-12-22T01:00:50.633Z",
+  "필리핀": "2026-12-22T01:00:50.633Z",
+  "인도네시아": "2026-12-22T01:00:50.633Z",
+  "말레이시아": "2026-12-22T01:00:50.633Z",
+  "싱가포르": "2026-12-22T01:00:50.633Z",
+  "일본": "2026-12-22T01:00:50.633Z",
+  "대만": "2026-12-22T01:00:50.633Z",
+  "홍콩": "2026-12-22T01:00:50.633Z",
+  "마카오": "2026-12-22T01:00:50.633Z",
+  "중국": "2026-12-22T01:00:50.633Z",
+  "미국령": "2026-12-22T01:00:50.633Z",
+  "미국": "2026-12-22T01:00:50.633Z"
  },
- "auto": "2026-12-21T23:00:55.544Z",
+ "auto": "2026-12-22T01:00:50.633Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -63774,47 +63821,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "dumppuk/4269",
-   "joonggonara/1139433014",
-   "hawaiiphoto/1623477",
-   "joonggonara/1139431738",
-   "jpnstory/4469450",
-   "joonggonara/1139429526",
-   "modeljoonss/6986",
-   "whiskycognac/977384",
-   "whiskycognac/977376",
-   "stockfocus/63",
-   "loyaltylife/375562",
-   "fainsever1/68787",
-   "ilovephuquoc/111314",
-   "rassetyj2012/843083",
-   "aliceland78/265280",
-   "ipfc/67480",
-   "notj2/29274",
-   "reslrlng/6930",
-   "reslrlng/6927",
-   "notj2/29184",
-   "joonggonara/1139433377",
-   "reslrlng/6773",
-   "joonggonara/1139432544",
-   "worldsuccess777/986554",
-   "worldsuccess777/986549",
-   "notj2/29260",
-   "ipfc/67201",
-   "notj2/28936",
-   "reslrlng/6559",
-   "notj2/28409",
-   "modernwarfront1/3884",
-   "msfs2020/78915",
-   "reslrlng/7963",
-   "ipfc/70536",
-   "reslrlng/7952",
-   "worldtravelcafe/1174534",
-   "worldtravelcafe/1174533",
-   "nyctourdesign/1209736",
-   "dgmom365/7463973",
-   "worldtravelcafe/1174532",
-   "worldtravelcafe/1174530",
    "ipfc/69456",
    "tybwondergirl5/122405",
    "tybwondergirl5/122404",
@@ -69773,7 +69779,48 @@
    "foreverhk/1274722",
    "foreverhk/1208109",
    "philhelp/2507",
-   "yamipapa/12712"
+   "yamipapa/12712",
+   "yongchondown/192716",
+   "nyctourdesign/1211039",
+   "tybwondergirl5/124157",
+   "specup/8001458",
+   "dmsalfjj/44228",
+   "zmzm6506/98004",
+   "2266734/137276",
+   "vinpearl/586846",
+   "worldtravelcafe/1177497",
+   "worldtravelcafe/1177496",
+   "fobn/172581",
+   "luvya/320940",
+   "busannewcity/1291749",
+   "mindy7857/5593774",
+   "bluefild/38204",
+   "manadoplanner/376",
+   "010freebaram/280599",
+   "kysstock/8219",
+   "joonggonara/1139907040",
+   "jpnstory/4479132",
+   "loveloveloveovelove/1052373",
+   "minraknewcity/487646",
+   "oathcar/61109",
+   "happyibook/6393917",
+   "todaybigboss/6917",
+   "loyaltylife/378293",
+   "itguro/16713",
+   "blackdkdul/357",
+   "jpnstory/4479176",
+   "diskcc1/127072",
+   "diorcafe2startown/107378",
+   "anyousports/99360",
+   "fintechwarehouse/164076",
+   "retrogameland/1183",
+   "jpnstory/4479154",
+   "010freebaram/280615",
+   "allkindfruit/55783",
+   "poohstory/382526",
+   "joonggonara/1139908920",
+   "brown47bid/195",
+   "macaotravel/102297"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"
