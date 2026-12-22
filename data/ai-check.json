@@ -1,5 +1,92 @@
 [
  {
+  "at": "2026-12-23",
+  "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 23일[수] ▶ 연말 장기....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 항공권 특가 소식",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-23",
+  "title": "NOL, 싱가포르 여행 특가…항공권 1만원·숙소 최대 6만원·동물원 50% 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "싱가포르 항공권 1만원 특가 포함",
+   "airlines": [],
+   "name": "싱가포르 여행 특가",
+   "book": null,
+   "board": null,
+   "price": 10000,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 50,
+   "price": 10000
+  },
+  "diff": [
+   "할인율 규칙 50 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-23",
+  "title": "썬푸꾸옥항공, 부산~푸꾸옥 직항 2027년 3월 29일 취항…항공권 20% 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "취항 기념 항공권 20% 할인",
+   "airlines": [
+    "썬푸꾸옥항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 20,
+   "seoul": false,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 20,
+   "price": null
+  },
+  "diff": []
+ },
+ {
   "at": "2026-12-22",
   "title": "에어부산 특가",
   "community": true,
@@ -9700,100 +9787,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-10",
-  "title": "연말 일본 항공권 8만 원대, 12월 25일까지만 합니다",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어서울 일본 항공권 특가",
-   "airlines": [
-    "에어서울"
-   ],
-   "name": null,
-   "book": {
-    "from": null,
-    "to": "2026-12-25"
-   },
-   "board": null,
-   "price": 80000,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 80000
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-25"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공권은 경품, 운임 할인 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "기존 아시아나 항공 과 터키 항공 의 status match 프로모션 하는중입니다.....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "상태매치 프로모션, 운임할인 아님",
-   "airlines": [
-    "아시아나항공",
-    "터키항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
