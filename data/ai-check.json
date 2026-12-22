@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-22",
+  "title": "[OZ] 아시아나 24시간 세일",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "아시아나 24시간 항공권 세일",
+   "airlines": [
+    "아시아나항공"
+   ],
+   "name": "아시아나 24시간 세일",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-22",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-22",
   "title": "베트남 항공 사 신규 노선 늘어난다는데, 항공권 특가 노리는 팁",
   "community": true,
   "ai": {
@@ -9767,36 +9796,6 @@
    "price": 100000
   },
   "diff": [
-   "가격 규칙 100000 / AI -"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "같은 태국 , 다른 여행…노랑풍선, 동행자별 맞춤 여행 기획전",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "패키지·호텔 중심 기획전",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 100000
-  },
-  "diff": [
-   "AI: 특가 아님",
    "가격 규칙 100000 / AI -"
   ]
  }
