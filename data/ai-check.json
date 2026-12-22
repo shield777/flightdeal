@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-22",
+  "title": "싱가포르 왕복 524,800원~! 싱가포르 항공 2월출발 특가 항공권 프로모션",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "싱가포르항공 2월 출발 특가 프로모션",
+   "airlines": [
+    "싱가포르항공"
+   ],
+   "name": "2월출발 특가 항공권 프로모션",
+   "book": null,
+   "board": null,
+   "price": 524800,
+   "trip": "왕복",
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-22",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 524800
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-22",
   "title": "에어서울 , 후쿠오카 93,200원부터! 크리스마스 선물 특가 (~12/25)",
   "community": true,
   "ai": {
@@ -9777,39 +9806,6 @@
   },
   "diff": [
    "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공권 추첨 증정 이벤트",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2027-01-10"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2027-01-10 / AI -"
   ]
  }
 ]
