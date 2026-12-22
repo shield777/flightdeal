@@ -1,6 +1,64 @@
 [
  {
   "at": "2026-12-22",
+  "title": "베트남 항공 사 신규 노선 늘어난다는데, 항공권 특가 노리는 팁",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "특가 정보 아닌 일반 팁·질문 글",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-22",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-22",
+  "title": "[취재후일담] 특가 빠지니 대한항공보다 비싸졌다…파라타항공의 LA행 속사정",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "가격 추이·분석 기사",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-22",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-22",
   "title": "싱가포르 왕복 524,800원~! 싱가포르 항공 2월출발 특가 항공권 프로모션",
   "community": true,
   "ai": {
@@ -9740,72 +9798,6 @@
   "diff": [
    "AI: 특가 아님",
    "가격 규칙 100000 / AI -"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "필리핀항공, 무료 항공권 증정 이벤트…인천·부산~마닐라 왕복 총 4매",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공권 증정 이벤트, 운임 할인 아님",
-   "airlines": [
-    "필리핀항공"
-   ],
-   "name": "Tag & Go to the Philippines",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2027-01-10"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2027-01-10 / AI -"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "필리핀항공, 친구와 함께 떠나는 새해 여행… 무료 항공권 증정 이벤트",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공권 증정 이벤트, 운임 할인 아님",
-   "airlines": [
-    "필리핀항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
   ]
  }
 ]
