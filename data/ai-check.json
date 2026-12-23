@@ -1,6 +1,112 @@
 [
  {
   "at": "2026-12-23",
+  "title": "항공권 최대 97% 할인 …‘2027 코리아그랜드세일’ 개막",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "해외발 한국행 노선 할인이라 한국 출발 아님",
+   "airlines": [],
+   "name": "2027 코리아그랜드세일",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 20,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "할인율 규칙 20 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-23",
+  "title": "“2026 FINAL CALL!” 에어부산, 연말 국제선 전 노선 대상 프로모션 실시",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 국제선 전 노선 연말 특가",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "2026 FINAL CALL!",
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-29"
+   },
+   "board": null,
+   "price": 92900,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-29"
+   },
+   "board": null,
+   "pct": null,
+   "price": 92900
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-23",
+  "title": "에어부산 국제선 전 노선 프로모션 진행",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 국제선 전 노선 특가 프로모션",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "2026 FINAL CALL!",
+   "book": {
+    "from": null,
+    "to": "2026-12-29"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-03-16"
+   },
+   "price": 92900,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-29"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-03-16"
+   },
+   "pct": null,
+   "price": 92900
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-23",
   "title": "[항공 레이더] 에어부산·트리니티항공·대한항공, 연말 고객 접점 확대…특가·아동 초청·기타큐슈 취항",
   "community": false,
   "ai": {
@@ -9802,106 +9908,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-11",
-  "title": "비엣젯항공, '더블데이' 특가 프로모션 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 더블데이 항공권 특가",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "12.12 더블데이 특가",
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-10-31"
-   },
-   "price": 129000,
-   "trip": "편도",
-   "pct": 25,
-   "seoul": null,
-   "at": "2026-12-11",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-10-31"
-   },
-   "pct": 25,
-   "price": 129000
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-11",
-  "title": "비엣젯항공, '더블데이' 항공권 할인…디럭스 25%",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 항공권 할인 프로모션",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "더블데이",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 25,
-   "seoul": null,
-   "at": "2026-12-11",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 25,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-11",
-  "title": "트리니티항공 '트리니티랑 친한친구 할래?' 인스타그램 이벤트 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "인스타 이벤트, 항공권 할인은 곁가지",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-11",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
