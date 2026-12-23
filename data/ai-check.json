@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-23",
+  "title": "대한 항공 스카이샵 5만원 할인 바우처 판매",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "기내 면세점 바우처 판매",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-23",
   "title": "에어부산 부가서비스 번들 할인",
   "community": true,
   "ai": {
@@ -9879,36 +9908,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-11",
-  "title": "베트남 항공 프로모션 이상해요",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "베트남항공 프로모션 진행 정보 공유",
-   "airlines": [
-    "베트남항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 15,
-   "seoul": null,
-   "at": "2026-12-11",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "할인율 규칙 - / AI 15"
-  ]
  }
 ]
