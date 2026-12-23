@@ -1,5 +1,112 @@
 [
  {
+  "at": "2026-12-24",
+  "title": "일본행 92,900원부터… 에어부산 국제선 29개 노선 특가 , 두 사람 왕복 40만원....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 국제선 특가 프로모션",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "연말 특가",
+   "book": {
+    "from": null,
+    "to": "2026-12-29"
+   },
+   "board": null,
+   "price": 92900,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-24",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-29",
+   "가격 규칙 - / AI 92900"
+  ]
+ },
+ {
+  "at": "2026-12-24",
+  "title": "에어부산, 국제선 29개 노선 연말 특가…일본 9만2900원·동남아 14만9900원부터",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 국제선 연말 특가",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "연말 특가",
+   "book": null,
+   "board": null,
+   "price": 92900,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-24",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 92900
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-24",
+  "title": "창립 15주년을 기념하여 비엣젯 항공이 다양한 매력적인 프로모션과 함께 단 0 VND의 항공권을 제공합니다.",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "비엣젯 0동 항공권 특가 프로모션",
+   "airlines": [
+    "비엣젯"
+   ],
+   "name": "창립 15주년 골든 프로모션",
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-25"
+   },
+   "board": {
+    "from": "2027-01-04",
+    "to": "2027-10-31"
+   },
+   "price": null,
+   "trip": "편도",
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-24",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-25"
+   },
+   "board": {
+    "from": "2027-01-04",
+    "to": "2027-10-31"
+   },
+   "pct": 15,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 15 / AI -"
+  ]
+ },
+ {
   "at": "2026-12-23",
   "title": "대한 항공 스카이샵 5만원 할인 바우처 판매",
   "community": true,
@@ -9805,107 +9912,6 @@
    },
    "pct": 25,
    "price": 129000
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-11",
-  "title": "✈️✨ 호치민 여행✨ 연말 항공권 할인 4곳, 비엣젯·대한 항공 ·에어프레미....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "연말 호치민 항공권 할인 소식",
-   "airlines": [
-    "비엣젯",
-    "대한항공",
-    "에어프레미아"
-   ],
-   "name": "연말 항공권 할인",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-11",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-11",
-  "title": "“2027년 베트남 여행 준비 중이라면?” 비엣젯항공, ‘더블데이’ 특가 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 항공권 특가 프로모션",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "12.12 더블데이 특가",
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-10-31"
-   },
-   "price": 129000,
-   "trip": "편도",
-   "pct": 25,
-   "seoul": null,
-   "at": "2026-12-11",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-10-31"
-   },
-   "pct": 25,
-   "price": 129000
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-11",
-  "title": "비엣젯항공, ’12.12 더블데이’ 특가 프로모션 전개",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 12.12 특가 프로모션",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "12.12 더블데이 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-11",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
   },
   "diff": []
  }
