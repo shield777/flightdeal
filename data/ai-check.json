@@ -1,6 +1,47 @@
 [
  {
   "at": "2026-12-23",
+  "title": "에어부산, 국제선 전 노선…일주일간 연말 프로모션",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 국제선 전 노선 연말 특가",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "2026 FINAL CALL",
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-29"
+   },
+   "board": {
+    "from": "2026-12-23",
+    "to": "2027-03-16"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-29"
+   },
+   "board": {
+    "from": "2026-12-23",
+    "to": "2027-03-16"
+   },
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-23",
   "title": "[ 항공권 특가] 제주 항공 12~1월 나트랑·푸꾸옥·다낭 특가 오픈! (feat. 수하물....",
   "community": true,
   "ai": {
@@ -9846,34 +9887,5 @@
   "diff": [
    "예약 마감 규칙 - / AI 2026-12-12"
   ]
- },
- {
-  "at": "2026-12-11",
-  "title": "️ 놓치기 아까운 비엣젯 12.12 세일! 베트남 편도 12만 9천원부터",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 12.12 특가 운임 소식",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "12.12 세일",
-   "book": null,
-   "board": null,
-   "price": 129000,
-   "trip": "편도",
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-11",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 129000
-  },
-  "diff": []
  }
 ]
