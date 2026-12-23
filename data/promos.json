@@ -1,6 +1,2008 @@
 {
  "items": [
   {
+   "id": "c:https://cafe.naver.com/20guide/1382|대한항공 x하나투어 라이브 특가 (~12/3)",
+   "kind": "airline",
+   "community": true,
+   "title": "대한항공 x하나투어 라이브 특가 (~12/3)",
+   "desc": "일단 저요♀️ 12월 유류할증료 인하 예정인데 이게 반영된 대한항공 x하나투어 라이브 특가 래요! 왕복 항공 권 최저 20만원부터 전 노선 30%할인에 3만원 할인 쿠폰까지 주더라구요?",
+   "summary": [
+    "일단 저요♀️ 12월 유류할증료 인하 예정인데 이게 반영된 대한항공 x하나투어 라이브 특가 래요! 왕복 항공 권 최저 20만원부터 전 노선 30%할인에 3만원 할인 쿠폰까지 주더라구요?…"
+   ],
+   "link": "https://cafe.naver.com/20guide/1382",
+   "source": "네이버 카페 · 영리치 가이드북",
+   "date": "2026-11-30T23:00:42.843Z",
+   "found": "2026-12-01",
+   "cards": [],
+   "airlines": [
+    "KE",
+    "OZ"
+   ],
+   "countries": [
+    "일본",
+    "필리핀",
+    "미국"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 200000,
+    "trip": "round"
+   },
+   "query": "대한항공 특가",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "항공권 특가·할인 소식",
+    "airlines": [
+     "대한항공"
+    ],
+    "name": "하나투어 라이브 특가",
+    "book": {
+     "from": null,
+     "to": "2026-12-03"
+    },
+    "board": null,
+    "price": 200000,
+    "trip": "왕복",
+    "pct": 30,
+    "seoul": null,
+    "at": "2026-12-01",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-23T00:49:03.479Z",
+   "lastFound": "2026-12-23",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/loyaltylife/373470|대한항공 할인 이벤트",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 할인 이벤트",
+     "desc": "12월 한달 동안 노선별 할일율 5-10% 해준데요~ 링크 남기오니 필요하신분 살펴보세요~~ https://www.koreanair.com/contents/promotion/list/2026/2027kgskorko?pageNum=1.",
+     "summary": [
+      "12월 한달 동안 노선별 할일율 5-10% 해준데요~ 링크 남기오니 필요하신분 살펴보세요~~ https://www.koreanair.com/contents/promotion/list/2026/2027kgskorko?pageNum=1."
+     ],
+     "link": "https://cafe.naver.com/loyaltylife/373470",
+     "source": "네이버 카페 · [뉴스사사] 뉴스사사 스마트 컨슈머들의 호텔/항공 여행이야기",
+     "date": "2026-12-01T03:00:48.139Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 노선별 운임 할인 이벤트",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 10,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/guamfree/3016561|어제자로 끝난 노랑풍선 타임 특가 대한항공 슈페리어워터파크뷰 499만원 ",
+     "kind": "airline",
+     "community": true,
+     "title": "어제자로 끝난 노랑풍선 타임 특가 대한항공 슈페리어워터파크뷰 499만원 가....",
+     "desc": "",
+     "link": "https://cafe.naver.com/guamfree/3016561",
+     "source": "네이버 카페 · 괌 자유여행 길잡이",
+     "date": "2026-11-26T05:00:54.391Z",
+     "found": "2026-11-26",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 4990000,
+      "trip": "oneway?"
+     },
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "이미 끝난 여행사 패키지 특가",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-26",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/aipromptlab26/669|[게임형 경품] 타자 치면 응모권 5장 — 대한항공 100만원부터 커피 ",
+     "kind": "airline",
+     "community": true,
+     "title": "[게임형 경품] 타자 치면 응모권 5장 — 대한항공 100만원부터 커피 1만원권....",
+     "desc": "",
+     "link": "https://cafe.naver.com/aipromptlab26/669",
+     "source": "네이버 카페 · 짠테크 연구소 - 앱테크·핫딜·절약 꿀정보",
+     "date": "2026-11-27T05:00:45.265Z",
+     "found": "2026-11-27",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 10000,
+      "trip": "oneway?"
+     },
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "게임형 경품 이벤트, 항공권은 경품",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-27",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/whiskycognac/973796|대한항공 스카이샵 11% 모바일 할인 권!!",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 스카이샵 11% 모바일 할인 권!!",
+     "desc": "스카이샵 이용하시는분 달리세요!!!",
+     "link": "https://cafe.naver.com/whiskycognac/973796",
+     "source": "네이버 카페 · 위스키 코냑 클럽",
+     "date": "2026-12-03T09:00:44.304Z",
+     "found": "2026-12-03",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "기내면세점 할인권, 항공권 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-03",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1616|대한항공 필리핀 노선 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 필리핀 노선 할인",
+     "desc": "필리핀광광진흥청 공동 프로모션 | 대한항공.",
+     "summary": [
+      "필리핀광광진흥청 공동 프로모션 | 대한항공."
+     ],
+     "link": "https://cafe.naver.com/airplanetiket/1616",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-12-10T05:00:47.044Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 필리핀 노선 할인 프로모션",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "필리핀광광진흥청 공동 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/sdrscuba/1361|3월 베르데 투어! 대한항공 할인 행사(마닐라)",
+     "kind": "airline",
+     "community": true,
+     "title": "3월 베르데 투어! 대한항공 할인 행사(마닐라)",
+     "desc": "",
+     "link": "https://cafe.naver.com/sdrscuba/1361",
+     "source": "네이버 카페 · 신도림 스킨스쿠버 스쿠버다이빙스킨스쿠버교육투어",
+     "date": "2026-12-10T07:00:44.298Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 마닐라 할인 행사",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "3월 베르데 투어 대한항공 할인 행사",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/joonggonara/412793840|[10월신규,이벤트] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다",
+     "kind": "airline",
+     "community": true,
+     "title": "[10월신규,이벤트] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다이....",
+     "desc": "10만원 이상 구매시 10% 할인 2.",
+     "summary": [
+      "10만원 이상 구매시 10% 할인 2."
+     ],
+     "link": "https://cafe.naver.com/joonggonara/412793840",
+     "source": "네이버 카페 · 중고나라",
+     "date": "2026-12-14T05:00:44.194Z",
+     "found": "2026-12-14",
+     "cards": [],
+     "airlines": [
+      "KE",
+      "OZ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 100000,
+      "trip": "oneway?"
+     },
+     "query": "Ethiopian Airlines 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공기 모형 판매 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-14",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/coffeechoco00/800|12월 대한항공 얼리버드 월요일 11시 시작, 국제선 반값 쿠폰 최대 1",
+     "kind": "airline",
+     "community": true,
+     "title": "12월 대한항공 얼리버드 월요일 11시 시작, 국제선 반값 쿠폰 최대 10만원",
+     "desc": "삿포로·교토 지정 호텔 20% 쿠폰도 같이 열려요. 쿠폰은 선착순이라 월요일 11시 전에 트립닷컴 앱 로그인부터 해두세요. 여러분은 내년 여행지 어디로 정하셨어요? # 대한항공 #얼리버드 # 항공 권 할인 #트립닷컴.",
+     "summary": [
+      "삿포로·교토 지정 호텔 20% 쿠폰도 같이 열려요.",
+      "쿠폰은 선착순이라 월요일 11시 전에 트립닷컴 앱 로그인부터 해두세요.",
+      "여러분은 내년 여행지 어디로 정하셨어요? # 대한항공 #얼리버드 # 항공 권 할인 #트립닷컴."
+     ],
+     "link": "https://cafe.naver.com/coffeechoco00/800",
+     "source": "네이버 카페 · 할인한대",
+     "date": "2026-12-20T03:00:46.548Z",
+     "found": "2026-12-20",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 얼리버드 항공권 할인",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "대한항공 얼리버드",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-20",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1207003|✈️ 대한항공 전 노선 특가 ! 트립닷컴 단독 라이브",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 대한항공 전 노선 특가 ! 트립닷컴 단독 라이브",
+     "desc": "트립닷컴에서 대한항공 전 노선 얼리버드 단독 특가 라이브를 진행한다고 해요! 라이브 일정 - 날짜 : 12월 21일(월) 오전 11시 - 진행 시간 : 단 1시간!",
+     "summary": [
+      "트립닷컴에서 대한항공 전 노선 얼리버드 단독 특가 라이브를 진행한다고 해요! 라이브 일정 - 날짜 : 12월 21일(월) 오전 11시 - 진행 시간 : 단 1시간!…"
+     ],
+     "link": "https://cafe.naver.com/grownman/1207003",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-20T07:00:47.879Z",
+     "found": "2026-12-20",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 전 노선 특가 라이브",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "트립닷컴 단독 라이브 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-20",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/kajas/228972|괌 겨울방학 여행 특가 소식 대한항공 공동 프로모션 확인하세요",
+     "kind": "airline",
+     "community": true,
+     "title": "괌 겨울방학 여행 특가 소식 대한항공 공동 프로모션 확인하세요",
+     "desc": "대한항공 인천~괌 노선이 대상이고 참여 여행사에서는 항공권 특가 와 카드 할인 등 다양한 혜택을 선보이고... 진 에어 와 에어 부산, 에어서울 3사가 2027년 3월 17일 통합 출범을 목표로 절차를 진행하고 있습니다.",
+     "summary": [
+      "대한항공 인천~괌 노선이 대상이고 참여 여행사에서는 항공권 특가 와 카드 할인 등 다양한 혜택을 선보이고...",
+      "진 에어 와 에어 부산, 에어서울 3사가 2027년 3월 17일 통합 출범을 목표로 절차를 진행하고 있습니다."
+     ],
+     "link": "https://cafe.naver.com/kajas/228972",
+     "source": "네이버 카페 · 놀다괌_괌자유여행,괌여행,여행일정공유,리조트정보, 괌한달살기",
+     "date": "2026-12-20T09:00:49.794Z",
+     "found": "2026-12-20",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어서울 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 괌 노선 항공권 특가 프로모션",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "대한항공 공동 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-20",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/thaiinfo/683727|트**컴, 대한항공 얼리버드 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "트**컴, 대한항공 얼리버드 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/thaiinfo/683727",
+     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
+     "date": "2026-12-21T03:01:12.604Z",
+     "found": "2026-12-21",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 얼리버드 특가 소식",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-21",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/yamipapa/12601|대한항공 전노선 특가 라이브",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 전노선 특가 라이브",
+     "desc": "https://kr.trip.com/sale/w/mj1iqfayjdyq81fk/26winterbrandingke.html?locale=ko-KR&transparentBar=1&wkp=1&d=2026122110.",
+     "summary": [
+      "https://kr.trip.com/sale/w/mj1iqfayjdyq81fk/26winterbrandingke.html?locale=ko-KR&transparentBar=1&wkp=1&d=2026122110."
+     ],
+     "link": "https://cafe.naver.com/yamipapa/12601",
+     "source": "네이버 카페 · 야미파파놀이터",
+     "date": "2026-12-21T03:01:12.604Z",
+     "found": "2026-12-21",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 전노선 특가 라이브",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "전노선 특가 라이브",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-21",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/hawaiiphoto/1625856|✈️트립닷컴 X 대한항공 전노선 단독 특가 ! 놓치면 후회할 대박 찬스!",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️트립닷컴 X 대한항공 전노선 단독 특가 ! 놓치면 후회할 대박 찬스!",
+     "desc": "※ 모든 쿠폰은 한정 수량으로 조기 소진될 수 있어요. #트립닷컴 # 대한항공 #트립닷컴 대한항공 #트립닷컴 항공 권 #트립닷컴할인이벤트 # 대한항공특가 #하와이 항공 권이벤트 #하와이 항공 권할인.",
+     "summary": [
+      "※ 모든 쿠폰은 한정 수량으로 조기 소진될 수 있어요.",
+      "#트립닷컴 # 대한항공 #트립닷컴 대한항공 #트립닷컴 항공 권 #트립닷컴할인이벤트 # 대한항공특가 #하와이 항공 권이벤트 #하와이 항공 권할인."
+     ],
+     "link": "https://cafe.naver.com/hawaiiphoto/1625856",
+     "source": "네이버 카페 · 포에버 하와이 ( 하와이 자유여행 & 하와이 신혼여행은 여기! )",
+     "date": "2026-12-21T09:00:48.175Z",
+     "found": "2026-12-21",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "미국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "트립닷컴×대한항공 전노선 항공권 특가",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "트립닷컴 X 대한항공 전노선 단독 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-21",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1166|[ 대한항공 ] 니가타현 제휴 프로모션 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 대한항공 ] 니가타현 제휴 프로모션 !",
+     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1166",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-20T07:00:41.100Z",
+     "found": "2026-11-20",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 프로모션",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공사 제휴 프로모션, 운임할인 불명확",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "니가타현 제휴 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-20",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/guamsaipanstory/76911|대한항공 이벤트 당첨자 발표!!",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 이벤트 당첨자 발표!!",
+     "desc": "이거 응모하셨던 분 계신가요??? 오늘 당첨자 발표했어요!! 근데요~~ ??",
+     "summary": [
+      "이거 응모하셨던 분 계신가요??? 오늘 당첨자 발표했어요!! 근데요~~ ??…"
+     ],
+     "link": "https://cafe.naver.com/guamsaipanstory/76911",
+     "source": "네이버 카페 · 괌사이판스토리",
+     "date": "2026-11-23T13:00:43.384Z",
+     "found": "2026-11-23",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어서울 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "이벤트 당첨자 발표 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-23",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/joonggonara/446492797|[2월신규, 이벤트 ] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,",
+     "kind": "airline",
+     "community": true,
+     "title": "[2월신규, 이벤트 ] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다이....",
+     "desc": "",
+     "link": "https://cafe.naver.com/joonggonara/446492797",
+     "source": "네이버 카페 · 중고나라",
+     "date": "2026-11-25T07:00:45.156Z",
+     "found": "2026-11-25",
+     "cards": [],
+     "airlines": [
+      "KE",
+      "OZ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "Ethiopian Airlines 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공기 모형 판매 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-25",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/bravokids/16227|대한항공 | 제트밴더 출시 이벤트",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 | 제트밴더 출시 이벤트",
+     "desc": "연구소장입니다 (1) Instagram \" \" \" 대한항공 과 헬로카봇의 콜라보 제품이 곧 출시됩니다.",
+     "summary": [
+      "연구소장입니다 (1) Instagram \" \" \" 대한항공 과 헬로카봇의 콜라보 제품이 곧 출시됩니다."
+     ],
+     "link": "https://cafe.naver.com/bravokids/16227",
+     "source": "네이버 카페 · 초이락프렌즈",
+     "date": "2026-12-01T07:00:42.978Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공사 콜라보 상품 출시 이벤트",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/whiskycognac/973026|대한항공 스카이샵 bmw쿠폰 및 적용 가능 바틀(발베니21년 / 부나하벤",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 스카이샵 bmw쿠폰 및 적용 가능 바틀(발베니21년 / 부나하벤18년 / ....",
+     "desc": "",
+     "link": "https://cafe.naver.com/whiskycognac/973026",
+     "source": "네이버 카페 · 위스키 코냑 클럽",
+     "date": "2026-12-01T21:00:43.128Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "면세점 쿠폰·위스키 구매 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/cafebeautyup/185773|대한항공할인 국민카드 대한항공 비교하다가 튀르키예 고른 이유",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공할인 국민카드 대한항공 비교하다가 튀르키예 고른 이유",
+     "desc": "대한항공할인 기준으로 항공 권부터 따로 맞출지, 항공 편과 일정을 묶은 상품으로 볼지 고민했거든요.",
+     "summary": [
+      "대한항공할인 기준으로 항공 권부터 따로 맞출지, 항공 편과 일정을 묶은 상품으로 볼지 고민했거든요."
+     ],
+     "link": "https://cafe.naver.com/cafebeautyup/185773",
+     "source": "네이버 카페 · 강남맘 모여라 (강남맘 강남엄마 모임)",
+     "date": "2026-12-02T05:00:43.340Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "카드 할인 비교·여행 상품 고민 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/tourngoodmans/198479|[261210 긴급모객/땡처리 여행정보] 대한항공 X고품격큐슈 최저가 7",
+     "kind": "airline",
+     "community": true,
+     "title": "[261210 긴급모객/땡처리 여행정보] 대한항공 X고품격큐슈 최저가 749~부터!!!!....",
+     "desc": "왕복 대한항공 탑승(왕복 기내식 제공) 전일 4성급 호텔 (온천호텔+월드체인호텔) 무제한 샤브샤브... 후쿠오카/유후인/벳부 4일(럭셔리 온천호텔+월드체인호텔+5대특식) 선착순 특가 ! 지금 바로 문의 주세요.",
+     "summary": [
+      "왕복 대한항공 탑승(왕복 기내식 제공) 전일 4성급 호텔 (온천호텔+월드체인호텔) 무제한 샤브샤브...",
+      "후쿠오카/유후인/벳부 4일(럭셔리 온천호텔+월드체인호텔+5대특식) 선착순 특가 ! 지금 바로 문의 주세요."
+     ],
+     "link": "https://cafe.naver.com/tourngoodmans/198479",
+     "source": "네이버 카페 · 여행과좋은사람들",
+     "date": "2026-12-10T03:00:47.127Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "패키지 여행 상품 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/hexenyang/77097|[ 대한항공 ] 기프트카드 응모 이벤트 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 대한항공 ] 기프트카드 응모 이벤트 !",
+     "desc": "대한항공 기프트카드 응모 이벤트 입니다 응모기간 : 12.10~27.1.31 https://www.koreanair.com/contents/promotion/list/2026/phl2026 당첨인원 100명이라 안될것 같지만 계속하다보면 한번은 주더라고요!",
+     "summary": [
+      "대한항공 기프트카드 응모 이벤트 입니다 응모기간 : 12.10~27.1.31 https://www.koreanair.com/contents/promotion/list/2026/phl2026 당첨인원 100명이라 안될것 같지만 계속…"
+     ],
+     "link": "https://cafe.naver.com/hexenyang/77097",
+     "source": "네이버 카페 · [Loyal Travel Club : LTC]쉬운 호텔/항공/여행/면세/쇼핑 꿀팁",
+     "date": "2026-12-10T03:00:47.127Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권 운임 할인 아닌 기프트카드 응모 이벤트",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/ipfc/61219|대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유",
+     "desc": "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유 ※ 제휴 링크가 들어간 광고 글이에요.",
+     "summary": [
+      "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유 ※ 제휴 링크가 들어간 광고 글이에요."
+     ],
+     "link": "https://cafe.naver.com/ipfc/61219",
+     "source": "네이버 카페 · 불법사채,불법추심,일수,대출중계수수료 피해해결 컨설팅 전문",
+     "date": "2026-12-10T07:00:44.298Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "여행사 패키지 광고 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/yamipapa/11537|제페니칸 할인 _ 대한항공 예약자",
+     "kind": "airline",
+     "community": true,
+     "title": "제페니칸 할인 _ 대한항공 예약자",
+     "desc": "15프로 할인 을 최대 1만엔까지 적용해주죠.",
+     "summary": [
+      "15프로 할인 을 최대 1만엔까지 적용해주죠."
+     ],
+     "link": "https://cafe.naver.com/yamipapa/11537",
+     "source": "네이버 카페 · 야미파파놀이터",
+     "date": "2026-12-12T11:59:58.022Z",
+     "found": "2026-12-12",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권 운임 할인 아닌 부가 혜택",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/whiskycognac/978830|대한항공 스카이샵 글렌모렌지 시그넷 2병 할인 조합 (병당 체감가 12만",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 스카이샵 글렌모렌지 시그넷 2병 할인 조합 (병당 체감가 12만원대....",
+     "desc": "비교하다가 대한항공 스카이샵에서 시그넷 가격이 괜찮게 나와 할인 조합 공유드립니다.",
+     "summary": [
+      "비교하다가 대한항공 스카이샵에서 시그넷 가격이 괜찮게 나와 할인 조합 공유드립니다."
+     ],
+     "link": "https://cafe.naver.com/whiskycognac/978830",
+     "source": "네이버 카페 · 위스키 코냑 클럽",
+     "date": "2026-12-13T13:00:43.835Z",
+     "found": "2026-12-13",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "기내면세점 위스키 할인 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-13",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/flytogether/24341|[12월신규, 연말 세일 ]아시아나,대한항공,항공기,여객기,비행기,다이캐",
+     "kind": "airline",
+     "community": true,
+     "title": "[12월신규, 연말 세일 ]아시아나,대한항공,항공기,여객기,비행기,다이캐스트,....",
+     "desc": "",
+     "link": "https://cafe.naver.com/flytogether/24341",
+     "source": "네이버 카페 · :::에비에이션 넷//비행기에 관한 그 모든 것:::",
+     "date": "2026-12-14T05:00:44.194Z",
+     "found": "2026-12-14",
+     "cards": [],
+     "airlines": [
+      "KE",
+      "OZ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "Ethiopian Airlines 세일",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공기 다이캐스트 등 굿즈 판매",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-14",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/sheiszzz/1236758|대한항공 대비 온라인 PT영상 모의 면접 무료 피드백 이벤트 (6차)",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 대비 온라인 PT영상 모의 면접 무료 피드백 이벤트 (6차)",
+     "desc": "# 이벤트 참여 조건# 1. 국내 승무원 talk-> 대한항공 지원자 게시판 게시글 3개, 댓글 5개 ( 이벤트 온에어 이후 활동만 유효) 2. 위 조건을 모두 충족 후, 마지막에 해당 이벤트 게시글 댓글로 [참여 완료] 남겨주세요.",
+     "summary": [
+      "# 이벤트 참여 조건# 1.",
+      "국내 승무원 talk-> 대한항공 지원자 게시판 게시글 3개, 댓글 5개 ( 이벤트 온에어 이후 활동만 유효) 2.",
+      "위 조건을 모두 충족 후, 마지막에 해당 이벤트 게시글 댓글로 [참여 완료] 남겨주세요."
+     ],
+     "link": "https://cafe.naver.com/sheiszzz/1236758",
+     "source": "네이버 카페 · 전현차스튜어디스&승무원★대한항공/아시아나채용/외항사/지상직",
+     "date": "2026-12-14T07:00:50.034Z",
+     "found": "2026-12-14",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "승무원 면접 이벤트, 항공권 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-14",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/onepieceholicplus/6264483|[한달 40만원 살기] 스타벅스 굿딜 할인 / 컬쳐랜드 상테크 / 대한항",
+     "kind": "airline",
+     "community": true,
+     "title": "[한달 40만원 살기] 스타벅스 굿딜 할인 / 컬쳐랜드 상테크 / 대한항공 1주 / ....",
+     "desc": "",
+     "link": "https://cafe.naver.com/onepieceholicplus/6264483",
+     "source": "네이버 카페 · 월급쟁이 재테크 연구 (예금,적금,절약,보험,주식,ETF,부동산)",
+     "date": "2026-12-16T13:01:08.548Z",
+     "found": "2026-12-16",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 400000,
+      "trip": "oneway?"
+     },
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "스타벅스·상테크 등 생활 할인 모음",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/tourngoodmans/198544|[261217 긴급모객/땡처리 여행정보] 대한항공 직항 동유럽 3국 9일",
+     "kind": "airline",
+     "community": true,
+     "title": "[261217 긴급모객/땡처리 여행정보] 대한항공 직항 동유럽 3국 9일이 1,999,000원....",
+     "desc": "",
+     "link": "https://cafe.naver.com/tourngoodmans/198544",
+     "source": "네이버 카페 · 여행과좋은사람들",
+     "date": "2026-12-17T08:56:59.050Z",
+     "found": "2026-12-17",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 1999000,
+      "trip": "oneway?"
+     },
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "패키지 여행 상품 모객 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/postmore/116244|대한항공 인스타 팔로우 댓글 이벤트 -5만외식상품권100명",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 인스타 팔로우 댓글 이벤트 -5만외식상품권100명",
+     "desc": "https://www.instagram.com/p/DhHomn-jQlr/?fqnt=aThyMzNnamN1cW1n \" & \" \" 팔로우 하시고 2027 새로운 도전과 계획 댓글 쓰심 됩니다.",
+     "summary": [
+      "https://www.instagram.com/p/DhHomn-jQlr/?fqnt=aThyMzNnamN1cW1n \" & \" \" 팔로우 하시고 2027 새로운 도전과 계획 댓글 쓰심 됩니다."
+     ],
+     "link": "https://cafe.naver.com/postmore/116244",
+     "source": "네이버 카페 · 꿀 통",
+     "date": "2026-12-19T07:00:48.509Z",
+     "found": "2026-12-19",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권 아닌 외식상품권 이벤트",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-19",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/macaunoblesse/247922|1월 대한항공 국제선 유류할증료 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "1월 대한항공 국제선 유류할증료 할인",
+     "desc": "1월 대한항공 국제선 유류할증료 할인 이면 1월달에 예약하는게 좋을까요.",
+     "summary": [
+      "1월 대한항공 국제선 유류할증료 할인 이면 1월달에 예약하는게 좋을까요."
+     ],
+     "link": "https://cafe.naver.com/macaunoblesse/247922",
+     "source": "네이버 카페 · 마카오 노블레스",
+     "date": "2026-12-20T12:55:17.569Z",
+     "found": "2026-12-20",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "유류할증료 인하 문의, 운임 특가 아님",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-20",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/onepieceholicplus/6268886|대한항공 ) 댓글 이벤트 /100명추첨",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 ) 댓글 이벤트 /100명추첨",
+     "desc": "",
+     "link": "https://cafe.naver.com/onepieceholicplus/6268886",
+     "source": "네이버 카페 · 월급쟁이 재테크 연구 (예금,적금,절약,보험,주식,ETF,부동산)",
+     "date": "2026-12-21T05:01:08.447Z",
+     "found": "2026-12-21",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "댓글 이벤트 추첨, 운임 할인 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-21",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/tourngoodmans/198574|[261223 긴급모객/땡처리 여행정보] [5/1 황금연휴 출발확정] 대",
+     "kind": "airline",
+     "community": true,
+     "title": "[261223 긴급모객/땡처리 여행정보] [5/1 황금연휴 출발확정] 대한항공 X 알펜....",
+     "desc": "항공 좌석 확보가 더욱 어려울 것으로 예상되는 가운데, 스케줄 및 출발이 모두 확정된 알펜루트 출발일을 소개합니다!",
+     "summary": [
+      "항공 좌석 확보가 더욱 어려울 것으로 예상되는 가운데, 스케줄 및 출발이 모두 확정된 알펜루트 출발일을 소개합니다!…"
+     ],
+     "link": "https://cafe.naver.com/tourngoodmans/198574",
+     "source": "네이버 카페 · 여행과좋은사람들",
+     "date": "2026-12-23T00:49:03.479Z",
+     "found": "2026-12-23",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "패키지 상품 모객 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-23",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c:https://cafe.naver.com/tourngoodmans/198577|[261223 긴급모객/땡처리 여행정보] [대한 항공 타고 떠나는 도쿠시",
+   "kind": "airline",
+   "community": true,
+   "title": "[261223 긴급모객/땡처리 여행정보] [대한 항공 타고 떠나는 도쿠시마]",
+   "desc": "",
+   "link": "https://cafe.naver.com/tourngoodmans/198577",
+   "source": "네이버 카페 · 여행과좋은사람들",
+   "date": "2026-12-23T00:49:03.479Z",
+   "found": "2026-12-23",
+   "cards": [],
+   "airlines": [],
+   "countries": [
+    "베트남"
+   ],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "항공권 할인코드",
+   "ai": {
+    "v": 2,
+    "promo": false,
+    "why": "땡처리 여행상품 모객 글",
+    "airlines": [],
+    "name": null,
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-23",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-23T00:49:03.479Z",
+   "lastFound": "2026-12-23",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/tourngoodmans/198581|[261223 긴급모객/땡처리 여행정보] 오랜만에 만나는 대한 항공 다낭",
+     "kind": "airline",
+     "community": true,
+     "title": "[261223 긴급모객/땡처리 여행정보] 오랜만에 만나는 대한 항공 다낭 특가 !",
+     "desc": "2시간 - 베트남 현지식과 한식 및 반미 제공 ■ 이번 상품의 핵심 포인트 - 필수경비 부담 없는 노팁!... 대한 항공 다낭 특가 입니다. 항공 사 선호도와 상품 구성, 가격 경쟁력까지 갖춘 기회!",
+     "summary": [
+      "2시간 - 베트남 현지식과 한식 및 반미 제공 ■ 이번 상품의 핵심 포인트 - 필수경비 부담 없는 노팁!...",
+      "대한 항공 다낭 특가 입니다.",
+      "항공 사 선호도와 상품 구성, 가격 경쟁력까지 갖춘 기회!…"
+     ],
+     "link": "https://cafe.naver.com/tourngoodmans/198581",
+     "source": "네이버 카페 · 여행과좋은사람들",
+     "date": "2026-12-23T00:49:03.479Z",
+     "found": "2026-12-23",
+     "cards": [],
+     "airlines": [],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "패키지 상품 땡처리, 항공권 중심 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-23",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "BvRW1DMGJzTDdTUFNjTGJZWFJscUN2REN2UUkzQWJMS2FRNE5ndEkweUhFdnlqbVRwSHZUV1BhTG1jc0E1SHVVNkx0UWdERGJUcGpETnlGYXIzYTl0ZjdYQQ|에어부산, 29일까지 국제선 29개 노선 특가…일본 편도 9만2900원부",
+   "kind": "airline",
+   "title": "에어부산, 29일까지 국제선 29개 노선 특가…일본 편도 9만2900원부터",
+   "desc": "에어부산, 29일까지 국제선 29개 노선 특가…일본 편도 9만2900원부터 핀포인트뉴스",
+   "summary": [
+    "에어부산, 29일까지 국제선 29개 노선 특가…일본 편도 9만2900원부터 핀포인트뉴스…"
+   ],
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517009",
+   "source": "핀포인트뉴스",
+   "date": "2026-12-22T23:18:18.000Z",
+   "found": "2026-12-23",
+   "cards": [],
+   "airlines": [
+    "BX"
+   ],
+   "countries": [
+    "일본"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 92900,
+    "trip": "oneway"
+   },
+   "query": "에어서울 {특가말}",
+   "bodyAt": "2026-12-23",
+   "body": [
+    "에어부산, 29일까지 국제선 29개 노선 특가…일본 편도 9만2900원부터",
+    "에어부산이 23일부터 오는 29일까지 국제선 전 노선을 대상으로 연말 특가 행사를 진행한다.",
+    "특가 항공권은 유류할증료와 공항시설 이용료를 포함한 편도 총액 기준으로 일본 9만2900원, 동북아 10만9900원, 동남아 14만9900원부터 판매한다.",
+    "탑승 기간은 12월 23일부터 2027년 3월 16일까지다.",
+    "특가 항공권 구매 고객에게는 부가서비스 묶음 상품에 쓸 수 있는 최대 6만 원 할인 쿠폰을 제공한다.",
+    "한편 에어부산, 진에어, 에어서울 등 3대 저비용항공사(LCC)의 통합 본사가 부산에 자리 잡는다."
+   ],
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "에어부산 국제선 특가 판매",
+    "airlines": [
+     "에어부산"
+    ],
+    "name": "연말 특가",
+    "book": {
+     "from": "2026-12-23",
+     "to": "2026-12-29"
+    },
+    "board": {
+     "from": "2026-12-23",
+     "to": "2027-03-16"
+    },
+    "price": 92900,
+    "trip": "편도",
+    "pct": null,
+    "seoul": true,
+    "at": "2026-12-23",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-23T00:39:20.000Z",
+   "lastFound": "2026-12-23",
+   "more": [
+    {
+     "id": "vblRZcl96VVFNNzI3LVhBS0JKNWlCdDNjamtVSnNIN1k4cTZKcThpT1lMd0F5NHAxZkhVZVEyazV5TEJUR1VmOFF0RGl2RTR1czVsUGVIdHZWVTlpbkdoWjQ|에어부산, 국제선 29개 노선 연말 특가…일본 9만원대부터",
+     "kind": "airline",
+     "title": "에어부산, 국제선 29개 노선 연말 특가…일본 9만원대부터",
+     "desc": "에어부산, 국제선 29개 노선 연말 특가…일본 9만원대부터 코리아데일리",
+     "summary": [
+      "에어부산, 국제선 29개 노선 연말 특가…일본 9만원대부터 코리아데일리…"
+     ],
+     "link": "http://www.ikoreadaily.co.kr/news/articleView.html?idxno=841065",
+     "source": "코리아데일리",
+     "date": "2026-12-23T00:39:20.000Z",
+     "found": "2026-12-23",
+     "cards": [],
+     "airlines": [
+      "BX"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 90000,
+      "trip": "oneway?"
+     },
+     "query": "에어부산 {특가말}",
+     "bodyAt": "2026-12-23",
+     "body": [
+      "에어부산, 국제선 29개 노선 연말 특가…일본 9만원대부터",
+      "동남아 편도 14만9900원부터…부가서비스 할인·호텔 숙박권 이벤트도",
+      "에어부산이 연말 여행 수요를 겨냥해 국제선 전 노선의 항공권 할인 행사에 나선다.",
+      "일본과 동북아, 동남아 등 주요 해외 노선을 대상으로 특가 운임을 제공하고 추가 할인 쿠폰과 숙박권 경품까지 마련했다.",
+      "에어부산은 23일부터 29일까지 7일간 연말 특별 프로모션 '2026 파이널 콜(FINAL CALL)'을 진행한다고 밝혔다.",
+      "노선 지역별 최저 가격은 일본 9만2900원, 동북아 10만9900원, 동남아 14만9900원부터다.",
+      "항공권 탑승 가능 기간은 행사 시작일인 23일부터 내년 3월 16일까지다.",
+      "에어부산은 부가서비스 번들 구매 시 사용할 수 있는 최대 6만원 할인 쿠폰을 제공한다.",
+      "에어부산은 연말을 맞아 국제선 전 노선으로 할인 대상을 확대해 고객들의 여행 선택 폭을 넓힌다는 계획이다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어부산 국제선 연말 특가 운임",
+      "airlines": [
+       "에어부산"
+      ],
+      "name": "2026 파이널 콜",
+      "book": {
+       "from": "2026-12-23",
+       "to": "2026-12-29"
+      },
+      "board": {
+       "from": "2026-12-23",
+       "to": "2027-03-16"
+      },
+      "price": 92900,
+      "trip": "편도",
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-23",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.nocutnews.co.kr/news/6625874|에어부산, 연말 국제선 전 노선 특가 프로모션…29일까지",
+     "kind": "airline",
+     "title": "에어부산, 연말 국제선 전 노선 특가 프로모션…29일까지",
+     "desc": "에어부산은 23일부터 29일까지 7일간 국제선 전 노선을 대상으로 연말 특별 프로모션 '2026 파이널 콜'을 진행한다고 밝혔다. 대상 노선은 부산발 23개와 인천발 6개 등 에어부산이 운항하는 29개 모든 국제선이다. 유류할증료와 공항시설 이용료를 포함한 편도 총액 운임 기준 일본 노선은 9만 2900원, 동북아 노선은 10만 9900원, 동남아 노선은 ...",
+     "summary": [
+      "에어부산은 23일부터 29일까지 7일간 국제선 전 노선을 대상으로 연말 특별 프로모션 '2026 파이널 콜'을 진행한다고 밝혔다.",
+      "대상 노선은 부산발 23개와 인천발 6개 등 에어부산이 운항하는 29개 모든 국제선이다.",
+      "유류할증료와 공항시설 이용료를 포함한 편도 총액 운임 기준 일본 노선은 9만 2900원, 동북아 노선은 10만 9900원, 동남아 노선은…"
+     ],
+     "link": "https://www.nocutnews.co.kr/news/6625874",
+     "source": "노컷뉴스",
+     "date": "2026-12-22T10:46:00.000Z",
+     "found": "2026-12-23",
+     "cards": [],
+     "airlines": [
+      "BX"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 92900,
+      "trip": "oneway"
+     },
+     "query": "에어부산 {특가말}",
+     "bodyAt": "2026-12-23",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "국제선 전 노선 특가 프로모션",
+      "airlines": [
+       "에어부산"
+      ],
+      "name": "2026 파이널 콜",
+      "book": {
+       "from": "2026-12-23",
+       "to": "2026-12-29"
+      },
+      "board": null,
+      "price": 92900,
+      "trip": "편도",
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-23",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://news.chosun.com/svc/list_out/content.html|에어부산, 국제선 전 노선 특가 판매… 일본행 9만2900원부터",
+     "kind": "airline",
+     "title": "에어부산, 국제선 전 노선 특가 판매… 일본행 9만2900원부터",
+     "desc": "유류할증료와 공항시설 이용료를 포함한 편도 총액 운임은 일본 9만2900원, 동북아 10만9900원, 동남아 14만9900원부터다. 탑승 기간은 이날부터 내년 3월 16일까지다.",
+     "summary": [
+      "유류할증료와 공항시설 이용료를 포함한 편도 총액 운임은 일본 9만2900원, 동북아 10만9900원, 동남아 14만9900원부터다.",
+      "탑승 기간은 이날부터 내년 3월 16일까지다."
+     ],
+     "link": "https://news.chosun.com/svc/list_out/content.html?catid=12&scode=www&contid=2026122300511&css_url=.%2Fcss%2FdefaultStyle.css",
+     "source": "조선일보",
+     "date": "2026-12-22T16:01:00.000Z",
+     "found": "2026-12-23",
+     "cards": [],
+     "airlines": [
+      "BX"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 92900,
+      "trip": "oneway"
+     },
+     "query": "에어부산 {특가말}",
+     "bodyAt": "2026-12-23",
+     "body": [
+      "유류할증료와 공항시설 이용료를 포함한 편도 총액 운임은 일본 9만2900원, 동북아 10만9900원, 동남아 14만9900원부터다.",
+      "탑승 기간은 이날부터 내년 3월 16일까지다.",
+      "특가 항공권 구매자에게는 부가서비스 묶음 상품을 최대 6만원 할인받을 수 있는 쿠폰을 제공한다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어부산 국제선 특가 판매",
+      "airlines": [
+       "에어부산"
+      ],
+      "name": null,
+      "book": null,
+      "board": {
+       "from": "2026-12-23",
+       "to": "2027-03-16"
+      },
+      "price": 92900,
+      "trip": "편도",
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-23",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "NLZlHSAVNBVV95cUxQNnNWc1U4LUdJT1dfUmM3RC1Qc0l0YTFEbEZNZlBBYUlVRzVGXzhQQTM4cHZBcmxFd0d1YXNIU01yYktubXQ4VEJVUTBKMlpDMmxnMA|에어부산, 국제선 전 노선 연말 특가 ‘2026 FINAL CALL’ 진",
+     "kind": "airline",
+     "title": "에어부산, 국제선 전 노선 연말 특가 ‘2026 FINAL CALL’ 진행",
+     "desc": "에어부산, 국제선 전 노선 연말 특가 ‘2026 FINAL CALL’ 진행 서울경제",
+     "summary": [
+      "에어부산, 국제선 전 노선 연말 특가 ‘2026 FINAL CALL’ 진행 서울경제…"
+     ],
+     "link": "https://www.sedaily.com/article/20130009",
+     "source": "서울경제",
+     "date": "2026-12-22T23:14:56.000Z",
+     "found": "2026-12-23",
+     "cards": [],
+     "airlines": [
+      "BX"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "에어서울 {특가말}",
+     "bodyAt": "2026-12-23",
+     "body": [
+      "에어부산, 국제선 전 노선 연말 특가 ‘2026 FINAL CALL’ 진행",
+      "에어부산이 연말을 맞아 23일부터 29일까지 국제선 전 노선을 대상으로 특별 프로모션 ‘2026 FINAL CALL’을 진행한다.",
+      "탑승 기간은 23일부터 내년 3월 16일까지다.",
+      "에어부산 관계자는 “한 해 동안 에어부산을 이용해 준 고객들의 성원에 보답하고자 이번 프로모션을 마련했다”며 “다가오는 새해에도 더 많은 고객이 합리적인 여행을 즐길 수 있도록 다양한 혜택을 이어가겠다”고 말했다.",
+      "에어부산 A321neoLR 항공기. 사진제공=에어부산"
+     ],
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "국제선 전 노선 연말 특가 프로모션",
+      "airlines": [
+       "에어부산"
+      ],
+      "name": "2026 FINAL CALL",
+      "book": {
+       "from": "2026-12-23",
+       "to": "2026-12-29"
+      },
+      "board": {
+       "from": "2026-12-23",
+       "to": "2027-03-16"
+      },
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-23",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "8%98%EC%9A%94-%EA%B3%B5%EB%9E%B5-%EA%B5%AD%EC%A0%9C%EC%84%A0-%EC%A0%84-%EB%85%B8%EC%84%A0-%ED%95%A0%EC%9D%B8/ar-AA2k9q2v|에어부산, 겨울철 해외여행 수요 공략…국제선 전 노선 할인",
+     "kind": "airline",
+     "title": "에어부산, 겨울철 해외여행 수요 공략…국제선 전 노선 할인",
+     "desc": "에어부산이 연말연시 여행객을 대상으로 항공권과 부가서비스 할인 행사를 진행한다.에어부산은 23일부터 오는 29일까지 7일간 연말 특별 프로모션 ‘2026 FINAL CALL!’을 진행한다고 밝혔다. 할인 대상은 부산발 23개 노선과 인천발 6개 노선 등 에어부산이 운영하는 국제선 29개 전 노선이다.프로모션 항공권은 유류할증료와 공항시설 이용료를 포함한 편 ...",
+     "summary": [
+      "에어부산이 연말연시 여행객을 대상으로 항공권과 부가서비스 할인 행사를 진행한다.",
+      "에어부산은 23일부터 오는 29일까지 7일간 연말 특별 프로모션 ‘2026 FINAL CALL!’을 진행한다고 밝혔다.",
+      "할인 대상은 부산발 23개 노선과 인천발 6개 노선 등 에어부산이 운영하는 국제선 29개 전 노선이다."
+     ],
+     "link": "https://www.msn.com/ko-kr/travel/%EC%9D%BC%EB%B0%98/%EC%97%90%EC%96%B4%EB%B6%80%EC%82%B0-%EA%B2%A8%EC%9A%B8%EC%B2%A0-%ED%95%B4%EC%99%B8%EC%97%AC%ED%96%89-%EC%88%98%EC%9A%94-%EA%B3%B5%EB%9E%B5-%EA%B5%AD%EC%A0%9C%EC%84%A0-%EC%A0%84-%EB%85%B8%EC%84%A0-%ED%95%A0%EC%9D%B8/ar-AA2k9q2v",
+     "source": "글로벌이코노믹 on MSN",
+     "date": "2026-12-22T15:47:00.000Z",
+     "found": "2026-12-23",
+     "cards": [],
+     "airlines": [
+      "BX"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "에어부산 {특가말}",
+     "bodyAt": "2026-12-23",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어부산 국제선 전 노선 항공권 할인",
+      "airlines": [
+       "에어부산"
+      ],
+      "name": "2026 FINAL CALL!",
+      "book": {
+       "from": "2026-12-23",
+       "to": "2026-12-29"
+      },
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-23",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "FVX3lxTE9uNk8zYWVMQ1FJZzJnM3REcEhtcG5XNVJLMlktdHlLUmJDVVVzUk52Wm45NVFiczJpemI0dHFZbDkxZjB5c3VIbkZCWTN2dndaNHVHZktNV3RXQQ|에어부산, 국제선 연말 특가...일본 편도 9만2900원부터",
+     "kind": "airline",
+     "title": "에어부산, 국제선 연말 특가...일본 편도 9만2900원부터",
+     "desc": "에어부산, 국제선 연말 특가...일본 편도 9만2900원부터 파이낸셜뉴스",
+     "summary": [
+      "에어부산, 국제선 연말 특가...일본 편도 9만2900원부터 파이낸셜뉴스…"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uNk8zYWVMQ1FJZzJnM3REcEhtcG5XNVJLMlktdHlLUmJDVVVzUk52Wm45NVFiczJpemI0dHFZbDkxZjB5c3VIbkZCWTN2dndaNHVHZktNV3RXQQ?oc=5",
+     "source": "파이낸셜뉴스",
+     "date": "2026-12-23T00:34:31.000Z",
+     "found": "2026-12-23",
+     "cards": [],
+     "airlines": [
+      "BX"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 92900,
+      "trip": "oneway"
+     },
+     "query": "에어부산 {특가말}",
+     "bodyAt": "2026-12-23",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "에어부산 국제선 연말 특가 운임",
+      "airlines": [
+       "에어부산"
+      ],
+      "name": "국제선 연말 특가",
+      "book": null,
+      "board": null,
+      "price": 92900,
+      "trip": "편도",
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-23",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://www.mhns.co.kr/news/articleView.html|항공권부터 K-뷰티·맛집까지...'2027 코리아그랜드세일' 개막",
+   "kind": "airline",
+   "title": "항공권부터 K-뷰티·맛집까지...'2027 코리아그랜드세일' 개막",
+   "desc": "대한항공과 에어서울 등 국내 항공사 8곳은 해외에서 한국으로 들어오는 221개 노선의 항공권을 할인 한다.... 캐치테이블 글로벌은 서울 ·부산·제주 등 전국 10개 지역의 음식점 130여 곳과 외국인 전용 프로모션 을...",
+   "summary": [
+    "대한항공과 에어서울 등 국내 항공사 8곳은 해외에서 한국으로 들어오는 221개 노선의 항공권을 할인 한다.",
+    "캐치테이블 글로벌은 서울 ·부산·제주 등 전국 10개 지역의 음식점 130여 곳과 외국인 전용 프로모션 을…"
+   ],
+   "link": "https://www.mhns.co.kr/news/articleView.html?idxno=773586",
+   "source": "네이버 뉴스",
+   "date": "2026-12-23T00:32:00.000Z",
+   "found": "2026-12-23",
+   "cards": [],
+   "airlines": [
+    "KE",
+    "RS",
+    "LJ"
+   ],
+   "countries": [],
+   "allRoutes": true,
+   "routes": [],
+   "price": null,
+   "query": "에어서울 {특가말}",
+   "bodyAt": "2026-12-23",
+   "body": [
+    "대한항공과 에어서울 등 국내 항공사 8곳은 해외에서 한국으로 들어오는 221개 노선의 항공권을 할인한다.",
+    "전남광주특별시 저탄소농산물 인증 7천974㏊…전국 면적 35.4%...전국 1위",
+    "..내년 1월 27일 티빙 첫 공개",
+    "[단독] 악성 허위 고발에 경찰부터 복지부까지 행정력 낭비…3년 간 경쟁 병원 흔들기 결국 1,500만 원 배상 판결",
+    "서울서부지방법원(판사 최은주)은 지난 10일, H병원 이00 대표원장이 김 씨를 상대로 제기한 손해배상 청구 소송에서 “피고는 원고에게 1,500만 원을 배상하라”고 판결했다.",
+    "넷마블은 ‘레이븐2’ 2주년 기념 ‘ZERO 업데이트’ 티저 사이트를 공개하고, 오는 5월 27일 업데이트를 진행한다고 밝혔다.",
+    "[금값 시세] 순금 103만원대 유지... 금 보합 속 은·백금 동반 하락",
+    "(더쎈뉴스 / The CEN News 한나래 기자) 2026년 2월 11일 한국금거래소 시세에 따르면 순금(24K·3.75g)의 살 때 가격은 전일 대비 0.1%(1,000원) 하락한 103만5,000원을 기록했다.",
+    "팔 때 가격은 86만 원으로 전일과 동일한 수준을 유지하며 보합 흐름을 나타냈다.",
+    "18K 금 시세(제품 시세 적용 기준)는 63만2,100원으로 전일과 같은 가격을 기록했으며, 14K 금 시세 역시 49만200원으로 가격 변동 없이 보합세를 보였다.",
+    "ㆍ 이광수 효과에 ‘버블 포 스타쉽’ 다운로드 약 800% 급증...앱스토어 1위까지"
+   ],
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "항공사 8곳 인바운드 항공권 할인",
+    "airlines": [
+     "대한항공",
+     "에어서울"
+    ],
+    "name": "2027 코리아그랜드세일",
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-23",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-23T00:32:00.000Z",
+   "lastFound": "2026-12-23",
+   "more": [
+    {
+     "id": "https://www.newsquest.co.kr/news/articleView.html|만다리나덕, 대한항공 협업 '에어크루' 1주년 기획전",
+     "kind": "airline",
+     "title": "만다리나덕, 대한항공 협업 '에어크루' 1주년 기획전",
+     "desc": "대한항공 과 공동 개발한 객실승무원 크루백의 기능을 담은 소프트캐리어 '에어크루(AIR CREW)' 출시 1주년을 맞아 기획전을 진행한다. 17일부터 31일까지 공식 온라인몰에서 컬렉션 구매 고객에게 네임택과 할인 쿠폰...",
+     "summary": [
+      "대한항공 과 공동 개발한 객실승무원 크루백의 기능을 담은 소프트캐리어 '에어크루(AIR CREW)' 출시 1주년을 맞아 기획전을 진행한다.",
+      "17일부터 31일까지 공식 온라인몰에서 컬렉션 구매 고객에게 네임택과 할인 쿠폰…"
+     ],
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307359",
+     "source": "네이버 뉴스",
+     "date": "2026-12-17T06:54:00.000Z",
+     "found": "2026-12-17",
+     "cards": [],
+     "airlines": [
+      "KE",
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 {특가말}",
+     "bodyAt": "2026-12-17",
+     "body": [
+      "17일부터 31일까지 공식 온라인몰에서 컬렉션 구매 고객에게 네임택과 할인 쿠폰 등을 제공한다.",
+      "나자인이 운영하는 이탈리아 트래블 브랜드 만다리나덕은 2025년 12월 처음 선보인 에어크루 컬렉션이 오는 19일 출시 1주년을 맞는다고 밝혔다.",
+      "만다리나덕은 잦은 탑승과 이동을 고려한 승무원용 크루백의 기능을 일반 소비자용 제품에 반영했다고 설명했다.",
+      "만다리나덕에 따르면 에어크루 전체 판매량의 3분의 1 이상은 공항과 시내 면세점에서 발생했다.",
+      "인천공항 제2여객터미널 면세점의 판매 실적이 두드러졌으며, 인기 제품은 기내 반입이 가능한 16인치와 21인치 확장형이다.",
+      "회사는 6월과 10월에 판매량이 정점을 기록했고 비수기에도 수요가 이어졌다고 설명했다.",
+      "백화점과 면세점에서 제품을 직접 사용해 본 소비자들의 평가가 판매에 영향을 미친 것으로 분석했다.",
+      "행사 기간 에어크루 컬렉션 구매 시 네임택을 증정하고 10% 상품 쿠폰과 더블 마일리지 혜택을 제공한다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공사 협업 캐리어 판매 기획전",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "https://www.ebn.co.kr/news/articleView.html|[통합 대한항공 청구서①] 적립 18%↓·문턱 5배…충성 고객은 봉이었다",
+     "kind": "airline",
+     "title": "[통합 대한항공 청구서①] 적립 18%↓·문턱 5배…충성 고객은 봉이었다",
+     "desc": "호남권 지방은행의 제휴 혜택 축소와 지역 사회공헌 공백 우려에 더해, 통합 대한항공과 진에어 의 시장 독과점으로 비성수기 항공권 할인 마저 사라질 수 있다는 관측도 나온다. EBN은 세 차례에 걸쳐 마일리지 혜택 축소...",
+     "summary": [
+      "호남권 지방은행의 제휴 혜택 축소와 지역 사회공헌 공백 우려에 더해, 통합 대한항공과 진에어 의 시장 독과점으로 비성수기 항공권 할인 마저 사라질 수 있다는 관측도 나온다.",
+      "EBN은 세 차례에 걸쳐 마일리지 혜택 축소…"
+     ],
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734831",
+     "source": "네이버 뉴스",
+     "date": "2026-12-20T09:00:00.000Z",
+     "found": "2026-12-20",
+     "cards": [],
+     "airlines": [
+      "KE",
+      "LJ"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "진에어 {특가말}",
+     "bodyAt": "2026-12-20",
+     "body": [
+      "기존 아시아나항공 고객은 제휴카드 마일리지 적립률 하락과 우수회원 유지 기준 상향, 가족 합산 인원 축소 등으로 마일리지 적립부터 사용까지 전 과정에서 혜택 후퇴에 직면했다.",
+      "대한항공과 아시아나항공의 통합으로 오랜 기간 아시아나항공을 이용해 온 고객들의 혜택이 대폭 줄었다.",
+      "장기간 아시아나항공을 이용해 온 소비자들이 통합에 따른 부담을 떠안게 됐다.",
+      "롯데카드는 대상 법인카드의 적립 기준을 결제액 2500원당 아시아나항공 1마일에서 대한항공 0.82마일로 변경했다.",
+      "동일한 금액을 결제해도 적립되는 마일 수가 18% 줄어든 것이다.",
+      "우수회원 등급 유지에 필요한 탑승 실적도 크게 늘었다.",
+      "기존 아시아나항공 다이아몬드 회원의 등급 유지 조건은 2년간 탑승 마일리지 3만 마일 적립 또는 아시아나항공 30회 탑승이었다.",
+      "탑승 마일리지가 2만 마일 이상이면 나머지 1만 마일은 제휴 신용카드 사용 실적으로 충당할 수 있었다.",
+      "대한항공은 통합에 맞춰 아시아나항공 다이아몬드 회원과 다이아몬드 플러스 기간제 회원을 모닝캄 셀렉트로 전환했다.",
+      "해당 등급을 유지하려면 2년간 대한항공이나 스카이팀 소속 항공사를 이용해 10만 마일을 쌓거나 대한항공 탑승으로 140포인트를 채워야 한다.",
+      "기존에 탑승 실적 2만 마일과 카드 적립 실적 1만 마일로 등급을 유지했던 회원은 탑승 실적을 5배로 늘려야 한다.",
+      "탑승 횟수를 기준으로도 부담이 커졌다.",
+      "대한항공은 국내선 탑승 1회에 1포인트, 국제선 탑승 1회에 2포인트를 부여한다.",
+      "모닝캄 셀렉트를 유지하려면 국내선만 이용할 경우 140회, 국제선만 이용할 경우 70회를 탑승해야 한다.",
+      "대한항공은 기존 아시아나항공 우수회원의 잔여 자격기간을 보장하지만 해당 기간이 지나면 대한항공의 등급 유지 기준을 적용한다.",
+      "아시아나항공에 등록했던 가족도 대한항공에 다시 등록해야 한다.",
+      "아시아나항공에 맞춰 소비해 온 회원일수록 통합에 따른 부담은 커졌다.",
+      "대한항공은 통합으로 경쟁사의 소비자 기반을 고스란히 확보했지만 정작 이들의 혜택을 축소했다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "마일리지 혜택 축소·독과점 분석 기사",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-20",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cjdkOEt2Z056SWZJelNyYk5uMXd2R0htbi13OEFST2JzOTZQYkFjYnVaS0c1VFNsQTJKbmhuV01fSlZxZnR3bXBEN3JDVFQtZDVNbDhZSG9Cc3NpaXJnOTF2|한국행 항공권 최대 97% 할인…'2027 코리아그랜드세일' 23일 개막",
+   "kind": "airline",
+   "title": "한국행 항공권 최대 97% 할인…'2027 코리아그랜드세일' 23일 개막",
+   "desc": "한국행 항공권 최대 97% 할인…'2027 코리아그랜드세일' 23일 개막 키즈맘",
+   "summary": [
+    "한국행 항공권 최대 97% 할인…'2027 코리아그랜드세일' 23일 개막 키즈맘…"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4X28tT0NVcjdkOEt2Z056SWZJelNyYk5uMXd2R0htbi13OEFST2JzOTZQYkFjYnVaS0c1VFNsQTJKbmhuV01fSlZxZnR3bXBEN3JDVFQtZDVNbDhZSG9Cc3NpaXJnOTF2?oc=5",
+   "source": "키즈맘",
+   "date": "2026-12-22T23:27:15.000Z",
+   "found": "2026-12-23",
+   "cards": [],
+   "airlines": [],
+   "countries": [],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "query": "에어서울 {특가말}",
+   "bodyAt": "2026-12-23",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "한국행 항공권 할인 특가 소식",
+    "airlines": [],
+    "name": "2027 코리아그랜드세일",
+    "book": null,
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": 97,
+    "seoul": null,
+    "at": "2026-12-23",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-22T23:27:15.000Z",
+   "lastFound": "2026-12-23",
+   "more": [
+    {
+     "id": "FVX3lxTE5tZkxQVzRpUjk1NnU5ZDVCb2RBVGVGNGFRem5ldFl4VGZ4X3duaEZwLWxiTnYwMVRZVWFxUFoxeDdjLTVUNmp5R1Y4a05vRU5ZTjViRWg5dGhDZw|한국행 항공권 최대 97% 할인…'2027 코리아그랜드세일' 개막",
+     "kind": "airline",
+     "title": "한국행 항공권 최대 97% 할인…'2027 코리아그랜드세일' 개막",
+     "desc": "한국행 항공권 최대 97% 할인…'2027 코리아그랜드세일' 개막 파이낸셜뉴스",
+     "summary": [
+      "한국행 항공권 최대 97% 할인…'2027 코리아그랜드세일' 개막 파이낸셜뉴스…"
+     ],
+     "link": "https://www.fnnews.com/news/202612230301146816",
+     "source": "파이낸셜뉴스",
+     "date": "2026-12-22T23:00:00.000Z",
+     "found": "2026-12-23",
+     "cards": [],
+     "airlines": [],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어서울 {특가말}",
+     "bodyAt": "2026-12-23",
+     "body": [
+      "한국행 항공권 최대 97% 할인…'2027 코리아그랜드세일' 개막",
+      "네이버지도는 '100원딜' 행사를 통해 한식 요리 강습과 양조장 체험 상품 등을 최대 99% 할인한다.",
+      "내년 1월 12일부터는 부산 지역 제휴 음식점을 예약한 뒤 현장에서 2만원 이상 결제하면 4000원을 할인받을 수 있다."
+     ],
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "한국행(인바운드) 항공권 할인이라 한국 출발 아님",
+      "airlines": [],
+      "name": "2027 코리아그랜드세일",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-23",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
    "id": "c:https://cafe.naver.com/grownman/1207421|✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 21일[월] ▶",
    "kind": "airline",
    "community": true,
@@ -918,9 +2920,9 @@
     "at": "2026-12-23",
     "model": "deepseek-v4-flash"
    },
+   "notified": "2026-12-23",
    "lastDate": "2026-12-22T15:06:51.000Z",
-   "lastFound": "2026-12-23",
-   "notified": "2026-12-23"
+   "lastFound": "2026-12-23"
   },
   {
    "id": "BZkEwUG5nNWNNS05lQWxVNVd5MllrRVRwSF9hQVBzYzJGNFZYS1RieDdnajFQUEdqeXBJRHp4UTR0emJ0S044Vjl4VHJkcmExN1VtNDFLWkVIeGwtM2t4VE0|썬푸꾸옥항공, 푸꾸옥-부산 매일 직항 항공권 판매 개시… 전 운임 20%",
@@ -3915,1267 +5917,6 @@
       "model": "deepseek-v4-flash"
      },
      "notified": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "id": "c:https://cafe.naver.com/20guide/1382|대한항공 x하나투어 라이브 특가 (~12/3)",
-   "kind": "airline",
-   "community": true,
-   "title": "대한항공 x하나투어 라이브 특가 (~12/3)",
-   "desc": "일단 저요♀️ 12월 유류할증료 인하 예정인데 이게 반영된 대한항공 x하나투어 라이브 특가 래요! 왕복 항공 권 최저 20만원부터 전 노선 30%할인에 3만원 할인 쿠폰까지 주더라구요?",
-   "summary": [
-    "일단 저요♀️ 12월 유류할증료 인하 예정인데 이게 반영된 대한항공 x하나투어 라이브 특가 래요! 왕복 항공 권 최저 20만원부터 전 노선 30%할인에 3만원 할인 쿠폰까지 주더라구요?…"
-   ],
-   "link": "https://cafe.naver.com/20guide/1382",
-   "source": "네이버 카페 · 영리치 가이드북",
-   "date": "2026-11-30T23:00:42.843Z",
-   "found": "2026-12-01",
-   "cards": [],
-   "airlines": [
-    "KE",
-    "OZ"
-   ],
-   "countries": [
-    "일본",
-    "필리핀",
-    "미국"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 200000,
-    "trip": "round"
-   },
-   "query": "대한항공 특가",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "항공권 특가·할인 소식",
-    "airlines": [
-     "대한항공"
-    ],
-    "name": "하나투어 라이브 특가",
-    "book": {
-     "from": null,
-     "to": "2026-12-03"
-    },
-    "board": null,
-    "price": 200000,
-    "trip": "왕복",
-    "pct": 30,
-    "seoul": null,
-    "at": "2026-12-01",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-21T09:00:48.175Z",
-   "lastFound": "2026-12-21",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/loyaltylife/373470|대한항공 할인 이벤트",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 할인 이벤트",
-     "desc": "12월 한달 동안 노선별 할일율 5-10% 해준데요~ 링크 남기오니 필요하신분 살펴보세요~~ https://www.koreanair.com/contents/promotion/list/2026/2027kgskorko?pageNum=1.",
-     "summary": [
-      "12월 한달 동안 노선별 할일율 5-10% 해준데요~ 링크 남기오니 필요하신분 살펴보세요~~ https://www.koreanair.com/contents/promotion/list/2026/2027kgskorko?pageNum=1."
-     ],
-     "link": "https://cafe.naver.com/loyaltylife/373470",
-     "source": "네이버 카페 · [뉴스사사] 뉴스사사 스마트 컨슈머들의 호텔/항공 여행이야기",
-     "date": "2026-12-01T03:00:48.139Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 노선별 운임 할인 이벤트",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 10,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/guamfree/3016561|어제자로 끝난 노랑풍선 타임 특가 대한항공 슈페리어워터파크뷰 499만원 ",
-     "kind": "airline",
-     "community": true,
-     "title": "어제자로 끝난 노랑풍선 타임 특가 대한항공 슈페리어워터파크뷰 499만원 가....",
-     "desc": "",
-     "link": "https://cafe.naver.com/guamfree/3016561",
-     "source": "네이버 카페 · 괌 자유여행 길잡이",
-     "date": "2026-11-26T05:00:54.391Z",
-     "found": "2026-11-26",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 4990000,
-      "trip": "oneway?"
-     },
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "이미 끝난 여행사 패키지 특가",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-26",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/aipromptlab26/669|[게임형 경품] 타자 치면 응모권 5장 — 대한항공 100만원부터 커피 ",
-     "kind": "airline",
-     "community": true,
-     "title": "[게임형 경품] 타자 치면 응모권 5장 — 대한항공 100만원부터 커피 1만원권....",
-     "desc": "",
-     "link": "https://cafe.naver.com/aipromptlab26/669",
-     "source": "네이버 카페 · 짠테크 연구소 - 앱테크·핫딜·절약 꿀정보",
-     "date": "2026-11-27T05:00:45.265Z",
-     "found": "2026-11-27",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 10000,
-      "trip": "oneway?"
-     },
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "게임형 경품 이벤트, 항공권은 경품",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-27",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/whiskycognac/973796|대한항공 스카이샵 11% 모바일 할인 권!!",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 스카이샵 11% 모바일 할인 권!!",
-     "desc": "스카이샵 이용하시는분 달리세요!!!",
-     "link": "https://cafe.naver.com/whiskycognac/973796",
-     "source": "네이버 카페 · 위스키 코냑 클럽",
-     "date": "2026-12-03T09:00:44.304Z",
-     "found": "2026-12-03",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "기내면세점 할인권, 항공권 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-03",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1616|대한항공 필리핀 노선 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 필리핀 노선 할인",
-     "desc": "필리핀광광진흥청 공동 프로모션 | 대한항공.",
-     "summary": [
-      "필리핀광광진흥청 공동 프로모션 | 대한항공."
-     ],
-     "link": "https://cafe.naver.com/airplanetiket/1616",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-12-10T05:00:47.044Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 필리핀 노선 할인 프로모션",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "필리핀광광진흥청 공동 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/sdrscuba/1361|3월 베르데 투어! 대한항공 할인 행사(마닐라)",
-     "kind": "airline",
-     "community": true,
-     "title": "3월 베르데 투어! 대한항공 할인 행사(마닐라)",
-     "desc": "",
-     "link": "https://cafe.naver.com/sdrscuba/1361",
-     "source": "네이버 카페 · 신도림 스킨스쿠버 스쿠버다이빙스킨스쿠버교육투어",
-     "date": "2026-12-10T07:00:44.298Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 마닐라 할인 행사",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "3월 베르데 투어 대한항공 할인 행사",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/joonggonara/412793840|[10월신규,이벤트] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다",
-     "kind": "airline",
-     "community": true,
-     "title": "[10월신규,이벤트] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다이....",
-     "desc": "10만원 이상 구매시 10% 할인 2.",
-     "summary": [
-      "10만원 이상 구매시 10% 할인 2."
-     ],
-     "link": "https://cafe.naver.com/joonggonara/412793840",
-     "source": "네이버 카페 · 중고나라",
-     "date": "2026-12-14T05:00:44.194Z",
-     "found": "2026-12-14",
-     "cards": [],
-     "airlines": [
-      "KE",
-      "OZ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 100000,
-      "trip": "oneway?"
-     },
-     "query": "Ethiopian Airlines 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공기 모형 판매 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-14",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/coffeechoco00/800|12월 대한항공 얼리버드 월요일 11시 시작, 국제선 반값 쿠폰 최대 1",
-     "kind": "airline",
-     "community": true,
-     "title": "12월 대한항공 얼리버드 월요일 11시 시작, 국제선 반값 쿠폰 최대 10만원",
-     "desc": "삿포로·교토 지정 호텔 20% 쿠폰도 같이 열려요. 쿠폰은 선착순이라 월요일 11시 전에 트립닷컴 앱 로그인부터 해두세요. 여러분은 내년 여행지 어디로 정하셨어요? # 대한항공 #얼리버드 # 항공 권 할인 #트립닷컴.",
-     "summary": [
-      "삿포로·교토 지정 호텔 20% 쿠폰도 같이 열려요.",
-      "쿠폰은 선착순이라 월요일 11시 전에 트립닷컴 앱 로그인부터 해두세요.",
-      "여러분은 내년 여행지 어디로 정하셨어요? # 대한항공 #얼리버드 # 항공 권 할인 #트립닷컴."
-     ],
-     "link": "https://cafe.naver.com/coffeechoco00/800",
-     "source": "네이버 카페 · 할인한대",
-     "date": "2026-12-20T03:00:46.548Z",
-     "found": "2026-12-20",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 얼리버드 항공권 할인",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "대한항공 얼리버드",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-20",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1207003|✈️ 대한항공 전 노선 특가 ! 트립닷컴 단독 라이브",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 대한항공 전 노선 특가 ! 트립닷컴 단독 라이브",
-     "desc": "트립닷컴에서 대한항공 전 노선 얼리버드 단독 특가 라이브를 진행한다고 해요! 라이브 일정 - 날짜 : 12월 21일(월) 오전 11시 - 진행 시간 : 단 1시간!",
-     "summary": [
-      "트립닷컴에서 대한항공 전 노선 얼리버드 단독 특가 라이브를 진행한다고 해요! 라이브 일정 - 날짜 : 12월 21일(월) 오전 11시 - 진행 시간 : 단 1시간!…"
-     ],
-     "link": "https://cafe.naver.com/grownman/1207003",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-20T07:00:47.879Z",
-     "found": "2026-12-20",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 전 노선 특가 라이브",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "트립닷컴 단독 라이브 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-20",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/kajas/228972|괌 겨울방학 여행 특가 소식 대한항공 공동 프로모션 확인하세요",
-     "kind": "airline",
-     "community": true,
-     "title": "괌 겨울방학 여행 특가 소식 대한항공 공동 프로모션 확인하세요",
-     "desc": "대한항공 인천~괌 노선이 대상이고 참여 여행사에서는 항공권 특가 와 카드 할인 등 다양한 혜택을 선보이고... 진 에어 와 에어 부산, 에어서울 3사가 2027년 3월 17일 통합 출범을 목표로 절차를 진행하고 있습니다.",
-     "summary": [
-      "대한항공 인천~괌 노선이 대상이고 참여 여행사에서는 항공권 특가 와 카드 할인 등 다양한 혜택을 선보이고...",
-      "진 에어 와 에어 부산, 에어서울 3사가 2027년 3월 17일 통합 출범을 목표로 절차를 진행하고 있습니다."
-     ],
-     "link": "https://cafe.naver.com/kajas/228972",
-     "source": "네이버 카페 · 놀다괌_괌자유여행,괌여행,여행일정공유,리조트정보, 괌한달살기",
-     "date": "2026-12-20T09:00:49.794Z",
-     "found": "2026-12-20",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 괌 노선 항공권 특가 프로모션",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "대한항공 공동 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-20",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/thaiinfo/683727|트**컴, 대한항공 얼리버드 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "트**컴, 대한항공 얼리버드 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/thaiinfo/683727",
-     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
-     "date": "2026-12-21T03:01:12.604Z",
-     "found": "2026-12-21",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 얼리버드 특가 소식",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-21",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/yamipapa/12601|대한항공 전노선 특가 라이브",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 전노선 특가 라이브",
-     "desc": "https://kr.trip.com/sale/w/mj1iqfayjdyq81fk/26winterbrandingke.html?locale=ko-KR&transparentBar=1&wkp=1&d=2026122110.",
-     "summary": [
-      "https://kr.trip.com/sale/w/mj1iqfayjdyq81fk/26winterbrandingke.html?locale=ko-KR&transparentBar=1&wkp=1&d=2026122110."
-     ],
-     "link": "https://cafe.naver.com/yamipapa/12601",
-     "source": "네이버 카페 · 야미파파놀이터",
-     "date": "2026-12-21T03:01:12.604Z",
-     "found": "2026-12-21",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 전노선 특가 라이브",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "전노선 특가 라이브",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-21",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/hawaiiphoto/1625856|✈️트립닷컴 X 대한항공 전노선 단독 특가 ! 놓치면 후회할 대박 찬스!",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️트립닷컴 X 대한항공 전노선 단독 특가 ! 놓치면 후회할 대박 찬스!",
-     "desc": "※ 모든 쿠폰은 한정 수량으로 조기 소진될 수 있어요. #트립닷컴 # 대한항공 #트립닷컴 대한항공 #트립닷컴 항공 권 #트립닷컴할인이벤트 # 대한항공특가 #하와이 항공 권이벤트 #하와이 항공 권할인.",
-     "summary": [
-      "※ 모든 쿠폰은 한정 수량으로 조기 소진될 수 있어요.",
-      "#트립닷컴 # 대한항공 #트립닷컴 대한항공 #트립닷컴 항공 권 #트립닷컴할인이벤트 # 대한항공특가 #하와이 항공 권이벤트 #하와이 항공 권할인."
-     ],
-     "link": "https://cafe.naver.com/hawaiiphoto/1625856",
-     "source": "네이버 카페 · 포에버 하와이 ( 하와이 자유여행 & 하와이 신혼여행은 여기! )",
-     "date": "2026-12-21T09:00:48.175Z",
-     "found": "2026-12-21",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "미국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "트립닷컴×대한항공 전노선 항공권 특가",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "트립닷컴 X 대한항공 전노선 단독 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-21",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1166|[ 대한항공 ] 니가타현 제휴 프로모션 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 대한항공 ] 니가타현 제휴 프로모션 !",
-     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1166",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-20T07:00:41.100Z",
-     "found": "2026-11-20",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 프로모션",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공사 제휴 프로모션, 운임할인 불명확",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "니가타현 제휴 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-20",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/guamsaipanstory/76911|대한항공 이벤트 당첨자 발표!!",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 이벤트 당첨자 발표!!",
-     "desc": "이거 응모하셨던 분 계신가요??? 오늘 당첨자 발표했어요!! 근데요~~ ??",
-     "summary": [
-      "이거 응모하셨던 분 계신가요??? 오늘 당첨자 발표했어요!! 근데요~~ ??…"
-     ],
-     "link": "https://cafe.naver.com/guamsaipanstory/76911",
-     "source": "네이버 카페 · 괌사이판스토리",
-     "date": "2026-11-23T13:00:43.384Z",
-     "found": "2026-11-23",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "이벤트 당첨자 발표 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-23",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/joonggonara/446492797|[2월신규, 이벤트 ] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,",
-     "kind": "airline",
-     "community": true,
-     "title": "[2월신규, 이벤트 ] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다이....",
-     "desc": "",
-     "link": "https://cafe.naver.com/joonggonara/446492797",
-     "source": "네이버 카페 · 중고나라",
-     "date": "2026-11-25T07:00:45.156Z",
-     "found": "2026-11-25",
-     "cards": [],
-     "airlines": [
-      "KE",
-      "OZ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "Ethiopian Airlines 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공기 모형 판매 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-25",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/bravokids/16227|대한항공 | 제트밴더 출시 이벤트",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 | 제트밴더 출시 이벤트",
-     "desc": "연구소장입니다 (1) Instagram \" \" \" 대한항공 과 헬로카봇의 콜라보 제품이 곧 출시됩니다.",
-     "summary": [
-      "연구소장입니다 (1) Instagram \" \" \" 대한항공 과 헬로카봇의 콜라보 제품이 곧 출시됩니다."
-     ],
-     "link": "https://cafe.naver.com/bravokids/16227",
-     "source": "네이버 카페 · 초이락프렌즈",
-     "date": "2026-12-01T07:00:42.978Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공사 콜라보 상품 출시 이벤트",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/whiskycognac/973026|대한항공 스카이샵 bmw쿠폰 및 적용 가능 바틀(발베니21년 / 부나하벤",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 스카이샵 bmw쿠폰 및 적용 가능 바틀(발베니21년 / 부나하벤18년 / ....",
-     "desc": "",
-     "link": "https://cafe.naver.com/whiskycognac/973026",
-     "source": "네이버 카페 · 위스키 코냑 클럽",
-     "date": "2026-12-01T21:00:43.128Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "면세점 쿠폰·위스키 구매 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/cafebeautyup/185773|대한항공할인 국민카드 대한항공 비교하다가 튀르키예 고른 이유",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공할인 국민카드 대한항공 비교하다가 튀르키예 고른 이유",
-     "desc": "대한항공할인 기준으로 항공 권부터 따로 맞출지, 항공 편과 일정을 묶은 상품으로 볼지 고민했거든요.",
-     "summary": [
-      "대한항공할인 기준으로 항공 권부터 따로 맞출지, 항공 편과 일정을 묶은 상품으로 볼지 고민했거든요."
-     ],
-     "link": "https://cafe.naver.com/cafebeautyup/185773",
-     "source": "네이버 카페 · 강남맘 모여라 (강남맘 강남엄마 모임)",
-     "date": "2026-12-02T05:00:43.340Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "카드 할인 비교·여행 상품 고민 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/tourngoodmans/198479|[261210 긴급모객/땡처리 여행정보] 대한항공 X고품격큐슈 최저가 7",
-     "kind": "airline",
-     "community": true,
-     "title": "[261210 긴급모객/땡처리 여행정보] 대한항공 X고품격큐슈 최저가 749~부터!!!!....",
-     "desc": "왕복 대한항공 탑승(왕복 기내식 제공) 전일 4성급 호텔 (온천호텔+월드체인호텔) 무제한 샤브샤브... 후쿠오카/유후인/벳부 4일(럭셔리 온천호텔+월드체인호텔+5대특식) 선착순 특가 ! 지금 바로 문의 주세요.",
-     "summary": [
-      "왕복 대한항공 탑승(왕복 기내식 제공) 전일 4성급 호텔 (온천호텔+월드체인호텔) 무제한 샤브샤브...",
-      "후쿠오카/유후인/벳부 4일(럭셔리 온천호텔+월드체인호텔+5대특식) 선착순 특가 ! 지금 바로 문의 주세요."
-     ],
-     "link": "https://cafe.naver.com/tourngoodmans/198479",
-     "source": "네이버 카페 · 여행과좋은사람들",
-     "date": "2026-12-10T03:00:47.127Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "패키지 여행 상품 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/hexenyang/77097|[ 대한항공 ] 기프트카드 응모 이벤트 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 대한항공 ] 기프트카드 응모 이벤트 !",
-     "desc": "대한항공 기프트카드 응모 이벤트 입니다 응모기간 : 12.10~27.1.31 https://www.koreanair.com/contents/promotion/list/2026/phl2026 당첨인원 100명이라 안될것 같지만 계속하다보면 한번은 주더라고요!",
-     "summary": [
-      "대한항공 기프트카드 응모 이벤트 입니다 응모기간 : 12.10~27.1.31 https://www.koreanair.com/contents/promotion/list/2026/phl2026 당첨인원 100명이라 안될것 같지만 계속…"
-     ],
-     "link": "https://cafe.naver.com/hexenyang/77097",
-     "source": "네이버 카페 · [Loyal Travel Club : LTC]쉬운 호텔/항공/여행/면세/쇼핑 꿀팁",
-     "date": "2026-12-10T03:00:47.127Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공권 운임 할인 아닌 기프트카드 응모 이벤트",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/ipfc/61219|대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유",
-     "desc": "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유 ※ 제휴 링크가 들어간 광고 글이에요.",
-     "summary": [
-      "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유 ※ 제휴 링크가 들어간 광고 글이에요."
-     ],
-     "link": "https://cafe.naver.com/ipfc/61219",
-     "source": "네이버 카페 · 불법사채,불법추심,일수,대출중계수수료 피해해결 컨설팅 전문",
-     "date": "2026-12-10T07:00:44.298Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "여행사 패키지 광고 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/yamipapa/11537|제페니칸 할인 _ 대한항공 예약자",
-     "kind": "airline",
-     "community": true,
-     "title": "제페니칸 할인 _ 대한항공 예약자",
-     "desc": "15프로 할인 을 최대 1만엔까지 적용해주죠.",
-     "summary": [
-      "15프로 할인 을 최대 1만엔까지 적용해주죠."
-     ],
-     "link": "https://cafe.naver.com/yamipapa/11537",
-     "source": "네이버 카페 · 야미파파놀이터",
-     "date": "2026-12-12T11:59:58.022Z",
-     "found": "2026-12-12",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공권 운임 할인 아닌 부가 혜택",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/whiskycognac/978830|대한항공 스카이샵 글렌모렌지 시그넷 2병 할인 조합 (병당 체감가 12만",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 스카이샵 글렌모렌지 시그넷 2병 할인 조합 (병당 체감가 12만원대....",
-     "desc": "비교하다가 대한항공 스카이샵에서 시그넷 가격이 괜찮게 나와 할인 조합 공유드립니다.",
-     "summary": [
-      "비교하다가 대한항공 스카이샵에서 시그넷 가격이 괜찮게 나와 할인 조합 공유드립니다."
-     ],
-     "link": "https://cafe.naver.com/whiskycognac/978830",
-     "source": "네이버 카페 · 위스키 코냑 클럽",
-     "date": "2026-12-13T13:00:43.835Z",
-     "found": "2026-12-13",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "기내면세점 위스키 할인 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-13",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/flytogether/24341|[12월신규, 연말 세일 ]아시아나,대한항공,항공기,여객기,비행기,다이캐",
-     "kind": "airline",
-     "community": true,
-     "title": "[12월신규, 연말 세일 ]아시아나,대한항공,항공기,여객기,비행기,다이캐스트,....",
-     "desc": "",
-     "link": "https://cafe.naver.com/flytogether/24341",
-     "source": "네이버 카페 · :::에비에이션 넷//비행기에 관한 그 모든 것:::",
-     "date": "2026-12-14T05:00:44.194Z",
-     "found": "2026-12-14",
-     "cards": [],
-     "airlines": [
-      "KE",
-      "OZ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "Ethiopian Airlines 세일",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공기 다이캐스트 등 굿즈 판매",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-14",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/sheiszzz/1236758|대한항공 대비 온라인 PT영상 모의 면접 무료 피드백 이벤트 (6차)",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 대비 온라인 PT영상 모의 면접 무료 피드백 이벤트 (6차)",
-     "desc": "# 이벤트 참여 조건# 1. 국내 승무원 talk-> 대한항공 지원자 게시판 게시글 3개, 댓글 5개 ( 이벤트 온에어 이후 활동만 유효) 2. 위 조건을 모두 충족 후, 마지막에 해당 이벤트 게시글 댓글로 [참여 완료] 남겨주세요.",
-     "summary": [
-      "# 이벤트 참여 조건# 1.",
-      "국내 승무원 talk-> 대한항공 지원자 게시판 게시글 3개, 댓글 5개 ( 이벤트 온에어 이후 활동만 유효) 2.",
-      "위 조건을 모두 충족 후, 마지막에 해당 이벤트 게시글 댓글로 [참여 완료] 남겨주세요."
-     ],
-     "link": "https://cafe.naver.com/sheiszzz/1236758",
-     "source": "네이버 카페 · 전현차스튜어디스&승무원★대한항공/아시아나채용/외항사/지상직",
-     "date": "2026-12-14T07:00:50.034Z",
-     "found": "2026-12-14",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "승무원 면접 이벤트, 항공권 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-14",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/onepieceholicplus/6264483|[한달 40만원 살기] 스타벅스 굿딜 할인 / 컬쳐랜드 상테크 / 대한항",
-     "kind": "airline",
-     "community": true,
-     "title": "[한달 40만원 살기] 스타벅스 굿딜 할인 / 컬쳐랜드 상테크 / 대한항공 1주 / ....",
-     "desc": "",
-     "link": "https://cafe.naver.com/onepieceholicplus/6264483",
-     "source": "네이버 카페 · 월급쟁이 재테크 연구 (예금,적금,절약,보험,주식,ETF,부동산)",
-     "date": "2026-12-16T13:01:08.548Z",
-     "found": "2026-12-16",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 400000,
-      "trip": "oneway?"
-     },
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "스타벅스·상테크 등 생활 할인 모음",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/tourngoodmans/198544|[261217 긴급모객/땡처리 여행정보] 대한항공 직항 동유럽 3국 9일",
-     "kind": "airline",
-     "community": true,
-     "title": "[261217 긴급모객/땡처리 여행정보] 대한항공 직항 동유럽 3국 9일이 1,999,000원....",
-     "desc": "",
-     "link": "https://cafe.naver.com/tourngoodmans/198544",
-     "source": "네이버 카페 · 여행과좋은사람들",
-     "date": "2026-12-17T08:56:59.050Z",
-     "found": "2026-12-17",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 1999000,
-      "trip": "oneway?"
-     },
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "패키지 여행 상품 모객 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/postmore/116244|대한항공 인스타 팔로우 댓글 이벤트 -5만외식상품권100명",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 인스타 팔로우 댓글 이벤트 -5만외식상품권100명",
-     "desc": "https://www.instagram.com/p/DhHomn-jQlr/?fqnt=aThyMzNnamN1cW1n \" & \" \" 팔로우 하시고 2027 새로운 도전과 계획 댓글 쓰심 됩니다.",
-     "summary": [
-      "https://www.instagram.com/p/DhHomn-jQlr/?fqnt=aThyMzNnamN1cW1n \" & \" \" 팔로우 하시고 2027 새로운 도전과 계획 댓글 쓰심 됩니다."
-     ],
-     "link": "https://cafe.naver.com/postmore/116244",
-     "source": "네이버 카페 · 꿀 통",
-     "date": "2026-12-19T07:00:48.509Z",
-     "found": "2026-12-19",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공권 아닌 외식상품권 이벤트",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-19",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/macaunoblesse/247922|1월 대한항공 국제선 유류할증료 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "1월 대한항공 국제선 유류할증료 할인",
-     "desc": "1월 대한항공 국제선 유류할증료 할인 이면 1월달에 예약하는게 좋을까요.",
-     "summary": [
-      "1월 대한항공 국제선 유류할증료 할인 이면 1월달에 예약하는게 좋을까요."
-     ],
-     "link": "https://cafe.naver.com/macaunoblesse/247922",
-     "source": "네이버 카페 · 마카오 노블레스",
-     "date": "2026-12-20T12:55:17.569Z",
-     "found": "2026-12-20",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "유류할증료 인하 문의, 운임 특가 아님",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-20",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/onepieceholicplus/6268886|대한항공 ) 댓글 이벤트 /100명추첨",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 ) 댓글 이벤트 /100명추첨",
-     "desc": "",
-     "link": "https://cafe.naver.com/onepieceholicplus/6268886",
-     "source": "네이버 카페 · 월급쟁이 재테크 연구 (예금,적금,절약,보험,주식,ETF,부동산)",
-     "date": "2026-12-21T05:01:08.447Z",
-     "found": "2026-12-21",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "댓글 이벤트 추첨, 운임 할인 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-21",
-      "model": "deepseek-v4-flash"
-     }
     }
    ]
   },
@@ -12144,120 +12885,6 @@
        "min": null,
        "period": null
       },
-      "at": "2026-12-20",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
-   "id": "https://www.newsquest.co.kr/news/articleView.html|만다리나덕, 대한항공 협업 '에어크루' 1주년 기획전",
-   "kind": "airline",
-   "title": "만다리나덕, 대한항공 협업 '에어크루' 1주년 기획전",
-   "desc": "대한항공 과 공동 개발한 객실승무원 크루백의 기능을 담은 소프트캐리어 '에어크루(AIR CREW)' 출시 1주년을 맞아 기획전을 진행한다. 17일부터 31일까지 공식 온라인몰에서 컬렉션 구매 고객에게 네임택과 할인 쿠폰...",
-   "summary": [
-    "대한항공 과 공동 개발한 객실승무원 크루백의 기능을 담은 소프트캐리어 '에어크루(AIR CREW)' 출시 1주년을 맞아 기획전을 진행한다.",
-    "17일부터 31일까지 공식 온라인몰에서 컬렉션 구매 고객에게 네임택과 할인 쿠폰…"
-   ],
-   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307359",
-   "source": "네이버 뉴스",
-   "date": "2026-12-17T06:54:00.000Z",
-   "found": "2026-12-17",
-   "cards": [],
-   "airlines": [
-    "KE",
-    "LJ"
-   ],
-   "countries": [],
-   "allRoutes": true,
-   "routes": [],
-   "price": null,
-   "query": "대한항공 {특가말}",
-   "bodyAt": "2026-12-17",
-   "body": [
-    "17일부터 31일까지 공식 온라인몰에서 컬렉션 구매 고객에게 네임택과 할인 쿠폰 등을 제공한다.",
-    "나자인이 운영하는 이탈리아 트래블 브랜드 만다리나덕은 2025년 12월 처음 선보인 에어크루 컬렉션이 오는 19일 출시 1주년을 맞는다고 밝혔다.",
-    "만다리나덕은 잦은 탑승과 이동을 고려한 승무원용 크루백의 기능을 일반 소비자용 제품에 반영했다고 설명했다.",
-    "만다리나덕에 따르면 에어크루 전체 판매량의 3분의 1 이상은 공항과 시내 면세점에서 발생했다.",
-    "인천공항 제2여객터미널 면세점의 판매 실적이 두드러졌으며, 인기 제품은 기내 반입이 가능한 16인치와 21인치 확장형이다.",
-    "회사는 6월과 10월에 판매량이 정점을 기록했고 비수기에도 수요가 이어졌다고 설명했다.",
-    "백화점과 면세점에서 제품을 직접 사용해 본 소비자들의 평가가 판매에 영향을 미친 것으로 분석했다.",
-    "행사 기간 에어크루 컬렉션 구매 시 네임택을 증정하고 10% 상품 쿠폰과 더블 마일리지 혜택을 제공한다."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": false,
-    "why": "항공사 협업 캐리어 판매 기획전",
-    "airlines": [],
-    "name": null,
-    "book": null,
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-12-17",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-20T09:00:00.000Z",
-   "lastFound": "2026-12-20",
-   "more": [
-    {
-     "id": "https://www.ebn.co.kr/news/articleView.html|[통합 대한항공 청구서①] 적립 18%↓·문턱 5배…충성 고객은 봉이었다",
-     "kind": "airline",
-     "title": "[통합 대한항공 청구서①] 적립 18%↓·문턱 5배…충성 고객은 봉이었다",
-     "desc": "호남권 지방은행의 제휴 혜택 축소와 지역 사회공헌 공백 우려에 더해, 통합 대한항공과 진에어 의 시장 독과점으로 비성수기 항공권 할인 마저 사라질 수 있다는 관측도 나온다. EBN은 세 차례에 걸쳐 마일리지 혜택 축소...",
-     "summary": [
-      "호남권 지방은행의 제휴 혜택 축소와 지역 사회공헌 공백 우려에 더해, 통합 대한항공과 진에어 의 시장 독과점으로 비성수기 항공권 할인 마저 사라질 수 있다는 관측도 나온다.",
-      "EBN은 세 차례에 걸쳐 마일리지 혜택 축소…"
-     ],
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734831",
-     "source": "네이버 뉴스",
-     "date": "2026-12-20T09:00:00.000Z",
-     "found": "2026-12-20",
-     "cards": [],
-     "airlines": [
-      "KE",
-      "LJ"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "진에어 {특가말}",
-     "bodyAt": "2026-12-20",
-     "body": [
-      "기존 아시아나항공 고객은 제휴카드 마일리지 적립률 하락과 우수회원 유지 기준 상향, 가족 합산 인원 축소 등으로 마일리지 적립부터 사용까지 전 과정에서 혜택 후퇴에 직면했다.",
-      "대한항공과 아시아나항공의 통합으로 오랜 기간 아시아나항공을 이용해 온 고객들의 혜택이 대폭 줄었다.",
-      "장기간 아시아나항공을 이용해 온 소비자들이 통합에 따른 부담을 떠안게 됐다.",
-      "롯데카드는 대상 법인카드의 적립 기준을 결제액 2500원당 아시아나항공 1마일에서 대한항공 0.82마일로 변경했다.",
-      "동일한 금액을 결제해도 적립되는 마일 수가 18% 줄어든 것이다.",
-      "우수회원 등급 유지에 필요한 탑승 실적도 크게 늘었다.",
-      "기존 아시아나항공 다이아몬드 회원의 등급 유지 조건은 2년간 탑승 마일리지 3만 마일 적립 또는 아시아나항공 30회 탑승이었다.",
-      "탑승 마일리지가 2만 마일 이상이면 나머지 1만 마일은 제휴 신용카드 사용 실적으로 충당할 수 있었다.",
-      "대한항공은 통합에 맞춰 아시아나항공 다이아몬드 회원과 다이아몬드 플러스 기간제 회원을 모닝캄 셀렉트로 전환했다.",
-      "해당 등급을 유지하려면 2년간 대한항공이나 스카이팀 소속 항공사를 이용해 10만 마일을 쌓거나 대한항공 탑승으로 140포인트를 채워야 한다.",
-      "기존에 탑승 실적 2만 마일과 카드 적립 실적 1만 마일로 등급을 유지했던 회원은 탑승 실적을 5배로 늘려야 한다.",
-      "탑승 횟수를 기준으로도 부담이 커졌다.",
-      "대한항공은 국내선 탑승 1회에 1포인트, 국제선 탑승 1회에 2포인트를 부여한다.",
-      "모닝캄 셀렉트를 유지하려면 국내선만 이용할 경우 140회, 국제선만 이용할 경우 70회를 탑승해야 한다.",
-      "대한항공은 기존 아시아나항공 우수회원의 잔여 자격기간을 보장하지만 해당 기간이 지나면 대한항공의 등급 유지 기준을 적용한다.",
-      "아시아나항공에 등록했던 가족도 대한항공에 다시 등록해야 한다.",
-      "아시아나항공에 맞춰 소비해 온 회원일수록 통합에 따른 부담은 커졌다.",
-      "대한항공은 통합으로 경쟁사의 소비자 기반을 고스란히 확보했지만 정작 이들의 혜택을 축소했다."
-     ],
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "마일리지 혜택 축소·독과점 분석 기사",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
       "at": "2026-12-20",
       "model": "deepseek-v4-flash"
      }
@@ -62081,204 +62708,26 @@
      }
     }
    ]
-  },
-  {
-   "id": "https://www.newspim.com/news/view/20261126000206|\"여행 할인 최대 100만원\"…노랑풍선, 연말 특가 전",
-   "kind": "airline",
-   "title": "\"여행 할인 최대 100만원\"…노랑풍선, 연말 특가 전",
-   "desc": "항공권 과 호텔 예약 고객을 위한 할인 행사도 함께 진행한다. 노랑풍선은 오는 12월 13일까지 패키지여행과 자유여행을 아우르는 통합 프로모션 '2026 굿BUY 혜택 페스타'를 진행한다고 26일 밝혔다. 이번 기획전은 상품...",
-   "summary": [
-    "항공권 과 호텔 예약 고객을 위한 할인 행사도 함께 진행한다.",
-    "노랑풍선은 오는 12월 13일까지 패키지여행과 자유여행을 아우르는 통합 프로모션 '2026 굿BUY 혜택 페스타'를 진행한다고 26일 밝혔다."
-   ],
-   "link": "https://www.newspim.com/news/view/20261126000206",
-   "source": "네이버 뉴스",
-   "date": "2026-11-26T00:19:00.000Z",
-   "found": "2026-11-26",
-   "cards": [],
-   "airlines": [],
-   "countries": [
-    "미국령"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": {
-    "amount": 1000000,
-    "trip": "oneway?"
-   },
-   "query": "베트남 항공권 {특가말}",
-   "bodyAt": "2026-11-26",
-   "body": [
-    "[서울=뉴스핌] 설희 기자= 노랑풍선이 연말 여행 수요를 겨냥해 패키지여행과 자유여행 상품을 대상으로 최대 100만원의 쿠폰 할인과 포인트 추가 적립 혜택을 제공한다.",
-    "항공권과 호텔 예약 고객을 위한 할인 행사도 함께 진행한다.",
-    "노랑풍선은 오는 12월 13일까지 패키지여행과 자유여행을 아우르는 통합 프로모션 '2026 굿BUY 혜택 페스타'를 진행한다고 26일 밝혔다.",
-    "패키지여행은 상품 구매 고객에게 최대 100만원의 쿠폰 할인 혜택을 제공한다.",
-    "기본 적립률 1%에 추가 1%를 더한 포인트 더블 적립 혜택도 마련했다.",
-    "포인트 더블 적립은 단거리 상품의 경우 오는 12월 15일부터 내년 3월 31일까지 출발하는 상품을 대상으로 적용된다.",
-    "장거리 상품은 내년 5월 31일까지 출발하는 상품이 대상이다.",
-    "지난 23일부터 진행 중인 2주차 행사는 오는 29일까지 동남아시아와 괌·사이판 지역을 대상으로 운영된다.",
-    "이어 오는 30일부터 12월 6일까지는 유럽, 12월 7~13일에는 호주·미주·중남미 지역 상품을 선보일 예정이다.",
-    "해외항공은 최대 10% 카드 할인과 주차별 지정 항공사 이용 고객 대상 1만~3만원 할인 쿠폰을 마련했다.",
-    "주차별 지정 지역은 항공사와 관계없이 10만원 이상 결제하면 5000원을 추가 할인받을 수 있다.",
-    "해외호텔 예약 고객에게는 최대 10% 할인 쿠폰을 제공한다.",
-    "국내항공은 항공사별 지정 구매 기간에 발권 수수료를 면제하며, 구매 후 오는 12월까지 탑승을 완료한 고객에게는 편도 기준 최대 5000포인트를 추가 적립한다.",
-    "국내호텔은 전 지역 숙소를 대상으로 10% 할인 쿠폰을 제공한다.",
-    "노랑풍선 관계자는 \"연말을 앞두고 패키지여행부터 자유여행까지 고객의 다양한 여행 스타일과 수요를 반영해 상품과 할인 혜택을 폭넓게 준비했다\"며 \"쿠폰 할인과 카드 혜택, 포인트 적립은 물론 주차별 타임딜까지 마련한 만큼 이번 기획전을 통해 보다 합리적인 조건으로 연말과 내년 여행을 계획하시길 바란다\"고 말했다.",
-    "한편 이번 기획전의 상세 내용과 상품별 예약 조건은 노랑풍선 공식 홈페이지에서 확인할 수 있다."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": false,
-    "why": "패키지·자유여행 중심 프로모션",
-    "airlines": [],
-    "name": "2026 굿BUY 혜택 페스타",
-    "book": {
-     "from": null,
-     "to": "2026-12-13"
-    },
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-11-26",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-26T00:19:00.000Z",
-   "lastFound": "2026-11-26"
-  },
-  {
-   "id": "http://www.hansbiz.co.kr/news/articleView.html|에어 부산, 국제선 특가 행사... \"시즌 여행 준비하는 고객 위해 마련",
-   "kind": "airline",
-   "title": "에어 부산, 국제선 특가 행사... \"시즌 여행 준비하는 고객 위해 마련\"",
-   "desc": "사진1) 에어 부산 '겨울맞이 국제선 특가 ' 프로모션 실시 홍보 이미지 에어 부산 제공 | 서울 =한스경제... 특가 항공권과 함께 사전 좌석 지정과 위탁 수하물이 포함된 '부가서비스 번들' 할인 혜택도 제공된다. 트립닷컴...",
-   "summary": [
-    "사진1) 에어 부산 '겨울맞이 국제선 특가 ' 프로모션 실시 홍보 이미지 에어 부산 제공 | 서울 =한스경제...",
-    "특가 항공권과 함께 사전 좌석 지정과 위탁 수하물이 포함된 '부가서비스 번들' 할인 혜택도 제공된다."
-   ],
-   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=886990",
-   "source": "네이버 뉴스",
-   "date": "2026-11-26T00:10:00.000Z",
-   "found": "2026-11-26",
-   "cards": [],
-   "airlines": [],
-   "countries": [
-    "일본",
-    "중국"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": null,
-   "query": "에어서울 {특가말}",
-   "bodyAt": "2026-11-26",
-   "body": [
-    "이번 행사는 11월 26일 오전 11시부터 11월 30일까지 5일 동안 열리며, 부산발 일본·중국·동남아 노선과 인천발 일본·동남아 노선 등 총 28개 국제선 노선을 대상으로 한다.",
-    "항공권은 유류할증료와 공항시설 이용료를 모두 포함한 편도 총액 운임 기준으로 부산 출발은 일본 8만6900원, 중국 11만1900원, 동남아 15만7900원부터 판매된다.",
-    "인천 출발은 일본 10만9900원, 동남아 17만9900원부터 책정됐다.",
-    "탑승 기간은 11월 26일부터 내년 3월 27일까지다.",
-    "트립닷컴 제휴를 통한 호텔 예약 8% 추가 할인 혜택을 지원하며, 구매 고객 대상 경품 추첨 이벤트를 통해 호텔 바우처를 전달할 예정이다.",
-    "에어부산 관계자는 “겨울철 및 내년 봄 시즌 여행을 준비하는 고객들을 위해 폭넓은 노선과 풍성한 혜택을 담아 마련한 이번 프로모션으로 부담 없이 즐거운 여행을 계획해 보시길 바란다”라고 말했다."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "에어부산 국제선 특가 프로모션",
-    "airlines": [
-     "에어부산"
-    ],
-    "name": "겨울맞이 국제선 특가",
-    "book": {
-     "from": "2026-11-26",
-     "to": "2026-11-30"
-    },
-    "board": {
-     "from": "2026-11-26",
-     "to": "2027-03-27"
-    },
-    "price": 86900,
-    "trip": "편도",
-    "pct": null,
-    "seoul": true,
-    "at": "2026-11-26",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-26T00:10:00.000Z",
-   "lastFound": "2026-11-26"
-  },
-  {
-   "id": "https://www.pinpointnews.co.kr/news/articleView.html|노랑풍선, 연말 여행 할인 행사…패키지 최대 100만원 할인",
-   "kind": "airline",
-   "title": "노랑풍선, 연말 여행 할인 행사…패키지 최대 100만원 할인",
-   "desc": "패키지여행 상품은 서유럽과 스페인·포르투갈, 동유럽, 튀르키예, 이집트, 태국, 베트남 , 필리핀... 해외 항공권 은 최대 10% 카드 할인 과 주차별 지정 항공사 이용 고객을 대상으로 1만~3만원 할인 쿠폰을 제공한다. 지정...",
-   "summary": [
-    "패키지여행 상품은 서유럽과 스페인·포르투갈, 동유럽, 튀르키예, 이집트, 태국, 베트남 , 필리핀...",
-    "해외 항공권 은 최대 10% 카드 할인 과 주차별 지정 항공사 이용 고객을 대상으로 1만~3만원 할인 쿠폰을 제공한다."
-   ],
-   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508238",
-   "source": "네이버 뉴스",
-   "date": "2026-11-26T00:06:00.000Z",
-   "found": "2026-11-26",
-   "cards": [],
-   "airlines": [],
-   "countries": [
-    "베트남",
-    "태국",
-    "필리핀",
-    "미국령"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "베트남 항공권 {특가말}",
-   "bodyAt": "2026-11-26",
-   "body": [
-    "오는 29일까지 진행하는 2주차 행사에서는 동남아시아와 괌·사이판 상품을 선보인다.",
-    "오는 30일부터 다음달 6일까지는 유럽, 다음달 7일부터 13일까지는 호주·미주·중남미 상품을 대상으로 할인 혜택을 제공한다.",
-    "해외항공권은 최대 10% 카드 할인과 주차별 지정 항공사 이용 고객을 대상으로 1만~3만원 할인 쿠폰을 제공한다.",
-    "지정 지역 항공권은 항공사와 관계없이 10만원 이상 결제 시 5000원을 추가 할인한다.",
-    "해외호텔은 최대 10%, 국내호텔은 10% 할인 쿠폰을 제공한다.",
-    "국내항공권은 항공사별 지정 구매 기간에 발권 수수료를 면제한다.",
-    "다음달까지 탑승을 완료한 고객에게는 편도 기준 최대 5000포인트를 추가 적립한다.",
-    "기획전의 세부 혜택과 상품별 예약 조건은 노랑풍선 공식 홈페이지에서 확인할 수 있다.",
-    "노랑풍선 관계자는 “연말을 앞두고 패키지여행부터 자유여행까지 고객의 다양한 여행 스타일과 수요를 반영해 상품과 할인 혜택을 폭넓게 준비했다”며 “쿠폰 할인과 카드 혜택, 포인트 적립은 물론 주차별 타임딜까지 마련한 만큼 이번 기획전을 통해 보다 합리적인 조건으로 연말과 내년 여행을 계획하시길 바란다”고 전했다."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": false,
-    "why": "패키지 중심 행사, 항공권은 곁가지",
-    "airlines": [],
-    "name": null,
-    "book": null,
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-11-26",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-11-26T00:06:00.000Z",
-   "lastFound": "2026-11-26"
   }
  ],
- "updated": "2026-12-22T23:00:53.644Z",
- "runs": 598,
+ "updated": "2026-12-23T00:49:03.479Z",
+ "runs": 599,
  "checked": {
-  "베트남": "2026-12-22T23:00:53.644Z",
-  "태국": "2026-12-22T23:00:53.644Z",
-  "필리핀": "2026-12-22T23:00:53.644Z",
-  "인도네시아": "2026-12-22T23:00:53.644Z",
-  "말레이시아": "2026-12-22T23:00:53.644Z",
-  "싱가포르": "2026-12-22T23:00:53.644Z",
-  "일본": "2026-12-22T23:00:53.644Z",
-  "대만": "2026-12-22T23:00:53.644Z",
-  "홍콩": "2026-12-22T23:00:53.644Z",
-  "마카오": "2026-12-22T23:00:53.644Z",
-  "중국": "2026-12-22T23:00:53.644Z",
-  "미국령": "2026-12-22T23:00:53.644Z",
-  "미국": "2026-12-22T23:00:53.644Z"
+  "베트남": "2026-12-23T00:49:03.479Z",
+  "태국": "2026-12-23T00:49:03.479Z",
+  "필리핀": "2026-12-23T00:49:03.479Z",
+  "인도네시아": "2026-12-23T00:49:03.479Z",
+  "말레이시아": "2026-12-23T00:49:03.479Z",
+  "싱가포르": "2026-12-23T00:49:03.479Z",
+  "일본": "2026-12-23T00:49:03.479Z",
+  "대만": "2026-12-23T00:49:03.479Z",
+  "홍콩": "2026-12-23T00:49:03.479Z",
+  "마카오": "2026-12-23T00:49:03.479Z",
+  "중국": "2026-12-23T00:49:03.479Z",
+  "미국령": "2026-12-23T00:49:03.479Z",
+  "미국": "2026-12-23T00:49:03.479Z"
  },
- "auto": "2026-12-22T23:00:53.644Z",
+ "auto": "2026-12-23T00:49:03.479Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -62491,55 +62940,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "tybwondergirl5/122497",
-   "happyibook/6383493",
-   "gnalovestar/6040",
-   "gnalovestar/6039",
-   "worldtravelcafe/1174684",
-   "gnalovestar/6036",
-   "sumonnerdeokoo/126492",
-   "worldtravelcafe/1174680",
-   "worldtravelcafe/1174675",
-   "worldtravelcafe/1174673",
-   "japanpackagetour/14078",
-   "dgmom365/7464655",
-   "ipfc/81980",
-   "happyibook/6383457",
-   "dgmom365/7464636",
-   "010freebaram/275082",
-   "dgmom365/7464666",
-   "dgmom365/7464664",
-   "010freebaram/275091",
-   "joonggonara/1139464102",
-   "joonggonara/1139463684",
-   "010freebaram/275063",
-   "joonggonara/1139463473",
-   "joonggonara/1139463036",
-   "codud8134/731378",
-   "koreagift/31873",
-   "cafekkong/593",
-   "dgmom365/7464660",
-   "dgmom365/7464656",
-   "tradingroom005930/18260",
-   "yoomyungmo/564",
-   "uouv96/123923",
-   "notj2/44513",
-   "zxcv1234/2213",
-   "sogam0515/2069952",
-   "010freebaram/275046",
-   "busanmam/780238",
-   "okinawago/619109",
-   "cebu100x/1786281",
-   "cebu100x/1786273",
-   "cktmdduf/468727",
-   "zzop/4384045",
-   "reslrlng/11597",
-   "ipfc/81734",
-   "nyctourdesign/1209729",
-   "dgmom365/7464644",
-   "notj2/44358",
-   "skybluezw4rh/15067971",
-   "greenxmmjl/264",
    "todaybigboss/6613",
    "moneyprojectkr/1461",
    "seed100m/1483",
@@ -68490,7 +68890,56 @@
    "skybluenufk8/15454",
    "drareplay/198795",
    "welfaredatacenter/5965",
-   "wldus7158/109447"
+   "wldus7158/109447",
+   "worldtravelcafe/1177780",
+   "dmsalfjj/44423",
+   "tourngoodmans/198577",
+   "yongchondown/192940",
+   "kysstock/8222",
+   "worldtravelcafe/1177766",
+   "mindy7857/5595586",
+   "mindy7857/5595575",
+   "mindy7857/5595454",
+   "tybwondergirl5/124294",
+   "ysm5828/9665335",
+   "tourngoodmans/198578",
+   "tourngoodmans/198570",
+   "manadoplanner/379",
+   "carmessenger/745272",
+   "010freebaram/281143",
+   "joonggonara/1139950852",
+   "dugoroom/522",
+   "aiastock/165",
+   "dlxogns01/460808",
+   "lovemongol/284795",
+   "dailytour1/5314",
+   "ok4567890123/2986",
+   "tourngoodmans/198581",
+   "ysm5828/9665802",
+   "tourngoodmans/198574",
+   "bebettergirls/2105421",
+   "padlab/181",
+   "tourngoodmans/198572",
+   "saipanhappytravel/1140",
+   "yesboracay/73627",
+   "loyaltylife/378572",
+   "010freebaram/281162",
+   "allkindfruit/55796",
+   "skybluesi0bv/31299",
+   "bluelife01/14082",
+   "pusanmom/4298449",
+   "luxhome/144028",
+   "dfan/33865",
+   "dfan/33860",
+   "allthemepark/994",
+   "loyaltylife/378585",
+   "vinpearl/581904",
+   "8282home/881826",
+   "yamipapa/12848",
+   "kingdraworld/200673",
+   "theguildz/1651901",
+   "loveald/2761",
+   "mumumhoju/403786"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"
