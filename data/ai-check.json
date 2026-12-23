@@ -1,6 +1,521 @@
 [
  {
   "at": "2026-12-23",
+  "title": "✈️제주 항공 : 12~1월 출발 특가 최대 80% 할인 정보",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 출발 특가 최대 80% 할인",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "12~1월 출발 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 80,
+   "seoul": null,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 80,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-23",
+  "title": "제주항공 12월~1월 출발 최대 80% 항공 권 할인 특가",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 항공권 할인 특가",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "12월~1월 출발 최대 80% 항공권 할인 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 80,
+   "seoul": null,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 80,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-23",
+  "title": "✈️ 에어부산 국제선 FINAL CALL! 다낭·나트랑 15만 원대~ ✈️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 국제선 특가 프로모션",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "FINAL CALL 국제선 특가",
+   "book": null,
+   "board": null,
+   "price": 150000,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 150000
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-23",
+  "title": "✈️ 비엣젯 홀리데이 특가 ! 베트남 편도 129,000원부터~✈️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "비엣젯 홀리데이 특가 운임 소식",
+   "airlines": [
+    "비엣젯"
+   ],
+   "name": "홀리데이 특가",
+   "book": null,
+   "board": null,
+   "price": 129000,
+   "trip": "편도",
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 129000
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-23",
+  "title": "제주항공 , 최대 80% 할인! 12~1월 출발 특가 (~12/25)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 최대 80% 항공권 특가",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "12~1월 출발 특가",
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-25"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 80,
+   "seoul": null,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 80,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-25"
+  ]
+ },
+ {
+  "at": "2026-12-23",
+  "title": "❤️❤️ 제주항공 최대 80% 할인 ❤️❤️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 최대 80% 할인 특가",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": null,
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-25"
+   },
+   "board": {
+    "from": "2026-12-23",
+    "to": "2027-01-31"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 80,
+   "seoul": null,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 80,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-25"
+  ]
+ },
+ {
+  "at": "2026-12-23",
+  "title": "에어부산 , 일본 편도 92,900원부터! 2026 파이널 콜 특가 (~12/29)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 일본 편도 특가",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "2026 파이널 콜 특가",
+   "book": {
+    "from": null,
+    "to": "2026-12-29"
+   },
+   "board": null,
+   "price": 92900,
+   "trip": "편도",
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-29"
+   },
+   "board": null,
+   "pct": null,
+   "price": 92900
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-23",
+  "title": "에어부산 할인 한다해서 보니..",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 특가 운임 소식 공유",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": 90000,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "가격 규칙 - / AI 90000"
+  ]
+ },
+ {
+  "at": "2026-12-23",
+  "title": "발리 편도 220,900원~! 에어부산 FINAL CALL 항공권 특가 프로모션",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 발리 항공권 특가 프로모션",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "FINAL CALL 항공권 특가",
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-29"
+   },
+   "board": {
+    "from": "2026-12-23",
+    "to": "2027-03-16"
+   },
+   "price": 220900,
+   "trip": "편도",
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 220900
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-29"
+  ]
+ },
+ {
+  "at": "2026-12-23",
+  "title": "‘2027 코리아그랜드세일’ 오늘 개막...한국행 항공권 최대 97% 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "한국행 항공권 할인 프로모션",
+   "airlines": [
+    "에어서울",
+    "에어로케이항공",
+    "대한항공"
+   ],
+   "name": "2027 코리아그랜드세일",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 97,
+   "seoul": null,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 80,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 80 / AI 97"
+  ]
+ },
+ {
+  "at": "2026-12-23",
+  "title": "일본행 9만원대·동남아 14만원대… 에어부산 올해 마지막 특가",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 국제선 특가 프로모션",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "2026 FINAL CALL!",
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-29"
+   },
+   "board": {
+    "from": "2026-12-23",
+    "to": "2027-03-16"
+   },
+   "price": 92900,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-29"
+   },
+   "board": {
+    "from": "2026-12-23",
+    "to": "2027-03-16"
+   },
+   "pct": null,
+   "price": 92900
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-23",
+  "title": "'2027 코리아그랜드세일' 개막…항공권 최대 97% 할인·1,800여 기업 참여",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "해외발 한국행 노선 할인, 서울 출발 아님",
+   "airlines": [],
+   "name": "2027 코리아그랜드세일",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 97,
+   "seoul": false,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-02-13"
+   },
+   "board": null,
+   "pct": 20,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "예약 마감 규칙 2027-02-13 / AI -",
+   "할인율 규칙 20 / AI 97"
+  ]
+ },
+ {
+  "at": "2026-12-23",
+  "title": "에어부산, 29일까지 국제선 전 노선 특가 행사",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "국제선 전 노선 특가 행사",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "2027 파이널 콜!",
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-29"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-29"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-23",
+  "title": "에어부산, 국제선 전 노선 연말 특가 프로모션 진행",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 국제선 연말 특가 프로모션",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "2026 FINAL CALL!",
+   "book": {
+    "from": null,
+    "to": "2026-12-29"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-03-16"
+   },
+   "price": 92900,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-29"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-03-16"
+   },
+   "pct": null,
+   "price": 92900
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-23",
+  "title": "에어부산, 연말 국제선 특가… 일본 편도 9만2900원부터",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 연말 국제선 특가 프로모션",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "2026 FINAL CALL",
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-29"
+   },
+   "board": {
+    "from": "2026-12-23",
+    "to": "2027-03-16"
+   },
+   "price": 92900,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-23",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-29"
+   },
+   "board": {
+    "from": "2026-12-23",
+    "to": "2027-03-16"
+   },
+   "pct": null,
+   "price": 92900
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-23",
   "title": "에어부산, 국제선 29개 노선 연말 특가 …일본 편도 9만2900원부터",
   "community": false,
   "ai": {
@@ -9328,488 +9843,6 @@
    "promo": false,
    "why": "항공권 아닌 이용권 할인",
    "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "여기어때 \"베이징 여행, 최대 13만원 할인 쿠폰팩 드려요\"",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "숙소 중심 프로모션, 항공권은 곁가지",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2027-01-03"
-   },
-   "board": null,
-   "pct": 12,
-   "price": 30000
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2027-01-03 / AI -",
-   "할인율 규칙 12 / AI -",
-   "가격 규칙 30000 / AI -"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "필리핀항공 '무료 왕복 항공권' 이벤트 진행...\"브랜드 인지도 확대\"",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공권 증정 이벤트, 운임 할인 아님",
-   "airlines": [
-    "필리핀항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "홍콩익스프레스 한국 이용객 백만 돌파, 프로모션 항공권 조건부터 확인할 ....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "백만 돌파 기념 기사, 운임할인 중심 아님",
-   "airlines": [
-    "홍콩익스프레스"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "27년 1월 : 부산↔️나트랑 왕복티켓은 트리니티 항공 에서 20만원대로",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "트리니티항공 부산-나트랑 특가",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": 290000,
-   "trip": "왕복",
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 200000
-  },
-  "diff": [
-   "가격 규칙 200000 / AI 290000"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "여기어때, 베이징 겨울여행 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "숙박 중심 프로모션, 항공권은 곁가지",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2027-01-03"
-   },
-   "board": null,
-   "pct": 12,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2027-01-03 / AI -",
-   "할인율 규칙 12 / AI -"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "노랑풍선, 태국관광청과 여행 기획전",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 결제 할인 쿠폰 제공",
-   "airlines": [
-    "대한항공",
-    "진에어",
-    "이스타항공",
-    "제주항공",
-    "트리니티항공"
-   ],
-   "name": "태국관광청 여행 기획전",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 100000
-  },
-  "diff": [
-   "가격 규칙 100000 / AI -"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "노랑풍선·태국관광청 '이달의 옐로Pick, 태국' 기획전…동행자별 맞춤...",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 할인 쿠폰 제공 기획전",
-   "airlines": [
-    "대한항공",
-    "진에어",
-    "이스타항공",
-    "제주항공",
-    "트리니티항공"
-   ],
-   "name": "이달의 옐로Pick, 태국",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 100000
-  },
-  "diff": [
-   "가격 규칙 100000 / AI -"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "❤️❤️제주 항공 동남아 연말특가 이벤트❤️❤️",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 동남아 연말특가 이벤트",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "동남아 연말특가 이벤트",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-10",
-  "title": "이스타 항공 (1/04~1/09) 결제 완료 했습니다 (이스타 특가 &우리비자 트립닷컴 ....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "개인 발권 후기·가격 공유",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "여행사 패키지 광고 글",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "에어서울 , 日 다카마쓰 항공권 8만9200원부터..",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어서울 특가 항공권 판매",
-   "airlines": [
-    "에어서울"
-   ],
-   "name": null,
-   "book": {
-    "from": null,
-    "to": "2026-12-25"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-03-16"
-   },
-   "price": 89200,
-   "trip": "편도",
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 89200
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-25"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "3월 베르데 투어! 대한항공 할인 행사(마닐라)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "대한항공 마닐라 할인 행사",
-   "airlines": [
-    "대한항공"
-   ],
-   "name": "3월 베르데 투어 대한항공 할인 행사",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-10",
-  "title": "필리핀항공, 마닐라 왕복 항공권 4매 증정…1월 10일까지 친구 태그 이벤트",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공권 증정 이벤트, 운임 할인 아님",
-   "airlines": [
-    "필리핀항공"
-   ],
-   "name": "Tag & Go to the Philippines",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2027-01-10"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2027-01-10 / AI -"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "노랑풍선·태국관광청, 3대 권역 맞춤 태국 기획전 진행…최대 7% 할인 ...",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "패키지 중심 기획전, 항공권은 쿠폰 곁가지",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-10",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 7,
-   "price": 100000
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "할인율 규칙 7 / AI -",
-   "가격 규칙 100000 / AI -"
-  ]
- },
- {
-  "at": "2026-12-10",
-  "title": "에어부산 국내선 특가",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "국내선 특가, 국제선 운임 아님",
-   "airlines": [
-    "에어부산"
-   ],
    "name": null,
    "book": null,
    "board": null,
