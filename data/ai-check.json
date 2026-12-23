@@ -1,6 +1,37 @@
 [
  {
   "at": "2026-12-24",
+  "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 24일[목] ▶ 크리스마....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "비엣젯 금요일 정기 특가 예고",
+   "airlines": [
+    "비엣젯"
+   ],
+   "name": "비엣젯 금요일 정기 특가",
+   "book": null,
+   "board": null,
+   "price": 129000,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-24",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "가격 규칙 - / AI 129000"
+  ]
+ },
+ {
+  "at": "2026-12-24",
   "title": "일본행 92,900원부터… 에어부산 국제선 29개 노선 특가 , 두 사람 왕복 40만원....",
   "community": true,
   "ai": {
@@ -9857,47 +9888,6 @@
    "trip": "편도",
    "pct": 25,
    "seoul": true,
-   "at": "2026-12-11",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-10-31"
-   },
-   "pct": 25,
-   "price": 129000
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-11",
-  "title": "비엣젯항공, ‘더블데이’ 특가 프로모션 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 더블데이 항공권 특가",
-   "airlines": [
-    "비엣젯"
-   ],
-   "name": "12.12 더블데이 특가",
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-10-31"
-   },
-   "price": 129000,
-   "trip": "편도",
-   "pct": 25,
-   "seoul": null,
    "at": "2026-12-11",
    "model": "deepseek-v4-flash"
   },
