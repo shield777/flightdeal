@@ -1,5 +1,65 @@
 [
  {
+  "at": "2026-12-25",
+  "title": "에어부산 특가 항공권 수하물 포함 여부 조회 및 추가 구매방법",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "특가 구매 후 수하물 확인 안내",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-25",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-25",
+  "title": "여기어때, 일본 오카야마 여행 할인…2027년 설 연휴 숙박·항공권 혜택",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "숙박 중심 여행 할인, 항공권은 곁가지",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-25",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
   "at": "2026-12-24",
   "title": "제주항공 X 카카오페이 10% 할인",
   "community": true,
@@ -9805,70 +9865,6 @@
     "트리니티항공"
    ],
    "name": "12월 인기 노선 프로모션",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-12",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-12",
-  "title": "트리니티항공, 내년 해외여행 수요 선점 나선다...국제선 프로모션 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "국제선 얼리버드 운임 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "국제선 얼리버드 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-12-20"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-12",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-20"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-12",
-  "title": "❤️❤️ 에어부산 굿바이 2026. 국내 프로모션❤️❤️",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어부산 국내선 특가 프로모션",
-   "airlines": [
-    "에어부산"
-   ],
-   "name": "굿바이 2026",
    "book": null,
    "board": null,
    "price": null,
