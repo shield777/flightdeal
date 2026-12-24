@@ -1,6 +1,140 @@
 [
  {
   "at": "2026-12-24",
+  "title": "에어서울 이벤트(항공 할인 X) 선물제공~❤️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "항공권 할인 아닌 선물 증정 이벤트",
+   "airlines": [
+    "에어서울"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-24",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-24",
+  "title": "제주항공 포인트 이벤트",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "포인트 적립 이벤트, 운임 할인 아님",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-24",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-24",
+  "title": "다낭 대한항공 3월출발 노팁노옵션 특가 !!",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "패키지 상품 특가로 보임",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-24",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-24",
+  "title": "비엣젯항공, 취항 15주년 기념 특가 프로모션…한국~베트남 편도 12만9000원부터",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "비엣젯 15주년 항공권 특가",
+   "airlines": [
+    "비엣젯"
+   ],
+   "name": "취항 15주년 기념 특가 프로모션",
+   "book": {
+    "from": null,
+    "to": "2026-12-26"
+   },
+   "board": {
+    "from": "2027-01-04",
+    "to": "2027-10-31"
+   },
+   "price": 129000,
+   "trip": "편도",
+   "pct": 15,
+   "seoul": null,
+   "at": "2026-12-24",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-26"
+   },
+   "board": {
+    "from": "2027-01-04",
+    "to": "2027-10-31"
+   },
+   "pct": 15,
+   "price": 129000
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-24",
   "title": "⏳ 진에어 오늘(24일) 하루만 하는 타임세일도 있어요!",
   "community": true,
   "ai": {
@@ -9772,140 +9906,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-12",
-  "title": "에어프레미아 신규 회원가입 5% 할인 받는 방법",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 신규회원 할인코드 안내",
-   "airlines": [
-    "에어프레미아"
-   ],
-   "name": "신규 회원가입 5% 할인",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 5,
-   "seoul": null,
-   "at": "2026-12-12",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 5,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-12",
-  "title": "트리니티항공, 내년 국제선 항공권 최대 14% 할인…20일까지",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "국제선 항공권 얼리버드 할인",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "얼리버드 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-12-20"
-   },
-   "board": {
-    "from": "2027-03-01",
-    "to": "2027-10-30"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 14,
-   "seoul": null,
-   "at": "2026-12-12",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-20"
-   },
-   "board": {
-    "from": "2027-03-01",
-    "to": "2027-10-30"
-   },
-   "pct": 14,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-12",
-  "title": "진에어 오사카 2월 항공권 39만원 + 수하물 쿠폰",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "개인 가격 공유·발권 후기",
-   "airlines": [
-    "진에어"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-12",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 390000
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "가격 규칙 390000 / AI -"
-  ]
- },
- {
-  "at": "2026-12-12",
-  "title": "필리핀 항공 , 2027년 새해맞이 항공 권 증정 이벤트 …1월 10일까지 응모",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공권 증정 이벤트, 운임 할인 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-12",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2027-01-10"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2027-01-10 / AI -"
-  ]
  }
 ]
