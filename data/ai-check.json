@@ -1,6 +1,98 @@
 [
  {
   "at": "2026-12-24",
+  "title": "[정보] 진에어 오늘(12/24) 하루 국제선 타임세일",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "진에어 국제선 타임세일 특가",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "국제선 타임세일",
+   "book": {
+    "from": "2026-12-24",
+    "to": "2026-12-24"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-24",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-24"
+  ]
+ },
+ {
+  "at": "2026-12-24",
+  "title": "[261224 긴급모객/땡처리 여행정보] 대한항공 타고 떠나는 완벽한 대만 3박 4....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "패키지 상품 땡처리 모객",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-24",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-24",
+  "title": "대한항공 합병 후 할인 기사도 있네요 ㅎ",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "합병 후 할인 기사 소감 공유",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-24",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-24",
   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 24일[목] ▶ 크리스마....",
   "community": true,
   "ai": {
@@ -9775,105 +9867,6 @@
    "why": "비엣젯 12.12 특가 항공권 판매",
    "airlines": [
     "비엣젯항공"
-   ],
-   "name": "12.12 더블데이",
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-10-31"
-   },
-   "price": 129000,
-   "trip": "편도",
-   "pct": 25,
-   "seoul": true,
-   "at": "2026-12-11",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-13"
-   },
-   "board": {
-    "from": "2027-01-04",
-    "to": "2027-10-31"
-   },
-   "pct": 25,
-   "price": 129000
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-11",
-  "title": "✈️ [여행·핫딜] 최대 80% 할인 + 앱 코드 10% 추가! 제주 항공 「알짜 노선 특....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 알짜 노선 특가",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "알짜 노선 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 80,
-   "seoul": null,
-   "at": "2026-12-11",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 80,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-11",
-  "title": "트래블로카 베트남 항공 권 1만원 할인 코드 KRVNFL (12월까지)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "베트남항공 할인코드",
-   "airlines": [
-    "베트남항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-11",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-11",
-  "title": "비엣젯항공, '12.12 더블데이' 특가 ··· 베트남 여행 부담↓",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "비엣젯 12.12 특가 항공권 판매",
-   "airlines": [
-    "비엣젯"
    ],
    "name": "12.12 더블데이",
    "book": {
