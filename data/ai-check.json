@@ -1,6 +1,70 @@
 [
  {
   "at": "2026-12-25",
+  "title": "혹시 하프타임 트리니티 항공 이벤트 일본되신분 동남아랑 교환하고 싶으....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "항공권 교환·구함 글",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-25",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-25",
+  "title": "[이벤트] 진에어 네이버페이 적립·즉시 할인 (~12/31)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "네이버페이 결제 즉시 할인",
+   "airlines": [
+    "진에어"
+   ],
+   "name": null,
+   "book": {
+    "from": "2026-12-16",
+    "to": "2026-12-31"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-25",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-25",
   "title": "에어부산 일본 편도 9만2900원, 29일까지 국제선 특가",
   "community": false,
   "ai": {
@@ -9826,75 +9890,5 @@
   "diff": [
    "예약 마감 규칙 - / AI 2026-12-13"
   ]
- },
- {
-  "at": "2026-12-13",
-  "title": "트리니티항공 , 국제선 얼리버드 프로모션 진행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "국제선 얼리버드 특가 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "국제선 얼리버드 프로모션",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-13",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-13",
-  "title": "[대구소식]트리니티항공, 국제선 얼리버드 프로모션…최대 14% 등",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "국제선 얼리버드 운임 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "국제선 얼리버드 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-12-20"
-   },
-   "board": {
-    "from": "2027-03-01",
-    "to": "2027-10-30"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 14,
-   "seoul": null,
-   "at": "2026-12-13",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-20"
-   },
-   "board": {
-    "from": "2027-03-01",
-    "to": "2027-10-30"
-   },
-   "pct": 14,
-   "price": null
-  },
-  "diff": []
  }
 ]
