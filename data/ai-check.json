@@ -1,6 +1,45 @@
 [
  {
   "at": "2026-12-25",
+  "title": "딱 12월까지만…'트립닷컴 호텔· 항공권 할인 코드' 즉시 받는 법",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 할인코드 3% 추가 할인",
+   "airlines": [],
+   "name": "트립닷컴 12월 할인코드",
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-12-31"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 3,
+   "seoul": null,
+   "at": "2026-12-25",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-12-31"
+   },
+   "pct": 3,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-25",
   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 25일[금] ▶ 크리스마....",
   "community": true,
   "ai": {
@@ -9849,35 +9888,6 @@
   },
   "diff": [
    "예약 마감 규칙 - / AI 2026-12-13"
-  ]
- },
- {
-  "at": "2026-12-13",
-  "title": "신한 더 베스트f카드 그동안 아시아나항공 할인 해줬는데 대한 항공 이랑 통....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "카드 할인 혜택 문의 글",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-13",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
   ]
  }
 ]
