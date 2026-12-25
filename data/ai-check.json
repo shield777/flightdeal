@@ -1,6 +1,47 @@
 [
  {
   "at": "2026-12-25",
+  "title": "에어부산 일본 편도 9만2900원, 29일까지 국제선 특가",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 국제선 특가 프로모션",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "2026 파이널 콜",
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-29"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-03-15"
+   },
+   "price": 92900,
+   "trip": "편도",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-25",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": "2026-12-23",
+    "to": "2026-12-29"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-03-15"
+   },
+   "pct": null,
+   "price": 92900
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-25",
   "title": "에어부산 '2026 FINAL CALL!' 국제선 29개 노선 연말 특가",
   "community": false,
   "ai": {
@@ -9823,47 +9864,6 @@
    "v": 2,
    "promo": true,
    "why": "국제선 얼리버드 운임 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "국제선 얼리버드 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-12-20"
-   },
-   "board": {
-    "from": "2027-03-01",
-    "to": "2027-10-30"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 14,
-   "seoul": null,
-   "at": "2026-12-13",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-20"
-   },
-   "board": {
-    "from": "2027-03-01",
-    "to": "2027-10-30"
-   },
-   "pct": 14,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-13",
-  "title": "트리니티항공, 내년 3~10월 탑승 국제선 항공권 할인 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "국제선 항공권 운임 할인 프로모션",
    "airlines": [
     "트리니티항공"
    ],
