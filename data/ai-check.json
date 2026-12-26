@@ -1,6 +1,97 @@
 [
  {
   "at": "2026-12-26",
+  "title": "비즈니스석이 40만원대부터? 베트남항공 가성비",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "개인 후기·질문 형식, 특가 정보 아님",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-26",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 400000
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "가격 규칙 400000 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-26",
+  "title": "통합 대한항공, 미주 7개 노선 ‘최저가 구간’ 신설…최대 60만원 저렴",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "미주 노선 최저가 운임 신설",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": "왕복",
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-26",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 10,
+   "price": 600000
+  },
+  "diff": [
+   "할인율 규칙 10 / AI -",
+   "가격 규칙 600000 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-26",
+  "title": "대한항공 다음달엔 새해를 맞아 88개 노선에 대한 10% 특별 할인 한대요^^",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대한항공 88개 노선 10% 특가",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": "새해 특별 할인",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 10,
+   "seoul": null,
+   "at": "2026-12-26",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 10,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-26",
   "title": "[이벤트] 제주항공 카카오페이 10% 최대 3만원 (~12/31)",
   "community": true,
   "ai": {
@@ -9725,117 +9816,6 @@
    "board": null,
    "pct": 13,
    "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-14",
-  "title": "더베스트-f 약관변경 (그랜드조선 부산 조선델리, 대한항공 할인 )",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "호텔·델리 중심, 항공권은 곁가지",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-14",
-  "title": "섬에어로 떠나는 연말연시 경남 여행… 항공권 할인·포인트 증정",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 최대 50% 할인 프로모션",
-   "airlines": [
-    "섬에어"
-   ],
-   "name": null,
-   "book": {
-    "from": "2026-12-11",
-    "to": "2026-12-16"
-   },
-   "board": {
-    "from": "2026-12-11",
-    "to": "2027-03-27"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 50,
-   "seoul": true,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-11",
-    "to": "2026-12-16"
-   },
-   "board": {
-    "from": "2026-12-11",
-    "to": "2027-03-27"
-   },
-   "pct": 50,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-14",
-  "title": "제주항공 웨이하이 9만6700원·싱가포르 13만2300원부터…15일 마감 두 특가",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 특가·할인코드 프로모션",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "알짜노선 특가·아듀 동남아",
-   "book": {
-    "from": "2026-12-10",
-    "to": "2026-12-15"
-   },
-   "board": {
-    "from": "2026-12-10",
-    "to": "2027-03-27"
-   },
-   "price": 96700,
-   "trip": "편도",
-   "pct": 50,
-   "seoul": true,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-10",
-    "to": "2026-12-15"
-   },
-   "board": {
-    "from": "2026-12-10",
-    "to": "2027-03-27"
-   },
-   "pct": 50,
-   "price": 96700
   },
   "diff": []
  }
