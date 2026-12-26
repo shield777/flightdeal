@@ -1,6 +1,96 @@
 [
  {
   "at": "2026-12-26",
+  "title": "✈️ 베트남 항공 크리스마스 특가! 항공권 15% 할인",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 운임 15% 할인코드 특가",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": "크리스마스 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 15,
+   "seoul": null,
+   "at": "2026-12-26",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 15,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-26",
+  "title": "최저가 내리고 일부 등급은 올리고… 통합 대한항공 운임 어떻게 달라졌나",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "운임 개편 분석 기사",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-26",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 600000
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "가격 규칙 600000 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-26",
+  "title": "대한항공, 미주 7개 노선에 저가 운임 신설…기존 최저가보다 평균 29%↓",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "미주 노선 저가 운임 신설",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 29,
+   "seoul": null,
+   "at": "2026-12-26",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 29,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-26",
   "title": "베트남 항공 15% 할인 코드 , 1월 3일까지~~ ✈️",
   "community": true,
   "ai": {
@@ -9737,120 +9827,6 @@
   },
   "diff": [
    "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-13",
-  "title": "트리니티항공 , 내년 3~10월 탑승 해외 노선 얼리버드 프로모션 전개",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "국제선 얼리버드 특가",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "국제선 얼리버드 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-12-20"
-   },
-   "board": {
-    "from": "2027-03-01",
-    "to": "2027-10-31"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-13",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-20"
-   },
-   "board": {
-    "from": "2027-03-01",
-    "to": "2027-10-31"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-13",
-  "title": "트리니티항공 '해외 노선 얼리버드 프로모션' 실시",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 얼리버드 운임 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "국제선 얼리버드 프로모션",
-   "book": {
-    "from": "2026-12-12",
-    "to": "2026-12-20"
-   },
-   "board": {
-    "from": "2027-03-01",
-    "to": "2027-10-30"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 14,
-   "seoul": null,
-   "at": "2026-12-13",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-12",
-    "to": "2026-12-20"
-   },
-   "board": {
-    "from": "2027-03-01",
-    "to": "2027-10-30"
-   },
-   "pct": 14,
-   "price": 40000
-  },
-  "diff": [
-   "가격 규칙 40000 / AI -"
-  ]
- },
- {
-  "at": "2026-12-13",
-  "title": "전자제품 매장들이 연말에 파격적인 할인을 제공하고 있으며, 설 연휴 항공권 가격은 터무니없이 비쌉니다.",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "설 연휴 항공권 가격 폭등 보도",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-13",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 70,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "할인율 규칙 70 / AI -"
   ]
  }
 ]
