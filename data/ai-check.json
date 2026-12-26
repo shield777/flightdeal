@@ -1,6 +1,43 @@
 [
  {
   "at": "2026-12-26",
+  "title": "트리니티 항공 연말 할인 권 (2월 21일 탑승까지)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "트리니티항공 연말 할인권 소식",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "연말 할인권",
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": {
+    "from": null,
+    "to": "2027-02-21"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-26",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-31"
+  ]
+ },
+ {
+  "at": "2026-12-26",
   "title": "비즈니스석이 40만원대부터? 베트남항공 가성비",
   "community": true,
   "ai": {
@@ -9786,35 +9823,6 @@
     "to": "2027-10-30"
    },
    "pct": 14,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-14",
-  "title": "[이벤트] 에바 항공 대만 노선 13% 할인 이벤트! 연말에 찾아온 깜짝 선물, 에....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에바항공 대만노선 할인 이벤트",
-   "airlines": [
-    "에바항공"
-   ],
-   "name": "연말 깜짝 선물 할인 이벤트",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 13,
-   "seoul": null,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 13,
    "price": null
   },
   "diff": []
