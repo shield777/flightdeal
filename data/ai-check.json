@@ -1,6 +1,37 @@
 [
  {
   "at": "2026-12-27",
+  "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가 ] 베트남 항공 12월 27일[일] ▶ 주말 특가 ....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 주말특가·월요일 15% 할인",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": "럭키 먼데이",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 15,
+   "seoul": true,
+   "at": "2026-12-27",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 - / AI 15"
+  ]
+ },
+ {
+  "at": "2026-12-27",
   "title": "12월 일본 항공 권 특가 ! 에어프레미아 카카오페이 최대 22% 할인",
   "community": true,
   "ai": {
@@ -9736,47 +9767,6 @@
  {
   "at": "2026-12-14",
   "title": "섬에어, 경남 여행 항공권 최대 50% 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 최대 50% 할인 프로모션",
-   "airlines": [
-    "섬에어"
-   ],
-   "name": null,
-   "book": {
-    "from": "2026-12-11",
-    "to": "2026-12-16"
-   },
-   "board": {
-    "from": "2026-12-11",
-    "to": "2027-03-27"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 50,
-   "seoul": true,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-11",
-    "to": "2026-12-16"
-   },
-   "board": {
-    "from": "2026-12-11",
-    "to": "2027-03-27"
-   },
-   "pct": 50,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-14",
-  "title": "섬에어, 경남행 항공권 최대 50% 할인·포인트 증정",
   "community": false,
   "ai": {
    "v": 2,
