@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-27",
+  "title": "통합 대한항공 열흘…시애틀 노선 '최저가 표' 생기고 하루 두 편 뜬다",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "최저운임 신설·1월 할인행사 소식",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 10,
+   "seoul": true,
+   "at": "2026-12-27",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 10,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-27",
   "title": "트리니티항공 얼리버드 특가",
   "community": true,
   "ai": {
@@ -9769,32 +9798,5 @@
   "diff": [
    "예약 마감 규칙 2027-01-03 / AI -"
   ]
- },
- {
-  "at": "2026-12-14",
-  "title": "여기어때, 일본 돗토리현 여행객에 최대 22만원 쿠폰팩 지급",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "돗토리 항공권 예약 즉시 2만원 할인",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
