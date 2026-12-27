@@ -1,6 +1,75 @@
 [
  {
   "at": "2026-12-27",
+  "title": "에어부산 일본 항공권 9만 2,900원부터! 연말 마지막 특가 12월 29일 마감",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 일본 항공권 특가",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": "연말 마지막 특가",
+   "book": {
+    "from": null,
+    "to": "2026-12-29"
+   },
+   "board": null,
+   "price": 92900,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-27",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-29",
+   "가격 규칙 - / AI 92900"
+  ]
+ },
+ {
+  "at": "2026-12-27",
+  "title": "대한 항공 한국발 하노이 운임 10% 할인 ｜12월 31일 구매 마감",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대한항공 한국발 하노이 운임 할인",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": null,
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 10,
+   "seoul": true,
+   "at": "2026-12-27",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 10,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-12-31"
+  ]
+ },
+ {
+  "at": "2026-12-27",
   "title": "✈️ 트리니티 항공 연말 감사제! 다낭·나트랑 항공권 최대 12% 할인",
   "community": true,
   "ai": {
@@ -9740,65 +9809,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-14",
-  "title": "대한항공 대비 온라인 PT영상 모의 면접 무료 피드백 이벤트 (6차)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "승무원 면접 이벤트, 항공권 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-14",
-  "title": "[261214 긴급모객/땡처리 여행정보] 설연휴 제주항공 오사카 하드블럭 OPEN",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "긴급모객 땡처리 상품 공유",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
