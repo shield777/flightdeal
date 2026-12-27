@@ -1,6 +1,74 @@
 [
  {
   "at": "2026-12-27",
+  "title": "☃️베트남 항공 인천출발 15프로 할인",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 인천출발 15% 할인",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 15,
+   "seoul": true,
+   "at": "2026-12-27",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 - / AI 15"
+  ]
+ },
+ {
+  "at": "2026-12-27",
+  "title": "[ 이벤트 ] 제주항공 토스페이 퀵계좌이체 0.3% 즉시할인 (~3/27)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 결제 즉시할인 이벤트",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "토스페이 퀵계좌이체 즉시할인",
+   "book": {
+    "from": null,
+    "to": "2027-03-27"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-27",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-03-27"
+   },
+   "board": null,
+   "pct": 3,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 3 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-27",
   "title": "♥️♥️ 에어서울 연말감사 특가 이벤트 ♥️♥️",
   "community": true,
   "ai": {
@@ -9730,65 +9798,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-14",
-  "title": "태국 치앙마이 골프여행｜1~2월 제주항공 보유좌석 특가 가싼쿤탄 신관 골....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "골프여행 패키지 상품",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-14",
-  "title": "부산 은행 에어부산 출석이벤트",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "은행 출석이벤트, 항공권 운임할인 아님",
-   "airlines": [
-    "에어부산"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
