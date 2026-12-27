@@ -1,5 +1,98 @@
 [
  {
+  "at": "2026-12-28",
+  "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 28일[월] ▶ 럭키 먼데....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 특가·할인코드 안내",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "페이-득",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-28",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-28",
+  "title": "[이벤트] 제주항공 토스페이 최대 23,000원 할인 (~12/31)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 토스페이 결제 할인",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "토스페이 할인",
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-28",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-28",
+  "title": "✈️(정보) 베트남 항공 항공 운임 15% 할인",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 운임 15% 할인 프로모션",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 15,
+   "seoul": null,
+   "at": "2026-12-28",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 15,
+   "price": null
+  },
+  "diff": []
+ },
+ {
   "at": "2026-12-27",
   "title": "에어부산 일본 항공권 9만 2,900원부터! 연말 마지막 특가 12월 29일 마감",
   "community": true,
@@ -9713,101 +9806,5 @@
    "AI: 특가 아님",
    "예약 마감 규칙 2027-03-31 / AI -"
   ]
- },
- {
-  "at": "2026-12-14",
-  "title": "항공업계, 연말연시·내년 여행객 잡기 나서...“무료 항공권부터 일본행 8만원대 특가까지”…",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "트리니티항공 얼리버드·에어서울 특가",
-   "airlines": [
-    "트리니티항공",
-    "에어서울"
-   ],
-   "name": "얼리버드 프로모션·크리스마스 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-12-25"
-   },
-   "board": {
-    "from": "2027-03-01",
-    "to": "2027-10-30"
-   },
-   "price": 89200,
-   "trip": "편도",
-   "pct": 14,
-   "seoul": true,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-25",
-   "할인율 규칙 - / AI 14",
-   "가격 규칙 - / AI 89200"
-  ]
- },
- {
-  "at": "2026-12-14",
-  "title": "항공업계, 연말연시·내년 여행객 잡기 나서... 무료 항공권부터 일본행 8만원대 특가까지",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "일본행 8만원대 특가 등 운임 할인",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": 80000,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": 80000
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-14",
-  "title": "✈️ 이스타항공 최대10% 할인 프로모션 ✈️",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "이스타항공 할인 프로모션 코드 안내",
-   "airlines": [
-    "이스타항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 10,
-   "seoul": null,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 10,
-   "price": null
-  },
-  "diff": []
  }
 ]
