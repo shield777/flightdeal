@@ -1,6 +1,174 @@
 {
  "items": [
   {
+   "id": "c:https://cafe.naver.com/grownman/1209168|✈️ 비엣젯 홀리데이 특가 ! 베트남 편도 129,000원부터~✈️",
+   "kind": "airline",
+   "community": true,
+   "title": "✈️ 비엣젯 홀리데이 특가 ! 베트남 편도 129,000원부터~✈️",
+   "desc": "비엣젯 항공 특가 소식이에요! ^^ 홀리데이 프로모션으로 한국과 베트남 을 오가는 전 노선 항공권 을 편도 총액 129,000원부터 판매한다고 합니다.",
+   "summary": [
+    "비엣젯 항공 특가 소식이에요! ^^ 홀리데이 프로모션으로 한국과 베트남 을 오가는 전 노선 항공권 을 편도 총액 129,000원부터 판매한다고 합니다."
+   ],
+   "link": "https://cafe.naver.com/grownman/1209168",
+   "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+   "date": "2026-12-23T03:01:18.082Z",
+   "found": "2026-12-23",
+   "cards": [],
+   "airlines": [
+    "VJ"
+   ],
+   "countries": [
+    "베트남",
+    "태국"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 129000,
+    "trip": "oneway"
+   },
+   "query": "베트남 항공권 특가",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "비엣젯 홀리데이 특가 운임 소식",
+    "airlines": [
+     "비엣젯"
+    ],
+    "name": "홀리데이 특가",
+    "book": null,
+    "board": null,
+    "price": 129000,
+    "trip": "편도",
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-23",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-27T09:00:51.862Z",
+   "lastFound": "2026-12-27",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/mindy7857/5596362|✈️ 나트랑 특가 프로모션 : 비엣젯 항공",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 나트랑 특가 프로모션 : 비엣젯 항공",
+     "desc": "비엣젯 항공 프로모션입니다! 하이브리드 서비스, 홀리데이 특가 로 만나요!",
+     "summary": [
+      "비엣젯 항공 프로모션입니다! 하이브리드 서비스, 홀리데이 특가 로 만나요!…"
+     ],
+     "link": "https://cafe.naver.com/mindy7857/5596362",
+     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
+     "date": "2026-12-23T11:00:51.839Z",
+     "found": "2026-12-23",
+     "cards": [],
+     "airlines": [
+      "VJ"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "베트남 항공권 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "비엣젯 항공 특가 프로모션 소식",
+      "airlines": [
+       "비엣젯"
+      ],
+      "name": "홀리데이 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-23",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1209978|♥️♥️ 비엣젯 항공 홀리데이 특가 ♥️♥️",
+     "kind": "airline",
+     "community": true,
+     "title": "♥️♥️ 비엣젯 항공 홀리데이 특가 ♥️♥️",
+     "desc": "비엣젯 에서.",
+     "link": "https://cafe.naver.com/grownman/1209978",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-24T03:00:54.261Z",
+     "found": "2026-12-24",
+     "cards": [],
+     "airlines": [
+      "VJ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "비엣젯 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "비엣젯 항공 홀리데이 특가 소식",
+      "airlines": [
+       "비엣젯"
+      ],
+      "name": "홀리데이 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-24",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/xpsiw/783|어제 비엣젯 앱 알림 켜고 방콕 항공권 특가 놓치지 않는 법 정리해 봤어",
+     "kind": "airline",
+     "community": true,
+     "title": "어제 비엣젯 앱 알림 켜고 방콕 항공권 특가 놓치지 않는 법 정리해 봤어요",
+     "desc": "",
+     "link": "https://cafe.naver.com/xpsiw/783",
+     "source": "네이버 카페 · 동뿌 : 동남아 자유여행 다낭·방콕·세부 항공 호텔 특가",
+     "date": "2026-12-27T09:00:51.862Z",
+     "found": "2026-12-27",
+     "cards": [],
+     "airlines": [
+      "VJ"
+     ],
+     "countries": [
+      "태국"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "비엣젯 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "앱 알림 설정 팁 공유, 특가 아님",
+      "airlines": [
+       "비엣젯"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-27",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
    "id": "c:https://cafe.naver.com/mindy7857/5574034|트리니티 항공 할인 받아서 항공권 구매 완료",
    "kind": "airline",
    "community": true,
@@ -17126,134 +17294,6 @@
       "model": "deepseek-v4-flash"
      },
      "notified": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "id": "c:https://cafe.naver.com/grownman/1209168|✈️ 비엣젯 홀리데이 특가 ! 베트남 편도 129,000원부터~✈️",
-   "kind": "airline",
-   "community": true,
-   "title": "✈️ 비엣젯 홀리데이 특가 ! 베트남 편도 129,000원부터~✈️",
-   "desc": "비엣젯 항공 특가 소식이에요! ^^ 홀리데이 프로모션으로 한국과 베트남 을 오가는 전 노선 항공권 을 편도 총액 129,000원부터 판매한다고 합니다.",
-   "summary": [
-    "비엣젯 항공 특가 소식이에요! ^^ 홀리데이 프로모션으로 한국과 베트남 을 오가는 전 노선 항공권 을 편도 총액 129,000원부터 판매한다고 합니다."
-   ],
-   "link": "https://cafe.naver.com/grownman/1209168",
-   "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-   "date": "2026-12-23T03:01:18.082Z",
-   "found": "2026-12-23",
-   "cards": [],
-   "airlines": [
-    "VJ"
-   ],
-   "countries": [
-    "베트남"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 129000,
-    "trip": "oneway"
-   },
-   "query": "베트남 항공권 특가",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "비엣젯 홀리데이 특가 운임 소식",
-    "airlines": [
-     "비엣젯"
-    ],
-    "name": "홀리데이 특가",
-    "book": null,
-    "board": null,
-    "price": 129000,
-    "trip": "편도",
-    "pct": null,
-    "seoul": null,
-    "at": "2026-12-23",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-24T03:00:54.261Z",
-   "lastFound": "2026-12-24",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/mindy7857/5596362|✈️ 나트랑 특가 프로모션 : 비엣젯 항공",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 나트랑 특가 프로모션 : 비엣젯 항공",
-     "desc": "비엣젯 항공 프로모션입니다! 하이브리드 서비스, 홀리데이 특가 로 만나요!",
-     "summary": [
-      "비엣젯 항공 프로모션입니다! 하이브리드 서비스, 홀리데이 특가 로 만나요!…"
-     ],
-     "link": "https://cafe.naver.com/mindy7857/5596362",
-     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
-     "date": "2026-12-23T11:00:51.839Z",
-     "found": "2026-12-23",
-     "cards": [],
-     "airlines": [
-      "VJ"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "베트남 항공권 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "비엣젯 항공 특가 프로모션 소식",
-      "airlines": [
-       "비엣젯"
-      ],
-      "name": "홀리데이 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-23",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1209978|♥️♥️ 비엣젯 항공 홀리데이 특가 ♥️♥️",
-     "kind": "airline",
-     "community": true,
-     "title": "♥️♥️ 비엣젯 항공 홀리데이 특가 ♥️♥️",
-     "desc": "비엣젯 에서.",
-     "link": "https://cafe.naver.com/grownman/1209978",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-24T03:00:54.261Z",
-     "found": "2026-12-24",
-     "cards": [],
-     "airlines": [
-      "VJ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "비엣젯 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "비엣젯 항공 홀리데이 특가 소식",
-      "airlines": [
-       "비엣젯"
-      ],
-      "name": "홀리데이 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-24",
-      "model": "deepseek-v4-flash"
-     }
     }
    ]
   },
@@ -59972,24 +60012,24 @@
    "lastFound": "2026-12-01"
   }
  ],
- "updated": "2026-12-27T07:01:07.741Z",
- "runs": 650,
+ "updated": "2026-12-27T09:00:51.862Z",
+ "runs": 651,
  "checked": {
-  "베트남": "2026-12-27T07:01:07.741Z",
-  "태국": "2026-12-27T07:01:07.741Z",
-  "필리핀": "2026-12-27T07:01:07.741Z",
-  "인도네시아": "2026-12-27T07:01:07.741Z",
-  "말레이시아": "2026-12-27T07:01:07.741Z",
-  "싱가포르": "2026-12-27T07:01:07.741Z",
-  "일본": "2026-12-27T07:01:07.741Z",
-  "대만": "2026-12-27T07:01:07.741Z",
-  "홍콩": "2026-12-27T07:01:07.741Z",
-  "마카오": "2026-12-27T07:01:07.741Z",
-  "중국": "2026-12-27T07:01:07.741Z",
-  "미국령": "2026-12-27T07:01:07.741Z",
-  "미국": "2026-12-27T07:01:07.741Z"
+  "베트남": "2026-12-27T09:00:51.862Z",
+  "태국": "2026-12-27T09:00:51.862Z",
+  "필리핀": "2026-12-27T09:00:51.862Z",
+  "인도네시아": "2026-12-27T09:00:51.862Z",
+  "말레이시아": "2026-12-27T09:00:51.862Z",
+  "싱가포르": "2026-12-27T09:00:51.862Z",
+  "일본": "2026-12-27T09:00:51.862Z",
+  "대만": "2026-12-27T09:00:51.862Z",
+  "홍콩": "2026-12-27T09:00:51.862Z",
+  "마카오": "2026-12-27T09:00:51.862Z",
+  "중국": "2026-12-27T09:00:51.862Z",
+  "미국령": "2026-12-27T09:00:51.862Z",
+  "미국": "2026-12-27T09:00:51.862Z"
  },
- "auto": "2026-12-27T07:01:07.741Z",
+ "auto": "2026-12-27T09:00:51.862Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -60202,52 +60242,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "tlsxh/4311731",
-   "watta10000/8879",
-   "bebettergirls/2105083",
-   "planner2012/34244",
-   "jpnstory/4473406",
-   "jpnstory/4473355",
-   "saint24/201502",
-   "freemsrain/69357",
-   "nctownnet11/221569",
-   "discoverireland/94133",
-   "saint24/201481",
-   "ysm5828/9662573",
-   "firenze/9011207",
-   "redekpvg/1293",
-   "hawaiiphoto/1624518",
-   "anyousports/99057",
-   "hello6grade3class/40574",
-   "quantjuta/271",
-   "colco101/33559",
-   "lovelycafeluck/50152",
-   "wooyeon1/33182",
-   "lutodot12/36391",
-   "tripdotapp/237",
-   "specup/7996225",
-   "010freebaram/276944",
-   "fmms02/510828",
-   "joonggonara/1139620332",
-   "plan1/623",
-   "llchyll/2694162",
-   "goldenegg00/7438",
-   "engmstudy/3227632",
-   "pilote/53790",
-   "chinafoodabc/54245",
-   "zhcafe/853678",
-   "fintechwarehouse/163991",
-   "midamtour/17",
-   "worldtravelcafe/1175745",
-   "dgmom365/7467823",
-   "sumonnerdeokoo/126679",
-   "worldtravelcafe/1175730",
-   "promocode/60",
-   "worldtravelcafe/1175715",
-   "grownman/1203149",
-   "minecraftpe/4033778",
-   "mindy7857/5582888",
-   "mindy7857/5582886",
    "mindy7857/5582847",
    "happyibook/6387207",
    "koreagift/31891",
@@ -66201,7 +66195,53 @@
    "redekpvg/1349",
    "wooyeon1/33206",
    "mindy7857/5601941",
-   "yortapaper/156135"
+   "yortapaper/156135",
+   "gold151/138129",
+   "wolhyangfarm/1989",
+   "wolhyangfarm/1988",
+   "worldtravelcafe/1178723",
+   "worldtravelcafe/1178722",
+   "worldtravelcafe/1178718",
+   "worldtravelcafe/1178710",
+   "support24/560",
+   "firenze/9016087",
+   "mindy7857/5602050",
+   "mindy7857/5601978",
+   "xpsiw/783",
+   "010freebaram/283639",
+   "joonggonara/1140131523",
+   "010freebaram/283611",
+   "koreagift/32017",
+   "koreagift/32016",
+   "allinfonews/9390",
+   "multizonevoto/11733",
+   "sfpark/2153",
+   "joonggonara/1140134223",
+   "dragonbool/24418",
+   "hawaiiphoto/1627020",
+   "joonggonara/1140129595",
+   "zzop/4407820",
+   "loyaltylife/379413",
+   "vainwithzeus/43572",
+   "lutodot12/36414",
+   "jejusch/159249",
+   "yamipapa/8888",
+   "jjtt/24615",
+   "joonggonara/1139065078",
+   "loyaltylife/370645",
+   "yamipapa/9025",
+   "jpnstory/4483337",
+   "youjinfruit/7244",
+   "naaltip/2221",
+   "joonggonara/1140132483",
+   "kingdraworld/210200",
+   "hotengnet/1041887",
+   "joonggonara/1140129443",
+   "dooboogolf/64",
+   "dfan/33326",
+   "pickleballmart/217",
+   "aviationphoto/56331",
+   "gysori/32"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"
