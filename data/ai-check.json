@@ -1,6 +1,41 @@
 [
  {
   "at": "2026-12-28",
+  "title": "\"지금 사면 10% 할인\"…항공권, 연말보다 새해가 쌀까",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대한항공 국제선 운임 최대 10% 할인 진행",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": null,
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 10,
+   "seoul": null,
+   "at": "2026-12-28",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": null,
+   "pct": 10,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-28",
   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 28일[월] ▶ 럭키 먼데....",
   "community": true,
   "ai": {
@@ -9773,38 +9808,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-14",
-  "title": "여기어때, 일본 돗토리현 숙박 최대 22만원 쿠폰팩…항공권 2만원 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "숙박 중심 프로모션, 항공권은 곁가지",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2027-03-31"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2027-03-31 / AI -"
-  ]
  }
 ]
