@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-27",
+  "title": "트리니티 항공 2026년 연말 감사제, 할인코드 DEC26으로 일본 노선 최대 8% 할인 ....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 할인코드 항공권 할인",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "2026년 연말 감사제",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 8,
+   "seoul": null,
+   "at": "2026-12-27",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 8,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-27",
   "title": "☃️베트남 항공 인천출발 15프로 할인",
   "community": true,
   "ai": {
@@ -9769,34 +9798,5 @@
   "diff": [
    "AI: 특가 아님"
   ]
- },
- {
-  "at": "2026-12-14",
-  "title": "섬에어 항공권 최대 50% 할인! 김포 출발 5,000포인트 받고 진주·사천·남해 겨울 여행",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 최대 50% 할인 특가",
-   "airlines": [
-    "섬에어"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 50,
-   "seoul": true,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 50,
-   "price": null
-  },
-  "diff": []
  }
 ]
