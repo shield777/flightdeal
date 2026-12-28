@@ -1,6 +1,41 @@
 [
  {
   "at": "2026-12-28",
+  "title": "\" 항공권 부터 숙소까지\"…트립닷컴, 최대 반값 쿠폰 푼다",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 할인 쿠폰 프로모션",
+   "airlines": [],
+   "name": "요즘은 다 트립이야, 할인도 다 반값이야",
+   "book": {
+    "from": null,
+    "to": "2027-01-24"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-28",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-01-24"
+   },
+   "board": null,
+   "pct": 25,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 25 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-28",
   "title": "\"지금 사면 10% 할인\"…항공권, 연말보다 새해가 쌀까",
   "community": false,
   "ai": {
@@ -9779,34 +9814,5 @@
   "diff": [
    "AI: 특가 아님"
   ]
- },
- {
-  "at": "2026-12-14",
-  "title": "✈️ 대한 항공 연 1회 특별 프로모션! 전 세계 노선 최대 10% 할인",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "대한항공 전 세계 노선 운임 할인 프로모션",
-   "airlines": [
-    "대한항공"
-   ],
-   "name": "연 1회 특별 프로모션",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 10,
-   "seoul": true,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 10,
-   "price": null
-  },
-  "diff": []
  }
 ]
