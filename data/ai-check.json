@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-28",
+  "title": "세부 퍼시픽 항공 프로모션",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "포인트 적립 프로모션, 운임 할인 아님",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-28",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-28",
   "title": "파라타항공 특가",
   "community": true,
   "ai": {
@@ -9750,47 +9779,6 @@
     "트리니티항공"
    ],
    "name": "우리동네 할인",
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-15",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-15",
-  "title": "트리니티항공 , '우리동네 할인 ' 프로모션 ...지역공항 혜택",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "지역공항 출발 항공권 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "우리동네 할인 프로모션",
    "book": {
     "from": null,
     "to": "2026-12-23"
