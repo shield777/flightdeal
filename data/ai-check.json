@@ -1,6 +1,39 @@
 [
  {
   "at": "2026-12-28",
+  "title": "트립닷컴, 연말연시 여행 수요 공략…할인 혜택·AI 서비스 강화",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "국제선 전 노선 항공권 할인쿠폰 제공",
+   "airlines": [],
+   "name": "요즘은 다 트립이야, 할인도 다 반값이야",
+   "book": {
+    "from": null,
+    "to": "2027-01-24"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 50,
+   "seoul": null,
+   "at": "2026-12-28",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-01-24"
+   },
+   "board": null,
+   "pct": 50,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-28",
   "title": "푸꾸옥 항공권 특가 예약 전 체크할 것들, 비엣젯 수하물부터 새벽 도착 일....",
   "community": true,
   "ai": {
@@ -9801,33 +9834,6 @@
    "book": null,
    "board": null,
    "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-15",
-  "title": "항공권 90% 할인! 스키항선 인기!--국내뉴스",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "국내선 항공권 90% 할인 특가",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 90,
-   "seoul": false,
-   "at": "2026-12-15",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 90,
    "price": null
   },
   "diff": []
