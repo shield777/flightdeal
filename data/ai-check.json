@@ -1,6 +1,39 @@
 [
  {
   "at": "2026-12-28",
+  "title": "트립닷컴, 연말 여행 제안..국제선 최대 50% 할인 쿠폰",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공권 할인 쿠폰 프로모션",
+   "airlines": [],
+   "name": "요즘은 다 트립이야, 할인도 다 반값이야",
+   "book": {
+    "from": null,
+    "to": "2027-01-24"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 50,
+   "seoul": null,
+   "at": "2026-12-28",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-01-24"
+   },
+   "board": null,
+   "pct": 50,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-28",
   "title": "진에어 , '2026 고객 감사 어워즈'→참여형 경품 이벤트",
   "community": false,
   "ai": {
@@ -9804,38 +9837,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-15",
-  "title": "제주항공우주박물관,‘모두의 가을, 모두의 박물관’프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "박물관 입장 할인 행사",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-15",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2027-09-01",
-    "to": "2027-10-31"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2027-10-31 / AI -"
-  ]
  }
 ]
