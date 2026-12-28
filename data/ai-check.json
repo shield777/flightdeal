@@ -1,6 +1,110 @@
 [
  {
   "at": "2026-12-28",
+  "title": "푸꾸옥 항공권 특가 예약 전 체크할 것들, 비엣젯 수하물부터 새벽 도착 일....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "특가 예약 전 체크사항 안내글",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-28",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-28",
+  "title": "에어부산 일본 항공권 특가 정보! 편도 9만 2,900원~ 12월 29일까지",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어부산 일본 항공권 특가",
+   "airlines": [
+    "에어부산"
+   ],
+   "name": null,
+   "book": {
+    "from": null,
+    "to": "2026-12-29"
+   },
+   "board": null,
+   "price": 92900,
+   "trip": "편도",
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-28",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-29"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "가격 규칙 - / AI 92900"
+  ]
+ },
+ {
+  "at": "2026-12-28",
+  "title": "[이벤트] 대한항공 항공 권 최대 10% 할인 (~12/31)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대한항공 항공권 운임 할인 이벤트",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": null,
+   "book": {
+    "from": "2026-12-01",
+    "to": "2026-12-31"
+   },
+   "board": {
+    "from": "2026-12-17",
+    "to": "2027-03-31"
+   },
+   "price": null,
+   "trip": null,
+   "pct": 10,
+   "seoul": true,
+   "at": "2026-12-28",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2026-12-31"
+   },
+   "board": null,
+   "pct": 10,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-28",
   "title": "\" 항공권 부터 숙소까지\"…트립닷컴, 최대 반값 쿠폰 푼다",
   "community": false,
   "ai": {
@@ -9727,92 +9831,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-15",
-  "title": "이스타항공 댓글 이벤트",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "댓글 이벤트, 운임 할인 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-15",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-15",
-  "title": "홍콩여행패키지 홍콩 항공 권 특가 비교하다가 핵심관광 고른 이유",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "패키지 광고 글, 항공권은 곁가지",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-15",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-14",
-  "title": "[261214 긴급모객/땡처리 여행정보] 대한 항공 X도쿠시마",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "긴급모객 땡처리 여행정보, 운임할인 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-14",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
