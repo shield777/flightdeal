@@ -1,6 +1,182 @@
 [
  {
   "at": "2026-12-29",
+  "title": "노랑풍선, 내년 중국 패키지 예약 때마다 7% 할인 ...기존 고객 대상",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "중국 패키지 할인, 항공권 단품 제외",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-29",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-29",
+  "title": "트리니티항공, 소방공무원·직계가족에 국내외 전 노선 상시 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "소방공무원 전 노선 운임 상시 할인",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-29",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 95,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 95 / AI -"
+  ]
+ },
+ {
+  "at": "2026-12-29",
+  "title": "트리니티항공, 소방청과 7년 동행…소방가족 전 노선 운임 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "소방가족 전 노선 운임 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-29",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-29",
+  "title": "\"소방공무원·가족에게 항공 권 상시 할인 \" 트리니티항공 , 소방청과 맞손",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "소방공무원 항공운임 상시 할인",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-29",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-29",
+  "title": "트리니티항공, 소방공무원·직계가족에 국내외 전 노선 운임 상시 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "전 노선 운임 상시 할인 프로모션",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-29",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-29",
+  "title": "트리니티항공, 소방관·직계가족 국내외 전 노선 상시 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "소방관 대상 항공운임 상시 할인",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-29",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-29",
   "title": "제주항공 항공 권 특가 찾다가 새벽 비행 앞두고 걱정되는 잠",
   "community": true,
   "ai": {
@@ -9508,227 +9684,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-15",
-  "title": "트리니티항공, 대구발 국내·국제선 최대 2만원 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "대구발 항공권 즉시 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "우리 동네 할인",
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-15",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-15",
-  "title": "대한항공, '착한 기부대상' 대통령 표창... 트리니티항공, 5개 지역 공항 출발 편 할인 외 [시경Today-항공]",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "트리니티항공 지역공항 출발 할인",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "우리 동네 할인",
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-15",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-23"
-  ]
- },
- {
-  "at": "2026-12-15",
-  "title": "( 항공 정보) 이스타 항공 얼리버드 특가 오픈 소식✈️",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "이스타항공 얼리버드 특가 오픈 소식",
-   "airlines": [
-    "이스타항공"
-   ],
-   "name": "얼리버드 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-15",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-15",
-  "title": "트리니티항공 \"하늘길 확대\"... 대구 등 지역공항 5곳 항공권 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "지역공항 항공권 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": null,
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-15",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-15",
-  "title": "트리니티항공 , 지역 공항 이용객 대상 '우리 동네 할인 ' 프로모션 실시",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "지역 공항 항공권 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "우리 동네 할인",
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-15",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-15",
-  "title": "에바 항공 ·스타럭스·캐세이퍼시픽, 연말 항공권 특가…12월 18일까지",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 연말 항공권 특가",
-   "airlines": [
-    "에바항공",
-    "스타럭스",
-    "캐세이퍼시픽"
-   ],
-   "name": "연말 항공권 특가",
-   "book": {
-    "from": null,
-    "to": "2026-12-18"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 19,
-   "seoul": null,
-   "at": "2026-12-15",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-18"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "할인율 규칙 - / AI 19"
-  ]
  }
 ]
