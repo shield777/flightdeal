@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-29",
+  "title": "트리니티항공, 소방가족 운임 할인→에어프레미아, 기내 콘텐츠 강화",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "소방가족 항공운임 상시 할인",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "소방가족 운임 할인",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2026-12-29",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-29",
   "title": "노랑풍선, 내년 중국 패키지 예약 때마다 7% 할인 ...기존 고객 대상",
   "community": false,
   "ai": {
@@ -9639,47 +9668,6 @@
   "rules": {
    "book": null,
    "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-15",
-  "title": "트리니티항공, ‘우리 동네 할인’ 프로모션 실시 우리 동네 하늘길로 국내부터 해외까지…지역 공항 혜택 마련",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "지역공항 출발 항공권 할인쿠폰",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "우리 동네 할인",
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-15",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
    "pct": null,
    "price": null
   },
