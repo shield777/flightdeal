@@ -1,6 +1,64 @@
 [
  {
   "at": "2026-12-29",
+  "title": "트리니티항공, 소방공무원·직계가족 항공권 할인... 파라타항공, 중국 여행사 강원 답사 [시경Today-항공]",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "소방공무원 항공운임 상시 할인",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-29",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-29",
+  "title": "트리니티항공, 소방공무원·가족 전 노선 항공권 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "소방공무원·가족 전 노선 항공권 할인",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-29",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-29",
   "title": "트리니티항공, 소방공무원·가족에 전 노선 항공권 상시 할인",
   "community": false,
   "ai": {
@@ -9568,78 +9626,6 @@
    "book": null,
    "board": null,
    "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-16",
-  "title": "제목: ✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 16일[수] ▶ 연....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "베트남항공 국제선 운임 할인 특가",
-   "airlines": [
-    "베트남항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 15,
-   "seoul": null,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "할인율 규칙 - / AI 15"
-  ]
- },
- {
-  "at": "2026-12-16",
-  "title": "올겨울 지방발부터 내년 가을 장거리까지…트리니티항공, ‘투트랙’ 특가 공세",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 특가·얼리버드 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "우리 동네 할인·국제선 얼리버드 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": "2027-03-01",
-    "to": "2027-10-30"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 14,
-   "seoul": false,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": "2027-03-01",
-    "to": "2027-10-30"
-   },
-   "pct": 14,
    "price": null
   },
   "diff": []
