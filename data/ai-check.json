@@ -1,6 +1,64 @@
 [
  {
   "at": "2026-12-29",
+  "title": "트리니티항공, 소방공무원·가족에 전 노선 상시 할인…소방청과 협력 확대",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "소방공무원·가족 전 노선 상시 운임 할인",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-29",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-29",
+  "title": "트리니티항공, 소방공무원·직계 가족에 전 노선 상시 할인",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "전 노선 항공운임 상시 할인",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-29",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-29",
   "title": "트리니티항공, 소방가족 운임 할인→에어프레미아, 기내 콘텐츠 강화",
   "community": false,
   "ai": {
@@ -9604,72 +9662,6 @@
    "board": null,
    "pct": null,
    "price": 400000
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-15",
-  "title": "[항공 레이더] 트리니티항공·대한항공·한진그룹, 연말 나눔·혜택…지역 할인·표창 수상·성금 20억원",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "지역 공항발 항공권 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "우리 동네 할인",
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-15",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-23"
-  ]
- },
- {
-  "at": "2026-12-15",
-  "title": "에어부산 특가 항공권 12월 프로모션(마이리얼트립)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "에어부산 12월 항공권 특가 프로모션",
-   "airlines": [
-    "에어부산"
-   ],
-   "name": "에어부산 12월 특가 항공권",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-15",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
   },
   "diff": []
  }
