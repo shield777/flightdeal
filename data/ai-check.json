@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-30",
+  "title": "대구시, 지역 기업인 ‘항공권 할인·전용 수속’ 지원…대구공항 활성화 박차",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대구 기업인 항공권 할인 지원",
+   "airlines": [
+    "중국동방항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-30",
   "title": "⛳ [ 특가 ] 2027 1월~3월 중국 염성 골프 대한항공 블럭 패키지 ✈️\"캐디팁 빼....",
   "community": true,
   "ai": {
@@ -9574,39 +9603,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-16",
-  "title": "[삼성카드] 중복 할인 을 곁들인 진에어 최대 3만원 할인",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "진에어 항공권 카드 결제 할인",
-   "airlines": [
-    "진에어"
-   ],
-   "name": null,
-   "book": {
-    "from": "2026-12-16",
-    "to": "2026-12-31"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-31"
-  ]
  }
 ]
