@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-30",
+  "title": "이스타항공 기내식 투표 이벤트",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "기내식 투표 이벤트, 운임 할인 아님",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-30",
   "title": "[261230 긴급모객/땡처리 여행정보] [3월 얼리버드 특가 ] 세부 진에어 솔레아 ....",
   "community": true,
   "ai": {
@@ -9557,39 +9586,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-16",
-  "title": "♥️♥️ 제주항공 운임 최대81%할인♥️♥️",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 운임 할인 특가 진행",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": null,
-   "book": {
-    "from": "2026-12-16",
-    "to": "2026-12-22"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 81,
-   "seoul": null,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 81,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-22"
-  ]
  }
 ]
