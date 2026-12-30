@@ -1,6 +1,1686 @@
 {
  "items": [
   {
+   "id": "c:https://cafe.naver.com/20guide/1382|대한항공 x하나투어 라이브 특가 (~12/3)",
+   "kind": "airline",
+   "community": true,
+   "title": "대한항공 x하나투어 라이브 특가 (~12/3)",
+   "desc": "일단 저요♀️ 12월 유류할증료 인하 예정인데 이게 반영된 대한항공 x하나투어 라이브 특가 래요! 왕복 항공 권 최저 20만원부터 전 노선 30%할인에 3만원 할인 쿠폰까지 주더라구요?",
+   "summary": [
+    "일단 저요♀️ 12월 유류할증료 인하 예정인데 이게 반영된 대한항공 x하나투어 라이브 특가 래요! 왕복 항공 권 최저 20만원부터 전 노선 30%할인에 3만원 할인 쿠폰까지 주더라구요?…"
+   ],
+   "link": "https://cafe.naver.com/20guide/1382",
+   "source": "네이버 카페 · 영리치 가이드북",
+   "date": "2026-11-30T23:00:42.843Z",
+   "found": "2026-12-01",
+   "cards": [],
+   "airlines": [
+    "KE",
+    "OZ"
+   ],
+   "countries": [
+    "일본",
+    "필리핀",
+    "미국",
+    "대만",
+    "베트남",
+    "중국"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 200000,
+    "trip": "round"
+   },
+   "query": "대한항공 특가",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "항공권 특가·할인 소식",
+    "airlines": [
+     "대한항공"
+    ],
+    "name": "하나투어 라이브 특가",
+    "book": {
+     "from": null,
+     "to": "2026-12-03"
+    },
+    "board": null,
+    "price": 200000,
+    "trip": "왕복",
+    "pct": 30,
+    "seoul": null,
+    "at": "2026-12-01",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-30T13:01:01.982Z",
+   "lastFound": "2026-12-30",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/loyaltylife/373470|대한항공 할인 이벤트",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 할인 이벤트",
+     "desc": "12월 한달 동안 노선별 할일율 5-10% 해준데요~ 링크 남기오니 필요하신분 살펴보세요~~ https://www.koreanair.com/contents/promotion/list/2026/2027kgskorko?pageNum=1.",
+     "summary": [
+      "12월 한달 동안 노선별 할일율 5-10% 해준데요~ 링크 남기오니 필요하신분 살펴보세요~~ https://www.koreanair.com/contents/promotion/list/2026/2027kgskorko?pageNum=1."
+     ],
+     "link": "https://cafe.naver.com/loyaltylife/373470",
+     "source": "네이버 카페 · [뉴스사사] 뉴스사사 스마트 컨슈머들의 호텔/항공 여행이야기",
+     "date": "2026-12-01T03:00:48.139Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 노선별 운임 할인 이벤트",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 10,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/guamfree/3016561|어제자로 끝난 노랑풍선 타임 특가 대한항공 슈페리어워터파크뷰 499만원 ",
+     "kind": "airline",
+     "community": true,
+     "title": "어제자로 끝난 노랑풍선 타임 특가 대한항공 슈페리어워터파크뷰 499만원 가....",
+     "desc": "",
+     "link": "https://cafe.naver.com/guamfree/3016561",
+     "source": "네이버 카페 · 괌 자유여행 길잡이",
+     "date": "2026-11-26T05:00:54.391Z",
+     "found": "2026-11-26",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 4990000,
+      "trip": "oneway?"
+     },
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "이미 끝난 여행사 패키지 특가",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-26",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/aipromptlab26/669|[게임형 경품] 타자 치면 응모권 5장 — 대한항공 100만원부터 커피 ",
+     "kind": "airline",
+     "community": true,
+     "title": "[게임형 경품] 타자 치면 응모권 5장 — 대한항공 100만원부터 커피 1만원권....",
+     "desc": "",
+     "link": "https://cafe.naver.com/aipromptlab26/669",
+     "source": "네이버 카페 · 짠테크 연구소 - 앱테크·핫딜·절약 꿀정보",
+     "date": "2026-11-27T05:00:45.265Z",
+     "found": "2026-11-27",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 10000,
+      "trip": "oneway?"
+     },
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "게임형 경품 이벤트, 항공권은 경품",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-27",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/whiskycognac/973796|대한항공 스카이샵 11% 모바일 할인 권!!",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 스카이샵 11% 모바일 할인 권!!",
+     "desc": "스카이샵 이용하시는분 달리세요!!!",
+     "link": "https://cafe.naver.com/whiskycognac/973796",
+     "source": "네이버 카페 · 위스키 코냑 클럽",
+     "date": "2026-12-03T09:00:44.304Z",
+     "found": "2026-12-03",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "기내면세점 할인권, 항공권 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-03",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1616|대한항공 필리핀 노선 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 필리핀 노선 할인",
+     "desc": "필리핀광광진흥청 공동 프로모션 | 대한항공.",
+     "summary": [
+      "필리핀광광진흥청 공동 프로모션 | 대한항공."
+     ],
+     "link": "https://cafe.naver.com/airplanetiket/1616",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-12-10T05:00:47.044Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 필리핀 노선 할인 프로모션",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "필리핀광광진흥청 공동 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/sdrscuba/1361|3월 베르데 투어! 대한항공 할인 행사(마닐라)",
+     "kind": "airline",
+     "community": true,
+     "title": "3월 베르데 투어! 대한항공 할인 행사(마닐라)",
+     "desc": "",
+     "link": "https://cafe.naver.com/sdrscuba/1361",
+     "source": "네이버 카페 · 신도림 스킨스쿠버 스쿠버다이빙스킨스쿠버교육투어",
+     "date": "2026-12-10T07:00:44.298Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 마닐라 할인 행사",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "3월 베르데 투어 대한항공 할인 행사",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/joonggonara/412793840|[10월신규,이벤트] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다",
+     "kind": "airline",
+     "community": true,
+     "title": "[10월신규,이벤트] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다이....",
+     "desc": "10만원 이상 구매시 10% 할인 2.",
+     "summary": [
+      "10만원 이상 구매시 10% 할인 2."
+     ],
+     "link": "https://cafe.naver.com/joonggonara/412793840",
+     "source": "네이버 카페 · 중고나라",
+     "date": "2026-12-14T05:00:44.194Z",
+     "found": "2026-12-14",
+     "cards": [],
+     "airlines": [
+      "KE",
+      "OZ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 100000,
+      "trip": "oneway?"
+     },
+     "query": "Ethiopian Airlines 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공기 모형 판매 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-14",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/coffeechoco00/800|12월 대한항공 얼리버드 월요일 11시 시작, 국제선 반값 쿠폰 최대 1",
+     "kind": "airline",
+     "community": true,
+     "title": "12월 대한항공 얼리버드 월요일 11시 시작, 국제선 반값 쿠폰 최대 10만원",
+     "desc": "삿포로·교토 지정 호텔 20% 쿠폰도 같이 열려요. 쿠폰은 선착순이라 월요일 11시 전에 트립닷컴 앱 로그인부터 해두세요. 여러분은 내년 여행지 어디로 정하셨어요? # 대한항공 #얼리버드 # 항공 권 할인 #트립닷컴.",
+     "summary": [
+      "삿포로·교토 지정 호텔 20% 쿠폰도 같이 열려요.",
+      "쿠폰은 선착순이라 월요일 11시 전에 트립닷컴 앱 로그인부터 해두세요.",
+      "여러분은 내년 여행지 어디로 정하셨어요? # 대한항공 #얼리버드 # 항공 권 할인 #트립닷컴."
+     ],
+     "link": "https://cafe.naver.com/coffeechoco00/800",
+     "source": "네이버 카페 · 할인한대",
+     "date": "2026-12-20T03:00:46.548Z",
+     "found": "2026-12-20",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 얼리버드 항공권 할인",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "대한항공 얼리버드",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-20",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1207003|✈️ 대한항공 전 노선 특가 ! 트립닷컴 단독 라이브",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 대한항공 전 노선 특가 ! 트립닷컴 단독 라이브",
+     "desc": "트립닷컴에서 대한항공 전 노선 얼리버드 단독 특가 라이브를 진행한다고 해요! 라이브 일정 - 날짜 : 12월 21일(월) 오전 11시 - 진행 시간 : 단 1시간!",
+     "summary": [
+      "트립닷컴에서 대한항공 전 노선 얼리버드 단독 특가 라이브를 진행한다고 해요! 라이브 일정 - 날짜 : 12월 21일(월) 오전 11시 - 진행 시간 : 단 1시간!…"
+     ],
+     "link": "https://cafe.naver.com/grownman/1207003",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-20T07:00:47.879Z",
+     "found": "2026-12-20",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 전 노선 특가 라이브",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "트립닷컴 단독 라이브 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-20",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/kajas/228972|괌 겨울방학 여행 특가 소식 대한항공 공동 프로모션 확인하세요",
+     "kind": "airline",
+     "community": true,
+     "title": "괌 겨울방학 여행 특가 소식 대한항공 공동 프로모션 확인하세요",
+     "desc": "대한항공 인천~괌 노선이 대상이고 참여 여행사에서는 항공권 특가 와 카드 할인 등 다양한 혜택을 선보이고... 진 에어 와 에어 부산, 에어서울 3사가 2027년 3월 17일 통합 출범을 목표로 절차를 진행하고 있습니다.",
+     "summary": [
+      "대한항공 인천~괌 노선이 대상이고 참여 여행사에서는 항공권 특가 와 카드 할인 등 다양한 혜택을 선보이고...",
+      "진 에어 와 에어 부산, 에어서울 3사가 2027년 3월 17일 통합 출범을 목표로 절차를 진행하고 있습니다."
+     ],
+     "link": "https://cafe.naver.com/kajas/228972",
+     "source": "네이버 카페 · 놀다괌_괌자유여행,괌여행,여행일정공유,리조트정보, 괌한달살기",
+     "date": "2026-12-20T09:00:49.794Z",
+     "found": "2026-12-20",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어서울 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 괌 노선 항공권 특가 프로모션",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "대한항공 공동 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-20",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/thaiinfo/683727|트**컴, 대한항공 얼리버드 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "트**컴, 대한항공 얼리버드 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/thaiinfo/683727",
+     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
+     "date": "2026-12-21T03:01:12.604Z",
+     "found": "2026-12-21",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 얼리버드 특가 소식",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-21",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/yamipapa/12601|대한항공 전노선 특가 라이브",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 전노선 특가 라이브",
+     "desc": "https://kr.trip.com/sale/w/mj1iqfayjdyq81fk/26winterbrandingke.html?locale=ko-KR&transparentBar=1&wkp=1&d=2026122110.",
+     "summary": [
+      "https://kr.trip.com/sale/w/mj1iqfayjdyq81fk/26winterbrandingke.html?locale=ko-KR&transparentBar=1&wkp=1&d=2026122110."
+     ],
+     "link": "https://cafe.naver.com/yamipapa/12601",
+     "source": "네이버 카페 · 야미파파놀이터",
+     "date": "2026-12-21T03:01:12.604Z",
+     "found": "2026-12-21",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "대한항공 전노선 특가 라이브",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "전노선 특가 라이브",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-21",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/hawaiiphoto/1625856|✈️트립닷컴 X 대한항공 전노선 단독 특가 ! 놓치면 후회할 대박 찬스!",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️트립닷컴 X 대한항공 전노선 단독 특가 ! 놓치면 후회할 대박 찬스!",
+     "desc": "※ 모든 쿠폰은 한정 수량으로 조기 소진될 수 있어요. #트립닷컴 # 대한항공 #트립닷컴 대한항공 #트립닷컴 항공 권 #트립닷컴할인이벤트 # 대한항공특가 #하와이 항공 권이벤트 #하와이 항공 권할인.",
+     "summary": [
+      "※ 모든 쿠폰은 한정 수량으로 조기 소진될 수 있어요.",
+      "#트립닷컴 # 대한항공 #트립닷컴 대한항공 #트립닷컴 항공 권 #트립닷컴할인이벤트 # 대한항공특가 #하와이 항공 권이벤트 #하와이 항공 권할인."
+     ],
+     "link": "https://cafe.naver.com/hawaiiphoto/1625856",
+     "source": "네이버 카페 · 포에버 하와이 ( 하와이 자유여행 & 하와이 신혼여행은 여기! )",
+     "date": "2026-12-21T09:00:48.175Z",
+     "found": "2026-12-21",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "미국"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "트립닷컴×대한항공 전노선 항공권 특가",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "트립닷컴 X 대한항공 전노선 단독 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-21",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/tourngoodmans/198593|[261224 긴급모객/땡처리 여행정보] 대한항공 타고 떠나는 완벽한 대",
+     "kind": "airline",
+     "community": true,
+     "title": "[261224 긴급모객/땡처리 여행정보] 대한항공 타고 떠나는 완벽한 대만 3박 4....",
+     "desc": "1월 22일(금) 출발 , 3석 특가 1,099,000원 1월 28일(목) 출발 , 5석 특가 1,099,000원 쇼핑 부담은 덜고, 대만의 낭만과 미식은 가득 채웠습니다!",
+     "summary": [
+      "1월 22일(금) 출발 , 3석 특가 1,099,000원 1월 28일(목) 출발 , 5석 특가 1,099,000원 쇼핑 부담은 덜고, 대만의 낭만과 미식은 가득 채웠습니다!…"
+     ],
+     "link": "https://cafe.naver.com/tourngoodmans/198593",
+     "source": "네이버 카페 · 여행과좋은사람들",
+     "date": "2026-12-24T00:57:04.042Z",
+     "found": "2026-12-24",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "대만"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 1099000,
+      "trip": "oneway?"
+     },
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "패키지 상품 땡처리 모객",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-24",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/loyaltylife/378929|대한항공 합병 후 할인 기사도 있네요 ㅎ",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 합병 후 할인 기사도 있네요 ㅎ",
+     "desc": "EC%9B%90-%EC%8B%BC-%EC%9A%B4%EC%9E%84-%EC%8B%A0%EC%84%A4/ar-AA2kd0Vu?ocid=socialshare 오 저렴해진 항공 권도 나오긴 하나 보네요 ㅎ 설마 일시적으로만 하는 눈가리기용은 아니겟죠 ㅠ.",
+     "summary": [
+      "EC%9B%90-%EC%8B%BC-%EC%9A%B4%EC%9E%84-%EC%8B%A0%EC%84%A4/ar-AA2kd0Vu?ocid=socialshare 오 저렴해진 항공 권도 나오긴 하나 보네요 ㅎ 설마 일시적으로만 하는 눈가리…"
+     ],
+     "link": "https://cafe.naver.com/loyaltylife/378929",
+     "source": "네이버 카페 · [뉴스사사] 뉴스사사 스마트 컨슈머들의 호텔/항공 여행이야기",
+     "date": "2026-12-24T00:57:04.042Z",
+     "found": "2026-12-24",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "합병 후 할인 기사 소감 공유",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-24",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/momsolleh/939971|대한항공 이스탄불 특가 !",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 이스탄불 특가 !",
+     "desc": "내년 봄~ 가을 까지 성수기 이스탄불 비즈니스 항공 권이 280만원에 떴네요. 대한 항공 이요. 내년 8월 그리스 여행 일정으로 이스탄불 비즈니스 항공 권을 400만원에 한 달전 에 예약했거든요.",
+     "summary": [
+      "내년 봄~ 가을 까지 성수기 이스탄불 비즈니스 항공 권이 280만원에 떴네요.",
+      "내년 8월 그리스 여행 일정으로 이스탄불 비즈니스 항공 권을 400만원에 한 달전 에 예약했거든요."
+     ],
+     "link": "https://cafe.naver.com/momsolleh/939971",
+     "source": "네이버 카페 · 체크인유럽#유럽여행,스위스,스페인,이탈리아,프랑스,영국,터키",
+     "date": "2026-12-30T13:01:01.982Z",
+     "found": "2026-12-30",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 2800000,
+      "trip": "oneway?"
+     },
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "개인 예약 가격 공유",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-30",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1166|[ 대한항공 ] 니가타현 제휴 프로모션 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 대한항공 ] 니가타현 제휴 프로모션 !",
+     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1166",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-20T07:00:41.100Z",
+     "found": "2026-11-20",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 프로모션",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공사 제휴 프로모션, 운임할인 불명확",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": "니가타현 제휴 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-20",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/guamsaipanstory/76911|대한항공 이벤트 당첨자 발표!!",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 이벤트 당첨자 발표!!",
+     "desc": "이거 응모하셨던 분 계신가요??? 오늘 당첨자 발표했어요!! 근데요~~ ??",
+     "summary": [
+      "이거 응모하셨던 분 계신가요??? 오늘 당첨자 발표했어요!! 근데요~~ ??…"
+     ],
+     "link": "https://cafe.naver.com/guamsaipanstory/76911",
+     "source": "네이버 카페 · 괌사이판스토리",
+     "date": "2026-11-23T13:00:43.384Z",
+     "found": "2026-11-23",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "에어서울 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "이벤트 당첨자 발표 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-23",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/joonggonara/446492797|[2월신규, 이벤트 ] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,",
+     "kind": "airline",
+     "community": true,
+     "title": "[2월신규, 이벤트 ] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다이....",
+     "desc": "",
+     "link": "https://cafe.naver.com/joonggonara/446492797",
+     "source": "네이버 카페 · 중고나라",
+     "date": "2026-11-25T07:00:45.156Z",
+     "found": "2026-11-25",
+     "cards": [],
+     "airlines": [
+      "KE",
+      "OZ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "Ethiopian Airlines 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공기 모형 판매 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-25",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/bravokids/16227|대한항공 | 제트밴더 출시 이벤트",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 | 제트밴더 출시 이벤트",
+     "desc": "연구소장입니다 (1) Instagram \" \" \" 대한항공 과 헬로카봇의 콜라보 제품이 곧 출시됩니다.",
+     "summary": [
+      "연구소장입니다 (1) Instagram \" \" \" 대한항공 과 헬로카봇의 콜라보 제품이 곧 출시됩니다."
+     ],
+     "link": "https://cafe.naver.com/bravokids/16227",
+     "source": "네이버 카페 · 초이락프렌즈",
+     "date": "2026-12-01T07:00:42.978Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공사 콜라보 상품 출시 이벤트",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/whiskycognac/973026|대한항공 스카이샵 bmw쿠폰 및 적용 가능 바틀(발베니21년 / 부나하벤",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 스카이샵 bmw쿠폰 및 적용 가능 바틀(발베니21년 / 부나하벤18년 / ....",
+     "desc": "",
+     "link": "https://cafe.naver.com/whiskycognac/973026",
+     "source": "네이버 카페 · 위스키 코냑 클럽",
+     "date": "2026-12-01T21:00:43.128Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "면세점 쿠폰·위스키 구매 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/cafebeautyup/185773|대한항공할인 국민카드 대한항공 비교하다가 튀르키예 고른 이유",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공할인 국민카드 대한항공 비교하다가 튀르키예 고른 이유",
+     "desc": "대한항공할인 기준으로 항공 권부터 따로 맞출지, 항공 편과 일정을 묶은 상품으로 볼지 고민했거든요.",
+     "summary": [
+      "대한항공할인 기준으로 항공 권부터 따로 맞출지, 항공 편과 일정을 묶은 상품으로 볼지 고민했거든요."
+     ],
+     "link": "https://cafe.naver.com/cafebeautyup/185773",
+     "source": "네이버 카페 · 강남맘 모여라 (강남맘 강남엄마 모임)",
+     "date": "2026-12-02T05:00:43.340Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "카드 할인 비교·여행 상품 고민 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/tourngoodmans/198479|[261210 긴급모객/땡처리 여행정보] 대한항공 X고품격큐슈 최저가 7",
+     "kind": "airline",
+     "community": true,
+     "title": "[261210 긴급모객/땡처리 여행정보] 대한항공 X고품격큐슈 최저가 749~부터!!!!....",
+     "desc": "왕복 대한항공 탑승(왕복 기내식 제공) 전일 4성급 호텔 (온천호텔+월드체인호텔) 무제한 샤브샤브... 후쿠오카/유후인/벳부 4일(럭셔리 온천호텔+월드체인호텔+5대특식) 선착순 특가 ! 지금 바로 문의 주세요.",
+     "summary": [
+      "왕복 대한항공 탑승(왕복 기내식 제공) 전일 4성급 호텔 (온천호텔+월드체인호텔) 무제한 샤브샤브...",
+      "후쿠오카/유후인/벳부 4일(럭셔리 온천호텔+월드체인호텔+5대특식) 선착순 특가 ! 지금 바로 문의 주세요."
+     ],
+     "link": "https://cafe.naver.com/tourngoodmans/198479",
+     "source": "네이버 카페 · 여행과좋은사람들",
+     "date": "2026-12-10T03:00:47.127Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "패키지 여행 상품 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/hexenyang/77097|[ 대한항공 ] 기프트카드 응모 이벤트 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 대한항공 ] 기프트카드 응모 이벤트 !",
+     "desc": "대한항공 기프트카드 응모 이벤트 입니다 응모기간 : 12.10~27.1.31 https://www.koreanair.com/contents/promotion/list/2026/phl2026 당첨인원 100명이라 안될것 같지만 계속하다보면 한번은 주더라고요!",
+     "summary": [
+      "대한항공 기프트카드 응모 이벤트 입니다 응모기간 : 12.10~27.1.31 https://www.koreanair.com/contents/promotion/list/2026/phl2026 당첨인원 100명이라 안될것 같지만 계속…"
+     ],
+     "link": "https://cafe.naver.com/hexenyang/77097",
+     "source": "네이버 카페 · [Loyal Travel Club : LTC]쉬운 호텔/항공/여행/면세/쇼핑 꿀팁",
+     "date": "2026-12-10T03:00:47.127Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권 운임 할인 아닌 기프트카드 응모 이벤트",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/ipfc/61219|대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유",
+     "desc": "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유 ※ 제휴 링크가 들어간 광고 글이에요.",
+     "summary": [
+      "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유 ※ 제휴 링크가 들어간 광고 글이에요."
+     ],
+     "link": "https://cafe.naver.com/ipfc/61219",
+     "source": "네이버 카페 · 불법사채,불법추심,일수,대출중계수수료 피해해결 컨설팅 전문",
+     "date": "2026-12-10T07:00:44.298Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "여행사 패키지 광고 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/yamipapa/11537|제페니칸 할인 _ 대한항공 예약자",
+     "kind": "airline",
+     "community": true,
+     "title": "제페니칸 할인 _ 대한항공 예약자",
+     "desc": "15프로 할인 을 최대 1만엔까지 적용해주죠.",
+     "summary": [
+      "15프로 할인 을 최대 1만엔까지 적용해주죠."
+     ],
+     "link": "https://cafe.naver.com/yamipapa/11537",
+     "source": "네이버 카페 · 야미파파놀이터",
+     "date": "2026-12-12T11:59:58.022Z",
+     "found": "2026-12-12",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권 운임 할인 아닌 부가 혜택",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/whiskycognac/978830|대한항공 스카이샵 글렌모렌지 시그넷 2병 할인 조합 (병당 체감가 12만",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 스카이샵 글렌모렌지 시그넷 2병 할인 조합 (병당 체감가 12만원대....",
+     "desc": "비교하다가 대한항공 스카이샵에서 시그넷 가격이 괜찮게 나와 할인 조합 공유드립니다.",
+     "summary": [
+      "비교하다가 대한항공 스카이샵에서 시그넷 가격이 괜찮게 나와 할인 조합 공유드립니다."
+     ],
+     "link": "https://cafe.naver.com/whiskycognac/978830",
+     "source": "네이버 카페 · 위스키 코냑 클럽",
+     "date": "2026-12-13T13:00:43.835Z",
+     "found": "2026-12-13",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "기내면세점 위스키 할인 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-13",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/flytogether/24341|[12월신규, 연말 세일 ]아시아나,대한항공,항공기,여객기,비행기,다이캐",
+     "kind": "airline",
+     "community": true,
+     "title": "[12월신규, 연말 세일 ]아시아나,대한항공,항공기,여객기,비행기,다이캐스트,....",
+     "desc": "",
+     "link": "https://cafe.naver.com/flytogether/24341",
+     "source": "네이버 카페 · :::에비에이션 넷//비행기에 관한 그 모든 것:::",
+     "date": "2026-12-14T05:00:44.194Z",
+     "found": "2026-12-14",
+     "cards": [],
+     "airlines": [
+      "KE",
+      "OZ"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "Ethiopian Airlines 세일",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공기 다이캐스트 등 굿즈 판매",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-14",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/sheiszzz/1236758|대한항공 대비 온라인 PT영상 모의 면접 무료 피드백 이벤트 (6차)",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 대비 온라인 PT영상 모의 면접 무료 피드백 이벤트 (6차)",
+     "desc": "# 이벤트 참여 조건# 1. 국내 승무원 talk-> 대한항공 지원자 게시판 게시글 3개, 댓글 5개 ( 이벤트 온에어 이후 활동만 유효) 2. 위 조건을 모두 충족 후, 마지막에 해당 이벤트 게시글 댓글로 [참여 완료] 남겨주세요.",
+     "summary": [
+      "# 이벤트 참여 조건# 1.",
+      "국내 승무원 talk-> 대한항공 지원자 게시판 게시글 3개, 댓글 5개 ( 이벤트 온에어 이후 활동만 유효) 2.",
+      "위 조건을 모두 충족 후, 마지막에 해당 이벤트 게시글 댓글로 [참여 완료] 남겨주세요."
+     ],
+     "link": "https://cafe.naver.com/sheiszzz/1236758",
+     "source": "네이버 카페 · 전현차스튜어디스&승무원★대한항공/아시아나채용/외항사/지상직",
+     "date": "2026-12-14T07:00:50.034Z",
+     "found": "2026-12-14",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "승무원 면접 이벤트, 항공권 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-14",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/onepieceholicplus/6264483|[한달 40만원 살기] 스타벅스 굿딜 할인 / 컬쳐랜드 상테크 / 대한항",
+     "kind": "airline",
+     "community": true,
+     "title": "[한달 40만원 살기] 스타벅스 굿딜 할인 / 컬쳐랜드 상테크 / 대한항공 1주 / ....",
+     "desc": "",
+     "link": "https://cafe.naver.com/onepieceholicplus/6264483",
+     "source": "네이버 카페 · 월급쟁이 재테크 연구 (예금,적금,절약,보험,주식,ETF,부동산)",
+     "date": "2026-12-16T13:01:08.548Z",
+     "found": "2026-12-16",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 400000,
+      "trip": "oneway?"
+     },
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "스타벅스·상테크 등 생활 할인 모음",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/tourngoodmans/198544|[261217 긴급모객/땡처리 여행정보] 대한항공 직항 동유럽 3국 9일",
+     "kind": "airline",
+     "community": true,
+     "title": "[261217 긴급모객/땡처리 여행정보] 대한항공 직항 동유럽 3국 9일이 1,999,000원....",
+     "desc": "",
+     "link": "https://cafe.naver.com/tourngoodmans/198544",
+     "source": "네이버 카페 · 여행과좋은사람들",
+     "date": "2026-12-17T08:56:59.050Z",
+     "found": "2026-12-17",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 1999000,
+      "trip": "oneway?"
+     },
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "패키지 여행 상품 모객 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/postmore/116244|대한항공 인스타 팔로우 댓글 이벤트 -5만외식상품권100명",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 인스타 팔로우 댓글 이벤트 -5만외식상품권100명",
+     "desc": "https://www.instagram.com/p/DhHomn-jQlr/?fqnt=aThyMzNnamN1cW1n \" & \" \" 팔로우 하시고 2027 새로운 도전과 계획 댓글 쓰심 됩니다.",
+     "summary": [
+      "https://www.instagram.com/p/DhHomn-jQlr/?fqnt=aThyMzNnamN1cW1n \" & \" \" 팔로우 하시고 2027 새로운 도전과 계획 댓글 쓰심 됩니다."
+     ],
+     "link": "https://cafe.naver.com/postmore/116244",
+     "source": "네이버 카페 · 꿀 통",
+     "date": "2026-12-19T07:00:48.509Z",
+     "found": "2026-12-19",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "항공권 아닌 외식상품권 이벤트",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-19",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/macaunoblesse/247922|1월 대한항공 국제선 유류할증료 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "1월 대한항공 국제선 유류할증료 할인",
+     "desc": "1월 대한항공 국제선 유류할증료 할인 이면 1월달에 예약하는게 좋을까요.",
+     "summary": [
+      "1월 대한항공 국제선 유류할증료 할인 이면 1월달에 예약하는게 좋을까요."
+     ],
+     "link": "https://cafe.naver.com/macaunoblesse/247922",
+     "source": "네이버 카페 · 마카오 노블레스",
+     "date": "2026-12-20T12:55:17.569Z",
+     "found": "2026-12-20",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "유류할증료 인하 문의, 운임 특가 아님",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-20",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/onepieceholicplus/6268886|대한항공 ) 댓글 이벤트 /100명추첨",
+     "kind": "airline",
+     "community": true,
+     "title": "대한항공 ) 댓글 이벤트 /100명추첨",
+     "desc": "",
+     "link": "https://cafe.naver.com/onepieceholicplus/6268886",
+     "source": "네이버 카페 · 월급쟁이 재테크 연구 (예금,적금,절약,보험,주식,ETF,부동산)",
+     "date": "2026-12-21T05:01:08.447Z",
+     "found": "2026-12-21",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 이벤트",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "댓글 이벤트 추첨, 운임 할인 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-21",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/tourngoodmans/198574|[261223 긴급모객/땡처리 여행정보] [5/1 황금연휴 출발확정] 대",
+     "kind": "airline",
+     "community": true,
+     "title": "[261223 긴급모객/땡처리 여행정보] [5/1 황금연휴 출발확정] 대한항공 X 알펜....",
+     "desc": "항공 좌석 확보가 더욱 어려울 것으로 예상되는 가운데, 스케줄 및 출발이 모두 확정된 알펜루트 출발일을 소개합니다!",
+     "summary": [
+      "항공 좌석 확보가 더욱 어려울 것으로 예상되는 가운데, 스케줄 및 출발이 모두 확정된 알펜루트 출발일을 소개합니다!…"
+     ],
+     "link": "https://cafe.naver.com/tourngoodmans/198574",
+     "source": "네이버 카페 · 여행과좋은사람들",
+     "date": "2026-12-23T00:49:03.479Z",
+     "found": "2026-12-23",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "패키지 상품 모객 글",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-23",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/phmomstory/5220041|다낭 대한항공 3월출발 노팁노옵션 특가 !!",
+     "kind": "airline",
+     "community": true,
+     "title": "다낭 대한항공 3월출발 노팁노옵션 특가 !!",
+     "desc": "⚠️ 대한항공 다낭 3월출발~~ 노팁 노옵션 499~~ 스팟 특가 ⚠️⚠️⚠️ 대한항공 A321-NEO (182석) 3... FSC 항공 /위탁 23KG ➡️3/7, 8, 14, 15 출발 대한항공 노팁/ 노옵션 499 망설이는 순간 마감됩니다 !!",
+     "summary": [
+      "⚠️ 대한항공 다낭 3월출발~~ 노팁 노옵션 499~~ 스팟 특가 ⚠️⚠️⚠️ 대한항공 A321-NEO (182석) 3...",
+      "FSC 항공 /위탁 23KG ➡️3/7, 8, 14, 15 출발 대한항공 노팁/ 노옵션 499 망설이는 순간 마감됩니다 !!…"
+     ],
+     "link": "https://cafe.naver.com/phmomstory/5220041",
+     "source": "네이버 카페 · 포항맘 놀이터",
+     "date": "2026-12-24T07:00:50.044Z",
+     "found": "2026-12-24",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "패키지 상품 특가로 보임",
+      "airlines": [
+       "대한항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-24",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/golmarket/13235756|⛳ [ 특가 ] 2027 1월~3월 중국 염성 골프 대한항공 블럭 패키지",
+     "kind": "airline",
+     "community": true,
+     "title": "⛳ [ 특가 ] 2027 1월~3월 중국 염성 골프 대한항공 블럭 패키지 ✈️\"캐디팁 빼....",
+     "desc": "⛳ [ 특가 ] 2027 1월~3월 중국 염성 골프 대한항공 블럭 패키지 ✈️ \"캐디팁 빼고 올포함!",
+     "summary": [
+      "⛳ [ 특가 ] 2027 1월~3월 중국 염성 골프 대한항공 블럭 패키지 ✈️ \"캐디팁 빼고 올포함!…"
+     ],
+     "link": "https://cafe.naver.com/golmarket/13235756",
+     "source": "네이버 카페 · 골마켓 | 골프 대표 카페 |",
+     "date": "2026-12-30T03:01:15.918Z",
+     "found": "2026-12-30",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [
+      "중국"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "대한항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "골프 패키지 상품, 항공권은 곁가지",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-30",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/tourngoodmans/198648|[261230 긴급모객/땡처리 여행정보] 대한항공 장사/장가계 [10만원",
+     "kind": "airline",
+     "community": true,
+     "title": "[261230 긴급모객/땡처리 여행정보] 대한항공 장사/장가계 [10만원 즉시 할인 ], ....",
+     "desc": "",
+     "link": "https://cafe.naver.com/tourngoodmans/198648",
+     "source": "네이버 카페 · 여행과좋은사람들",
+     "date": "2026-12-30T09:00:53.242Z",
+     "found": "2026-12-30",
+     "cards": [],
+     "airlines": [
+      "KE"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 100000,
+      "trip": "oneway?"
+     },
+     "query": "대한항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "패키지 여행 땡처리, 항공권 할인 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-30",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c:https://cafe.naver.com/sunlee1350/91|트리니티항공 국제선 특가 , 파리·바르셀로나 직항 편도 40만 원대부터!",
+   "kind": "airline",
+   "community": true,
+   "title": "트리니티항공 국제선 특가 , 파리·바르셀로나 직항 편도 40만 원대부터! 예....",
+   "desc": "트리니티항공 국제선 특가 행사가 2027년 1월 3일까지 진행된다. 파리·바르셀로나 직항은 편도 40만 원대, 다낭·푸꾸옥은 편도 10만 원대부터 판매된다. 매일 오전 11시 선착순 10% 할인쿠폰도 12월 31일까지 제공된다.",
+   "summary": [
+    "트리니티항공 국제선 특가 행사가 2027년 1월 3일까지 진행된다.",
+    "파리·바르셀로나 직항은 편도 40만 원대, 다낭·푸꾸옥은 편도 10만 원대부터 판매된다.",
+    "매일 오전 11시 선착순 10% 할인쿠폰도 12월 31일까지 제공된다."
+   ],
+   "link": "https://cafe.naver.com/sunlee1350/91",
+   "source": "네이버 카페 · 여행가이드트립로그",
+   "date": "2026-12-30T13:01:01.982Z",
+   "found": "2026-12-30",
+   "cards": [],
+   "airlines": [
+    "TW"
+   ],
+   "countries": [
+    "베트남",
+    "태국"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 100000,
+    "trip": "oneway"
+   },
+   "query": "트리니티항공 특가",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "트리니티항공 국제선 특가 판매",
+    "airlines": [
+     "트리니티항공"
+    ],
+    "name": "트리니티항공 국제선 특가",
+    "book": {
+     "from": null,
+     "to": "2027-01-03"
+    },
+    "board": null,
+    "price": 100000,
+    "trip": "편도",
+    "pct": null,
+    "seoul": null,
+    "at": "2026-12-30",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-30T13:01:01.982Z",
+   "lastFound": "2026-12-30",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/yamipapa/13308|트리니티항공 얼리버드 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "트리니티항공 얼리버드 특가",
+     "desc": "https://kr.trip.com/sale/w/tohcpwz8pbucm15l/26winterbrandingtw.html?locale=ko-KR&transparentBar=1&wkp=1&curr=KRW.",
+     "summary": [
+      "https://kr.trip.com/sale/w/tohcpwz8pbucm15l/26winterbrandingtw.html?locale=ko-KR&transparentBar=1&wkp=1&curr=KRW."
+     ],
+     "link": "https://cafe.naver.com/yamipapa/13308",
+     "source": "네이버 카페 · 야미파파놀이터",
+     "date": "2026-12-27T00:10:40.587Z",
+     "found": "2026-12-27",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "트리니티항공 얼리버드 특가 소식",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-27",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/golfdcclub/1526859|태국 골프여행 성수기 긴급 특가 ｜ 트리니티항공 취소좌석 방콕·파타야·카",
+     "kind": "airline",
+     "community": true,
+     "title": "태국 골프여행 성수기 긴급 특가 ｜ 트리니티항공 취소좌석 방콕·파타야·카....",
+     "desc": "",
+     "link": "https://cafe.naver.com/golfdcclub/1526859",
+     "source": "네이버 카페 · 골프몬 공식까페 [골프조인동호회,국내외골프부킹,골프정보]",
+     "date": "2026-12-21T13:00:52.432Z",
+     "found": "2026-12-21",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "태국"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": false,
+      "why": "골프여행 상품 특가, 항공권 중심 아님",
+      "airlines": [],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-21",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
    "id": "c:https://cafe.naver.com/warcraftgamemap/3537919|이스타항공 얼리버드 특가 !",
    "kind": "airline",
    "community": true,
@@ -1251,1510 +2931,6 @@
       "v": 2,
       "promo": false,
       "why": "기내식 투표 이벤트, 운임 할인 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-30",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
-  },
-  {
-   "id": "c:https://cafe.naver.com/20guide/1382|대한항공 x하나투어 라이브 특가 (~12/3)",
-   "kind": "airline",
-   "community": true,
-   "title": "대한항공 x하나투어 라이브 특가 (~12/3)",
-   "desc": "일단 저요♀️ 12월 유류할증료 인하 예정인데 이게 반영된 대한항공 x하나투어 라이브 특가 래요! 왕복 항공 권 최저 20만원부터 전 노선 30%할인에 3만원 할인 쿠폰까지 주더라구요?",
-   "summary": [
-    "일단 저요♀️ 12월 유류할증료 인하 예정인데 이게 반영된 대한항공 x하나투어 라이브 특가 래요! 왕복 항공 권 최저 20만원부터 전 노선 30%할인에 3만원 할인 쿠폰까지 주더라구요?…"
-   ],
-   "link": "https://cafe.naver.com/20guide/1382",
-   "source": "네이버 카페 · 영리치 가이드북",
-   "date": "2026-11-30T23:00:42.843Z",
-   "found": "2026-12-01",
-   "cards": [],
-   "airlines": [
-    "KE",
-    "OZ"
-   ],
-   "countries": [
-    "일본",
-    "필리핀",
-    "미국",
-    "대만",
-    "베트남",
-    "중국"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 200000,
-    "trip": "round"
-   },
-   "query": "대한항공 특가",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "항공권 특가·할인 소식",
-    "airlines": [
-     "대한항공"
-    ],
-    "name": "하나투어 라이브 특가",
-    "book": {
-     "from": null,
-     "to": "2026-12-03"
-    },
-    "board": null,
-    "price": 200000,
-    "trip": "왕복",
-    "pct": 30,
-    "seoul": null,
-    "at": "2026-12-01",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-30T09:00:53.242Z",
-   "lastFound": "2026-12-30",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/loyaltylife/373470|대한항공 할인 이벤트",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 할인 이벤트",
-     "desc": "12월 한달 동안 노선별 할일율 5-10% 해준데요~ 링크 남기오니 필요하신분 살펴보세요~~ https://www.koreanair.com/contents/promotion/list/2026/2027kgskorko?pageNum=1.",
-     "summary": [
-      "12월 한달 동안 노선별 할일율 5-10% 해준데요~ 링크 남기오니 필요하신분 살펴보세요~~ https://www.koreanair.com/contents/promotion/list/2026/2027kgskorko?pageNum=1."
-     ],
-     "link": "https://cafe.naver.com/loyaltylife/373470",
-     "source": "네이버 카페 · [뉴스사사] 뉴스사사 스마트 컨슈머들의 호텔/항공 여행이야기",
-     "date": "2026-12-01T03:00:48.139Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 노선별 운임 할인 이벤트",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 10,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/guamfree/3016561|어제자로 끝난 노랑풍선 타임 특가 대한항공 슈페리어워터파크뷰 499만원 ",
-     "kind": "airline",
-     "community": true,
-     "title": "어제자로 끝난 노랑풍선 타임 특가 대한항공 슈페리어워터파크뷰 499만원 가....",
-     "desc": "",
-     "link": "https://cafe.naver.com/guamfree/3016561",
-     "source": "네이버 카페 · 괌 자유여행 길잡이",
-     "date": "2026-11-26T05:00:54.391Z",
-     "found": "2026-11-26",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 4990000,
-      "trip": "oneway?"
-     },
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "이미 끝난 여행사 패키지 특가",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-26",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/aipromptlab26/669|[게임형 경품] 타자 치면 응모권 5장 — 대한항공 100만원부터 커피 ",
-     "kind": "airline",
-     "community": true,
-     "title": "[게임형 경품] 타자 치면 응모권 5장 — 대한항공 100만원부터 커피 1만원권....",
-     "desc": "",
-     "link": "https://cafe.naver.com/aipromptlab26/669",
-     "source": "네이버 카페 · 짠테크 연구소 - 앱테크·핫딜·절약 꿀정보",
-     "date": "2026-11-27T05:00:45.265Z",
-     "found": "2026-11-27",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 10000,
-      "trip": "oneway?"
-     },
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "게임형 경품 이벤트, 항공권은 경품",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-27",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/whiskycognac/973796|대한항공 스카이샵 11% 모바일 할인 권!!",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 스카이샵 11% 모바일 할인 권!!",
-     "desc": "스카이샵 이용하시는분 달리세요!!!",
-     "link": "https://cafe.naver.com/whiskycognac/973796",
-     "source": "네이버 카페 · 위스키 코냑 클럽",
-     "date": "2026-12-03T09:00:44.304Z",
-     "found": "2026-12-03",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "기내면세점 할인권, 항공권 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-03",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1616|대한항공 필리핀 노선 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 필리핀 노선 할인",
-     "desc": "필리핀광광진흥청 공동 프로모션 | 대한항공.",
-     "summary": [
-      "필리핀광광진흥청 공동 프로모션 | 대한항공."
-     ],
-     "link": "https://cafe.naver.com/airplanetiket/1616",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-12-10T05:00:47.044Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 필리핀 노선 할인 프로모션",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "필리핀광광진흥청 공동 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/sdrscuba/1361|3월 베르데 투어! 대한항공 할인 행사(마닐라)",
-     "kind": "airline",
-     "community": true,
-     "title": "3월 베르데 투어! 대한항공 할인 행사(마닐라)",
-     "desc": "",
-     "link": "https://cafe.naver.com/sdrscuba/1361",
-     "source": "네이버 카페 · 신도림 스킨스쿠버 스쿠버다이빙스킨스쿠버교육투어",
-     "date": "2026-12-10T07:00:44.298Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 마닐라 할인 행사",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "3월 베르데 투어 대한항공 할인 행사",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/joonggonara/412793840|[10월신규,이벤트] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다",
-     "kind": "airline",
-     "community": true,
-     "title": "[10월신규,이벤트] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다이....",
-     "desc": "10만원 이상 구매시 10% 할인 2.",
-     "summary": [
-      "10만원 이상 구매시 10% 할인 2."
-     ],
-     "link": "https://cafe.naver.com/joonggonara/412793840",
-     "source": "네이버 카페 · 중고나라",
-     "date": "2026-12-14T05:00:44.194Z",
-     "found": "2026-12-14",
-     "cards": [],
-     "airlines": [
-      "KE",
-      "OZ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 100000,
-      "trip": "oneway?"
-     },
-     "query": "Ethiopian Airlines 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공기 모형 판매 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-14",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/coffeechoco00/800|12월 대한항공 얼리버드 월요일 11시 시작, 국제선 반값 쿠폰 최대 1",
-     "kind": "airline",
-     "community": true,
-     "title": "12월 대한항공 얼리버드 월요일 11시 시작, 국제선 반값 쿠폰 최대 10만원",
-     "desc": "삿포로·교토 지정 호텔 20% 쿠폰도 같이 열려요. 쿠폰은 선착순이라 월요일 11시 전에 트립닷컴 앱 로그인부터 해두세요. 여러분은 내년 여행지 어디로 정하셨어요? # 대한항공 #얼리버드 # 항공 권 할인 #트립닷컴.",
-     "summary": [
-      "삿포로·교토 지정 호텔 20% 쿠폰도 같이 열려요.",
-      "쿠폰은 선착순이라 월요일 11시 전에 트립닷컴 앱 로그인부터 해두세요.",
-      "여러분은 내년 여행지 어디로 정하셨어요? # 대한항공 #얼리버드 # 항공 권 할인 #트립닷컴."
-     ],
-     "link": "https://cafe.naver.com/coffeechoco00/800",
-     "source": "네이버 카페 · 할인한대",
-     "date": "2026-12-20T03:00:46.548Z",
-     "found": "2026-12-20",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 얼리버드 항공권 할인",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "대한항공 얼리버드",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-20",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1207003|✈️ 대한항공 전 노선 특가 ! 트립닷컴 단독 라이브",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 대한항공 전 노선 특가 ! 트립닷컴 단독 라이브",
-     "desc": "트립닷컴에서 대한항공 전 노선 얼리버드 단독 특가 라이브를 진행한다고 해요! 라이브 일정 - 날짜 : 12월 21일(월) 오전 11시 - 진행 시간 : 단 1시간!",
-     "summary": [
-      "트립닷컴에서 대한항공 전 노선 얼리버드 단독 특가 라이브를 진행한다고 해요! 라이브 일정 - 날짜 : 12월 21일(월) 오전 11시 - 진행 시간 : 단 1시간!…"
-     ],
-     "link": "https://cafe.naver.com/grownman/1207003",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-20T07:00:47.879Z",
-     "found": "2026-12-20",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 전 노선 특가 라이브",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "트립닷컴 단독 라이브 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-20",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/kajas/228972|괌 겨울방학 여행 특가 소식 대한항공 공동 프로모션 확인하세요",
-     "kind": "airline",
-     "community": true,
-     "title": "괌 겨울방학 여행 특가 소식 대한항공 공동 프로모션 확인하세요",
-     "desc": "대한항공 인천~괌 노선이 대상이고 참여 여행사에서는 항공권 특가 와 카드 할인 등 다양한 혜택을 선보이고... 진 에어 와 에어 부산, 에어서울 3사가 2027년 3월 17일 통합 출범을 목표로 절차를 진행하고 있습니다.",
-     "summary": [
-      "대한항공 인천~괌 노선이 대상이고 참여 여행사에서는 항공권 특가 와 카드 할인 등 다양한 혜택을 선보이고...",
-      "진 에어 와 에어 부산, 에어서울 3사가 2027년 3월 17일 통합 출범을 목표로 절차를 진행하고 있습니다."
-     ],
-     "link": "https://cafe.naver.com/kajas/228972",
-     "source": "네이버 카페 · 놀다괌_괌자유여행,괌여행,여행일정공유,리조트정보, 괌한달살기",
-     "date": "2026-12-20T09:00:49.794Z",
-     "found": "2026-12-20",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 괌 노선 항공권 특가 프로모션",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "대한항공 공동 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-20",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/thaiinfo/683727|트**컴, 대한항공 얼리버드 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "트**컴, 대한항공 얼리버드 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/thaiinfo/683727",
-     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
-     "date": "2026-12-21T03:01:12.604Z",
-     "found": "2026-12-21",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 얼리버드 특가 소식",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-21",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/yamipapa/12601|대한항공 전노선 특가 라이브",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 전노선 특가 라이브",
-     "desc": "https://kr.trip.com/sale/w/mj1iqfayjdyq81fk/26winterbrandingke.html?locale=ko-KR&transparentBar=1&wkp=1&d=2026122110.",
-     "summary": [
-      "https://kr.trip.com/sale/w/mj1iqfayjdyq81fk/26winterbrandingke.html?locale=ko-KR&transparentBar=1&wkp=1&d=2026122110."
-     ],
-     "link": "https://cafe.naver.com/yamipapa/12601",
-     "source": "네이버 카페 · 야미파파놀이터",
-     "date": "2026-12-21T03:01:12.604Z",
-     "found": "2026-12-21",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "대한항공 전노선 특가 라이브",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "전노선 특가 라이브",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-21",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/hawaiiphoto/1625856|✈️트립닷컴 X 대한항공 전노선 단독 특가 ! 놓치면 후회할 대박 찬스!",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️트립닷컴 X 대한항공 전노선 단독 특가 ! 놓치면 후회할 대박 찬스!",
-     "desc": "※ 모든 쿠폰은 한정 수량으로 조기 소진될 수 있어요. #트립닷컴 # 대한항공 #트립닷컴 대한항공 #트립닷컴 항공 권 #트립닷컴할인이벤트 # 대한항공특가 #하와이 항공 권이벤트 #하와이 항공 권할인.",
-     "summary": [
-      "※ 모든 쿠폰은 한정 수량으로 조기 소진될 수 있어요.",
-      "#트립닷컴 # 대한항공 #트립닷컴 대한항공 #트립닷컴 항공 권 #트립닷컴할인이벤트 # 대한항공특가 #하와이 항공 권이벤트 #하와이 항공 권할인."
-     ],
-     "link": "https://cafe.naver.com/hawaiiphoto/1625856",
-     "source": "네이버 카페 · 포에버 하와이 ( 하와이 자유여행 & 하와이 신혼여행은 여기! )",
-     "date": "2026-12-21T09:00:48.175Z",
-     "found": "2026-12-21",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "미국"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "트립닷컴×대한항공 전노선 항공권 특가",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "트립닷컴 X 대한항공 전노선 단독 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-21",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/tourngoodmans/198593|[261224 긴급모객/땡처리 여행정보] 대한항공 타고 떠나는 완벽한 대",
-     "kind": "airline",
-     "community": true,
-     "title": "[261224 긴급모객/땡처리 여행정보] 대한항공 타고 떠나는 완벽한 대만 3박 4....",
-     "desc": "1월 22일(금) 출발 , 3석 특가 1,099,000원 1월 28일(목) 출발 , 5석 특가 1,099,000원 쇼핑 부담은 덜고, 대만의 낭만과 미식은 가득 채웠습니다!",
-     "summary": [
-      "1월 22일(금) 출발 , 3석 특가 1,099,000원 1월 28일(목) 출발 , 5석 특가 1,099,000원 쇼핑 부담은 덜고, 대만의 낭만과 미식은 가득 채웠습니다!…"
-     ],
-     "link": "https://cafe.naver.com/tourngoodmans/198593",
-     "source": "네이버 카페 · 여행과좋은사람들",
-     "date": "2026-12-24T00:57:04.042Z",
-     "found": "2026-12-24",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "대만"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 1099000,
-      "trip": "oneway?"
-     },
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "패키지 상품 땡처리 모객",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-24",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/loyaltylife/378929|대한항공 합병 후 할인 기사도 있네요 ㅎ",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 합병 후 할인 기사도 있네요 ㅎ",
-     "desc": "EC%9B%90-%EC%8B%BC-%EC%9A%B4%EC%9E%84-%EC%8B%A0%EC%84%A4/ar-AA2kd0Vu?ocid=socialshare 오 저렴해진 항공 권도 나오긴 하나 보네요 ㅎ 설마 일시적으로만 하는 눈가리기용은 아니겟죠 ㅠ.",
-     "summary": [
-      "EC%9B%90-%EC%8B%BC-%EC%9A%B4%EC%9E%84-%EC%8B%A0%EC%84%A4/ar-AA2kd0Vu?ocid=socialshare 오 저렴해진 항공 권도 나오긴 하나 보네요 ㅎ 설마 일시적으로만 하는 눈가리…"
-     ],
-     "link": "https://cafe.naver.com/loyaltylife/378929",
-     "source": "네이버 카페 · [뉴스사사] 뉴스사사 스마트 컨슈머들의 호텔/항공 여행이야기",
-     "date": "2026-12-24T00:57:04.042Z",
-     "found": "2026-12-24",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "합병 후 할인 기사 소감 공유",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-24",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1166|[ 대한항공 ] 니가타현 제휴 프로모션 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 대한항공 ] 니가타현 제휴 프로모션 !",
-     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1166",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-20T07:00:41.100Z",
-     "found": "2026-11-20",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 프로모션",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공사 제휴 프로모션, 운임할인 불명확",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": "니가타현 제휴 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-20",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/guamsaipanstory/76911|대한항공 이벤트 당첨자 발표!!",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 이벤트 당첨자 발표!!",
-     "desc": "이거 응모하셨던 분 계신가요??? 오늘 당첨자 발표했어요!! 근데요~~ ??",
-     "summary": [
-      "이거 응모하셨던 분 계신가요??? 오늘 당첨자 발표했어요!! 근데요~~ ??…"
-     ],
-     "link": "https://cafe.naver.com/guamsaipanstory/76911",
-     "source": "네이버 카페 · 괌사이판스토리",
-     "date": "2026-11-23T13:00:43.384Z",
-     "found": "2026-11-23",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "에어서울 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "이벤트 당첨자 발표 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-23",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/joonggonara/446492797|[2월신규, 이벤트 ] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,",
-     "kind": "airline",
-     "community": true,
-     "title": "[2월신규, 이벤트 ] 재천마켓,아시아나,대한항공,항공기,여객기,비행기,다이....",
-     "desc": "",
-     "link": "https://cafe.naver.com/joonggonara/446492797",
-     "source": "네이버 카페 · 중고나라",
-     "date": "2026-11-25T07:00:45.156Z",
-     "found": "2026-11-25",
-     "cards": [],
-     "airlines": [
-      "KE",
-      "OZ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "Ethiopian Airlines 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공기 모형 판매 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-25",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/bravokids/16227|대한항공 | 제트밴더 출시 이벤트",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 | 제트밴더 출시 이벤트",
-     "desc": "연구소장입니다 (1) Instagram \" \" \" 대한항공 과 헬로카봇의 콜라보 제품이 곧 출시됩니다.",
-     "summary": [
-      "연구소장입니다 (1) Instagram \" \" \" 대한항공 과 헬로카봇의 콜라보 제품이 곧 출시됩니다."
-     ],
-     "link": "https://cafe.naver.com/bravokids/16227",
-     "source": "네이버 카페 · 초이락프렌즈",
-     "date": "2026-12-01T07:00:42.978Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공사 콜라보 상품 출시 이벤트",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/whiskycognac/973026|대한항공 스카이샵 bmw쿠폰 및 적용 가능 바틀(발베니21년 / 부나하벤",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 스카이샵 bmw쿠폰 및 적용 가능 바틀(발베니21년 / 부나하벤18년 / ....",
-     "desc": "",
-     "link": "https://cafe.naver.com/whiskycognac/973026",
-     "source": "네이버 카페 · 위스키 코냑 클럽",
-     "date": "2026-12-01T21:00:43.128Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "면세점 쿠폰·위스키 구매 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/cafebeautyup/185773|대한항공할인 국민카드 대한항공 비교하다가 튀르키예 고른 이유",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공할인 국민카드 대한항공 비교하다가 튀르키예 고른 이유",
-     "desc": "대한항공할인 기준으로 항공 권부터 따로 맞출지, 항공 편과 일정을 묶은 상품으로 볼지 고민했거든요.",
-     "summary": [
-      "대한항공할인 기준으로 항공 권부터 따로 맞출지, 항공 편과 일정을 묶은 상품으로 볼지 고민했거든요."
-     ],
-     "link": "https://cafe.naver.com/cafebeautyup/185773",
-     "source": "네이버 카페 · 강남맘 모여라 (강남맘 강남엄마 모임)",
-     "date": "2026-12-02T05:00:43.340Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "카드 할인 비교·여행 상품 고민 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/tourngoodmans/198479|[261210 긴급모객/땡처리 여행정보] 대한항공 X고품격큐슈 최저가 7",
-     "kind": "airline",
-     "community": true,
-     "title": "[261210 긴급모객/땡처리 여행정보] 대한항공 X고품격큐슈 최저가 749~부터!!!!....",
-     "desc": "왕복 대한항공 탑승(왕복 기내식 제공) 전일 4성급 호텔 (온천호텔+월드체인호텔) 무제한 샤브샤브... 후쿠오카/유후인/벳부 4일(럭셔리 온천호텔+월드체인호텔+5대특식) 선착순 특가 ! 지금 바로 문의 주세요.",
-     "summary": [
-      "왕복 대한항공 탑승(왕복 기내식 제공) 전일 4성급 호텔 (온천호텔+월드체인호텔) 무제한 샤브샤브...",
-      "후쿠오카/유후인/벳부 4일(럭셔리 온천호텔+월드체인호텔+5대특식) 선착순 특가 ! 지금 바로 문의 주세요."
-     ],
-     "link": "https://cafe.naver.com/tourngoodmans/198479",
-     "source": "네이버 카페 · 여행과좋은사람들",
-     "date": "2026-12-10T03:00:47.127Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "패키지 여행 상품 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/hexenyang/77097|[ 대한항공 ] 기프트카드 응모 이벤트 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 대한항공 ] 기프트카드 응모 이벤트 !",
-     "desc": "대한항공 기프트카드 응모 이벤트 입니다 응모기간 : 12.10~27.1.31 https://www.koreanair.com/contents/promotion/list/2026/phl2026 당첨인원 100명이라 안될것 같지만 계속하다보면 한번은 주더라고요!",
-     "summary": [
-      "대한항공 기프트카드 응모 이벤트 입니다 응모기간 : 12.10~27.1.31 https://www.koreanair.com/contents/promotion/list/2026/phl2026 당첨인원 100명이라 안될것 같지만 계속…"
-     ],
-     "link": "https://cafe.naver.com/hexenyang/77097",
-     "source": "네이버 카페 · [Loyal Travel Club : LTC]쉬운 호텔/항공/여행/면세/쇼핑 꿀팁",
-     "date": "2026-12-10T03:00:47.127Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공권 운임 할인 아닌 기프트카드 응모 이벤트",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/ipfc/61219|대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유",
-     "desc": "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유 ※ 제휴 링크가 들어간 광고 글이에요.",
-     "summary": [
-      "대한항공특가 보홀단독투어 비교하다가 노랑풍선 북인도 고른 이유 ※ 제휴 링크가 들어간 광고 글이에요."
-     ],
-     "link": "https://cafe.naver.com/ipfc/61219",
-     "source": "네이버 카페 · 불법사채,불법추심,일수,대출중계수수료 피해해결 컨설팅 전문",
-     "date": "2026-12-10T07:00:44.298Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "여행사 패키지 광고 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/yamipapa/11537|제페니칸 할인 _ 대한항공 예약자",
-     "kind": "airline",
-     "community": true,
-     "title": "제페니칸 할인 _ 대한항공 예약자",
-     "desc": "15프로 할인 을 최대 1만엔까지 적용해주죠.",
-     "summary": [
-      "15프로 할인 을 최대 1만엔까지 적용해주죠."
-     ],
-     "link": "https://cafe.naver.com/yamipapa/11537",
-     "source": "네이버 카페 · 야미파파놀이터",
-     "date": "2026-12-12T11:59:58.022Z",
-     "found": "2026-12-12",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공권 운임 할인 아닌 부가 혜택",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/whiskycognac/978830|대한항공 스카이샵 글렌모렌지 시그넷 2병 할인 조합 (병당 체감가 12만",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 스카이샵 글렌모렌지 시그넷 2병 할인 조합 (병당 체감가 12만원대....",
-     "desc": "비교하다가 대한항공 스카이샵에서 시그넷 가격이 괜찮게 나와 할인 조합 공유드립니다.",
-     "summary": [
-      "비교하다가 대한항공 스카이샵에서 시그넷 가격이 괜찮게 나와 할인 조합 공유드립니다."
-     ],
-     "link": "https://cafe.naver.com/whiskycognac/978830",
-     "source": "네이버 카페 · 위스키 코냑 클럽",
-     "date": "2026-12-13T13:00:43.835Z",
-     "found": "2026-12-13",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "기내면세점 위스키 할인 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-13",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/flytogether/24341|[12월신규, 연말 세일 ]아시아나,대한항공,항공기,여객기,비행기,다이캐",
-     "kind": "airline",
-     "community": true,
-     "title": "[12월신규, 연말 세일 ]아시아나,대한항공,항공기,여객기,비행기,다이캐스트,....",
-     "desc": "",
-     "link": "https://cafe.naver.com/flytogether/24341",
-     "source": "네이버 카페 · :::에비에이션 넷//비행기에 관한 그 모든 것:::",
-     "date": "2026-12-14T05:00:44.194Z",
-     "found": "2026-12-14",
-     "cards": [],
-     "airlines": [
-      "KE",
-      "OZ"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "Ethiopian Airlines 세일",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공기 다이캐스트 등 굿즈 판매",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-14",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/sheiszzz/1236758|대한항공 대비 온라인 PT영상 모의 면접 무료 피드백 이벤트 (6차)",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 대비 온라인 PT영상 모의 면접 무료 피드백 이벤트 (6차)",
-     "desc": "# 이벤트 참여 조건# 1. 국내 승무원 talk-> 대한항공 지원자 게시판 게시글 3개, 댓글 5개 ( 이벤트 온에어 이후 활동만 유효) 2. 위 조건을 모두 충족 후, 마지막에 해당 이벤트 게시글 댓글로 [참여 완료] 남겨주세요.",
-     "summary": [
-      "# 이벤트 참여 조건# 1.",
-      "국내 승무원 talk-> 대한항공 지원자 게시판 게시글 3개, 댓글 5개 ( 이벤트 온에어 이후 활동만 유효) 2.",
-      "위 조건을 모두 충족 후, 마지막에 해당 이벤트 게시글 댓글로 [참여 완료] 남겨주세요."
-     ],
-     "link": "https://cafe.naver.com/sheiszzz/1236758",
-     "source": "네이버 카페 · 전현차스튜어디스&승무원★대한항공/아시아나채용/외항사/지상직",
-     "date": "2026-12-14T07:00:50.034Z",
-     "found": "2026-12-14",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "승무원 면접 이벤트, 항공권 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-14",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/onepieceholicplus/6264483|[한달 40만원 살기] 스타벅스 굿딜 할인 / 컬쳐랜드 상테크 / 대한항",
-     "kind": "airline",
-     "community": true,
-     "title": "[한달 40만원 살기] 스타벅스 굿딜 할인 / 컬쳐랜드 상테크 / 대한항공 1주 / ....",
-     "desc": "",
-     "link": "https://cafe.naver.com/onepieceholicplus/6264483",
-     "source": "네이버 카페 · 월급쟁이 재테크 연구 (예금,적금,절약,보험,주식,ETF,부동산)",
-     "date": "2026-12-16T13:01:08.548Z",
-     "found": "2026-12-16",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 400000,
-      "trip": "oneway?"
-     },
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "스타벅스·상테크 등 생활 할인 모음",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/tourngoodmans/198544|[261217 긴급모객/땡처리 여행정보] 대한항공 직항 동유럽 3국 9일",
-     "kind": "airline",
-     "community": true,
-     "title": "[261217 긴급모객/땡처리 여행정보] 대한항공 직항 동유럽 3국 9일이 1,999,000원....",
-     "desc": "",
-     "link": "https://cafe.naver.com/tourngoodmans/198544",
-     "source": "네이버 카페 · 여행과좋은사람들",
-     "date": "2026-12-17T08:56:59.050Z",
-     "found": "2026-12-17",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 1999000,
-      "trip": "oneway?"
-     },
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "패키지 여행 상품 모객 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/postmore/116244|대한항공 인스타 팔로우 댓글 이벤트 -5만외식상품권100명",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 인스타 팔로우 댓글 이벤트 -5만외식상품권100명",
-     "desc": "https://www.instagram.com/p/DhHomn-jQlr/?fqnt=aThyMzNnamN1cW1n \" & \" \" 팔로우 하시고 2027 새로운 도전과 계획 댓글 쓰심 됩니다.",
-     "summary": [
-      "https://www.instagram.com/p/DhHomn-jQlr/?fqnt=aThyMzNnamN1cW1n \" & \" \" 팔로우 하시고 2027 새로운 도전과 계획 댓글 쓰심 됩니다."
-     ],
-     "link": "https://cafe.naver.com/postmore/116244",
-     "source": "네이버 카페 · 꿀 통",
-     "date": "2026-12-19T07:00:48.509Z",
-     "found": "2026-12-19",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "항공권 아닌 외식상품권 이벤트",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-19",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/macaunoblesse/247922|1월 대한항공 국제선 유류할증료 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "1월 대한항공 국제선 유류할증료 할인",
-     "desc": "1월 대한항공 국제선 유류할증료 할인 이면 1월달에 예약하는게 좋을까요.",
-     "summary": [
-      "1월 대한항공 국제선 유류할증료 할인 이면 1월달에 예약하는게 좋을까요."
-     ],
-     "link": "https://cafe.naver.com/macaunoblesse/247922",
-     "source": "네이버 카페 · 마카오 노블레스",
-     "date": "2026-12-20T12:55:17.569Z",
-     "found": "2026-12-20",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "유류할증료 인하 문의, 운임 특가 아님",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-20",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/onepieceholicplus/6268886|대한항공 ) 댓글 이벤트 /100명추첨",
-     "kind": "airline",
-     "community": true,
-     "title": "대한항공 ) 댓글 이벤트 /100명추첨",
-     "desc": "",
-     "link": "https://cafe.naver.com/onepieceholicplus/6268886",
-     "source": "네이버 카페 · 월급쟁이 재테크 연구 (예금,적금,절약,보험,주식,ETF,부동산)",
-     "date": "2026-12-21T05:01:08.447Z",
-     "found": "2026-12-21",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 이벤트",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "댓글 이벤트 추첨, 운임 할인 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-21",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/tourngoodmans/198574|[261223 긴급모객/땡처리 여행정보] [5/1 황금연휴 출발확정] 대",
-     "kind": "airline",
-     "community": true,
-     "title": "[261223 긴급모객/땡처리 여행정보] [5/1 황금연휴 출발확정] 대한항공 X 알펜....",
-     "desc": "항공 좌석 확보가 더욱 어려울 것으로 예상되는 가운데, 스케줄 및 출발이 모두 확정된 알펜루트 출발일을 소개합니다!",
-     "summary": [
-      "항공 좌석 확보가 더욱 어려울 것으로 예상되는 가운데, 스케줄 및 출발이 모두 확정된 알펜루트 출발일을 소개합니다!…"
-     ],
-     "link": "https://cafe.naver.com/tourngoodmans/198574",
-     "source": "네이버 카페 · 여행과좋은사람들",
-     "date": "2026-12-23T00:49:03.479Z",
-     "found": "2026-12-23",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "패키지 상품 모객 글",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-23",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/phmomstory/5220041|다낭 대한항공 3월출발 노팁노옵션 특가 !!",
-     "kind": "airline",
-     "community": true,
-     "title": "다낭 대한항공 3월출발 노팁노옵션 특가 !!",
-     "desc": "⚠️ 대한항공 다낭 3월출발~~ 노팁 노옵션 499~~ 스팟 특가 ⚠️⚠️⚠️ 대한항공 A321-NEO (182석) 3... FSC 항공 /위탁 23KG ➡️3/7, 8, 14, 15 출발 대한항공 노팁/ 노옵션 499 망설이는 순간 마감됩니다 !!",
-     "summary": [
-      "⚠️ 대한항공 다낭 3월출발~~ 노팁 노옵션 499~~ 스팟 특가 ⚠️⚠️⚠️ 대한항공 A321-NEO (182석) 3...",
-      "FSC 항공 /위탁 23KG ➡️3/7, 8, 14, 15 출발 대한항공 노팁/ 노옵션 499 망설이는 순간 마감됩니다 !!…"
-     ],
-     "link": "https://cafe.naver.com/phmomstory/5220041",
-     "source": "네이버 카페 · 포항맘 놀이터",
-     "date": "2026-12-24T07:00:50.044Z",
-     "found": "2026-12-24",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "패키지 상품 특가로 보임",
-      "airlines": [
-       "대한항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-24",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/golmarket/13235756|⛳ [ 특가 ] 2027 1월~3월 중국 염성 골프 대한항공 블럭 패키지",
-     "kind": "airline",
-     "community": true,
-     "title": "⛳ [ 특가 ] 2027 1월~3월 중국 염성 골프 대한항공 블럭 패키지 ✈️\"캐디팁 빼....",
-     "desc": "⛳ [ 특가 ] 2027 1월~3월 중국 염성 골프 대한항공 블럭 패키지 ✈️ \"캐디팁 빼고 올포함!",
-     "summary": [
-      "⛳ [ 특가 ] 2027 1월~3월 중국 염성 골프 대한항공 블럭 패키지 ✈️ \"캐디팁 빼고 올포함!…"
-     ],
-     "link": "https://cafe.naver.com/golmarket/13235756",
-     "source": "네이버 카페 · 골마켓 | 골프 대표 카페 |",
-     "date": "2026-12-30T03:01:15.918Z",
-     "found": "2026-12-30",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [
-      "중국"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "대한항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "골프 패키지 상품, 항공권은 곁가지",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-30",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/tourngoodmans/198648|[261230 긴급모객/땡처리 여행정보] 대한항공 장사/장가계 [10만원",
-     "kind": "airline",
-     "community": true,
-     "title": "[261230 긴급모객/땡처리 여행정보] 대한항공 장사/장가계 [10만원 즉시 할인 ], ....",
-     "desc": "",
-     "link": "https://cafe.naver.com/tourngoodmans/198648",
-     "source": "네이버 카페 · 여행과좋은사람들",
-     "date": "2026-12-30T09:00:53.242Z",
-     "found": "2026-12-30",
-     "cards": [],
-     "airlines": [
-      "KE"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 100000,
-      "trip": "oneway?"
-     },
-     "query": "대한항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "패키지 여행 땡처리, 항공권 할인 아님",
       "airlines": [],
       "name": null,
       "book": null,
@@ -12314,1270 +12490,6 @@
    "notified": "2026-12-27",
    "lastDate": "2026-12-27T02:30:00.000Z",
    "lastFound": "2026-12-27"
-  },
-  {
-   "id": "c:https://cafe.naver.com/fobn/164365|트리니티항공 ] ✈️11월 더블 혜택! 동남아 항공 권 최대 25% 할인",
-   "kind": "airline",
-   "community": true,
-   "title": "트리니티항공 ] ✈️11월 더블 혜택! 동남아 항공 권 최대 25% 할인",
-   "desc": "트리니티항공 에서 11월 1일부터 13일까지 국제선 항공 권 할인 이벤트 를 진행하고 있어요.",
-   "summary": [
-    "트리니티항공 에서 11월 1일부터 13일까지 국제선 항공 권 할인 이벤트 를 진행하고 있어요."
-   ],
-   "link": "https://cafe.naver.com/fobn/164365",
-   "source": "네이버 카페 · 다낭 아지트 루나 - 다낭맛집, 다낭마사지, 호이안, 다낭여행",
-   "date": "2026-11-03T14:18:02.174Z",
-   "dateFound": true,
-   "found": "2026-11-03",
-   "cards": [],
-   "airlines": [
-    "TW"
-   ],
-   "countries": [
-    "태국",
-    "일본",
-    "필리핀",
-    "베트남"
-   ],
-   "allRoutes": true,
-   "routes": [],
-   "price": {
-    "amount": 10000,
-    "trip": "oneway?"
-   },
-   "query": "트리니티항공 이벤트",
-   "notified": "2026-11-06",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "항공사 국제선 운임 할인 프로모션",
-    "airlines": [
-     "트리니티항공"
-    ],
-    "name": "11월 더블 혜택",
-    "book": {
-     "from": "2026-11-01",
-     "to": "2026-11-13"
-    },
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": 25,
-    "seoul": null,
-    "at": "2026-11-12",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-27T00:10:40.587Z",
-   "lastFound": "2026-12-27",
-   "more": [
-    {
-     "id": "c:https://cafe.naver.com/paydefense/769|트리니티항공 후쿠오카·오사카·방콕 국제선 얼리버드 1만원대부터 라이브..",
-     "kind": "airline",
-     "community": true,
-     "title": "트리니티항공 후쿠오카·오사카·방콕 국제선 얼리버드 1만원대부터 라이브....",
-     "desc": "27(토) 티웨이 항공 의 새로운 이름, 트리니티항공 국제선 동계 얼리버드 라이브 특가 핫딜입니다.",
-     "summary": [
-      "27(토) 티웨이 항공 의 새로운 이름, 트리니티항공 국제선 동계 얼리버드 라이브 특가 핫딜입니다."
-     ],
-     "link": "https://cafe.naver.com/paydefense/769",
-     "source": "네이버 카페 · [육아메이트] - 엄빠지갑지킴이(임출육아용품 핫딜 아카이브)",
-     "date": "2026-11-04T10:41:50.033Z",
-     "dateFound": true,
-     "found": "2026-11-04",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [
-      "태국",
-      "일본"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": {
-      "amount": 10000,
-      "trip": "oneway?"
-     },
-     "query": "트리니티항공 얼리버드",
-     "notified": "2026-11-06",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 얼리버드 특가 소식",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "국제선 동계 얼리버드 라이브 특가",
-      "book": null,
-      "board": null,
-      "price": 10000,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/japanpackagetour/13664|트리니티항공 가을 겨울 일본 항공 권 할인 프로모션",
-     "kind": "airline",
-     "community": true,
-     "title": "트리니티항공 가을 겨울 일본 항공 권 할인 프로모션",
-     "desc": "\" 트리니티항공 가을·겨울 국제선 할인\"… 항공 의 날 기념 프로모션 앞서 전해드린 얼리버드 프로모션(OCT26 코드)과 비슷한 코드로 새 행사가 나왔습니다. 헷갈리지 않게 차이점도 짚어드릴게요.",
-     "summary": [
-      "\" 트리니티항공 가을·겨울 국제선 할인\"… 항공 의 날 기념 프로모션 앞서 전해드린 얼리버드 프로모션(OCT26 코드)과 비슷한 코드로 새 행사가 나왔습니다.",
-      "헷갈리지 않게 차이점도 짚어드릴게요."
-     ],
-     "link": "https://cafe.naver.com/japanpackagetour/13664",
-     "source": "네이버 카페 · 일본 패키지여행 카페 (북해도,도쿄,오사카,후쿠오카,요나고)",
-     "date": "2026-11-04T10:41:50.033Z",
-     "dateFound": true,
-     "found": "2026-11-04",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 얼리버드",
-     "notified": "2026-11-06",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 할인 프로모션 소식",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "가을·겨울 국제선 할인",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/vinpearl/552713|✈️ [특가 소식] 트리니티항공 2027년 초특가 얼리버드 오픈! (최대",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ [특가 소식] 트리니티항공 2027년 초특가 얼리버드 오픈! (최대 24% 할인....",
-     "desc": "현재 트리니티항공 (Trinity Airways)에서 진행 중인 '국제선 얼리버드 특가 프로모션' 내용 정리해 드립니다.",
-     "summary": [
-      "현재 트리니티항공 (Trinity Airways)에서 진행 중인 '국제선 얼리버드 특가 프로모션' 내용 정리해 드립니다."
-     ],
-     "link": "https://cafe.naver.com/vinpearl/552713",
-     "source": "네이버 카페 · 베트남 피크타임 푸꾸옥 나트랑 다낭 호치민 무이네 하노이 여행",
-     "date": "2026-11-04T10:41:50.033Z",
-     "dateFound": true,
-     "found": "2026-11-04",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 얼리버드",
-     "notified": "2026-11-06",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 얼리버드 특가 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "국제선 얼리버드 특가 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": 24,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/deboracay/255682|[보라카이 항공 ] 보라카이 직항 트리니티항공 ✈️ 얼리버드 이벤트",
-     "kind": "airline",
-     "community": true,
-     "title": "[보라카이 항공 ] 보라카이 직항 트리니티항공 ✈️ 얼리버드 이벤트",
-     "desc": "Since2006 보라카이자유여행 전문 보라카이드보라 현재 유일하게 보라카이 직항 운항중인 트리니티항공 (구) 티웨이 항공 얼리버드 이벤트 합니다!",
-     "summary": [
-      "Since2006 보라카이자유여행 전문 보라카이드보라 현재 유일하게 보라카이 직항 운항중인 트리니티항공 (구) 티웨이 항공 얼리버드 이벤트 합니다!…"
-     ],
-     "link": "https://cafe.naver.com/deboracay/255682",
-     "source": "네이버 카페 · 보라카이 드보라 자유여행",
-     "date": "2026-11-04T10:41:50.033Z",
-     "dateFound": true,
-     "found": "2026-11-04",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 얼리버드",
-     "notified": "2026-11-06",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "트리니티항공 얼리버드 특가",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "얼리버드 이벤트",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1088|[ 트리니티항공 ] 11월 정기 국제선 할인 프로모션!",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 트리니티항공 ] 11월 정기 국제선 할인 프로모션!",
-     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1088",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-06T05:00:45.112Z",
-     "found": "2026-11-06",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 할인",
-     "notified": "2026-11-06",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 국제선 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "11월 정기 국제선 할인 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/livejob/1212376|트리니티항공 에서 국제선 얼리버드 항공 권 특가가 나와서 공유드립니다!",
-     "kind": "airline",
-     "community": true,
-     "title": "트리니티항공 에서 국제선 얼리버드 항공 권 특가가 나와서 공유드립니다!",
-     "desc": "트리니티항공 국제선 얼리버드 , 정확히 언제까지일까? 이번 프로모션의 가장 중요한 날짜부터 정리해볼게요.",
-     "summary": [
-      "트리니티항공 국제선 얼리버드 , 정확히 언제까지일까? 이번 프로모션의 가장 중요한 날짜부터 정리해볼게요."
-     ],
-     "link": "https://cafe.naver.com/livejob/1212376",
-     "source": "네이버 카페 · 여친사▶▶여행도하고 친구도사귀자◀◀ 국내여행,여행맛집",
-     "date": "2026-11-09T11:00:48.524Z",
-     "found": "2026-11-09",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 얼리버드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 얼리버드 특가 공유",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "국제선 얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/952|[ 트리니티항공 ] 국제선 얼리버드 특가!",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 트리니티항공 ] 국제선 얼리버드 특가!",
-     "desc": "자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/952",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-09T11:00:48.524Z",
-     "found": "2026-11-09",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 얼리버드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "트리니티항공 국제선 얼리버드 특가",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "국제선 얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1105|[ 트리니티항공 ] 부산, 대구, 청주, 제주에서 출발하는 우리 동네 할",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 트리니티항공 ] 부산, 대구, 청주, 제주에서 출발하는 우리 동네 할인 !",
-     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1105",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-10T05:00:46.618Z",
-     "found": "2026-11-10",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 지방 출발 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "우리 동네 할인",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": false,
-      "at": "2026-11-12",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1359|트리니티항공 블프 세일",
-     "kind": "airline",
-     "community": true,
-     "title": "트리니티항공 블프 세일",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1359",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-16T03:00:48.126Z",
-     "found": "2026-11-16",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 블프 특가 소식",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "블프 세일",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-16",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/djmomschools/193|✈️ [여행·핫딜] 트리니티 항공 (구 티웨이) 2026 블랙 프라이데이",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ [여행·핫딜] 트리니티 항공 (구 티웨이) 2026 블랙 프라이데이! 2027년 항....",
-     "desc": "여행 항공권 을 미리 사두는 시즌이네요.",
-     "summary": [
-      "여행 항공권 을 미리 사두는 시즌이네요."
-     ],
-     "link": "https://cafe.naver.com/djmomschools/193",
-     "source": "네이버 카페 · 동작맘스쿨",
-     "date": "2026-11-17T05:00:43.473Z",
-     "found": "2026-11-17",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "항공권 프로모션 코드",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 블랙프라이데이 특가 소식",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "2026 블랙 프라이데이",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1141|[ 트리니티항공 ] 올해 마지막 방콕, 치앙마이 최대 할인 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 트리니티항공 ] 올해 마지막 방콕, 치앙마이 최대 할인 !",
-     "desc": "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1141",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-17T05:00:43.473Z",
-     "found": "2026-11-17",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [
-      "태국"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "트리니티항공 방콕·치앙마이 특가",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "올해 마지막 방콕, 치앙마이 최대 할인",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1139|[ 트리니티항공 ] 지금, 제주를 만나다. ( 최대 2만원 할인 프로모션",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 트리니티항공 ] 지금, 제주를 만나다. ( 최대 2만원 할인 프로모션 )",
-     "desc": "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1139",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-17T05:00:43.473Z",
-     "found": "2026-11-17",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 할인 프로모션 소식",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "지금, 제주를 만나다",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/deboracay/255965|[보라카이 항공 권] 트리니티항공 '블랙프라이데이' 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "[보라카이 항공 권] 트리니티항공 '블랙프라이데이' 할인",
-     "desc": "",
-     "link": "https://cafe.naver.com/deboracay/255965",
-     "source": "네이버 카페 · 보라카이 드보라 자유여행",
-     "date": "2026-11-17T13:00:46.212Z",
-     "found": "2026-11-17",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "트리니티항공 블랙프라이데이 항공권 할인",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "블랙프라이데이",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-17",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airportshopping/1162|[ 트리니티항공 ] 11월-1월 출발 한정! 국제선 특가 !",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 트리니티항공 ] 11월-1월 출발 한정! 국제선 특가 !",
-     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
-     "summary": [
-      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
-     ],
-     "link": "https://cafe.naver.com/airportshopping/1162",
-     "source": "네이버 카페 · 인천공항의 모든 것",
-     "date": "2026-11-20T05:00:43.396Z",
-     "found": "2026-11-20",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 국제선 특가 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "11월-1월 출발 한정 국제선 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-20",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/thaiinfo/681762|트리니티항공 , 국제선 겨울 시즌 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "트리니티항공 , 국제선 겨울 시즌 특가",
-     "desc": "",
-     "link": "https://cafe.naver.com/thaiinfo/681762",
-     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
-     "date": "2026-11-23T05:00:42.080Z",
-     "found": "2026-11-23",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 겨울 시즌 특가 소식",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "국제선 겨울 시즌 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-23",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/joonggonara/1138627217|트리니티항공 1만원 할인 쿠폰 (15만원 이상 결제 시)",
-     "kind": "airline",
-     "community": true,
-     "title": "트리니티항공 1만원 할인 쿠폰 (15만원 이상 결제 시)",
-     "desc": "",
-     "link": "https://cafe.naver.com/joonggonara/1138627217",
-     "source": "네이버 카페 · 중고나라",
-     "date": "2026-11-24T05:00:40.349Z",
-     "found": "2026-11-24",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": {
-      "amount": 150000,
-      "trip": "oneway?"
-     },
-     "query": "트리니티항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공권 결제 할인 쿠폰",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-24",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/marverlove/377843|트리니티항공 , 인천~나고야 신규 취항 기념 항공 권 할인 해요",
-     "kind": "airline",
-     "community": true,
-     "title": "트리니티항공 , 인천~나고야 신규 취항 기념 항공 권 할인 해요",
-     "desc": "트리니티항공 이 오는 12월 인천~나고야 노선 취항을 앞두고 항공 권 할인 에 나서요 일본 나고야 주부국제공항과 공동으로 진행하는 프로모션으로, 항공 권 할인 과 추가 쿠폰 혜택을 제공해요.",
-     "summary": [
-      "트리니티항공 이 오는 12월 인천~나고야 노선 취항을 앞두고 항공 권 할인 에 나서요 일본 나고야 주부국제공항과 공동으로 진행하는 프로모션으로, 항공 권 할인 과 추가 쿠폰 혜택을 제공해요."
-     ],
-     "link": "https://cafe.naver.com/marverlove/377843",
-     "source": "네이버 카페 · 마마웨딩♡달콤한결혼(일상.결혼준비.부부살림.여행.뷰티)",
-     "date": "2026-11-24T20:54:32.112Z",
-     "found": "2026-11-25",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "신규 취항 기념 항공권 할인",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "인천~나고야 신규 취항 기념 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-11-25",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1487|트리니티항공 팔로우 쿠폰",
-     "kind": "airline",
-     "community": true,
-     "title": "트리니티항공 팔로우 쿠폰",
-     "desc": "트리니티 인스타 신규 팔로우가 늘어나는 숫자에 따라 쿠폰을 줍니다 1000명 달성되어 10,000원 쿠폰 주네요 https://www.instagram.com/p/Df06m1dkgRg/?evlk=bmN1cm95NWtpY2Vy \" \" \" 선착순 입니다 ㅋㅋ.",
-     "summary": [
-      "트리니티 인스타 신규 팔로우가 늘어나는 숫자에 따라 쿠폰을 줍니다 1000명 달성되어 10,000원 쿠폰 주네요 https://www.instagram.com/p/Df06m1dkgRg/?evlk=bmN1cm95NWtpY2Vy \" …"
-     ],
-     "link": "https://cafe.naver.com/airplanetiket/1487",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-25T09:00:47.420Z",
-     "found": "2026-11-25",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 팔로우 쿠폰 증정 이벤트",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "팔로우 쿠폰",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-25",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/paydefense/831|[ 트리니티항공 ] 일본·아시아·유럽 등 국제선 동계 항공 권 핫딜 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "[ 트리니티항공 ] 일본·아시아·유럽 등 국제선 동계 항공 권 핫딜 특가 (선착....",
-     "desc": "NOL 11/26(목) 오전 11시 라이브로 진행하는 트리니티항공 동계 국제선 특가 입니다. 라이브 한정 선착순 1만원 할인쿠폰과 해외숙소·투어티켓 추가 할인 혜택이 제공됩니다.",
-     "summary": [
-      "NOL 11/26(목) 오전 11시 라이브로 진행하는 트리니티항공 동계 국제선 특가 입니다.",
-      "라이브 한정 선착순 1만원 할인쿠폰과 해외숙소·투어티켓 추가 할인 혜택이 제공됩니다."
-     ],
-     "link": "https://cafe.naver.com/paydefense/831",
-     "source": "네이버 카페 · [육아메이트] - 엄빠지갑지킴이(임출육아용품 핫딜 아카이브)",
-     "date": "2026-11-25T21:00:39.914Z",
-     "found": "2026-11-26",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "트리니티항공 동계 국제선 특가",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "동계 국제선 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-11-26",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1541|트리니티항공 팔로우 전용 5만원 할인쿠폰",
-     "kind": "airline",
-     "community": true,
-     "title": "트리니티항공 팔로우 전용 5만원 할인쿠폰",
-     "desc": "https://www.instagram.com/stories/trinityairways/4041645673270732286?utm_source=ig_story_item_share&dmpr=MTNrYnR0bTBjajRoaQ==.",
-     "summary": [
-      "https://www.instagram.com/stories/trinityairways/4041645673270732286?utm_source=ig_story_item_share&dmpr=MTNrYnR0bTBjajRoaQ==."
-     ],
-     "link": "https://cafe.naver.com/airplanetiket/1541",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-11-30T16:16:11.671Z",
-     "found": "2026-12-01",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 할인쿠폰 소식",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "팔로우 전용 5만원 할인쿠폰",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-01",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/bluefild/37340|트리니티항공 겨울 특가 진행, 항공 권 및 관광 혜택 미리 확인할 것",
-     "kind": "airline",
-     "community": true,
-     "title": "트리니티항공 겨울 특가 진행, 항공 권 및 관광 혜택 미리 확인할 것",
-     "desc": "■ 이렇게 하세요 · 트리니티항공 의 겨울 특가 운임 상품을 확인하세요. · 항공 권 구매 시 함께 제공되는 현지 관광 혜택 항목을 점검하세요.",
-     "summary": [
-      "■ 이렇게 하세요 · 트리니티항공 의 겨울 특가 운임 상품을 확인하세요.",
-      "· 항공 권 구매 시 함께 제공되는 현지 관광 혜택 항목을 점검하세요."
-     ],
-     "link": "https://cafe.naver.com/bluefild/37340",
-     "source": "네이버 카페 · 괌플레이(Guamplay) - 괌 자유여행의 모든 것",
-     "date": "2026-12-02T11:00:46.247Z",
-     "found": "2026-12-02",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "트리니티항공 겨울 특가 운임 소식",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "겨울 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-02",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/promocode/43|트리니티항공 특가 항공 권 12월 프로모션(마이리얼트립)",
-     "kind": "airline",
-     "community": true,
-     "title": "트리니티항공 특가 항공 권 12월 프로모션(마이리얼트립)",
-     "desc": "트리니티항공 할인 받고 예약하기 (클릭!) 오늘도 읽어 주셔서 감사합니다! 코드의날 카페가 신규로 개설되었습니다.",
-     "summary": [
-      "트리니티항공 할인 받고 예약하기 (클릭!) 오늘도 읽어 주셔서 감사합니다! 코드의날 카페가 신규로 개설되었습니다."
-     ],
-     "link": "https://cafe.naver.com/promocode/43",
-     "source": "네이버 카페 · 코드의날",
-     "date": "2026-12-02T21:00:47.498Z",
-     "found": "2026-12-03",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "트리니티항공 12월 특가 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "12월 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-03",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/mindy7857/5559077|✈️ 나트랑 특가 프로모션 : 트리니티항공",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 나트랑 특가 프로모션 : 트리니티항공",
-     "desc": "인천 나트랑 청주 나트랑 대구 나트랑 부산 나트랑 노선이 포함된 트리니티항공 프로모션 입니다! https://m.trinityairways.com/app/promotion/event/retrieve/1GTvMCMWpK59iKJSAeJFFg==/being/n.",
-     "summary": [
-      "인천 나트랑 청주 나트랑 대구 나트랑 부산 나트랑 노선이 포함된 트리니티항공 프로모션 입니다! https://m.trinityairways.com/app/promotion/event/retrieve/1GTvMCMWpK59iKJSA…"
-     ],
-     "link": "https://cafe.naver.com/mindy7857/5559077",
-     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
-     "date": "2026-12-03T07:00:45.139Z",
-     "found": "2026-12-03",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [
-      "베트남"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 프로모션",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "트리니티항공 나트랑 특가 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "나트랑 특가 프로모션",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": true,
-      "at": "2026-12-03",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/deboracay/256126|[보라카이 항공 권] 트리니티항공 (12월) 결제 할인 혜택",
-     "kind": "airline",
-     "community": true,
-     "title": "[보라카이 항공 권] 트리니티항공 (12월) 결제 할인 혜택",
-     "desc": "",
-     "link": "https://cafe.naver.com/deboracay/256126",
-     "source": "네이버 카페 · 보라카이 드보라 자유여행",
-     "date": "2026-12-06T13:59:42.844Z",
-     "found": "2026-12-06",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [
-      "필리핀"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "트리니티항공 결제 할인 혜택",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "12월 결제 할인",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-06",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/airplanetiket/1612|트리니티항공 국제선 얼리버드 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "트리니티항공 국제선 얼리버드 할인",
-     "desc": "",
-     "link": "https://cafe.naver.com/airplanetiket/1612",
-     "source": "네이버 카페 · 항공특가정보",
-     "date": "2026-12-10T03:00:47.127Z",
-     "found": "2026-12-10",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 얼리버드 운임 할인 소식",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "얼리버드 할인",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-10",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1203007|✈️✈️ 트리니티항공 국제선 얼리버드 특가 (할인쿠폰)✈️✈️",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️✈️ 트리니티항공 국제선 얼리버드 특가 (할인쿠폰)✈️✈️",
-     "desc": "",
-     "link": "https://cafe.naver.com/grownman/1203007",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-15T03:00:56.122Z",
-     "found": "2026-12-15",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 얼리버드 특가·할인쿠폰 소식",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "국제선 얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-15",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/mdgacafe/1005|[대구] 트리니티항공 , 지방 공항 출발 항공 권 최대 2만원 할인",
-     "kind": "airline",
-     "community": true,
-     "title": "[대구] 트리니티항공 , 지방 공항 출발 항공 권 최대 2만원 할인",
-     "desc": "",
-     "link": "https://cafe.naver.com/mdgacafe/1005",
-     "source": "네이버 카페 · 대경발전소 (대경권 발전카페)",
-     "date": "2026-12-18T05:00:48.154Z",
-     "found": "2026-12-18",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 할인",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "지방공항 출발 항공권 할인 프로모션",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": false,
-      "at": "2026-12-18",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/grownman/1207641|✈️ 트리니티항공 2026 연말 감사제 국제선 특가 정보",
-     "kind": "airline",
-     "community": true,
-     "title": "✈️ 트리니티항공 2026 연말 감사제 국제선 특가 정보",
-     "desc": "",
-     "link": "https://cafe.naver.com/grownman/1207641",
-     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
-     "date": "2026-12-21T05:01:08.447Z",
-     "found": "2026-12-21",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": true,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "항공사 국제선 특가 프로모션 소식",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "2026 연말 감사제 국제선 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-21",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/yamipapa/13308|트리니티항공 얼리버드 특가",
-     "kind": "airline",
-     "community": true,
-     "title": "트리니티항공 얼리버드 특가",
-     "desc": "https://kr.trip.com/sale/w/tohcpwz8pbucm15l/26winterbrandingtw.html?locale=ko-KR&transparentBar=1&wkp=1&curr=KRW.",
-     "summary": [
-      "https://kr.trip.com/sale/w/tohcpwz8pbucm15l/26winterbrandingtw.html?locale=ko-KR&transparentBar=1&wkp=1&curr=KRW."
-     ],
-     "link": "https://cafe.naver.com/yamipapa/13308",
-     "source": "네이버 카페 · 야미파파놀이터",
-     "date": "2026-12-27T00:10:40.587Z",
-     "found": "2026-12-27",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": true,
-      "why": "트리니티항공 얼리버드 특가 소식",
-      "airlines": [
-       "트리니티항공"
-      ],
-      "name": "얼리버드 특가",
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-27",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "c:https://cafe.naver.com/golfdcclub/1526859|태국 골프여행 성수기 긴급 특가 ｜ 트리니티항공 취소좌석 방콕·파타야·카",
-     "kind": "airline",
-     "community": true,
-     "title": "태국 골프여행 성수기 긴급 특가 ｜ 트리니티항공 취소좌석 방콕·파타야·카....",
-     "desc": "",
-     "link": "https://cafe.naver.com/golfdcclub/1526859",
-     "source": "네이버 카페 · 골프몬 공식까페 [골프조인동호회,국내외골프부킹,골프정보]",
-     "date": "2026-12-21T13:00:52.432Z",
-     "found": "2026-12-21",
-     "cards": [],
-     "airlines": [
-      "TW"
-     ],
-     "countries": [
-      "태국"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "트리니티항공 특가",
-     "ai": {
-      "v": 2,
-      "promo": false,
-      "why": "골프여행 상품 특가, 항공권 중심 아님",
-      "airlines": [],
-      "name": null,
-      "book": null,
-      "board": null,
-      "price": null,
-      "trip": null,
-      "pct": null,
-      "seoul": null,
-      "at": "2026-12-21",
-      "model": "deepseek-v4-flash"
-     }
-    }
-   ]
   },
   {
    "id": "c:https://cafe.naver.com/grownman/1207629|❤️❤️ 제주항공 J멤버스 더-드림 이벤트❤️❤️",
@@ -27723,6 +26635,1193 @@
        }
       },
       "at": "2026-12-18",
+      "model": "deepseek-v4-flash"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c:https://cafe.naver.com/fobn/164365|트리니티항공 ] ✈️11월 더블 혜택! 동남아 항공 권 최대 25% 할인",
+   "kind": "airline",
+   "community": true,
+   "title": "트리니티항공 ] ✈️11월 더블 혜택! 동남아 항공 권 최대 25% 할인",
+   "desc": "트리니티항공 에서 11월 1일부터 13일까지 국제선 항공 권 할인 이벤트 를 진행하고 있어요.",
+   "summary": [
+    "트리니티항공 에서 11월 1일부터 13일까지 국제선 항공 권 할인 이벤트 를 진행하고 있어요."
+   ],
+   "link": "https://cafe.naver.com/fobn/164365",
+   "source": "네이버 카페 · 다낭 아지트 루나 - 다낭맛집, 다낭마사지, 호이안, 다낭여행",
+   "date": "2026-11-03T14:18:02.174Z",
+   "dateFound": true,
+   "found": "2026-11-03",
+   "cards": [],
+   "airlines": [
+    "TW"
+   ],
+   "countries": [
+    "태국",
+    "일본",
+    "필리핀",
+    "베트남"
+   ],
+   "allRoutes": true,
+   "routes": [],
+   "price": {
+    "amount": 10000,
+    "trip": "oneway?"
+   },
+   "query": "트리니티항공 이벤트",
+   "notified": "2026-11-06",
+   "ai": {
+    "v": 2,
+    "promo": true,
+    "why": "항공사 국제선 운임 할인 프로모션",
+    "airlines": [
+     "트리니티항공"
+    ],
+    "name": "11월 더블 혜택",
+    "book": {
+     "from": "2026-11-01",
+     "to": "2026-11-13"
+    },
+    "board": null,
+    "price": null,
+    "trip": null,
+    "pct": 25,
+    "seoul": null,
+    "at": "2026-11-12",
+    "model": "deepseek-v4-flash"
+   },
+   "lastDate": "2026-12-21T05:01:08.447Z",
+   "lastFound": "2026-12-21",
+   "more": [
+    {
+     "id": "c:https://cafe.naver.com/paydefense/769|트리니티항공 후쿠오카·오사카·방콕 국제선 얼리버드 1만원대부터 라이브..",
+     "kind": "airline",
+     "community": true,
+     "title": "트리니티항공 후쿠오카·오사카·방콕 국제선 얼리버드 1만원대부터 라이브....",
+     "desc": "27(토) 티웨이 항공 의 새로운 이름, 트리니티항공 국제선 동계 얼리버드 라이브 특가 핫딜입니다.",
+     "summary": [
+      "27(토) 티웨이 항공 의 새로운 이름, 트리니티항공 국제선 동계 얼리버드 라이브 특가 핫딜입니다."
+     ],
+     "link": "https://cafe.naver.com/paydefense/769",
+     "source": "네이버 카페 · [육아메이트] - 엄빠지갑지킴이(임출육아용품 핫딜 아카이브)",
+     "date": "2026-11-04T10:41:50.033Z",
+     "dateFound": true,
+     "found": "2026-11-04",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "태국",
+      "일본"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": {
+      "amount": 10000,
+      "trip": "oneway?"
+     },
+     "query": "트리니티항공 얼리버드",
+     "notified": "2026-11-06",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 얼리버드 특가 소식",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "국제선 동계 얼리버드 라이브 특가",
+      "book": null,
+      "board": null,
+      "price": 10000,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/japanpackagetour/13664|트리니티항공 가을 겨울 일본 항공 권 할인 프로모션",
+     "kind": "airline",
+     "community": true,
+     "title": "트리니티항공 가을 겨울 일본 항공 권 할인 프로모션",
+     "desc": "\" 트리니티항공 가을·겨울 국제선 할인\"… 항공 의 날 기념 프로모션 앞서 전해드린 얼리버드 프로모션(OCT26 코드)과 비슷한 코드로 새 행사가 나왔습니다. 헷갈리지 않게 차이점도 짚어드릴게요.",
+     "summary": [
+      "\" 트리니티항공 가을·겨울 국제선 할인\"… 항공 의 날 기념 프로모션 앞서 전해드린 얼리버드 프로모션(OCT26 코드)과 비슷한 코드로 새 행사가 나왔습니다.",
+      "헷갈리지 않게 차이점도 짚어드릴게요."
+     ],
+     "link": "https://cafe.naver.com/japanpackagetour/13664",
+     "source": "네이버 카페 · 일본 패키지여행 카페 (북해도,도쿄,오사카,후쿠오카,요나고)",
+     "date": "2026-11-04T10:41:50.033Z",
+     "dateFound": true,
+     "found": "2026-11-04",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 얼리버드",
+     "notified": "2026-11-06",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 할인 프로모션 소식",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "가을·겨울 국제선 할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/vinpearl/552713|✈️ [특가 소식] 트리니티항공 2027년 초특가 얼리버드 오픈! (최대",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ [특가 소식] 트리니티항공 2027년 초특가 얼리버드 오픈! (최대 24% 할인....",
+     "desc": "현재 트리니티항공 (Trinity Airways)에서 진행 중인 '국제선 얼리버드 특가 프로모션' 내용 정리해 드립니다.",
+     "summary": [
+      "현재 트리니티항공 (Trinity Airways)에서 진행 중인 '국제선 얼리버드 특가 프로모션' 내용 정리해 드립니다."
+     ],
+     "link": "https://cafe.naver.com/vinpearl/552713",
+     "source": "네이버 카페 · 베트남 피크타임 푸꾸옥 나트랑 다낭 호치민 무이네 하노이 여행",
+     "date": "2026-11-04T10:41:50.033Z",
+     "dateFound": true,
+     "found": "2026-11-04",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 얼리버드",
+     "notified": "2026-11-06",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 얼리버드 특가 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "국제선 얼리버드 특가 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": 24,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/deboracay/255682|[보라카이 항공 ] 보라카이 직항 트리니티항공 ✈️ 얼리버드 이벤트",
+     "kind": "airline",
+     "community": true,
+     "title": "[보라카이 항공 ] 보라카이 직항 트리니티항공 ✈️ 얼리버드 이벤트",
+     "desc": "Since2006 보라카이자유여행 전문 보라카이드보라 현재 유일하게 보라카이 직항 운항중인 트리니티항공 (구) 티웨이 항공 얼리버드 이벤트 합니다!",
+     "summary": [
+      "Since2006 보라카이자유여행 전문 보라카이드보라 현재 유일하게 보라카이 직항 운항중인 트리니티항공 (구) 티웨이 항공 얼리버드 이벤트 합니다!…"
+     ],
+     "link": "https://cafe.naver.com/deboracay/255682",
+     "source": "네이버 카페 · 보라카이 드보라 자유여행",
+     "date": "2026-11-04T10:41:50.033Z",
+     "dateFound": true,
+     "found": "2026-11-04",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 얼리버드",
+     "notified": "2026-11-06",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "트리니티항공 얼리버드 특가",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "얼리버드 이벤트",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1088|[ 트리니티항공 ] 11월 정기 국제선 할인 프로모션!",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 트리니티항공 ] 11월 정기 국제선 할인 프로모션!",
+     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1088",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-06T05:00:45.112Z",
+     "found": "2026-11-06",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 할인",
+     "notified": "2026-11-06",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 국제선 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "11월 정기 국제선 할인 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/livejob/1212376|트리니티항공 에서 국제선 얼리버드 항공 권 특가가 나와서 공유드립니다!",
+     "kind": "airline",
+     "community": true,
+     "title": "트리니티항공 에서 국제선 얼리버드 항공 권 특가가 나와서 공유드립니다!",
+     "desc": "트리니티항공 국제선 얼리버드 , 정확히 언제까지일까? 이번 프로모션의 가장 중요한 날짜부터 정리해볼게요.",
+     "summary": [
+      "트리니티항공 국제선 얼리버드 , 정확히 언제까지일까? 이번 프로모션의 가장 중요한 날짜부터 정리해볼게요."
+     ],
+     "link": "https://cafe.naver.com/livejob/1212376",
+     "source": "네이버 카페 · 여친사▶▶여행도하고 친구도사귀자◀◀ 국내여행,여행맛집",
+     "date": "2026-11-09T11:00:48.524Z",
+     "found": "2026-11-09",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 얼리버드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 얼리버드 특가 공유",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "국제선 얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/952|[ 트리니티항공 ] 국제선 얼리버드 특가!",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 트리니티항공 ] 국제선 얼리버드 특가!",
+     "desc": "자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/952",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-09T11:00:48.524Z",
+     "found": "2026-11-09",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 얼리버드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "트리니티항공 국제선 얼리버드 특가",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "국제선 얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1105|[ 트리니티항공 ] 부산, 대구, 청주, 제주에서 출발하는 우리 동네 할",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 트리니티항공 ] 부산, 대구, 청주, 제주에서 출발하는 우리 동네 할인 !",
+     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1105",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-10T05:00:46.618Z",
+     "found": "2026-11-10",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 지방 출발 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "우리 동네 할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": false,
+      "at": "2026-11-12",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1359|트리니티항공 블프 세일",
+     "kind": "airline",
+     "community": true,
+     "title": "트리니티항공 블프 세일",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1359",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-11-16T03:00:48.126Z",
+     "found": "2026-11-16",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 블프 특가 소식",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "블프 세일",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-16",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/djmomschools/193|✈️ [여행·핫딜] 트리니티 항공 (구 티웨이) 2026 블랙 프라이데이",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ [여행·핫딜] 트리니티 항공 (구 티웨이) 2026 블랙 프라이데이! 2027년 항....",
+     "desc": "여행 항공권 을 미리 사두는 시즌이네요.",
+     "summary": [
+      "여행 항공권 을 미리 사두는 시즌이네요."
+     ],
+     "link": "https://cafe.naver.com/djmomschools/193",
+     "source": "네이버 카페 · 동작맘스쿨",
+     "date": "2026-11-17T05:00:43.473Z",
+     "found": "2026-11-17",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "항공권 프로모션 코드",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 블랙프라이데이 특가 소식",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "2026 블랙 프라이데이",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1141|[ 트리니티항공 ] 올해 마지막 방콕, 치앙마이 최대 할인 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 트리니티항공 ] 올해 마지막 방콕, 치앙마이 최대 할인 !",
+     "desc": "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1141",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-17T05:00:43.473Z",
+     "found": "2026-11-17",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "태국"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "트리니티항공 방콕·치앙마이 특가",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "올해 마지막 방콕, 치앙마이 최대 할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1139|[ 트리니티항공 ] 지금, 제주를 만나다. ( 최대 2만원 할인 프로모션",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 트리니티항공 ] 지금, 제주를 만나다. ( 최대 2만원 할인 프로모션 )",
+     "desc": "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1139",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-17T05:00:43.473Z",
+     "found": "2026-11-17",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 할인 프로모션 소식",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "지금, 제주를 만나다",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/deboracay/255965|[보라카이 항공 권] 트리니티항공 '블랙프라이데이' 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "[보라카이 항공 권] 트리니티항공 '블랙프라이데이' 할인",
+     "desc": "",
+     "link": "https://cafe.naver.com/deboracay/255965",
+     "source": "네이버 카페 · 보라카이 드보라 자유여행",
+     "date": "2026-11-17T13:00:46.212Z",
+     "found": "2026-11-17",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "트리니티항공 블랙프라이데이 항공권 할인",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "블랙프라이데이",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-17",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airportshopping/1162|[ 트리니티항공 ] 11월-1월 출발 한정! 국제선 특가 !",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 트리니티항공 ] 11월-1월 출발 한정! 국제선 특가 !",
+     "desc": "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요.",
+     "summary": [
+      "▼ 자세한 내용은 아래의 공식 홈페이지에서 확인하세요."
+     ],
+     "link": "https://cafe.naver.com/airportshopping/1162",
+     "source": "네이버 카페 · 인천공항의 모든 것",
+     "date": "2026-11-20T05:00:43.396Z",
+     "found": "2026-11-20",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 국제선 특가 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "11월-1월 출발 한정 국제선 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-20",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/thaiinfo/681762|트리니티항공 , 국제선 겨울 시즌 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "트리니티항공 , 국제선 겨울 시즌 특가",
+     "desc": "",
+     "link": "https://cafe.naver.com/thaiinfo/681762",
+     "source": "네이버 카페 · 태초의 태국정보(태국자유여행/방콕/푸켓/파타야/크라비/사무이)",
+     "date": "2026-11-23T05:00:42.080Z",
+     "found": "2026-11-23",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 겨울 시즌 특가 소식",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "국제선 겨울 시즌 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-23",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/joonggonara/1138627217|트리니티항공 1만원 할인 쿠폰 (15만원 이상 결제 시)",
+     "kind": "airline",
+     "community": true,
+     "title": "트리니티항공 1만원 할인 쿠폰 (15만원 이상 결제 시)",
+     "desc": "",
+     "link": "https://cafe.naver.com/joonggonara/1138627217",
+     "source": "네이버 카페 · 중고나라",
+     "date": "2026-11-24T05:00:40.349Z",
+     "found": "2026-11-24",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": {
+      "amount": 150000,
+      "trip": "oneway?"
+     },
+     "query": "트리니티항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공권 결제 할인 쿠폰",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-24",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/marverlove/377843|트리니티항공 , 인천~나고야 신규 취항 기념 항공 권 할인 해요",
+     "kind": "airline",
+     "community": true,
+     "title": "트리니티항공 , 인천~나고야 신규 취항 기념 항공 권 할인 해요",
+     "desc": "트리니티항공 이 오는 12월 인천~나고야 노선 취항을 앞두고 항공 권 할인 에 나서요 일본 나고야 주부국제공항과 공동으로 진행하는 프로모션으로, 항공 권 할인 과 추가 쿠폰 혜택을 제공해요.",
+     "summary": [
+      "트리니티항공 이 오는 12월 인천~나고야 노선 취항을 앞두고 항공 권 할인 에 나서요 일본 나고야 주부국제공항과 공동으로 진행하는 프로모션으로, 항공 권 할인 과 추가 쿠폰 혜택을 제공해요."
+     ],
+     "link": "https://cafe.naver.com/marverlove/377843",
+     "source": "네이버 카페 · 마마웨딩♡달콤한결혼(일상.결혼준비.부부살림.여행.뷰티)",
+     "date": "2026-11-24T20:54:32.112Z",
+     "found": "2026-11-25",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "신규 취항 기념 항공권 할인",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "인천~나고야 신규 취항 기념 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-11-25",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1487|트리니티항공 팔로우 쿠폰",
+     "kind": "airline",
+     "community": true,
+     "title": "트리니티항공 팔로우 쿠폰",
+     "desc": "트리니티 인스타 신규 팔로우가 늘어나는 숫자에 따라 쿠폰을 줍니다 1000명 달성되어 10,000원 쿠폰 주네요 https://www.instagram.com/p/Df06m1dkgRg/?evlk=bmN1cm95NWtpY2Vy \" \" \" 선착순 입니다 ㅋㅋ.",
+     "summary": [
+      "트리니티 인스타 신규 팔로우가 늘어나는 숫자에 따라 쿠폰을 줍니다 1000명 달성되어 10,000원 쿠폰 주네요 https://www.instagram.com/p/Df06m1dkgRg/?evlk=bmN1cm95NWtpY2Vy \" …"
+     ],
+     "link": "https://cafe.naver.com/airplanetiket/1487",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-11-25T09:00:47.420Z",
+     "found": "2026-11-25",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 팔로우 쿠폰 증정 이벤트",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "팔로우 쿠폰",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-25",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/paydefense/831|[ 트리니티항공 ] 일본·아시아·유럽 등 국제선 동계 항공 권 핫딜 특가",
+     "kind": "airline",
+     "community": true,
+     "title": "[ 트리니티항공 ] 일본·아시아·유럽 등 국제선 동계 항공 권 핫딜 특가 (선착....",
+     "desc": "NOL 11/26(목) 오전 11시 라이브로 진행하는 트리니티항공 동계 국제선 특가 입니다. 라이브 한정 선착순 1만원 할인쿠폰과 해외숙소·투어티켓 추가 할인 혜택이 제공됩니다.",
+     "summary": [
+      "NOL 11/26(목) 오전 11시 라이브로 진행하는 트리니티항공 동계 국제선 특가 입니다.",
+      "라이브 한정 선착순 1만원 할인쿠폰과 해외숙소·투어티켓 추가 할인 혜택이 제공됩니다."
+     ],
+     "link": "https://cafe.naver.com/paydefense/831",
+     "source": "네이버 카페 · [육아메이트] - 엄빠지갑지킴이(임출육아용품 핫딜 아카이브)",
+     "date": "2026-11-25T21:00:39.914Z",
+     "found": "2026-11-26",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "일본"
+     ],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "트리니티항공 동계 국제선 특가",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "동계 국제선 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-11-26",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1541|트리니티항공 팔로우 전용 5만원 할인쿠폰",
+     "kind": "airline",
+     "community": true,
+     "title": "트리니티항공 팔로우 전용 5만원 할인쿠폰",
+     "desc": "https://www.instagram.com/stories/trinityairways/4041645673270732286?utm_source=ig_story_item_share&dmpr=MTNrYnR0bTBjajRoaQ==.",
+     "summary": [
+      "https://www.instagram.com/stories/trinityairways/4041645673270732286?utm_source=ig_story_item_share&dmpr=MTNrYnR0bTBjajRoaQ==."
+     ],
+     "link": "https://cafe.naver.com/airplanetiket/1541",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-11-30T16:16:11.671Z",
+     "found": "2026-12-01",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 할인쿠폰 소식",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "팔로우 전용 5만원 할인쿠폰",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-01",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/bluefild/37340|트리니티항공 겨울 특가 진행, 항공 권 및 관광 혜택 미리 확인할 것",
+     "kind": "airline",
+     "community": true,
+     "title": "트리니티항공 겨울 특가 진행, 항공 권 및 관광 혜택 미리 확인할 것",
+     "desc": "■ 이렇게 하세요 · 트리니티항공 의 겨울 특가 운임 상품을 확인하세요. · 항공 권 구매 시 함께 제공되는 현지 관광 혜택 항목을 점검하세요.",
+     "summary": [
+      "■ 이렇게 하세요 · 트리니티항공 의 겨울 특가 운임 상품을 확인하세요.",
+      "· 항공 권 구매 시 함께 제공되는 현지 관광 혜택 항목을 점검하세요."
+     ],
+     "link": "https://cafe.naver.com/bluefild/37340",
+     "source": "네이버 카페 · 괌플레이(Guamplay) - 괌 자유여행의 모든 것",
+     "date": "2026-12-02T11:00:46.247Z",
+     "found": "2026-12-02",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "트리니티항공 겨울 특가 운임 소식",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "겨울 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-02",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/promocode/43|트리니티항공 특가 항공 권 12월 프로모션(마이리얼트립)",
+     "kind": "airline",
+     "community": true,
+     "title": "트리니티항공 특가 항공 권 12월 프로모션(마이리얼트립)",
+     "desc": "트리니티항공 할인 받고 예약하기 (클릭!) 오늘도 읽어 주셔서 감사합니다! 코드의날 카페가 신규로 개설되었습니다.",
+     "summary": [
+      "트리니티항공 할인 받고 예약하기 (클릭!) 오늘도 읽어 주셔서 감사합니다! 코드의날 카페가 신규로 개설되었습니다."
+     ],
+     "link": "https://cafe.naver.com/promocode/43",
+     "source": "네이버 카페 · 코드의날",
+     "date": "2026-12-02T21:00:47.498Z",
+     "found": "2026-12-03",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "트리니티항공 12월 특가 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "12월 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-03",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/mindy7857/5559077|✈️ 나트랑 특가 프로모션 : 트리니티항공",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 나트랑 특가 프로모션 : 트리니티항공",
+     "desc": "인천 나트랑 청주 나트랑 대구 나트랑 부산 나트랑 노선이 포함된 트리니티항공 프로모션 입니다! https://m.trinityairways.com/app/promotion/event/retrieve/1GTvMCMWpK59iKJSAeJFFg==/being/n.",
+     "summary": [
+      "인천 나트랑 청주 나트랑 대구 나트랑 부산 나트랑 노선이 포함된 트리니티항공 프로모션 입니다! https://m.trinityairways.com/app/promotion/event/retrieve/1GTvMCMWpK59iKJSA…"
+     ],
+     "link": "https://cafe.naver.com/mindy7857/5559077",
+     "source": "네이버 카페 · 베나자-베트남나트랑자유여행,달랏,무이네,호텔,투어,리조트맛집",
+     "date": "2026-12-03T07:00:45.139Z",
+     "found": "2026-12-03",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "베트남"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 프로모션",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "트리니티항공 나트랑 특가 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "나트랑 특가 프로모션",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": true,
+      "at": "2026-12-03",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/deboracay/256126|[보라카이 항공 권] 트리니티항공 (12월) 결제 할인 혜택",
+     "kind": "airline",
+     "community": true,
+     "title": "[보라카이 항공 권] 트리니티항공 (12월) 결제 할인 혜택",
+     "desc": "",
+     "link": "https://cafe.naver.com/deboracay/256126",
+     "source": "네이버 카페 · 보라카이 드보라 자유여행",
+     "date": "2026-12-06T13:59:42.844Z",
+     "found": "2026-12-06",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [
+      "필리핀"
+     ],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "트리니티항공 결제 할인 혜택",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "12월 결제 할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-06",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/airplanetiket/1612|트리니티항공 국제선 얼리버드 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "트리니티항공 국제선 얼리버드 할인",
+     "desc": "",
+     "link": "https://cafe.naver.com/airplanetiket/1612",
+     "source": "네이버 카페 · 항공특가정보",
+     "date": "2026-12-10T03:00:47.127Z",
+     "found": "2026-12-10",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 얼리버드 운임 할인 소식",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "얼리버드 할인",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-10",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1203007|✈️✈️ 트리니티항공 국제선 얼리버드 특가 (할인쿠폰)✈️✈️",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️✈️ 트리니티항공 국제선 얼리버드 특가 (할인쿠폰)✈️✈️",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1203007",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-15T03:00:56.122Z",
+     "found": "2026-12-15",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 얼리버드 특가·할인쿠폰 소식",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "국제선 얼리버드 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-15",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/mdgacafe/1005|[대구] 트리니티항공 , 지방 공항 출발 항공 권 최대 2만원 할인",
+     "kind": "airline",
+     "community": true,
+     "title": "[대구] 트리니티항공 , 지방 공항 출발 항공 권 최대 2만원 할인",
+     "desc": "",
+     "link": "https://cafe.naver.com/mdgacafe/1005",
+     "source": "네이버 카페 · 대경발전소 (대경권 발전카페)",
+     "date": "2026-12-18T05:00:48.154Z",
+     "found": "2026-12-18",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": false,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 할인",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "지방공항 출발 항공권 할인 프로모션",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": null,
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": false,
+      "at": "2026-12-18",
+      "model": "deepseek-v4-flash"
+     }
+    },
+    {
+     "id": "c:https://cafe.naver.com/grownman/1207641|✈️ 트리니티항공 2026 연말 감사제 국제선 특가 정보",
+     "kind": "airline",
+     "community": true,
+     "title": "✈️ 트리니티항공 2026 연말 감사제 국제선 특가 정보",
+     "desc": "",
+     "link": "https://cafe.naver.com/grownman/1207641",
+     "source": "네이버 카페 · 다낭 보물창고 - 다낭자유여행 다낭여행 다낭맛집 다낭리조트",
+     "date": "2026-12-21T05:01:08.447Z",
+     "found": "2026-12-21",
+     "cards": [],
+     "airlines": [
+      "TW"
+     ],
+     "countries": [],
+     "allRoutes": true,
+     "routes": [],
+     "price": null,
+     "query": "트리니티항공 특가",
+     "ai": {
+      "v": 2,
+      "promo": true,
+      "why": "항공사 국제선 특가 프로모션 소식",
+      "airlines": [
+       "트리니티항공"
+      ],
+      "name": "2026 연말 감사제 국제선 특가",
+      "book": null,
+      "board": null,
+      "price": null,
+      "trip": null,
+      "pct": null,
+      "seoul": null,
+      "at": "2026-12-21",
       "model": "deepseek-v4-flash"
      }
     }
@@ -62276,108 +62375,26 @@
    },
    "lastDate": "2026-12-01T21:00:43.128Z",
    "lastFound": "2026-12-02"
-  },
-  {
-   "id": "aGhJSFd0ODhPWlFBYUJDMlUtdzJOSlc3RjBBd0F2RWpLWlpabW85QktTTGtMLUpBc3Q5Y0M2cHZTWi1fSkZ2UFdaNFc5MTFLUkl1MnRQbzZxTWlfX200eEh3|항공권 반값에 호텔 최대 75% 할인…트래블 튜즈데이 오늘까지",
-   "kind": "airline",
-   "title": "항공권 반값에 호텔 최대 75% 할인…트래블 튜즈데이 오늘까지",
-   "desc": "항공권 반값에 호텔 최대 75% 할인…트래블 튜즈데이 오늘까지 미주중앙일보",
-   "summary": [
-    "항공권 반값에 호텔 최대 75% 할인…트래블 튜즈데이 오늘까지 미주중앙일보…"
-   ],
-   "link": "https://www.koreadaily.com/article/20261201105210433",
-   "source": "미주중앙일보",
-   "date": "2026-12-01T18:52:00.000Z",
-   "found": "2026-12-02",
-   "cards": [],
-   "airlines": [],
-   "countries": [
-    "싱가포르"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "싱가포르 항공권 {특가말}",
-   "bodyAt": "2026-12-02",
-   "body": [
-    "항공권 반값에 호텔 최대 75% 할인…트래블 튜즈데이 오늘까지",
-    "2026.12.01 09:52",
-    "2026.12.01 10:52",
-    "알래스카 항공 반값 코드부터",
-    "메리어트·힐튼 회원 할인까지",
-    "오후 11시 59분 전 예약해야",
-    "블랙프라이데이와 사이버먼데이에 이어 여행 할인이 몰리는 '트래블 튜즈데이(Travel Tuesday)'가 오늘(12월 1일)이다.",
-    "① 알래스카항공: 최대 50% 할인",
-    "조건: 예약 시 코드 TT2026 입력. 알래스카항공이 운항하는 미 본토(48개 주) 노선만 해당된다.",
-    "여행 기간: 2027년 1월 6일~3월 10일",
-    "② 브리즈항공: 기본 운임 50% 할인",
-    "여행 기간: 2026년 12월 2일~2027년 6월 9일",
-    "여행 기간이 내년 6월까지로 넉넉하다.",
-    "③ 싱가포르항공: 아시아행 최대 25% 할인",
-    "조건: LA·샌프란시스코·시애틀·뉴욕 출발. 이코노미 최대 25%, 프리미엄 이코노미 20%, 비즈니스 15%. 코드는 필요 없다.",
-    "여행 기간: 이코노미·프리미엄 이코노미는 2027년 11월 25일까지, 비즈니스는 2027년 7월 31일까지",
-    "여행 기간이 내년 말까지라 여유 있게 일정을 짤 수 있다.",
-    "④ 카타르항공: 최대 25% 할인 + 날짜 변경 1회 무료",
-    "여행 기간: 2027년 10월 31일까지",
-    "⑤ 호텔스닷컴: 최대 50%, 플래시 딜 최대 75% 할인",
-    "조건: 일부 호텔 대상, 숙박은 2027년 12월 30일까지",
-    "⑥ 메리어트: 최대 25% 할인",
-    "조건: 웹사이트 예약 시 코드 QRI로 15% 할인. 본보이 회원이 앱으로 예약하면 25% 할인",
-    "숙박 기간: 2027년 5월 2일까지",
-    "추천 이유: 회원 가입은 무료라 앱으로 가입하고 예약하면 할인이 더 크다.",
-    "⑦ 힐튼: 회원 20% 할인 + 2,000 보너스 포인트",
-    "조건: 힐튼 아너스 회원(무료 가입). 보너스 포인트는 오늘 예약해야 받는다.",
-    "숙박 기간: 2027년 4월 2일까지",
-    "마감: 보너스 포인트는 오늘(1일) (20% 할인은 12월 22일까지)",
-    "⑧ 호퍼(Hopper) 앱: 지역별 호텔 최대 50% 할인",
-    "조건: 호퍼 앱·웹사이트 예약. 지역마다 할인 한도가 있다(예: 올랜도 50%, 최대 $120)."
-   ],
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "항공권 반값 할인 중심",
-    "airlines": [
-     "알래스카항공",
-     "브리즈항공",
-     "싱가포르항공",
-     "카타르항공"
-    ],
-    "name": "트래블 튜즈데이",
-    "book": {
-     "from": null,
-     "to": "2026-12-01"
-    },
-    "board": null,
-    "price": null,
-    "trip": null,
-    "pct": 50,
-    "seoul": null,
-    "at": "2026-12-02",
-    "model": "deepseek-v4-flash"
-   },
-   "notified": "2026-12-02",
-   "lastDate": "2026-12-01T18:52:00.000Z",
-   "lastFound": "2026-12-02"
   }
  ],
- "updated": "2026-12-30T11:00:55.782Z",
- "runs": 687,
+ "updated": "2026-12-30T13:01:01.982Z",
+ "runs": 688,
  "checked": {
-  "베트남": "2026-12-30T11:00:55.782Z",
-  "태국": "2026-12-30T11:00:55.782Z",
-  "필리핀": "2026-12-30T11:00:55.782Z",
-  "인도네시아": "2026-12-30T11:00:55.782Z",
-  "말레이시아": "2026-12-30T11:00:55.782Z",
-  "싱가포르": "2026-12-30T11:00:55.782Z",
-  "일본": "2026-12-30T11:00:55.782Z",
-  "대만": "2026-12-30T11:00:55.782Z",
-  "홍콩": "2026-12-30T11:00:55.782Z",
-  "마카오": "2026-12-30T11:00:55.782Z",
-  "중국": "2026-12-30T11:00:55.782Z",
-  "미국령": "2026-12-30T11:00:55.782Z",
-  "미국": "2026-12-30T11:00:55.782Z"
+  "베트남": "2026-12-30T13:01:01.982Z",
+  "태국": "2026-12-30T13:01:01.982Z",
+  "필리핀": "2026-12-30T13:01:01.982Z",
+  "인도네시아": "2026-12-30T13:01:01.982Z",
+  "말레이시아": "2026-12-30T13:01:01.982Z",
+  "싱가포르": "2026-12-30T13:01:01.982Z",
+  "일본": "2026-12-30T13:01:01.982Z",
+  "대만": "2026-12-30T13:01:01.982Z",
+  "홍콩": "2026-12-30T13:01:01.982Z",
+  "마카오": "2026-12-30T13:01:01.982Z",
+  "중국": "2026-12-30T13:01:01.982Z",
+  "미국령": "2026-12-30T13:01:01.982Z",
+  "미국": "2026-12-30T13:01:01.982Z"
  },
- "auto": "2026-12-30T11:00:55.782Z",
+ "auto": "2026-12-30T13:01:01.982Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -62590,50 +62607,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "loyaltylife/377215",
-   "mindy7857/5587285",
-   "kysstock/8193",
-   "manadoplanner/364",
-   "minecraftpe/4029935",
-   "010freebaram/278350",
-   "stocktraining/1234774",
-   "joonggonara/1139738517",
-   "loyaltylife/377211",
-   "chartreader/6332",
-   "dlxogns01/456415",
-   "grownman/1199401",
-   "zzop/4393999",
-   "guitarnsong/302960",
-   "warcraftgamemap/3561059",
-   "doanncom/22053",
-   "hellosaigon/971",
-   "wooseongapt/553373",
-   "kkultiptong/393",
-   "allinfonews/6141",
-   "stocktraining/1234771",
-   "lifemarket000/871",
-   "forstocktraders/4954",
-   "ustock/5461894",
-   "nyctourdesign/1210572",
-   "hotdealcatch/6048",
-   "010freebaram/278353",
-   "redvxy8h/9848",
-   "joonggonara/1139738083",
-   "ungsangjang/892658",
-   "itguro/16243",
-   "yongchondown/191763",
-   "yamipapa/12286",
-   "thefruitsfarmer/848",
-   "010freebaram/278365",
-   "010freebaram/278378",
-   "grownman/1205259",
-   "ipfc/147755",
-   "fintechwarehouse/164031",
-   "uouv96/125620",
-   "pusanmom/4297350",
-   "hexenyang/77466",
-   "teamboxster/105428",
-   "loyaltylife/377228",
    "aistockcafe/209",
    "posudotcom/120634",
    "worldtravelcafe/1176560",
@@ -68589,7 +68562,51 @@
    "whiskycognac/987186",
    "anycallusershow/5304758",
    "mkas1/2060448",
-   "imsanbu/80848241"
+   "imsanbu/80848241",
+   "worldtravelcafe/1179449",
+   "nyctourdesign/1212124",
+   "iychoii/17283",
+   "worldtravelcafe/1179445",
+   "worldtravelcafe/1179444",
+   "greens9ac3/14111",
+   "zzop/4412830",
+   "jjtt/25350",
+   "sunlee1350/91",
+   "mania7777777/462005",
+   "joonggonara/1140266050",
+   "010freebaram/285377",
+   "cafeglb/43919",
+   "jincharent/50",
+   "joonggonara/1140263481",
+   "jmsong0829/78405",
+   "mooby/4708",
+   "hamseang/139267",
+   "wldus7158/109532",
+   "golmarket/13236277",
+   "grownman/1205151",
+   "01087384775/30504",
+   "momsolleh/939971",
+   "ddyair/47417",
+   "whiskycognac/987247",
+   "scjfamily/5970",
+   "whiskycognac/987197",
+   "aiastock/156",
+   "loveinsabangbeach/53429",
+   "happymuminuk/77347",
+   "wldus7158/109531",
+   "mumumhoju/401369",
+   "jpnstory/4486017",
+   "travellerosan/7228",
+   "skyblue9012/3525",
+   "jacaschool/4768",
+   "jacaschool/4761",
+   "jacaschool/4760",
+   "airplanetiket/1334",
+   "amateurmagician/123707",
+   "songtifragile/6669",
+   "squaresever/41370",
+   "diorcafe2startown/108465",
+   "jungamironware/21357"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"

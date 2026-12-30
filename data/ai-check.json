@@ -1,6 +1,72 @@
 [
  {
   "at": "2026-12-30",
+  "title": "트리니티항공 국제선 특가 , 파리·바르셀로나 직항 편도 40만 원대부터! 예....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "트리니티항공 국제선 특가 판매",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "트리니티항공 국제선 특가",
+   "book": {
+    "from": null,
+    "to": "2027-01-03"
+   },
+   "board": null,
+   "price": 100000,
+   "trip": "편도",
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 400000
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2027-01-03",
+   "가격 규칙 400000 / AI 100000"
+  ]
+ },
+ {
+  "at": "2026-12-30",
+  "title": "대한항공 이스탄불 특가 !",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "개인 예약 가격 공유",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-30",
   "title": "이스타항공 기내식 투표 이벤트",
   "community": true,
   "ai": {
@@ -9514,73 +9580,6 @@
   },
   "rules": {
    "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-16",
-  "title": "[VATKOR] OZic Asiana 이벤트",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "플라이트 시뮬레이터 이벤트",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-16",
-  "title": "제주항공 1~3월 출발 항공 권 특가 프로모션 (~12/22)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 항공권 특가 프로모션",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "1~3월 출발 항공권 특가 프로모션",
-   "book": {
-    "from": "2026-12-16",
-    "to": "2026-12-22"
-   },
-   "board": {
-    "from": "2027-01-01",
-    "to": null
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-22"
-   },
    "board": null,
    "pct": null,
    "price": null
