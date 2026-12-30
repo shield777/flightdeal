@@ -1,6 +1,35 @@
 [
  {
   "at": "2026-12-30",
+  "title": "⛳ [ 특가 ] 2027 1월~3월 중국 염성 골프 대한항공 블럭 패키지 ✈️\"캐디팁 빼....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "골프 패키지 상품, 항공권은 곁가지",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-30",
   "title": "제주항공 우주박물관 양띠 본인 및 동반 1인 무료입장 등 여러가지 이벤트 !",
   "community": true,
   "ai": {
@@ -9579,40 +9608,5 @@
   "diff": [
    "예약 마감 규칙 - / AI 2026-12-31"
   ]
- },
- {
-  "at": "2026-12-16",
-  "title": "파라타항공 , 오사카 118,700원부터! Adieu 2026 올해의 마지막 특가 (~12/24)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 연말 특가 운임 소식",
-   "airlines": [
-    "파라타항공"
-   ],
-   "name": "Adieu 2026 올해의 마지막 특가",
-   "book": {
-    "from": null,
-    "to": "2026-12-24"
-   },
-   "board": null,
-   "price": 118700,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-24"
-   },
-   "board": null,
-   "pct": null,
-   "price": 118700
-  },
-  "diff": []
  }
 ]
