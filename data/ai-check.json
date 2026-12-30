@@ -1,6 +1,124 @@
 [
  {
   "at": "2026-12-30",
+  "title": "제주항공 우주박물관 양띠 본인 및 동반 1인 무료입장 등 여러가지 이벤트 !",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "박물관 무료입장·증정 이벤트",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-30",
+  "title": "소방관 가족까지 전 노선 상시 할인…트리니티항공, 소방청과 맞손",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "전용 코드 입력 시 항공권 즉시 할인",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-30",
+  "title": "[비즈뉴스룸] 트리니티항공 , 소방청과 업무협약... 항공 권 할인 등 소방...",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "업무협약·복지 지원 소식",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-30",
+  "title": "전용 카운터·항공권 할인, 대구공항 활성화 시동",
+  "community": false,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "지역 기업 대상 협약 혜택, 공항 활성화 기사",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": false,
+   "at": "2026-12-30",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-30",
   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 30일[수] ▶ 연말 15% ....",
   "community": true,
   "ai": {
@@ -9494,134 +9612,6 @@
    "board": null,
    "pct": null,
    "price": 118700
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-16",
-  "title": "트리니티항공 , 지방 공항 출발 항공 권 최대 2만원 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "지방공항 출발 항공권 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "우리 동네 할인",
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-16",
-  "title": "✈️ 베트남 항공 18주년 특가‼️ 항공권 15% 할인 ‼️",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "베트남항공 18주년 항공권 15% 할인",
-   "airlines": [
-    "베트남항공"
-   ],
-   "name": "베트남 항공 18주년 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 15,
-   "seoul": null,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 15,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-16",
-  "title": "[ 이스타항공 ] 2월~3월 출발 얼리버드 (지난달보단 좀 가격이 내렸네요)",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "이스타항공 얼리버드 특가 소식",
-   "airlines": [
-    "이스타항공"
-   ],
-   "name": "2월~3월 출발 얼리버드",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-16",
-  "title": "이스타항공 2-3월 얼리버드 떴어욤",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "이스타항공 얼리버드 특가 소식",
-   "airlines": [
-    "이스타항공"
-   ],
-   "name": "얼리버드",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
   },
   "diff": []
  }
