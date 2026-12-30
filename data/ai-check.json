@@ -1,5 +1,36 @@
 [
  {
+  "at": "2026-12-31",
+  "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 31일[목] ▶ 2026 마지....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 할인코드 프로모션",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": "HAPPYHOLIDAYS 할인코드",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 15,
+   "seoul": null,
+   "at": "2026-12-31",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 - / AI 15"
+  ]
+ },
+ {
   "at": "2026-12-30",
   "title": "트리니티항공 국제선 특가 , 파리·바르셀로나 직항 편도 40만 원대부터! 예....",
   "community": true,
@@ -9556,34 +9587,5 @@
   "diff": [
    "예약 마감 규칙 - / AI 2026-12-19"
   ]
- },
- {
-  "at": "2026-12-16",
-  "title": "✈️파라타 항공 : Adieu 2026 연말 베트남 특가 정보",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "연말 베트남 항공권 특가 정보",
-   "airlines": [
-    "파라타항공"
-   ],
-   "name": "Adieu 2026 연말 베트남 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
  }
 ]
