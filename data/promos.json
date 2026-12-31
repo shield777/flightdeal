@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "id": "official:7C:0000004620",
+   "kind": "airline",
+   "official": true,
+   "title": "27년에도 결제 혜택 챙기세요! 카카오페이 최대 10만원 즉시할인",
+   "desc": "",
+   "link": "https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004620",
+   "source": "제주항공 공식",
+   "date": "2027-01-01T00:00:00.000Z",
+   "from": "2027-01-01",
+   "until": "2027-01-10",
+   "found": "2027-01-01",
+   "cards": [],
+   "airlines": [
+    "7C"
+   ],
+   "countries": [],
+   "allRoutes": false,
+   "routes": [],
+   "price": null,
+   "lastDate": "2027-01-01T00:00:00.000Z",
+   "lastFound": "2027-01-01"
+  },
+  {
    "id": "c:https://cafe.naver.com/warcraftgamemap/3537919|이스타항공 얼리버드 특가 !",
    "kind": "airline",
    "community": true,
@@ -60434,108 +60457,6 @@
      }
     },
     {
-     "id": "https://www.newstap.co.kr/news/articleView.html|신한카드 들고 후쿠오카 가면 혜택…11월부터 교통·쇼핑·맛집 할인",
-     "kind": "card",
-     "title": "신한카드 들고 후쿠오카 가면 혜택…11월부터 교통·쇼핑·맛집 할인",
-     "desc": "프로모션 대상은 신한카드가 발행하는 일본 여행 특화 카드인 ‘신한카드 Haru’와 ‘신한카드 SOL Trip & J’ 회원이다. 해당 카드를 소지한 한국인 여행객은 후쿠오카 현지에서 교통수단의 컨택리스 결제 승차 혜택을 비롯해 주요 상업시설과 호텔 레스토랑의 할인 혜택을 이용할 수 있다.",
-     "summary": [
-      "프로모션 대상은 신한카드가 발행하는 일본 여행 특화 카드인 ‘신한카드 Haru’와 ‘신한카드 SOL Trip & J’ 회원이다.",
-      "해당 카드를 소지한 한국인 여행객은 후쿠오카 현지에서 교통수단의 컨택리스 결제 승차 혜택을 비롯해 주요 상업시설과 호텔 레스토랑의 할인 혜택을 이용할 수 있다."
-     ],
-     "link": "https://www.newstap.co.kr/news/articleView.html?idxno=336644",
-     "source": "뉴스탭",
-     "date": "2026-10-28T23:33:00.000Z",
-     "found": "2026-11-01",
-     "cards": [
-      "신한카드"
-     ],
-     "airlines": [],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "신한카드 해외여행 할인",
-     "bodyAt": "2026-11-01",
-     "ai": {
-      "v": 2,
-      "cv": 3,
-      "card": {
-       "ok": true,
-       "why": "후쿠오카 현지 결제 할인 혜택",
-       "cards": [
-        "신한카드"
-       ],
-       "use": "해외결제",
-       "airlines": [],
-       "countries": [
-        "일본"
-       ],
-       "amount": null,
-       "pct": null,
-       "min": null,
-       "period": {
-        "from": "2026-11-01",
-        "to": null
-       }
-      },
-      "at": "2026-11-13",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
-     "id": "9F%93-%EA%B4%80%EA%B4%91%EA%B0%9D-%EB%8C%80%EC%83%81-%EA%B3%B5%EB%8F%99-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98/ar-AA2gjHgz|내 신용카드로 후쿠오카 버스 탄다…JCB·신한카드·니시테츠, 韓 관광객 ",
-     "kind": "card",
-     "title": "내 신용카드로 후쿠오카 버스 탄다…JCB·신한카드·니시테츠, 韓 관광객 대상 공동 프로모션",
-     "desc": "일본 국제 카드 브랜드 JCB가 신한카드, 일본 니시테츠 그룹과 협력해 오는 11월 1일부터 한국인 관광객을 대상으로 후쿠오카를 방문하는 한국인 여행객에게 교통·쇼핑·호텔 이용 혜택을 제공하는 공동 프로모션을 실시한다고 밝혔다.",
-     "summary": [
-      "일본 국제 카드 브랜드 JCB가 신한카드, 일본 니시테츠 그룹과 협력해 오는 11월 1일부터 한국인 관광객을 대상으로 후쿠오카를 방문하는 한국인 여행객에게 교통·쇼핑·호텔 이용 혜택을 제공하는 공동 프로모션을 실시한다고 밝혔다."
-     ],
-     "link": "https://www.msn.com/ko-kr/travel/%EC%B9%B4%EC%A7%80%EB%85%B8-%EB%B0%8F-%EB%8F%84%EB%B0%95/%EB%82%B4-%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C%EB%A1%9C-%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4-%EB%B2%84%EC%8A%A4-%ED%83%84%EB%8B%A4-jcb-%EC%8B%A0%ED%95%9C%EC%B9%B4%EB%93%9C-%EB%8B%88%EC%8B%9C%ED%85%8C%EC%B8%A0-%E9%9F%93-%EA%B4%80%EA%B4%91%EA%B0%9D-%EB%8C%80%EC%83%81-%EA%B3%B5%EB%8F%99-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98/ar-AA2gjHgz",
-     "source": "헤럴드경제 on MSN",
-     "date": "2026-10-29T07:30:00.000Z",
-     "found": "2026-11-01",
-     "cards": [
-      "신한카드"
-     ],
-     "airlines": [],
-     "countries": [
-      "일본"
-     ],
-     "allRoutes": false,
-     "routes": [],
-     "price": null,
-     "query": "신한카드 해외여행 할인",
-     "bodyAt": "2026-11-01",
-     "ai": {
-      "v": 2,
-      "cv": 3,
-      "card": {
-       "ok": true,
-       "why": "후쿠오카 현지 교통·쇼핑 결제 할인",
-       "cards": [
-        "신한카드",
-        "JCB"
-       ],
-       "use": "해외결제",
-       "airlines": [],
-       "countries": [
-        "일본"
-       ],
-       "amount": null,
-       "pct": null,
-       "min": null,
-       "period": {
-        "from": "2026-11-01",
-        "to": null
-       }
-      },
-      "at": "2026-11-13",
-      "model": "deepseek-v4-flash"
-     }
-    },
-    {
      "id": "kxTnQyWWo5NkNYQTV5WGJYY24xZC14dHlrVmNjeEFtLXRfb3Q3c2NFMXhHMWRXdXNnbUo2YUNaSUt5a2g0SXdhRUhoRTZYaGJXa19lUGZxY3pySkF3N1c0UQ|신한카드 고향사랑기부만의 혜택, 마이신한포인트에 여행상품권 100만원 추",
      "kind": "card",
      "title": "신한카드 고향사랑기부만의 혜택, 마이신한포인트에 여행상품권 100만원 추첨까지 _ 할인·이벤트 정보",
@@ -62392,74 +62313,26 @@
    },
    "lastDate": "2026-12-01T23:00:46.257Z",
    "lastFound": "2026-12-02"
-  },
-  {
-   "id": "c:https://cafe.naver.com/deboracay/256089|[보라카이 항공 권] 보라카이 직항 트리니티항공 겨울여행 할인 이벤트",
-   "kind": "airline",
-   "community": true,
-   "title": "[보라카이 항공 권] 보라카이 직항 트리니티항공 겨울여행 할인 이벤트",
-   "desc": "입니다 현재 유일하게 보라카이 직항 운항중인 트리니티항공 (구) 티웨이 항공 겨울 여행을 위한 홀리데이 기프트 - 할인 이벤트 떴습니다! 탑승기간 26.12.01-27.2.28 까지. 보라카이 여행 계획 중이신 분들 참고하세요~.",
-   "summary": [
-    "입니다 현재 유일하게 보라카이 직항 운항중인 트리니티항공 (구) 티웨이 항공 겨울 여행을 위한 홀리데이 기프트 - 할인 이벤트 떴습니다! 탑승기간 26.12.01-27.2.28 까지.",
-    "보라카이 여행 계획 중이신 분들 참고하세요~."
-   ],
-   "link": "https://cafe.naver.com/deboracay/256089",
-   "source": "네이버 카페 · 보라카이 드보라 자유여행",
-   "date": "2026-12-01T21:00:43.128Z",
-   "found": "2026-12-02",
-   "cards": [],
-   "airlines": [
-    "TW"
-   ],
-   "countries": [
-    "필리핀"
-   ],
-   "allRoutes": false,
-   "routes": [],
-   "price": null,
-   "query": "트리니티항공 할인",
-   "ai": {
-    "v": 2,
-    "promo": true,
-    "why": "트리니티항공 겨울 할인 이벤트",
-    "airlines": [
-     "트리니티항공"
-    ],
-    "name": "홀리데이 기프트 할인 이벤트",
-    "book": null,
-    "board": {
-     "from": "2026-12-01",
-     "to": "2027-02-28"
-    },
-    "price": null,
-    "trip": null,
-    "pct": null,
-    "seoul": null,
-    "at": "2026-12-02",
-    "model": "deepseek-v4-flash"
-   },
-   "lastDate": "2026-12-01T21:00:43.128Z",
-   "lastFound": "2026-12-02"
   }
  ],
- "updated": "2026-12-31T13:00:51.196Z",
- "runs": 700,
+ "updated": "2026-12-31T18:16:40.944Z",
+ "runs": 701,
  "checked": {
-  "베트남": "2026-12-31T13:00:51.196Z",
-  "태국": "2026-12-31T13:00:51.196Z",
-  "필리핀": "2026-12-31T13:00:51.196Z",
-  "인도네시아": "2026-12-31T13:00:51.196Z",
-  "말레이시아": "2026-12-31T13:00:51.196Z",
-  "싱가포르": "2026-12-31T13:00:51.196Z",
-  "일본": "2026-12-31T13:00:51.196Z",
-  "대만": "2026-12-31T13:00:51.196Z",
-  "홍콩": "2026-12-31T13:00:51.196Z",
-  "마카오": "2026-12-31T13:00:51.196Z",
-  "중국": "2026-12-31T13:00:51.196Z",
-  "미국령": "2026-12-31T13:00:51.196Z",
-  "미국": "2026-12-31T13:00:51.196Z"
+  "베트남": "2026-12-31T18:16:40.944Z",
+  "태국": "2026-12-31T18:16:40.944Z",
+  "필리핀": "2026-12-31T18:16:40.944Z",
+  "인도네시아": "2026-12-31T18:16:40.944Z",
+  "말레이시아": "2026-12-31T18:16:40.944Z",
+  "싱가포르": "2026-12-31T18:16:40.944Z",
+  "일본": "2026-12-31T18:16:40.944Z",
+  "대만": "2026-12-31T18:16:40.944Z",
+  "홍콩": "2026-12-31T18:16:40.944Z",
+  "마카오": "2026-12-31T18:16:40.944Z",
+  "중국": "2026-12-31T18:16:40.944Z",
+  "미국령": "2026-12-31T18:16:40.944Z",
+  "미국": "2026-12-31T18:16:40.944Z"
  },
- "auto": "2026-12-31T13:00:51.196Z",
+ "auto": "2026-12-31T18:16:40.944Z",
  "sources": {
   "7C": "2026-11-01",
   "TW": "2026-11-01",
@@ -62672,72 +62545,6 @@
    "중국동방항공 얼리버드": "2026-11-04"
   },
   "seen": [
-   "insightjapan/545",
-   "mumumhoju/403433",
-   "momsolleh/937686",
-   "grownman/1205977",
-   "jmsong0829/77987",
-   "mindy7857/5588977",
-   "loyaltylife/377472",
-   "mindy7857/5570775",
-   "wooseongapt/553464",
-   "joonggonara/1139781700",
-   "joonggonara/1139781631",
-   "010freebaram/278907",
-   "stocktraining/1235066",
-   "stocktraining/1235064",
-   "mindy7857/5589005",
-   "goalla/106591",
-   "makimino/955",
-   "aitax/921",
-   "114academy/169",
-   "poohstory/381582",
-   "multizonevoto/11397",
-   "letsgobohol/15458",
-   "010freebaram/278910",
-   "nyblog/2188484",
-   "prumilab/114262",
-   "sbiznews/15176",
-   "cjddnstjstod/298510",
-   "dmsalfjj/43833",
-   "tybwondergirl5/123711",
-   "identity5/8309218",
-   "macaunoblesse/247883",
-   "maximumimpactgaming/106722",
-   "010freebaram/278937",
-   "skybluezw4rh/15082993",
-   "sunlee1350/44",
-   "redzn0aw/407",
-   "directwedding/9680606",
-   "stonagebug2/541",
-   "eurodriving/265212",
-   "worldtravelcafe/1176822",
-   "worldtravelcafe/1176821",
-   "dgmom365/7471377",
-   "worldtravelcafe/1176815",
-   "loyaltylife/377508",
-   "dkskdntrlsp/13390",
-   "worldtravelcafe/1176813",
-   "japanpackagetour/14149",
-   "tcstourguide/2072",
-   "worldtravelcafe/1176804",
-   "notj2/94881",
-   "notj2/94835",
-   "yongchondown/192038",
-   "zmzm6506/96690",
-   "dgmom365/7471229",
-   "mindy7857/5589216",
-   "zzop/4395661",
-   "zzop/4395804",
-   "manadoplanner/369",
-   "dailytour1/5266",
-   "joonggonara/1139786160",
-   "010freebaram/279023",
-   "joonggonara/1139788747",
-   "010freebaram/279016",
-   "maplepath/118426",
-   "joonggonara/1139785685",
-   "joonggonara/1139784430",
    "pusanmommy/1603203",
    "joonggonara/1139782976",
    "drawhangil/27483",
@@ -68671,7 +68478,73 @@
    "ranceali/116899",
    "directwedding/9712942",
    "bubi2/54802",
-   "forstocktraders/6998"
+   "forstocktraders/6998",
+   "worldtravelcafe/1179736",
+   "tta02/2384",
+   "ysm5828/9669427",
+   "youfactory12/5407",
+   "support24/652",
+   "dgmom365/7482070",
+   "vinpearl/590976",
+   "worldtravelcafe/1179732",
+   "yongchondown/194550",
+   "zmzm6506/101620",
+   "happyibook/6404143",
+   "bestofmobile/2777",
+   "dkskdntrlsp/14346",
+   "dkskdntrlsp/14343",
+   "kiamemberslovevg/75710",
+   "zzop/4414494",
+   "wooyeon1/33216",
+   "zzop/4414327",
+   "happyibook/6404010",
+   "worldtravelcafe/1179708",
+   "010freebaram/285971",
+   "010freebaram/285941",
+   "culturebloom/3486392",
+   "maplepath/118723",
+   "mooby/4719",
+   "jpnstory/4486980",
+   "worldtravelcafe/1179688",
+   "ecodelta1/4158",
+   "worldtravelcafe/1179696",
+   "jpnstory/4486964",
+   "greenb0k6k/204858",
+   "nyctourdesign/1212225",
+   "nyctourdesign/1212227",
+   "yamipapa/13938",
+   "taesarang/900068",
+   "gctripholic/26779",
+   "hawaiiphoto/1627925",
+   "jpnstory/4486883",
+   "joonggonara/1140312129",
+   "norwaytroll/7801",
+   "skybluemvnj0/518",
+   "nyctourdesign/1212228",
+   "joonggonara/1140311150",
+   "whiskycognac/987869",
+   "whiskycognac/987967",
+   "sineraria/73517",
+   "whiskycognac/987916",
+   "sparkle24on/62067",
+   "koreanairjumbos/3307",
+   "bebettergirls/2105786",
+   "gpcp/6538",
+   "jpnstory/4486989",
+   "jpnstory/4486988",
+   "jpnstory/4486977",
+   "skybluezw4rh/15106588",
+   "ddasoms/2508",
+   "discoveryclub/308731",
+   "lovelovecm/244366",
+   "joonggonara/1140307367",
+   "officialhanavi/41382",
+   "chl06574/424",
+   "lamytravel/17513",
+   "chinatripatoz/35147",
+   "waateam/168791",
+   "8282home/883525",
+   "ythong88/916"
   ],
   "since": "2026-11-03",
   "imported": "2026-11-03"
