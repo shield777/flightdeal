@@ -1,6 +1,41 @@
 [
  {
   "at": "2026-12-31",
+  "title": "이스타항공 , 새해 맞이 1~2월 임박 특가 (~1/10)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 임박 특가 판매",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": "새해 맞이 1~2월 임박 특가",
+   "book": {
+    "from": "2027-01-04",
+    "to": "2027-01-10"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-31",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-01-10"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2026-12-31",
   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 12월 31일[목] ▶ 2026 마지....",
   "community": true,
   "ai": {
@@ -9552,40 +9587,6 @@
   },
   "diff": [
    "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-16",
-  "title": "홍콩익스프레스 단 4일간 플래시 세일",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공사 플래시 세일 소식",
-   "airlines": [
-    "홍콩익스프레스"
-   ],
-   "name": "플래시 세일",
-   "book": {
-    "from": "2026-12-16",
-    "to": "2026-12-19"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "예약 마감 규칙 - / AI 2026-12-19"
   ]
  }
 ]
