@@ -1,6 +1,37 @@
 [
  {
   "at": "2026-12-31",
+  "title": "이스타항공 새해 다짐 이벤트",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "새해 다짐 이벤트, 운임 할인 아님",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": "새해 다짐 이벤트",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2026-12-31",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2026-12-31",
   "title": "이스타항공 , 새해 맞이 1~2월 임박 특가 (~1/10)",
   "community": true,
   "ai": {
@@ -9559,34 +9590,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-16",
-  "title": "제주항공 인천 사이판 29만원대!",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "개인 검색 가격 공유·발권 후기",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
  }
 ]
