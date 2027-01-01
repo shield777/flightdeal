@@ -258,6 +258,14 @@
   const AGODA_CITY = { CXR: 2679, DAD: 16440, PQC: 17188, SGN: 13170, HAN: 2758, DLI: 15932, BKK: 9395, HKT: 16056, CNX: 7401, CEB: 4001, TAG: 16429, KLO: 15903, MNL: 1622,
     DPS: 17193, BKI: 5070, KUL: 14524, SIN: 4064, TYO: 5085, OSA: 9590, FUK: 16527, NGO: 13740, OKA: 717899, SHI: 108228, SPK: 3435, TPE: 4951, HKG: 16808, MFM: 21397,
     SHA: 3987, GUM: 6126, SPN: 16932, HNL: 513639 };
+  // 트립닷컴 도시 번호: trip.com/hotels/{도시}-hotels-list-{번호}/ 주소의 번호 (2027-01 확인). 번호가 없으면 여행지가 비어서 열림
+  //  세부는 세부 시티, 보홀은 팡라오, 괌은 투몬이 있는 타무닝, 오키나와는 오키나와 지역. 미야코지마는 번호를 못 찾아서 버튼 없음
+  const TRIP_CITY = { CXR: 1777, DAD: 1356, PQC: 5649, SGN: 301, HAN: 286, DLI: 5204, BKK: 359, HKT: 725, CNX: 623, CEB: 35831, TAG: 35804, KLO: 1391, MNL: 364,
+    DPS: 723, BKI: 1393, KUL: 315, SIN: 73, TYO: 228, OSA: 219, FUK: 248, NGO: 360, OKA: 207, SPK: 641, TPE: 617, HKG: 58, MFM: 59, SHA: 2, GUM: 259802, SPN: 4081, HNL: 757 };
+  // 네이버 호텔 지역 이름(placeFileName=place:이름): 이 주소로 열면 도시·날짜·인원(아이 포함)이 채워진 검색 화면으로 넘어감 (2027-01 확인, 치앙마이는 안 됨)
+  const NAVER_PLACE = { CXR: 'Nha_Trang', DAD: 'Da_Nang', PQC: 'Phu_Quoc', SGN: 'Ho_Chi_Minh_City', HAN: 'Hanoi', DLI: 'Da_Lat', BKK: 'Bangkok', HKT: 'Phuket', CEB: 'Cebu', TAG: 'Bohol',
+    KLO: 'Boracay', MNL: 'Manila', DPS: 'Bali', BKI: 'Kota_Kinabalu', KUL: 'Kuala_Lumpur', SIN: 'Singapore', TYO: 'Tokyo', OSA: 'Osaka', FUK: 'Fukuoka', NGO: 'Nagoya', OKA: 'Okinawa',
+    SHI: 'Miyakojima', SPK: 'Sapporo', TPE: 'Taipei', HKG: 'Hong_Kong', MFM: 'Macau', SHA: 'Shanghai', GUM: 'Guam', SPN: 'Saipan', HNL: 'Honolulu' };
   function hotelLinks(dest, dep, ret, pax) {
     const px = paxOf(pax);
     const en = HOTEL_EN[dest.code] || dest.en || dest.city.replace(/\(.*\)/, '');
@@ -275,10 +283,11 @@
       google: `https://www.google.com/travel/search?q=${e(`${ko} 호텔 ${kdate(ci)}부터 ${kdate(co, ci)}까지 성인 ${px.adults}명${kids ? ` 아동 ${kids}명` : ''}`)}&hl=ko&gl=kr&curr=KRW`,
       booking: `https://www.booking.com/searchresults.ko.html?ss=${e(en)}&checkin=${ci}&checkout=${co}&group_adults=${px.adults}&no_rooms=1&group_children=${kids}${ages.map(a => `&age=${a}`).join('')}&selected_currency=KRW`,
       agoda: AGODA_CITY[dest.code] ? `https://www.agoda.com/ko-kr/search?city=${AGODA_CITY[dest.code]}&checkIn=${ci}&los=${nightsBetween(ci, co)}&rooms=1&adults=${px.adults}&children=${kids}${kids ? `&childAges=${ages.join(',')}` : ''}&currency=KRW` : null,
-      trip: `https://kr.trip.com/hotels/list?keyword=${e(en)}&checkin=${ci.replace(/-/g, '/')}&checkout=${co.replace(/-/g, '/')}&crn=1&adult=${px.adults}&children=${kids}${kids ? `&ages=${ages.join(',')}` : ''}&curr=KRW`,
+      trip: TRIP_CITY[dest.code] ? `https://kr.trip.com/hotels/list?city=${TRIP_CITY[dest.code]}&optionId=${TRIP_CITY[dest.code]}&optionType=City&display=${e(en)}&checkin=${ci.replace(/-/g, '/')}&checkout=${co.replace(/-/g, '/')}&crn=1&adult=${px.adults}&children=${kids}${kids ? `&ages=${ages.join(',')}` : ''}&curr=KRW` : null,
       expedia: `https://www.expedia.co.kr/Hotel-Search?destination=${e(en)}&startDate=${ci}&endDate=${co}&rooms=1&adults=${px.adults}${kids ? `&children=${ages.map(a => `1_${a}`).join(',')}` : ''}`,
       hotels: `https://kr.hotels.com/Hotel-Search?destination=${e(en)}&startDate=${ci}&endDate=${co}&rooms=1&adults=${px.adults}${kids ? `&children=${ages.map(a => `1_${a}`).join(',')}` : ''}`,
-      naver: `https://search.naver.com/search.naver?query=${e(`${ko} 호텔`)}`,
+      naver: NAVER_PLACE[dest.code] ? `https://hotels.naver.com/list?placeFileName=${e(`place:${NAVER_PLACE[dest.code]}`)}&adultCnt=${px.adults}${kids ? `&childAges=${ages.join(',')}` : ''}&checkIn=${ci}&checkOut=${co}` : `https://search.naver.com/search.naver?query=${e(`${ko} 호텔`)}`,
+      naverFull: !!NAVER_PLACE[dest.code],
     };
   }
   // 땡처리닷컴 도시별 땡처리 목록 (사이트에서 도시를 눌렀을 때 만들어지는 주소 형식, 2026-10-31 확인. 인천 출발, 날짜 없이 그 도시 땡처리 전체)
