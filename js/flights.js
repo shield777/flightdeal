@@ -221,9 +221,9 @@
     const pax = { adults: q.adults, children: q.children || 0, ages: q.ages || [] };
     const H = F.hotelLinks(dest, dep, ret, pax);
     return `
-      ${goGroup(1, '가격 비교', '고른 도시·날짜·인원 그대로', `<div class="go-grid">${goBtn(H.google, '구글 호텔')}${H.agoda ? goBtn(H.agoda, '아고다') : ''}${goBtn(H.booking, '부킹닷컴')}${goBtn(H.trip, '트립닷컴')}${goBtn(H.expedia, '익스피디아')}${goBtn(H.hotels, '호텔스닷컴')}</div>`)}
-      ${goGroup(2, '네이버', '네이버 호텔 검색 · 날짜·인원은 다시 골라야 해요', `<div class="go-grid">${goBtn(H.naver, '네이버 호텔')}</div>`)}
-      <p class="hint">아고다·부킹닷컴은 도시·날짜·인원${q.children ? '(아이 나이 포함)' : ''}이 채워진 채로 열려요. 구글 호텔은 도시·날짜가 채워지고 인원은 한 번 확인해 주세요. 트립닷컴·익스피디아·호텔스닷컴은 같은 조건을 넣어 열지만 사이트에 따라 다시 골라야 할 수 있어요. 사이트마다 세금·봉사료 포함 여부가 달라서 최종 결제 금액으로 비교하세요.</p>`;
+      ${goGroup(1, '가격 비교', '고른 도시·날짜·인원 그대로', `<div class="go-grid">${goBtn(H.google, '구글 호텔')}${H.agoda ? goBtn(H.agoda, '아고다') : ''}${goBtn(H.booking, '부킹닷컴')}${H.trip ? goBtn(H.trip, '트립닷컴') : ''}${goBtn(H.expedia, '익스피디아')}${goBtn(H.hotels, '호텔스닷컴')}</div>`)}
+      ${goGroup(2, '네이버', H.naverFull ? '네이버 호텔 · 여러 예약 사이트 요금 한 번에' : '네이버 호텔 검색 · 날짜·인원은 다시 골라야 해요', `<div class="go-grid">${goBtn(H.naver, '네이버 호텔')}</div>`)}
+      <p class="hint">네이버 호텔·아고다·부킹닷컴은 도시·날짜·인원${q.children ? '(아이 나이 포함)' : ''}이 채워진 채로 열려요. 구글 호텔은 도시·날짜가 채워지고 인원은 한 번 확인해 주세요. 트립닷컴·익스피디아·호텔스닷컴은 같은 조건을 넣어 열지만 사이트에 따라 다시 골라야 할 수 있어요. 사이트마다 세금·봉사료 포함 여부가 달라서 최종 결제 금액으로 비교하세요.</p>`;
   }
 
   // 항공사: 최근 가격 기록으로 확인된 '서울 출발 직항' 항공사 (data/airlines-by-city.json) + 그 외 국적 항공사(미확인, 접어 둠)
