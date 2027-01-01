@@ -267,14 +267,14 @@
     KLO: 'Boracay', MNL: 'Manila', DPS: 'Bali', BKI: 'Kota_Kinabalu', KUL: 'Kuala_Lumpur', SIN: 'Singapore', TYO: 'Tokyo', OSA: 'Osaka', FUK: 'Fukuoka', NGO: 'Nagoya', OKA: 'Okinawa',
     SHI: 'Miyakojima', SPK: 'Sapporo', TPE: 'Taipei', HKG: 'Hong_Kong', MFM: 'Macau', SHA: 'Shanghai', GUM: 'Guam', SPN: 'Saipan', HNL: 'Honolulu' };
   // 구글 호텔 검색 조건(ts): 구글 호텔에서 인원을 바꾸면 주소에 붙는 코드와 같은 형식 (2027-01 확인)
-  //  구조: 1=1, 2=손님{1=손님마다 {1:3(성인)}, 2=객실 수}, 3=일정{2={2={1=체크인{연·월·일}, 2=체크아웃, 3=박 수}, 6={1:1}}}
-  //  도시는 검색어(q)로 넣음. 어린이 코드는 못 찾아서 성인만 (아이는 구글 화면에서 추가)
-  function googleHotelTs(adults, ci, co) {
+  //  구조: 1=1, 2=손님{1=손님마다 {1:3(성인)} 또는 {1:2(어린이), 2:나이}, 2=객실 수}, 3=일정{2={2={1=체크인{연·월·일}, 2=체크아웃, 3=박 수}, 6={1:1}}}
+  //  도시는 검색어(q)로 넣음. 어린이 코드는 구글 화면에서 어린이를 추가했을 때 생기는 코드로 확인 (0~1세는 1)
+  function googleHotelTs(adults, ci, co, ages = []) {
     const varint = n => { const b = []; while (n > 127) { b.push((n & 127) | 128); n >>>= 7; } b.push(n); return b; };
     const vi = (f, n) => [...varint(f << 3), ...varint(n)];
     const ld = (f, bytes) => [...varint((f << 3) | 2), ...varint(bytes.length), ...bytes];
     const date = (f, d) => ld(f, [...vi(1, +d.slice(0, 4)), ...vi(2, +d.slice(5, 7)), ...vi(3, +d.slice(8, 10))]);
-    const guests = [...Array(adults).fill(0).flatMap(() => ld(1, vi(1, 3))), ...vi(2, 1)];
+    const guests = [...Array(adults).fill(0).flatMap(() => ld(1, vi(1, 3))), ...ages.flatMap(a => ld(1, [...vi(1, 2), ...vi(2, Math.max(1, Math.min(17, a)))])), ...vi(2, 1)];
     const when = ld(2, [...ld(2, [...date(1, ci), ...date(2, co), ...vi(3, nightsBetween(ci, co))]), ...ld(6, vi(1, 1))]);
     const bytes = [...vi(1, 1), ...ld(2, guests), ...ld(3, when)];
     const b64 = typeof btoa === 'function' ? btoa(String.fromCharCode(...bytes)) : Buffer.from(bytes).toString('base64');
@@ -291,8 +291,9 @@
     const e = encodeURIComponent;
     return {
       en, ko,
-      // 구글 호텔: 도시는 검색어, 날짜·성인 인원은 ts 코드 (문장·adults= 값으로는 인원이 안 들어감)
-      google: `https://www.google.com/travel/search?q=${e(`${ko} 호텔`)}&ts=${googleHotelTs(px.adults, ci, co)}&hl=ko&gl=kr&curr=KRW`,
+      // 구글 호텔: 도시는 검색어, 날짜·인원(아이 나이 포함)은 ts 코드 (문장·adults= 값으로는 인원이 안 들어감)
+      //  검색어는 영문 '도시 hotels': 한국어 '도시 호텔'로 찾으면 일부 도시(오사카·방콕 등)에서 아이 인원이 빠짐 (2027-01 확인)
+      google: `https://www.google.com/travel/search?q=${e(`${en} hotels`)}&ts=${googleHotelTs(px.adults, ci, co, ages)}&hl=ko&gl=kr&curr=KRW`,
       booking: `https://www.booking.com/searchresults.ko.html?ss=${e(en)}&checkin=${ci}&checkout=${co}&group_adults=${px.adults}&no_rooms=1&group_children=${kids}${ages.map(a => `&age=${a}`).join('')}&selected_currency=KRW`,
       agoda: AGODA_CITY[dest.code] ? `https://www.agoda.com/ko-kr/search?city=${AGODA_CITY[dest.code]}&checkIn=${ci}&los=${nightsBetween(ci, co)}&rooms=1&adults=${px.adults}&children=${kids}${kids ? `&childAges=${ages.join(',')}` : ''}&currency=KRW` : null,
       trip: TRIP_CITY[dest.code] ? `https://kr.trip.com/hotels/list?city=${TRIP_CITY[dest.code]}&optionId=${TRIP_CITY[dest.code]}&optionType=City&display=${e(en)}&checkin=${ci.replace(/-/g, '/')}&checkout=${co.replace(/-/g, '/')}&crn=1&adult=${px.adults}&children=${kids}${kids ? `&ages=${ages.join(',')}` : ''}&curr=KRW` : null,
