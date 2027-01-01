@@ -1,6 +1,100 @@
 [
  {
   "at": "2027-01-01",
+  "title": "♥️♥️ 제주항공 카카오페이 즉시 할인 ♥️♥️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 카카오페이 즉시할인",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": null,
+   "book": {
+    "from": "2027-01-01",
+    "to": "2027-01-10"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2027-01-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2027-01-10"
+  ]
+ },
+ {
+  "at": "2027-01-01",
+  "title": "♥️♥️ 제주항공 코트룸 서비스 할인 ♥️♥️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "코트룸 서비스 할인, 항공권 운임 아님",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2027-01-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2027-01-01",
+  "title": "❤️❤️두타몰× 제주항공 특별 할인 혜택❤️❤️",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 특별 할인 혜택 소식",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": "두타몰×제주항공 특별 할인",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2027-01-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2027-01-01",
   "title": "이스타 항공 새해맞이 특가",
   "community": true,
   "ai": {
@@ -9474,116 +9568,5 @@
   "diff": [
    "AI: 특가 아님"
   ]
- },
- {
-  "at": "2026-12-16",
-  "title": "마이리얼트립, 내달 15일까지 日 시코쿠 에히메현 항공권·숙소 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 1인당 1만원 자동 할인 프로모션",
-   "airlines": [
-    "제주항공",
-    "에어부산"
-   ],
-   "name": "에히메현 겨울 여행 프로모션",
-   "book": {
-    "from": null,
-    "to": "2027-01-15"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2027-01-15"
-   },
-   "board": null,
-   "pct": 72,
-   "price": 10000
-  },
-  "diff": [
-   "할인율 규칙 72 / AI -",
-   "가격 규칙 10000 / AI -"
-  ]
- },
- {
-  "at": "2026-12-16",
-  "title": "✈️ 제주 항공 항공권 특가! 2027년 3월 다낭·나트랑·푸꾸옥 여행 준비하세....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 항공권 특가·할인코드",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 81,
-   "seoul": null,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "할인율 규칙 - / AI 81"
-  ]
- },
- {
-  "at": "2026-12-16",
-  "title": "트리니티항공, 태국 노선 최대 20% 할인…방콕·치앙마이 특가 공략",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "태국 노선 항공권 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "태국정부관광청 공동 프로모션",
-   "book": {
-    "from": null,
-    "to": "2027-01-13"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-03-27"
-   },
-   "price": null,
-   "trip": null,
-   "pct": 20,
-   "seoul": true,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2027-01-13"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-03-27"
-   },
-   "pct": 20,
-   "price": null
-  },
-  "diff": []
  }
 ]
