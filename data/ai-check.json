@@ -1,6 +1,134 @@
 [
  {
   "at": "2027-01-01",
+  "title": "새해 첫 특가 입니다! / 대한항공 기타큐슈 왕복 23부터 !",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대한항공 기타큐슈 특가 운임 소식",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": "새해 첫 특가",
+   "book": null,
+   "board": null,
+   "price": 230000,
+   "trip": "왕복",
+   "pct": null,
+   "seoul": null,
+   "at": "2027-01-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "가격 규칙 - / AI 230000"
+  ]
+ },
+ {
+  "at": "2027-01-01",
+  "title": "대한항공 중국 10프로 할인 , 항저우 발권",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "개인 발권 후기·가격 공유",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2027-01-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2027-01-01",
+  "title": "대한항공 티켓 10% 할인 이벤트중 !",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "대한항공 항공권 10% 할인 이벤트",
+   "airlines": [
+    "대한항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 10,
+   "seoul": null,
+   "at": "2027-01-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 10,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2027-01-01",
+  "title": "세부 퍼시픽 항공 11.11 프로모션",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "세부퍼시픽 11.11 항공권 프로모션",
+   "airlines": [
+    "세부퍼시픽"
+   ],
+   "name": "11.11 프로모션",
+   "book": {
+    "from": "2026-11-08",
+    "to": "2026-11-11"
+   },
+   "board": {
+    "from": "2027-02-01",
+    "to": "2027-07-31"
+   },
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2027-01-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2026-11-11"
+  ]
+ },
+ {
+  "at": "2027-01-01",
   "title": "♥️♥️ 제주항공 카카오페이 즉시 할인 ♥️♥️",
   "community": true,
   "ai": {
@@ -9433,140 +9561,6 @@
    "예약 마감 규칙 2027-01-01 / AI 2027-01-15",
    "할인율 규칙 72 / AI -",
    "가격 규칙 10000 / AI -"
-  ]
- },
- {
-  "at": "2026-12-16",
-  "title": "3월 초 이스타 항공 특가 예약완료!",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "개인 발권 후기·가격 공유",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-16",
-  "title": "트리니티항공, 23일까지 ‘우리 동네 할인’ 프로모션…대구 등 5개 지방 공항 출발 국내·외 항공권 최대 2만원 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "지방공항 출발 항공권 할인 프로모션",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "우리 동네 할인",
-   "book": {
-    "from": "2026-12-16",
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-16",
-    "to": "2026-12-23"
-   },
-   "board": {
-    "from": null,
-    "to": "2027-02-28"
-   },
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-16",
-  "title": "트리니티항공 , 23일까지 '우리 동네 할인 ' 프로모션 …대구 등 5개 지방 ...",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "지방공항 노선 항공권 할인쿠폰",
-   "airlines": [
-    "트리니티항공"
-   ],
-   "name": "우리 동네 할인 프로모션",
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": false,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2026-12-23"
-   },
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-16",
-  "title": "[한달 40만원 살기] 스타벅스 굿딜 할인 / 컬쳐랜드 상테크 / 대한항공 1주 / ....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "스타벅스·상테크 등 생활 할인 모음",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
   ]
  }
 ]
