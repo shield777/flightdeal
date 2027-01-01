@@ -152,7 +152,8 @@
         </header>
         ${ui.tab === 'price' ? '<div class="fl-refresh" id="refresh"></div>' : ''}
         <nav class="fl-tabs" role="tablist">
-          <button role="tab" aria-selected="${ui.tab === 'price'}" data-act="tab" data-v="price">항공권 검색</button>
+          <button role="tab" aria-selected="${ui.tab === 'price'}" data-act="tab" data-v="price">항공권</button>
+          <button role="tab" aria-selected="${ui.tab === 'hotel'}" data-act="tab" data-v="hotel">호텔</button>
           <button role="tab" aria-selected="${ui.tab === 'promo'}" data-act="tab" data-v="promo">프로모션</button>
           <button role="tab" aria-selected="${ui.tab === 'card'}" data-act="tab" data-v="card">카드</button>
         </nav>
@@ -167,8 +168,8 @@
             <label class="field"><span>도시 이름(영문)</span><input type="text" id="q-cname" placeholder="예: Kathmandu" value="${esc(q.custom?.en || '')}"></label>
           </div>` : ''}
           <div class="grid2">
-            <label class="field"><span>가는 날</span><input type="date" id="qk-dep" value="${dep}" min="${today}"></label>
-            <label class="field"><span>오는 날 <small class="muted" id="qk-nights">${F.nightsBetween(dep, ret)}박</small></span><input type="date" id="qk-ret" value="${ret}" min="${dep}"></label>
+            <label class="field"><span>${ui.tab === 'hotel' ? '체크인' : '가는 날'}</span><input type="date" id="qk-dep" value="${dep}" min="${today}"></label>
+            <label class="field"><span>${ui.tab === 'hotel' ? '체크아웃' : '오는 날'} <small class="muted" id="qk-nights">${F.nightsBetween(dep, ret)}박</small></span><input type="date" id="qk-ret" value="${ret}" min="${dep}"></label>
           </div>
           <div class="grid2 g-pax">
             <label class="field"><span>어른</span><select id="q-adults">${Array.from({ length: 9 }, (_, i) => i + 1).map(n => `<option value="${n}" ${n === q.adults ? 'selected' : ''}>${n}명</option>`).join('')}</select></label>
@@ -176,7 +177,7 @@
           </div>
           ${(q.children || 0) ? `<div class="g-ages">${Array.from({ length: q.children }, (_, i) => `<label class="field"><span>아이${q.children > 1 ? i + 1 : ''} 나이</span><select id="q-age-${i}">${Array.from({ length: 10 }, (_, k) => k + 2).map(a => `<option value="${a}" ${a === ((q.ages || [])[i] || 7) ? 'selected' : ''}>만 ${a}세</option>`).join('')}</select></label>`).join('')}</div>` : ''}
           <div class="fl-season" id="info"></div>
-          <p class="hint fl-fixed">출발 서울(인천·김포) · 직항</p>
+          <p class="hint fl-fixed">${ui.tab === 'hotel' ? `객실 1개 · 체크인 ${mmdd(dep)} · 체크아웃 ${mmdd(ret)} · 항공권 탭과 같은 조건` : '출발 서울(인천·김포) · 직항'}</p>
           <div id="quick">${quickButtons()}</div>
         </form>
 `}
@@ -197,6 +198,7 @@
   const goBtn = (href, label, app) => `<a class="go-btn" href="${href}" target="_blank" rel="noopener"${app && app !== 'link' ? ` data-app="${esc(app)}"` : ''}>${esc(label)}</a>`;
   const goGroup = (no, title, sub, inner) => `<section class="go-group"><h3><span class="go-no">${no}</span>${title} <small>${sub}</small></h3>${inner}</section>`;
   function quickButtons() {
+    if (ui.tab === 'hotel') return hotelButtons();
     const q = cfg.q, dest = currentDest();
     if (!/^[A-Z]{3}$/.test(dest.code || '')) return '<p class="muted">공항·도시 코드(영문 3글자)를 넣어 주세요.</p>';
     const { dep, ret } = quickDates();
@@ -209,6 +211,19 @@
       ${goGroup(2, '땡처리', '땡처리닷컴 · 인천 출발 · 날짜와 상관없이 전체', `<div class="go-grid">${goBtn(T.city, `${city} 땡처리`)}${goBtn(T.today, '오늘 오픈 땡처리')}</div>`)}
       ${goGroup(3, '항공사', `서울 → ${esc(city)} 직항 · 홈페이지`, airlineBox(dest))}
       <p class="hint">네이버·구글·스카이스캐너는 날짜·인원·직항 조건이 채워진 채로 열려요. 항공사 홈페이지는 날짜·인원을 다시 골라야 해요.${cfg.q.children ? ' 아이 나이는 스카이스캐너에만 넣어요(다른 사이트는 아이 수만 받아요).' : ''}</p>`;
+  }
+
+  // ───── 호텔 탭: 항공권과 같은 목적지·날짜·인원으로 호텔 사이트 검색 ─────
+  function hotelButtons() {
+    const q = cfg.q, dest = currentDest();
+    if (!dest.city) return '<p class="muted">도시를 골라 주세요.</p>';
+    const { dep, ret } = quickDates();
+    const pax = { adults: q.adults, children: q.children || 0, ages: q.ages || [] };
+    const H = F.hotelLinks(dest, dep, ret, pax);
+    return `
+      ${goGroup(1, '가격 비교', '고른 도시·날짜·인원 그대로', `<div class="go-grid">${goBtn(H.google, '구글 호텔')}${H.agoda ? goBtn(H.agoda, '아고다') : ''}${goBtn(H.booking, '부킹닷컴')}${goBtn(H.trip, '트립닷컴')}${goBtn(H.expedia, '익스피디아')}${goBtn(H.hotels, '호텔스닷컴')}</div>`)}
+      ${goGroup(2, '네이버', '네이버 호텔 검색 · 날짜·인원은 다시 골라야 해요', `<div class="go-grid">${goBtn(H.naver, '네이버 호텔')}</div>`)}
+      <p class="hint">아고다·부킹닷컴은 도시·날짜·인원${q.children ? '(아이 나이 포함)' : ''}이 채워진 채로 열려요. 구글 호텔은 도시·날짜가 채워지고 인원은 한 번 확인해 주세요. 트립닷컴·익스피디아·호텔스닷컴은 같은 조건을 넣어 열지만 사이트에 따라 다시 골라야 할 수 있어요. 사이트마다 세금·봉사료 포함 여부가 달라서 최종 결제 금액으로 비교하세요.</p>`;
   }
 
   // 항공사: 최근 가격 기록으로 확인된 '서울 출발 직항' 항공사 (data/airlines-by-city.json) + 그 외 국적 항공사(미확인, 접어 둠)
@@ -251,7 +266,7 @@
     else if (dest.lat != null) loadClimate(dest);
   }
 
-  // ───── [지금 확인] 한 번으로 프로모션·카드 모두 (항공권 검색 탭) ─────
+  // ───── [지금 확인] 한 번으로 프로모션·카드 모두 (항공권 탭) ─────
   function renderRefresh() {
     const box = $('#refresh'); if (!box) return;
     const C = currentDest().country;
@@ -264,10 +279,10 @@
         <p class="hint">${status} · 자동 확인 오전 6시~밤 10시 2시간마다</p>`
       : `<p class="fl-auto">${ICON.clock}프로모션·카드는 오전 6시~밤 10시, 2시간마다 자동 확인</p><p class="hint">${status}</p>`;
   }
-  // 다른 탭: 마지막 확인 시각 + 항공권 검색 탭으로
+  // 다른 탭: 마지막 확인 시각 + 항공권 탭으로
   function checkedLine(C) {
     const checked = data.promos.checked && data.promos.checked[C];
-    return `<p class="hint">${checked ? `${esc(fmtUpdated(checked))} 확인` : `<b>${esc(C)}는 아직 확인 전이에요.</b>`} · 2시간마다 자동${cfg.gh.token ? ` · 바로 확인은 <button type="button" class="link-btn" data-act="tab" data-v="price">항공권 검색 탭의 [지금 확인]</button>` : ''}${ui.promoBusy ? ` · 지금 확인 중… ${ui.promoBusy.sec}초` : ''}</p>`;
+    return `<p class="hint">${checked ? `${esc(fmtUpdated(checked))} 확인` : `<b>${esc(C)}는 아직 확인 전이에요.</b>`} · 2시간마다 자동${cfg.gh.token ? ` · 바로 확인은 <button type="button" class="link-btn" data-act="tab" data-v="price">항공권 탭의 [지금 확인]</button>` : ''}${ui.promoBusy ? ` · 지금 확인 중… ${ui.promoBusy.sec}초` : ''}</p>`;
   }
 
   function readForm() {
@@ -447,7 +462,7 @@
     const checked = data.promos.checked && data.promos.checked[C];
     box.innerHTML = `
       <section class="pr-head">
-        <h2>${esc(C)} 항공권 프로모션 <small>운항 항공사 ${order.length}곳 · 내 여행 ${mmdd(trip.dep)}~${mmdd(trip.ret)} (항공권 검색 탭 기준)</small></h2>
+        <h2>${esc(C)} 항공권 프로모션 <small>운항 항공사 ${order.length}곳 · 내 여행 ${mmdd(trip.dep)}~${mmdd(trip.ret)} (항공권 탭 기준)</small></h2>
         ${checkedLine(C)}
       </section>
       <div class="seg pr-src" role="tablist">

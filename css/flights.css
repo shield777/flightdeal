@@ -173,7 +173,7 @@ button.fl-go { width: 100%; }
 .fl-info .muted { font-size: 13px; }
 .fl-search #quick { display: grid; gap: 10px; }
 
-.fl-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.fl-tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .fl-sub { font-size: 14px; margin-top: 4px; }
 .fl-sub small { color: var(--muted); font-size: 12px; margin-left: 4px; }
 .fl-quick-go.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
