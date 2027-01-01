@@ -1,6 +1,65 @@
 [
  {
   "at": "2027-01-01",
+  "title": "대한 항공 이스탄불 비즈니스(프레스티지) 258만원 특가",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "개인 가격 공유·발권 후기",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2027-01-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 2580000
+  },
+  "diff": [
+   "AI: 특가 아님",
+   "가격 규칙 2580000 / AI -"
+  ]
+ },
+ {
+  "at": "2027-01-01",
+  "title": "얼마전 본 대한항공 이스탄불 프레스티지 특가 요",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "개인 가격 공유·발권 후기",
+   "airlines": [],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2027-01-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2027-01-01",
   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 01월 01일[금] ▶ 2027 새해 ....",
   "community": true,
   "ai": {
@@ -9517,64 +9576,6 @@
     "from": "2026-12-16",
     "to": null
    },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-16",
-  "title": "제주항공 사이판 항공 권 특가 연말 결산 마지막 할인 프로모션 안내",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 사이판 항공권 특가 프로모션",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "연말 결산 마지막 할인 프로모션",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-16",
-  "title": "베트남항공 18주년 이벤트",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "베트남항공 18주년 프로모션 코드 공유",
-   "airlines": [
-    "베트남항공"
-   ],
-   "name": "18주년 이벤트",
-   "book": null,
    "board": null,
    "price": null,
    "trip": null,
