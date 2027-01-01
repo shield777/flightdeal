@@ -1,6 +1,37 @@
 [
  {
   "at": "2027-01-01",
+  "title": "진에어 타신분들 수화물 추가 세일해요~",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "수화물 추가 할인, 운임 특가 아님",
+   "airlines": [
+    "진에어"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2027-01-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2027-01-01",
   "title": "새해 첫 특가 입니다! / 대한항공 기타큐슈 왕복 23부터 !",
   "community": true,
   "ai": {
@@ -9521,46 +9552,6 @@
   },
   "diff": [
    "가격 규칙 30000 / AI -"
-  ]
- },
- {
-  "at": "2026-12-17",
-  "title": "마쓰야마 항공권 발권 72%↑…마이리얼트립, 일본 소도시 겨울 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 자동 할인 프로모션 진행",
-   "airlines": [
-    "제주항공",
-    "에어부산"
-   ],
-   "name": "일본 소도시 겨울 프로모션",
-   "book": {
-    "from": null,
-    "to": "2027-01-15"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-17",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-11-30",
-    "to": "2027-01-01"
-   },
-   "board": null,
-   "pct": 72,
-   "price": 10000
-  },
-  "diff": [
-   "예약 마감 규칙 2027-01-01 / AI 2027-01-15",
-   "할인율 규칙 72 / AI -",
-   "가격 규칙 10000 / AI -"
   ]
  }
 ]
