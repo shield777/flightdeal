@@ -1,6 +1,66 @@
 [
  {
   "at": "2027-01-02",
+  "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 01월 02일[토] ▶ 마감 D-1 ....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "베트남항공 항공 특가 공유",
+   "airlines": [
+    "베트남항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2027-01-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2027-01-02",
+  "title": "에어프레미아 인천-타슈켄트, 3/31부터 주 4회 운항 예정 (취항 특가 ....",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": false,
+   "why": "취항 예정 소식, 특가 미확정",
+   "airlines": [
+    "에어프레미아"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": true,
+   "at": "2027-01-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "AI: 특가 아님"
+  ]
+ },
+ {
+  "at": "2027-01-02",
   "title": "대한항공 한국발 프로모션 : 전 세계 주요노선 동남아 최대 10% 할인",
   "community": true,
   "ai": {
@@ -9494,70 +9554,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-17",
-  "title": "12월 17일 11시 '『JEJU air』 제주항공 회원 특가 1~3월 항공 권 할인' OK캐시백 오....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 회원 특가 항공권 할인",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "제주항공 회원 특가",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-17",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-17",
-  "title": "마이리얼트립, 마쓰야마행 항공권·숙소 할인 프로모션",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 자동 할인 프로모션",
-   "airlines": [],
-   "name": "마쓰야마 항공권·숙소 할인 프로모션",
-   "book": {
-    "from": null,
-    "to": "2027-01-15"
-   },
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-17",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": null,
-    "to": "2027-01-15"
-   },
-   "board": null,
-   "pct": 72,
-   "price": 10000
-  },
-  "diff": [
-   "할인율 규칙 72 / AI -",
-   "가격 규칙 10000 / AI -"
-  ]
  }
 ]
