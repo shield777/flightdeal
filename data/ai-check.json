@@ -1,6 +1,35 @@
 [
  {
   "at": "2027-01-01",
+  "title": "이스타 항공 새해맞이 특가",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "이스타항공 새해맞이 항공권 특가 공유",
+   "airlines": [
+    "이스타항공"
+   ],
+   "name": "새해맞이 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": null,
+   "seoul": null,
+   "at": "2027-01-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2027-01-01",
   "title": "❤️❤️ 이스타항공 새해맞이 1~2월 임박 특가 ❤️❤️",
   "community": true,
   "ai": {
@@ -9556,37 +9585,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-16",
-  "title": "마이리얼트립, 마쓰야마 항공 권 1만원·숙소 최대 8만원 할인",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "항공권 1인당 1만원 할인 특가",
-   "airlines": [
-    "제주항공",
-    "에어부산"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-16",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 72,
-   "price": null
-  },
-  "diff": [
-   "할인율 규칙 72 / AI -"
-  ]
  }
 ]
