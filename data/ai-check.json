@@ -1,6 +1,43 @@
 [
  {
   "at": "2027-01-01",
+  "title": "에어로케이, 나만 알고 싶은 히로시마 겨울 특가(~1/12)",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "에어로케이 히로시마 겨울 특가 할인코드",
+   "airlines": [
+    "에어로케이"
+   ],
+   "name": "히로시마 겨울 특가",
+   "book": {
+    "from": null,
+    "to": "2027-01-12"
+   },
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 10,
+   "seoul": null,
+   "at": "2027-01-01",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": {
+    "from": null,
+    "to": "2027-01-12"
+   },
+   "board": null,
+   "pct": null,
+   "price": null
+  },
+  "diff": [
+   "할인율 규칙 - / AI 10"
+  ]
+ },
+ {
+  "at": "2027-01-01",
   "title": "진에어 타신분들 수화물 추가 세일해요~",
   "community": true,
   "ai": {
@@ -9522,36 +9559,5 @@
    "price": null
   },
   "diff": []
- },
- {
-  "at": "2026-12-17",
-  "title": "진에어 항공권 삼성카드 3% 즉시 할인 , 최대 3만 원까지 지니쿠폰과 중복 가....",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "삼성카드 결제 시 항공권 즉시 할인",
-   "airlines": [
-    "진에어"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 3,
-   "seoul": null,
-   "at": "2026-12-17",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 3,
-   "price": 30000
-  },
-  "diff": [
-   "가격 규칙 30000 / AI -"
-  ]
  }
 ]
