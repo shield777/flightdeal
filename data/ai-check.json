@@ -1,6 +1,98 @@
 [
  {
   "at": "2027-01-02",
+  "title": "[정보] 트리니티 항공 새해 특가 오픈! 부산 나트랑 최대 15% 할인",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "항공사 할인코드 특가",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "새해 특가",
+   "book": null,
+   "board": null,
+   "price": null,
+   "trip": null,
+   "pct": 15,
+   "seoul": false,
+   "at": "2027-01-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": 15,
+   "price": null
+  },
+  "diff": []
+ },
+ {
+  "at": "2027-01-02",
+  "title": "진에어 새해 단독 특가 기타큐슈 왕복 24만6400원 칭다오 동남아 항공 권",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "진에어 새해 단독 특가 소식",
+   "airlines": [
+    "진에어"
+   ],
+   "name": "새해 단독 특가",
+   "book": null,
+   "board": null,
+   "price": 246400,
+   "trip": "왕복",
+   "pct": null,
+   "seoul": null,
+   "at": "2027-01-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 246400
+  },
+  "diff": []
+ },
+ {
+  "at": "2027-01-02",
+  "title": "트리니티항공 일본 왕복 24만3700원부터 나고야 사가 오사카 항공 권 특가",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "트리니티항공 일본 노선 특가",
+   "airlines": [
+    "트리니티항공"
+   ],
+   "name": "트립닷컴 트리니티항공 단독 특가",
+   "book": {
+    "from": null,
+    "to": "2027-01-03"
+   },
+   "board": null,
+   "price": 243700,
+   "trip": "왕복",
+   "pct": null,
+   "seoul": null,
+   "at": "2027-01-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 243700
+  },
+  "diff": [
+   "예약 마감 규칙 - / AI 2027-01-03"
+  ]
+ },
+ {
+  "at": "2027-01-02",
   "title": "✈️[다낭,나트랑,푸꾸옥 항공 특가] 베트남 항공 01월 02일[토] ▶ 마감 D-1 ....",
   "community": true,
   "ai": {
@@ -9462,97 +9554,5 @@
   "diff": [
    "예약 마감 규칙 - / AI 2026-12-22"
   ]
- },
- {
-  "at": "2026-12-17",
-  "title": "인천-나트랑 이스타항공 특가 이벤트",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "이스타항공 인천-나트랑 특가 이벤트",
-   "airlines": [
-    "이스타항공"
-   ],
-   "name": "인천-나트랑 특가 이벤트",
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": true,
-   "at": "2026-12-17",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": []
- },
- {
-  "at": "2026-12-17",
-  "title": "하나투어, '밍글링 투어' 확대→모두투어, 에어텔 기획전 개최",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "에어텔·패키지 기획전, 항공권 할인 아님",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-17",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": {
-    "from": "2026-12-10",
-    "to": "2027-03-14"
-   },
-   "board": null,
-   "pct": null,
-   "price": 200000
-  },
-  "diff": [
-   "AI: 특가 아님",
-   "예약 마감 규칙 2027-03-14 / AI -",
-   "가격 규칙 200000 / AI -"
-  ]
- },
- {
-  "at": "2026-12-17",
-  "title": "대한항공 국제선 일반석 최대 10% 할인 ! 유럽노선은 7% 할인 !",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "대한항공 국제선 운임 할인 소식",
-   "airlines": [
-    "대한항공"
-   ],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": 10,
-   "seoul": null,
-   "at": "2026-12-17",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 10,
-   "price": null
-  },
-  "diff": []
  }
 ]
