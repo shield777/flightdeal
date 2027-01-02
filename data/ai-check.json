@@ -1,6 +1,65 @@
 [
  {
   "at": "2027-01-02",
+  "title": "제주 항공 일본 왕복 25만1900원부터 특가 히로시마 오사카 후쿠오카 항공권",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "제주항공 일본 노선 특가·할인코드",
+   "airlines": [
+    "제주항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": 251900,
+   "trip": "왕복",
+   "pct": null,
+   "seoul": null,
+   "at": "2027-01-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 251900
+  },
+  "diff": []
+ },
+ {
+  "at": "2027-01-02",
+  "title": "마쓰야마 왕복 항공 권 38만600원 특가 에어부산 제주항공 1인 1만원 할인",
+  "community": true,
+  "ai": {
+   "v": 2,
+   "promo": true,
+   "why": "마쓰야마 항공권 특가 공유",
+   "airlines": [
+    "에어부산",
+    "제주항공"
+   ],
+   "name": null,
+   "book": null,
+   "board": null,
+   "price": 380600,
+   "trip": "왕복",
+   "pct": null,
+   "seoul": null,
+   "at": "2027-01-02",
+   "model": "deepseek-v4-flash"
+  },
+  "rules": {
+   "book": null,
+   "board": null,
+   "pct": null,
+   "price": 380600
+  },
+  "diff": []
+ },
+ {
+  "at": "2027-01-02",
   "title": "✈️(정보) 제주항공 X 짐캐리 코트룸 서비스 16% 할인",
   "community": true,
   "ai": {
@@ -9488,69 +9547,6 @@
   },
   "diff": [
    "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-17",
-  "title": "만다리나덕, 대한항공 협업 '에어크루' 1주년 기획전",
-  "community": false,
-  "ai": {
-   "v": 2,
-   "promo": false,
-   "why": "항공사 협업 캐리어 판매 기획전",
-   "airlines": [],
-   "name": null,
-   "book": null,
-   "board": null,
-   "price": null,
-   "trip": null,
-   "pct": null,
-   "seoul": null,
-   "at": "2026-12-17",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": null,
-   "price": null
-  },
-  "diff": [
-   "AI: 특가 아님"
-  ]
- },
- {
-  "at": "2026-12-17",
-  "title": "제주 항공 코타키나발루 항공 편 연말 결산 ! 최대 81% 할인 27년 1~3월 특가.",
-  "community": true,
-  "ai": {
-   "v": 2,
-   "promo": true,
-   "why": "제주항공 코타키나발루 특가",
-   "airlines": [
-    "제주항공"
-   ],
-   "name": "연말 결산 특가",
-   "book": null,
-   "board": {
-    "from": "2027-01-01",
-    "to": "2027-03-31"
-   },
-   "price": 136200,
-   "trip": "편도",
-   "pct": 81,
-   "seoul": true,
-   "at": "2026-12-17",
-   "model": "deepseek-v4-flash"
-  },
-  "rules": {
-   "book": null,
-   "board": null,
-   "pct": 81,
-   "price": null
-  },
-  "diff": [
-   "가격 규칙 - / AI 136200"
   ]
  }
 ]
